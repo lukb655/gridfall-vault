@@ -10,6 +10,7 @@
 - [[Core Loop - MVP]] — first complete gameplay loop.
 - [[Resource Acquisition]] — proposed first acquisition mechanic.
 - [[Decisions Log]] — locked decisions and open questions.
+- [[Test Plans]] — Studio playtest checklists for Luke.
 - [[Claude Code Instructions]] — shared workflow rules.
 - [[Figma UI Workflow]] — design-to-implementation process.
 

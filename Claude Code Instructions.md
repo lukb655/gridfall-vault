@@ -15,4 +15,4 @@ Do not claim Studio tests were run unless they were.
 Avoid per-frame server loops for timed jobs; prefer persisted timestamps and idempotent completion. Inventory migrations must preserve existing counts, Cells, placed objects, and valid progress; include recovery for unknown legacy items.
 
 ## After each milestone
-Update `Project Status.md`, `Roadmap.md`, and `Decisions Log.md` with implementation status, Studio verification status, test results, branch/commit, and known issues.
+Update `Project Status.md`, `Roadmap.md`, and `Decisions Log.md` with implementation status, Studio verification status, test results, branch/commit, and known issues. Put Luke's Studio playtest checklist in `Test Plans.md` (newest first).
