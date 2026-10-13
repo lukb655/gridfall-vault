@@ -20,17 +20,12 @@ Setup: in your local game repo, `git fetch` then `git checkout milestone/salvage
 - [ ] During the countdown, press again → red toast "Ore Cart is empty - ready in Ns"; no ore added.
 - [ ] Mash the prompt as fast as possible right when it turns Ready → exactly **one** Iron Ore per refill.
 
-**Simultaneous requests** (command bar, Test → Server view, while the cart is Ready):
-```lua
-local p = game.Players:GetPlayers()[1]
-local cart = workspace.Plots:FindFirstChild("Salvage", true):FindFirstChild("IronOreCart")
-for i = 1, 10 do task.spawn(function() fireproximityprompt(cart.SalvagePrompt) end) end
-```
-If `fireproximityprompt` isn't available in your Studio, skip this one; mashing the prompt covers the same path.
-- [ ] `game.ServerStorage.GridfallDev:Invoke("show")` → Iron Ore went up by exactly 1.
+**Simultaneous requests**
+- [ ] Note the Iron Ore count (`game.ServerStorage.GridfallDev:Invoke("show")` in the command bar, Test → Server view). Refill with `Invoke("resetsalvage")`, then press the prompt with keyboard **and** controller at the same moment → `show` again: Iron Ore went up by exactly 1.
+- Truly simultaneous server requests (10 in the same second) are covered by the offline tests; Studio can't fire a prompt from the command bar.
 
 **Inventory full**
-- [ ] Fill up: `game.ServerStorage.GridfallDev:Invoke("give", "SalvagedMetal", 5000)` (keep giving smaller amounts until it refuses), then refill the cart: `game.ServerStorage.GridfallDev:Invoke("resetsalvage")`.
+- [ ] Fill up: `game.ServerStorage.GridfallDev:Invoke("show")` gives your item count N; then `Invoke("give", "SalvagedMetal", 5000 - N)` (the cap is 5000 items). Refill the cart: `Invoke("resetsalvage")`.
 - [ ] Collect → red toast **"Inventory full"**; label still says Ready (the cooldown did **not** start).
 - [ ] Remove some: `Invoke("take", "SalvagedMetal", 10)` → collect works.
 
