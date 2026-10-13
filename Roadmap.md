@@ -11,7 +11,7 @@
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
-Next: Luke runs the **Multitool & Scrap Piles** and **side bar shortcut** checklists in [[Test Plans]]. If both pass, merge `milestone/salvage` into `main` (it contains all of `milestone/forge-power`), then start step 6. Open decision before step 6: keep or remove the 5-ore starter grant.
+Next: Luke runs the **Multitool & Scrap Piles** and **side bar shortcut** checklists in [[Test Plans]]. If both pass, start step 6 (the code is already on `main` and in Studio). Open decision before step 6: keep or remove the 5-ore starter grant.
 
 ## After the core loop
 - Machined Metal tiers (3+ per base resource) and more base resources / node types in the central yard.

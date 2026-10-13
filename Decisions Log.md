@@ -19,7 +19,7 @@
 - **Jobs** are saved with start/end timestamps and the exact consumed items; they finish while the player is offline; collect is required before a new start or removing the machine.
 - **Modes open from a left-edge side bar** (Build, Inventory; Shop later) with shortcuts: Build B / Y, Inventory I / D-pad Up, Shop reserved H / D-pad Right. Controls *inside* build mode stay on keys.
 - **UI visuals** will be designed in Figma; current screens are placeholders.
-- **Workflow:** Claude builds, loads scripts into Studio and pushes to GitHub without asking; **Luke runs the Studio playtests** from [[Test Plans]] (Claude only playtests when asked).
+- **Workflow:** Claude builds, pushes every change to GitHub and loads it into Studio directly, without asking; `main` always matches Studio. **Luke never runs git** — rollbacks come from GitHub history. **Luke runs the Studio playtests** from [[Test Plans]] (Claude only playtests when asked).
 - **Resource gathering uses the Multitool** (2026-10-13, Luke): an equippable tool every player carries. Players physically collect at resource nodes; the first node type is a **Scrap Pile** yielding **Scrap Metal** (not an ore cart, not Iron Ore). Each player has their own refill timer per node.
 - **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. Every base resource gets **at least 3 machined tiers**; tier names/IDs are not created until that milestone (saved IDs are permanent).
 - **World layout:** plots form a ring around a center spawn; the open middle is the resource area (salvage yard) with room for many nodes.

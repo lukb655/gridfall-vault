@@ -6,7 +6,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ## Multitool, Scrap Piles, plot ring (2026-10-13) — not yet run
 
-Setup: in your local game repo `git fetch` then `git checkout milestone/salvage` (commit `ddacdda`) so Script Sync loads the scripts. Then Play. Expected values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles.
+Setup: already loaded into Studio by Claude (scripts verified identical to GitHub `main` `2c7487e`). Just press Play. Expected values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles.
 
 **World layout**
 - [ ] Six plots sit in a ring around the center spawn, well apart; the middle is open ground with 8 **Scrap Piles** around the spawn.

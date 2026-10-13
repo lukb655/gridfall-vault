@@ -9,6 +9,8 @@
 6. Keep component definitions fictional and abstract.
 
 ## Workflow
+Luke never runs git: push every change yourself, load changed scripts into Studio directly (Studio MCP), verify Studio matches the repo, and keep `main` equal to what's in Studio.
+
 Plan → summarize intended files/risks → implement one milestone → static/offline tests → give Studio playtest steps → wait for user verification → update docs.
 Do not claim Studio tests were run unless they were.
 

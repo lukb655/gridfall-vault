@@ -2,9 +2,7 @@
 
 Last reviewed: 2026-10-13 (Claude)
 
-Code: `lukb655/ROBLOXGAME101226`
-- **`milestone/forge-power`** (`f89e99b`): items, rarity, power, Forge, side bar. Not merged to `main` yet.
-- **`milestone/salvage`** (`ddacdda`): built on top of forge-power; Multitool, Scrap Piles, Scrap Metal → Refined Metal, plot ring. Not merged.
+Code: `lukb655/ROBLOXGAME101226`, **`main` = `2c7487e`** — identical to the scripts loaded in Studio (verified by hash, 2026-10-13). Includes everything from the forge-power and salvage milestones. Claude pushes and loads into Studio; Luke doesn't run git.
 
 Statuses: **Implemented** = code exists · **Studio verified** = exercised in Roblox Studio with the expected result (who ran it is noted) · **Player tested** = real first-session playtest.
 
