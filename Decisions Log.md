@@ -20,16 +20,24 @@
 - **Modes open from a left-edge side bar** (Build, Inventory; Shop later) with shortcuts: Build B / Y, Inventory I / D-pad Up, Shop reserved H / D-pad Right. Controls *inside* build mode stay on keys.
 - **UI visuals** will be designed in Figma; current screens are placeholders.
 - **Workflow:** Claude builds, loads scripts into Studio and pushes to GitHub without asking; **Luke runs the Studio playtests** from [[Test Plans]] (Claude only playtests when asked).
+- **Resource gathering uses the Multitool** (2026-10-13, Luke): an equippable tool every player carries. Players physically collect at resource nodes; the first node type is a **Scrap Pile** yielding **Scrap Metal** (not an ore cart, not Iron Ore). Each player has their own refill timer per node.
+- **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. Every base resource gets **at least 3 machined tiers**; tier names/IDs are not created until that milestone (saved IDs are permanent).
+- **World layout:** plots form a ring around a center spawn; the open middle is the resource area (salvage yard) with room for many nodes.
+- **Iron Ore** is no longer a Forge input; the item stays in the catalog for saved inventories and a possible future source.
 - **This vault is the single source of truth** (repo `lukb655/gridfall-vault`). The game repo's `docs/GSD.md` keeps technical change notes only.
 
 ## Proposed, not locked
 - Begin with server-authoritative salvage nodes with cooldowns.
 - First node grants Iron Ore directly.
 - First order is deterministic and consumes/pays exactly once.
-- Starter grant of 5 Common Iron Ore per player (prototype only; remove or keep once a salvage node exists).
+- Starter grant of 5 Common **Scrap Metal** per player (switched from Iron Ore; keep or remove still open).
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
+- Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
 
 ## Open questions
+- Names, IDs and recipes for the 3+ Machined Metal tiers, and which machine does the machining.
+- What other base resources come next, and what does the Multitool do beyond salvaging (modes/upgrades)?
+- Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?
 - Should resource sources ever yield higher rarities, and how (fixed per node, or a roll)?
 - What is the second machine/component recipe? Keep it fictional and abstract.
 - What item and payout should the first order require?

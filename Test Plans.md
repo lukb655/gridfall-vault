@@ -4,41 +4,48 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Ore Cart salvage (2026-10-13) — not yet run
+## Multitool, Scrap Piles, plot ring (2026-10-13) — not yet run
 
-Setup: in your local game repo, `git fetch` then `git checkout milestone/salvage` so Script Sync loads the new scripts into Studio (new: `SalvageService`, `SalvageRules`, `SalvageController`, `Data/SalvageSources`). Then Play. Values to expect: 1 Iron Ore per collect, 20 s refill (both TBD).
+Setup: in your local game repo `git fetch` then `git checkout milestone/salvage` (commit `ddacdda`) so Script Sync loads the scripts. Then Play. Expected values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles.
 
-**Finding it**
-- [ ] A rusty **Ore Cart** with an ore heap sits on a small pad just outside the front edge of your plot, right of where you spawn. Label: "Ore Cart / Ready".
-- [ ] You can still place objects anywhere on your plot (the cart is outside the grid).
+**World layout**
+- [ ] Six plots sit in a ring around the center spawn, well apart; the middle is open ground with 8 **Scrap Piles** around the spawn.
+- [ ] You spawn on the edge of **your** plot that faces the center, looking into the plot; the plot sign floats over that edge.
+- [ ] Build mode still works normally on your plot (grid, place, rotate, remove).
+- [ ] Old Ore Cart is gone.
 
-**Successful collection**
-- [ ] Hold the prompt (E / controller X / touch hold) → toast **"+1 Iron Ore"**; Inventory shows exactly **one** new Iron Ore · Common row with its own #id.
-- [ ] Ore heap disappears, label counts down "Refills in 20s … 1s", then "Ready" and the heap returns.
+**Multitool**
+- [ ] Side bar has a third button, **Multitool** (badge **1** on keyboard, **D-pad ←** on controller). Roblox's tool hotbar is not shown.
+- [ ] Button / 1 / D-pad ← equips the yellow bar; again puts it away; button lights up while held.
+- [ ] Respawn (reset character) → you still have exactly one Multitool.
+- [ ] Open build mode while holding it → it's put away. Equip it while in build mode → build mode closes.
 
-**Rapid / repeated presses**
-- [ ] During the countdown, press again → red toast "Ore Cart is empty - ready in Ns"; no ore added.
-- [ ] Mash the prompt as fast as possible right when it turns Ready → exactly **one** Iron Ore per refill.
+**Collecting**
+- [ ] Walk to a pile without the tool → its label says "Equip Multitool".
+- [ ] Equip, stand at the pile, click (R2 / tap) → toast **"+1 Scrap Metal"**; Inventory shows exactly **one** new Scrap Metal · Common row with its own #id.
+- [ ] That pile's loose scrap disappears and its label counts down "Refills in 20s … 1s"; other piles still say Ready.
+- [ ] Use the tool away from any pile → red toast "Nothing to salvage here - find a Scrap Pile"; nothing added.
 
-**Simultaneous requests**
-- [ ] Note the Iron Ore count (`game.ServerStorage.GridfallDev:Invoke("show")` in the command bar, Test → Server view). Refill with `Invoke("resetsalvage")`, then press the prompt with keyboard **and** controller at the same moment → `show` again: Iron Ore went up by exactly 1.
-- Truly simultaneous server requests (10 in the same second) are covered by the offline tests; Studio can't fire a prompt from the command bar.
+**Rapid / repeated use**
+- [ ] On a refilling pile → red toast "Scrap Pile is picked clean - refills in Ns"; nothing added.
+- [ ] Spam-click a Ready pile → exactly **one** Scrap Metal per refill.
+- [ ] Run between two Ready piles collecting from each → one from each (separate timers).
 
-**Inventory full**
-- [ ] Fill up: `game.ServerStorage.GridfallDev:Invoke("show")` gives your item count N; then `Invoke("give", "SalvagedMetal", 5000 - N)` (the cap is 5000 items). Refill the cart: `Invoke("resetsalvage")`.
-- [ ] Collect → red toast **"Inventory full"**; label still says Ready (the cooldown did **not** start).
-- [ ] Remove some: `Invoke("take", "SalvagedMetal", 10)` → collect works.
+**Inventory full** (command bar, Test → Server view)
+- [ ] `game.ServerStorage.GridfallDev:Invoke("show")` → note item count N; `Invoke("give", "IronOre", 5000 - N)`; `Invoke("resetsalvage")`.
+- [ ] Collect → red toast **"Inventory full"**; pile still says Ready (timer not started).
+- [ ] `Invoke("take", "IronOre", 10)` → collect works.
 
 **Leave / rejoin**
-- [ ] Collect, then stop Play within ~5 s and Play again → the new Iron Ore is still in the inventory, and the cart still shows the remaining refill time (not Ready).
-- [ ] Wait out the timer → collect works again.
+- [ ] Collect, stop Play within ~5 s, Play again → the Scrap Metal is still there and that pile still shows its remaining refill time.
 
-**Not your cart**
-- [ ] (Two-player test: Test → Clients and Servers, 2 players) Player 2 walks to Player 1's cart → no prompt appears.
+**Forge (now Scrap Metal)**
+- [ ] Forge panel recipe reads "Refine Scrap: 1 Scrap Metal → 1 Refined Metal (20 s)" and lists your Scrap Metal to pick from.
+- [ ] Start → Collect → one Refined Metal with the picked scrap's rarity.
+- [ ] Your existing Iron Ore stays in the inventory (no longer a Forge input).
 
 **No regressions**
-- [ ] Forge: pick ore, Start, Collect still works (use ore from the cart).
-- [ ] Build mode (button / B / Y): place, rotate, remove still work; the prompt is hidden while building.
+- [ ] Side bar Build / Inventory and their shortcuts still work.
 - [ ] Output window: no red errors from GRIDFALL scripts.
 
 ---

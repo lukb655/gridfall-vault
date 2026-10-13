@@ -10,8 +10,9 @@
 7. **Save and return** with inventory, placed machines, currency, and job state intact.
 
 ## First-pass chain
-- Salvage source → Iron Ore (individual item)
+- Scrap Pile + Multitool → Scrap Metal (individual item)
 - Powered Forge/Refinery → Refined Metal (individual item)
+- (Later) machining → Machined Metal, 3+ tiers
 - Existing Printer or suitable greybox machine → one fictional component
 - Order board → Cells
 
