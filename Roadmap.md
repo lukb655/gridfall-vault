@@ -2,7 +2,7 @@
 
 ## Current milestone — Complete the core loop
 1. ~~Confirm current branch and inventory/UI work in Studio; preserve a known-good commit.~~ Done — Studio work synced to git (`b898962`).
-2. Add a simple resource acquisition mechanic. **← next** (salvage point → Iron Ore, see [[Resource Acquisition]])
+2. Add a simple resource acquisition mechanic. **Implemented — awaiting Luke's Studio test** (Ore Cart → Iron Ore on `milestone/salvage`, see [[Resource Acquisition]])
 3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done
 4. ~~Add facility-level electricity and a powered Forge/Refinery.~~ Done
 5. ~~Make one server-authoritative timed recipe work end-to-end.~~ Done
@@ -11,7 +11,7 @@
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
-Before step 2: Luke runs the side bar shortcut test in [[Test Plans]], then merge `milestone/forge-power` into `main`.
+Next: Luke runs the **Ore Cart** and **side bar shortcut** checklists in [[Test Plans]]. If both pass, merge `milestone/salvage` into `main` (it contains all of `milestone/forge-power`), then start step 6. Open decision before step 6: keep or remove the 5-ore starter grant.
 
 ## After the core loop
 - Expand recipes and component families.
