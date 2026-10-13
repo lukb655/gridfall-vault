@@ -27,8 +27,6 @@
 - **This vault is the single source of truth** (repo `lukb655/gridfall-vault`). The game repo's `docs/GSD.md` keeps technical change notes only.
 
 ## Proposed, not locked
-- Begin with server-authoritative salvage nodes with cooldowns.
-- First node grants Iron Ore directly.
 - First order is deterministic and consumes/pays exactly once.
 - Starter grant of 5 Common **Scrap Metal** per player (switched from Iron Ore; keep or remove still open).
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
