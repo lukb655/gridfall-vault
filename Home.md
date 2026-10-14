@@ -7,6 +7,7 @@
 - [[GRIDFALL Game Systems Design Document v0.4]] — imported reference outline.
 - [[Project Status]] — implementation status and verification.
 - [[Roadmap]] — next milestone order.
+- [[Long-Term Roadmap]] — phase plan to soft launch, with time estimates.
 - [[Core Loop - MVP]] — first complete gameplay loop.
 - [[Resource Acquisition]] — proposed first acquisition mechanic.
 - [[Decisions Log]] — locked decisions and open questions.

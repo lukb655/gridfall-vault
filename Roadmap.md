@@ -1,5 +1,7 @@
 # Roadmap
 
+Big picture (phases 0–7, estimates to soft launch): [[Long-Term Roadmap]]. This page is the current milestone only.
+
 ## Current milestone — Complete the core loop
 1. ~~Confirm current branch and inventory/UI work in Studio; preserve a known-good commit.~~ Done — Studio work synced to git (`b898962`).
 2. ~~Add a simple resource acquisition mechanic.~~ Done — Multitool + Scrap Piles (Luke: works). 2b. UI/usability pass from Luke's feedback: Forge v2, hotbar, grid inventory — **implemented, awaiting Luke's test**.
