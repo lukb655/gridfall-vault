@@ -26,13 +26,24 @@
 - **Iron Ore** is no longer a Forge input; the item stays in the catalog for saved inventories and a possible future source.
 - **This vault is the single source of truth** (repo `lukb655/gridfall-vault`). The game repo's `docs/GSD.md` keeps technical change notes only.
 
+### Locked 2026-10-13/14 (Luke; implemented on `main` `5f9c4a2`)
+- **Rarity by category:** materials/ores have one fixed rarity per type (Scrap Metal Common, Machined Metal Rare when it exists; Refined Metal Uncommon TBD). Only components and weapons have their own rarity per item. Supersedes "rarity stored per instance" and "output copies the ore's rarity" for materials.
+- **Forge:** one type display you toggle (LB/RB or ◀ ▶); its own deck of **3 on deck** that auto-crafts one after another; **hold** RT / mouse to start, with a small charge bar and quiet charging sound; finished units collected with the main button.
+- **Multitool lives in a bottom hotbar** as a holdable tool (key 1, D-pad Left, tap).
+- **Inventory** is a 24-slot box-style pop-up with placeholder icons; shows only name and rarity (never item ids); items can be destroyed (press twice to confirm).
+- **No item IDs/#codes** anywhere in the UI.
+
 ## Proposed, not locked
+- Inventory display groups identical items into one slot with a count (data is still one entry per item).
+- Iron Ore stays as the Forge's second type (Refine Iron) — added so the toggle has two types.
 - First order is deterministic and consumes/pays exactly once.
 - Starter grant of 5 Common **Scrap Metal** per player (switched from Iron Ore; keep or remove still open).
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
 - Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
 
 ## Open questions
+- Is 24 slots the **real capacity** (gaining items refused when full), or just the screen layout with pages? Currently layout only; capacity 5000.
+- Should identical items share a slot ("Scrap Metal x10") or take one slot each?
 - Names, IDs and recipes for the 3+ Machined Metal tiers, and which machine does the machining.
 - What other base resources come next, and what does the Multitool do beyond salvaging (modes/upgrades)?
 - Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?

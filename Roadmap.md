@@ -2,7 +2,7 @@
 
 ## Current milestone — Complete the core loop
 1. ~~Confirm current branch and inventory/UI work in Studio; preserve a known-good commit.~~ Done — Studio work synced to git (`b898962`).
-2. Add a simple resource acquisition mechanic. **Implemented — awaiting Luke's Studio test** (Multitool + Scrap Piles → Scrap Metal, plots in a ring, on `milestone/salvage`; see [[Resource Acquisition]])
+2. ~~Add a simple resource acquisition mechanic.~~ Done — Multitool + Scrap Piles (Luke: works). 2b. UI/usability pass from Luke's feedback: Forge v2, hotbar, grid inventory — **implemented, awaiting Luke's test**.
 3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done
 4. ~~Add facility-level electricity and a powered Forge/Refinery.~~ Done
 5. ~~Make one server-authoritative timed recipe work end-to-end.~~ Done
@@ -11,7 +11,7 @@
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
-Next: Luke runs the **Multitool & Scrap Piles** and **side bar shortcut** checklists in [[Test Plans]]. If both pass, start step 6 (the code is already on `main` and in Studio). Open decision before step 6: keep or remove the 5-ore starter grant.
+Next: Luke runs the **Forge v2 / hotbar / inventory** checklist in [[Test Plans]] (and the older side bar shortcut one). Then start step 6 (the code is already on `main` and in Studio). Open decision before step 6: keep or remove the 5-ore starter grant.
 
 ## After the core loop
 - Machined Metal tiers (3+ per base resource) and more base resources / node types in the central yard.

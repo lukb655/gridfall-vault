@@ -4,7 +4,44 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Multitool, Scrap Piles, plot ring (2026-10-13) — not yet run
+## Forge v2, hotbar, grid inventory (2026-10-14) — not yet run
+
+Setup: already loaded into Studio by Claude (all scripts identical to GitHub `main` `5f9c4a2`). Just press Play. You need a Generator and a Forge on your plot, and some Scrap Metal (Scrap Piles) — for Iron Ore: `game.ServerStorage.GridfallDev:Invoke("give", "IronOre", 3)` in the command bar (Test → Server view).
+
+**Fixed rarity**
+- [ ] Inventory shows every Scrap Metal and Iron Ore as **Common**, every Refined Metal as **Uncommon** — including ones that used to be Epic.
+- [ ] Control Modules (components) keep their own rarity.
+
+**Hotbar / Multitool**
+- [ ] A bar at the bottom centre shows the Multitool (yellow "MT" tile). Roblox's own tool bar is gone.
+- [ ] Key **1** / **D-pad ←** / tap → Multitool in hand (slot lights up, name shows above it); again → put away.
+- [ ] Salvage still works with it (click / R2 / tap at a Scrap Pile).
+- [ ] Build mode hides the hotbar and puts the tool away; leaving build mode brings the bar back.
+
+**Inventory grid**
+- [ ] Inventory (button / I / D-pad ↑) opens a centred box with 24 slots (6×4); identical items share one slot with "x10"-style counts; coloured tile + 3-letter code + rarity strip.
+- [ ] Clicking a slot (or moving the controller cursor onto it) shows name, rarity and count on the right. **No #id anywhere.**
+- [ ] **Destroy 1** → turns red "Confirm?" → press again within 3 s → one item gone. Waiting 3 s instead cancels it.
+- [ ] **Destroy all N** works the same for the whole stack. Controller: **X** = destroy one (twice). B closes.
+
+**Forge panel** (walk to the Forge, press its prompt)
+- [ ] One type display: Scrap Metal icon → Refined Metal icon, "you have N". **◀ ▶ / LB RB** switch to Iron Ore → Refined Metal.
+- [ ] **Load** (button / **X**) moves one item into the next of 3 deck slots; a 4th load is refused ("Deck is full"). Inventory count drops by one each time.
+- [ ] With something loaded, the arrows are dimmed ("Unload to switch type"). **Unload** (button / **Y**) puts everything back.
+- [ ] **Hold** the green Start button (mouse) or **hold RT**: a small bar fills over ~1 s with a quiet charging sound; letting go early cancels and nothing starts. Holding to the end starts it.
+- [ ] Without a Generator: Start refused with "No power".
+- [ ] Units finish one after another (20 s each): the current slot's bar fills, a ✓ appears when done, the button turns into **Collect N**. Collecting early takes only finished ones while the rest keep going.
+- [ ] Refined Metal arrives as **Uncommon**. No #id shown anywhere in the panel.
+- [ ] Load 3, start, stop Play mid-run, Play again → the deck is still running (or finished while you were away); collect gives exactly what was loaded.
+- [ ] Opening the Forge puts the Multitool away; B / ✕ / walking away closes the panel.
+
+**No regressions**
+- [ ] Build mode (button / B / Y) place, rotate, remove still work.
+- [ ] Output window: no red errors from GRIDFALL scripts.
+
+---
+
+## Multitool, Scrap Piles, plot ring (2026-10-13) — passed (Luke: "it works")
 
 Setup: already loaded into Studio by Claude (scripts verified identical to GitHub `main` `2c7487e`). Just press Play. Expected values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles.
 
