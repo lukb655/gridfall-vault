@@ -33,17 +33,22 @@
 - **Inventory** is a 24-slot box-style pop-up with placeholder icons; shows only name and rarity (never item ids); items can be destroyed (press twice to confirm).
 - **No item IDs/#codes** anywhere in the UI.
 
+### Locked 2026-10-14 (Luke; implemented on `main` `b94bb92`)
+- **Inventory is a hard 24 slots.** Same item + rarity share a slot; **resources stack to 4 per slot**, components/weapons 1. Anything that needs a 25th slot is refused. (Answers the 24-slot capacity and slot-sharing questions; supersedes "resources stack up to 10".)
+- **Iron Ore removed** — not a needed resource. Saved Iron Ore is cleaned up on join.
+- **Forge renamed E-Forge.**
+- **Build costs:** E-Forge **4 Refined Metal**, Generator **4 Refined Metal** (refunded when removed). New players start with 8 Refined Metal so they can build both.
+- **Generators run on gas.** Gas isn't collected; a generator shuts off after a set time (5 min TBD) and the player refuels it by holding RT / mouse next to it (~2.5 s TBD), with a glug sound, an engine-start sound, a short timer and a progress bar.
+- **Machine limit per character level** — wanted, but waits for character leveling/progression.
+
 ## Proposed, not locked
-- Inventory display groups identical items into one slot with a count (data is still one entry per item).
-- Iron Ore stays as the Forge's second type (Refine Iron) — added so the toggle has two types.
 - First order is deterministic and consumes/pays exactly once.
-- Starter grant of 5 Common **Scrap Metal** per player (switched from Iron Ore; keep or remove still open).
+- Starter grant: 8 Refined Metal + 5 Common Scrap Metal per new player (keep or change still open).
+- Prototype values (TBD): gas tank 300 s, fill 2.5 s, refuel reach 12 studs, Generator 15 kW, E-Forge 10 kW.
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
 - Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
 
 ## Open questions
-- Is 24 slots the **real capacity** (gaining items refused when full), or just the screen layout with pages? Currently layout only; capacity 5000.
-- Should identical items share a slot ("Scrap Metal x10") or take one slot each?
 - Names, IDs and recipes for the 3+ Machined Metal tiers, and which machine does the machining.
 - What other base resources come next, and what does the Multitool do beyond salvaging (modes/upgrades)?
 - Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?
@@ -53,6 +58,7 @@
 
 ## Answered
 - *Does the active branch already contain vendor/machine-kit purchases?* — No (verified 2026-10-13).
+- *Is 24 slots a real limit? Do identical items share a slot?* — Yes, hard 24; resources share a slot up to 4 (Luke, 2026-10-14).
 
 ## Change rule
 When a decision changes, update this page and the relevant implementation task. Do not silently replace locked decisions.

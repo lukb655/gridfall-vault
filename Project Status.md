@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-10-14 (Claude)
 
-Code: `lukb655/ROBLOXGAME101226`, **`main` = `5f9c4a2`** — identical to all 26 scripts loaded in Studio (verified by hash, 2026-10-14). Includes forge-power, salvage and forge-v2 (Forge deck, hotbar, grid inventory). Claude pushes and loads into Studio; Luke doesn't run git.
+Code: `lukb655/ROBLOXGAME101226`, **`main` = `b94bb92`** — identical to all 27 scripts loaded in Studio (verified by hash, 2026-10-14). Includes forge-power, salvage, forge-v2 and the 24-slot / E-Forge / build cost / gas generator pass. Claude pushes and loads into Studio; Luke doesn't run git.
 
 Statuses: **Implemented** = code exists · **Studio verified** = exercised in Roblox Studio with the expected result (who ran it is noted) · **Player tested** = real first-session playtest.
 
@@ -19,16 +19,22 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
 | Forge v2: type toggle (Scrap / Iron), deck of 3, auto-craft one after another, hold-to-start with charge bar + sound, collect finished units | **Implemented — needs Luke's test** | Old single jobs upgrade to a one-unit deck on join. Charging sound is a free Creator Store clip with a click fallback. See [[Test Plans]]. |
 | Side bar (Build, Inventory) replacing key toggles | Studio verified (Claude) | Clicking the bar never places objects underneath. |
 | Hotbar at the bottom with the Multitool (1 / D-pad Left / tap) | **Implemented — needs Luke's test** | Custom bar (Roblox's own is hidden so its controller keys don't clash with build mode). Hidden in build mode. |
-| Inventory: 24-slot grid pop-up, placeholder icons, name + rarity only, Destroy 1 / all (press twice) | **Implemented — needs Luke's test** | Identical items share a slot with a count; more than 24 kinds = pages. Capacity is still 5000 items (whether 24 is a hard limit is open). |
+| Inventory: 24-slot grid pop-up, placeholder icons, name + rarity only, Destroy 1 / all (press twice) | **Implemented — needs Luke's test** | Now a hard 24-slot limit (see below). |
 | Side bar shortcuts + device badges (B/Y build, I/D-pad Up inventory) | **Implemented — needs Luke's test** | See [[Test Plans]]. |
 | Starter grant: 5 Common Scrap Metal, once per player (was Iron Ore) | Iron Ore version Studio verified (Claude); Scrap Metal version needs test | Players who already got the grant don't get it again. Keep or remove is open. |
 | Multitool + Scrap Piles (central salvage yard, 8 piles) → 1 Common Scrap Metal, 20 s per-player refill per pile (TBD) | Studio verified (Luke: "it works", 2026-10-13) | Replaced the Ore Cart (never Studio-tested). Server-side `Tool.Activated`: tool must be equipped, nearest pile within 11 studs, refill timer (saved, survives rejoin), inventory room; grant + timer in one step. See [[Test Plans]]. |
 | Forge recipes: Refine Scrap (Scrap Metal → Refined Metal) and Refine Iron (Iron Ore → Refined Metal) | Refine Scrap Studio verified (Luke); Refine Iron needs test | Iron Ore re-added 2026-10-14 so the type toggle has two types. |
 | Plots in a ring around the center spawn (radius 220) | **Implemented — needs Luke's test** | Spawn/sign/front edge face the center; ~155 studs of open ground in the middle. Checked: 2048-stud baseplate centered on the spawn covers the ring. |
+| 24-slot hard backpack, resources stack 4 per slot | **Implemented — needs Luke's test** | Checked on every add (salvage, collect, unload, refunds, grants). Collect takes only what fits. Old saves over 24 can shrink, not grow. |
+| Iron Ore retired; Forge renamed **E-Forge** | **Implemented — needs Luke's test** | Iron Ore refunded off old decks, then removed on join. E-Forge has one type (Refine Scrap). |
+| Build costs: E-Forge + Generator 4 Refined Metal each, refunded on removal; starter 8 Refined Metal | **Implemented — needs Luke's test** | Paid in the same server step as placing; cost shown on build tiles. |
+| Gas generators: run 5 min, hold RT / click to refuel (bar, timer, glug + start sounds, gauge) | **Implemented — needs Luke's test** | Server checks own generator, distance, real hold time. A deck only starts if the gas lasts to the end. |
 
 ## Next systems to implement and verify
 - [x] Resource acquisition — Multitool + Scrap Piles (Luke: works)
 - [ ] Forge v2, hotbar, grid inventory — awaiting Luke's Studio test ([[Test Plans]])
+- [ ] 24 slots, E-Forge, build costs, gas generator — awaiting Luke's Studio test ([[Test Plans]])
+- [ ] Character leveling + per-level machine limit (Luke: after leveling exists)
 - [ ] Machining: Refined Metal → Machined Metal (3+ tiers) — direction set, not designed yet
 - [ ] Second manufacturing step for one fictional component
 - [ ] Order delivery consumes output and awards Cells exactly once
@@ -40,8 +46,9 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
 - Server clocks can differ by a few seconds between servers; a job may finish slightly early/late after a server hop.
 - A save with more than 5000 items refuses to load until the cap is raised (by design: never truncates).
 - Machine panel, inventory, hotbar and side bar are placeholder UI (Figma later).
-- The charging sound is a third-party free clip; if Roblox blocks it the Forge falls back to a click loop.
+- The charging, gas-glug and engine-start sounds are third-party free clips; if Roblox blocks one, a built-in sound plays instead.
+- Holding left click near a generator refuels instead of swinging the Multitool (tool is put away).
 - Build-sound warning `swoosh.wav` "not approved" (pre-existing, harmless).
 
 ## Offline tests
-48 Luau logic tests (`tests/logic.spec.luau`, Luau CLI), all passing on `main` (`5f9c4a2`), including the Forge deck (load/unload/start/partial collect, power, old-job upgrade, item conservation), fixed material rarity, and earlier migration, inventory normalization, power, jobs, ore picking, refunds, randomized item-conservation, salvage (pile data valid, grant once, 10 uses in one second pay once, separate timer per pile, refill timing, full inventory doesn't start the timer, per-item cap, junk/removed node ids, far-future times, timer surviving save/rejoin, older saves), and Scrap Metal → Refined Metal with rarity carried plus refund of old Iron Ore jobs. Offline tests are **not** Studio verification.
+58 Luau logic tests (`tests/logic.spec.luau`, Luau CLI), all passing on `main` (`b94bb92`), now also covering 24-slot stacking/limits, partial collect when full, Iron Ore purge, and gas (empty tank, refuel, deck must fit in the tank, bad saved times); including the Forge deck (load/unload/start/partial collect, power, old-job upgrade, item conservation), fixed material rarity, and earlier migration, inventory normalization, power, jobs, ore picking, refunds, randomized item-conservation, salvage (pile data valid, grant once, 10 uses in one second pay once, separate timer per pile, refill timing, full inventory doesn't start the timer, per-item cap, junk/removed node ids, far-future times, timer surviving save/rejoin, older saves), and Scrap Metal → Refined Metal with rarity carried plus refund of old Iron Ore jobs. Offline tests are **not** Studio verification.

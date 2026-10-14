@@ -25,7 +25,7 @@
 | Ore cart / exposed vein | Iron Ore | Common | Replaced by Scrap Pile |
 | Wrecked electrical cabinet | Electronic Components | Uncommon | Later |
 
-Implement only one node type first. Recommendation: grant Iron Ore directly for the shortest path to the Forge/Refinery. Add scrap processing and mixed resources later.
+Implement only one node type first. ~~Recommendation: grant Iron Ore directly~~ — superseded: Scrap Pile → Scrap Metal is the first node; **Iron Ore was removed from the game on 2026-10-14** (Luke: not a needed resource).
 
 ## Constraints
 - Rewards are server-authoritative and validated.

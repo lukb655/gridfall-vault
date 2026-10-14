@@ -4,6 +4,44 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## 24-slot backpack, E-Forge, build costs, gas generator (2026-10-14) — not yet run
+
+Setup: already loaded into Studio by Claude (all scripts identical to GitHub `main` `b94bb92`). Just press Play. Handy command-bar lines (Test → Server view): `game.ServerStorage.GridfallDev:Invoke("give", "RefinedMetal", 8)` / `("give", "SalvagedMetal", 20)`.
+
+**Iron Ore gone / E-Forge**
+- [ ] Any Iron Ore you had is gone from the inventory after joining (Output shows "Removed N retired item(s)"). If an Iron Ore deck was loaded, it's cleaned too.
+- [ ] The Forge is called **E-Forge** everywhere (label above it, prompt, panel title, build menu). Its panel has only one type (no ◀ ▶).
+
+**24 slots, stacks of 4**
+- [ ] Inventory title reads "**N / 24 slots**". 5 Scrap Metal show as **x4** + **x1** (two slots); Refined Metal also stacks to 4.
+- [ ] Fill all 24 slots (e.g. `give SalvagedMetal 96`): title turns red; the Scrap Pile says "Inventory full"; nothing is lost.
+- [ ] With one slot holding x3 scrap and the rest full, salvaging 1 more still works (fills that stack to x4).
+- [ ] Inventory full + E-Forge holding 3 finished Refined Metal: Collect takes only what fits; the rest stay in the E-Forge until you make room.
+
+**Build costs**
+- [ ] Build menu tiles show "**4 Refined Metal**" under E-Forge and Generator ("Free" on the others), red when you can't afford it; the info line shows the cost too.
+- [ ] With fewer than 4 Refined Metal: ghost is red, "Needs 4 Refined Metal (you have N)"; placing is refused.
+- [ ] With 4+: placing works, toast "Placed E-Forge (-4 Refined Metal)", inventory drops by exactly 4.
+- [ ] Removing it gives the 4 back ("Removed … (+4 Refined Metal)"). With a full backpack the removal is refused ("Make room …").
+- [ ] Old E-Forge/Generator placed before today also give 4 back when removed.
+- [ ] (Optional, fresh player/alt) New players get 8 Refined Metal + 5 Scrap Metal once.
+
+**Gas generator**
+- [ ] A newly placed Generator says "**Out of gas**" (label + yellow gauge above it); toast says to fill it. E-Forge shows "Generator is out of gas - go refuel it" and won't start.
+- [ ] Walk next to it: prompt "**Hold click / Hold RT / Hold Refuel to refuel**". Hold: glugging sound, yellow bar fills over ~2.5 s with a countdown. Let go early → nothing happens.
+- [ ] Hold to the end → engine-start sound, "Generator refueled", gauge full ("Gas 5:00"), label shows "15 kW"; the E-Forge can start now.
+- [ ] Gauge counts down; at 0 the generator turns off ("Out of gas") and the E-Forge can't start a new deck.
+- [ ] Starting a deck with less gas than the deck needs (e.g. 30 s left, 60 s deck) → "Not enough gas to finish - top up the Generator". A running deck never stops halfway.
+- [ ] Topping up a half tank works; a full tank shows no prompt.
+- [ ] Controller: hold **RT** works and the Multitool is put away. Build mode / open menus hide the refuel prompt.
+- [ ] Stop Play and Play again: gas level is remembered (keeps counting down while you're away).
+
+**No regressions**
+- [ ] Multitool salvaging, E-Forge load/start/collect, build place/rotate/remove still work away from generators.
+- [ ] Output window: no red errors from GRIDFALL scripts. Note if either new sound fails to load (falls back to a built-in sound).
+
+---
+
 ## Forge v2, hotbar, grid inventory (2026-10-14) — not yet run
 
 Setup: already loaded into Studio by Claude (all scripts identical to GitHub `main` `5f9c4a2`). Just press Play. You need a Generator and a Forge on your plot, and some Scrap Metal (Scrap Piles) — for Iron Ore: `game.ServerStorage.GridfallDev:Invoke("give", "IronOre", 3)` in the command bar (Test → Server view).
