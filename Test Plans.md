@@ -4,9 +4,37 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Rugged Terminal v1, Field Unit look, machine detail parts (2026-10-14) — not yet run
+
+Written 2026-10-15 by Claude from the code on `main` `6717523` (no checklist existed). Setup: pull `main` locally so Script Sync matches `6717523`, then Play.
+
+**Placing**
+- [ ] Build bar: **Rugged Terminal** is the first tile, shows "max 1", costs nothing. Place it anywhere on your plot.
+- [ ] Try to place a second one → refused ("Object limit reached"). Remove (pick up) the first → it's still in the build bar; place it somewhere else.
+- [ ] Another player's terminal shows no "Log in" prompt for you.
+
+**Logging in**
+- [ ] Walk up → "Log in" prompt. Use it: camera glides onto the monitor, character can't walk or jump, boot text types out with a ping, then the desktop (olive "Field Unit" frame, app dock on the left, orange accents).
+- [ ] Status bar: "GRIDFALL OS · OPERATOR: <your name>", your Cells, power source **battery** with no fuelled Generator; refuel a Generator, log in again → **grid** + kW.
+- [ ] **Mail**: unread badge; opens the welcome note; badge clears. **Market**: says offline.
+- [ ] Leave: LOG OUT button, **Backspace** (keyboard), **B** (controller) → camera and controls come back normally. From an app, B / Backspace goes back to the desktop first.
+- [ ] Also logs you out: opening build mode, respawning (reset character), the terminal being picked up.
+
+**Controller / touch**
+- [ ] Controller: move between apps with the D-pad/stick, A opens, B backs out. While logged in, D-pad and Y do **not** switch hotbar slots, open the inventory or enter build mode. Touch: tap works.
+
+**Looks (Field Unit + detail parts + icons)**
+- [ ] E-Forge has door, glowing viewport, control strip, status lamp that changes with Ready / Processing / Complete. FDM Printer shows its glass chamber, head, bed, spool.
+- [ ] Inventory: Scrap Metal shows its picture icon; Refined Metal shows letters (its image id is still TBD).
+
+**No regressions**
+- [ ] Build, salvage, E-Forge, generator refuel still work. Output: no red errors from GRIDFALL scripts (old "PlayerModule" freeze must not return).
+
+---
+
 ## 24-slot backpack, E-Forge, build costs, gas generator (2026-10-14) — not yet run
 
-Setup: already loaded into Studio by Claude (all scripts identical to GitHub `main` `b94bb92`). Just press Play. Handy command-bar lines (Test → Server view): `game.ServerStorage.GridfallDev:Invoke("give", "RefinedMetal", 8)` / `("give", "SalvagedMetal", 20)`.
+Setup: originally loaded into Studio by Claude at `b94bb92`; run it on current `main` (`6717523`), which includes this code. Just press Play. Handy command-bar lines (Test → Server view): `game.ServerStorage.GridfallDev:Invoke("give", "RefinedMetal", 8)` / `("give", "SalvagedMetal", 20)`.
 
 **Iron Ore gone / E-Forge**
 - [ ] Any Iron Ore you had is gone from the inventory after joining (Output shows "Removed N retired item(s)"). If an Iron Ore deck was loaded, it's cleaned too.

@@ -37,12 +37,12 @@ Each task below is sized to about **one chat session**.
 
 ## Phase 1 — Close the core loop (~3 weeks)
 Goal: a new player gathers, makes one component, delivers it, gets Cells, buys something useful.
-- [ ] Design chat (no code): machining machine name, Machined Metal I recipe, first fictional component → [[Decisions Log]]
-- [ ] Machining machine + Machined Metal I (reuse E-Forge deck/power/job code as data)
-- [ ] First component recipe at the machining machine
-- [ ] Cells on the HUD
-- [ ] Order board v1: 3 fixed contracts; consumed once, paid once
-- [ ] Shop v1 (functional, placeholder UI): machine kits + basic materials for Cells; side bar, H / D-pad Right. Placing uses a kit; removing returns it
+- [x] Design chat (no code) → [[Phase 1 - Audit and Design Pack]] (2026-10-15; proposals await Luke)
+- [ ] Economy rules core: contracts, Market buy/sell, save fields, offline tests (no UI)
+- [ ] Kestrel VM-1 CNC + Machined Metal I + Mk1 Frame (reuse E-Forge deck/power/job code as data) + unlock gating
+- [ ] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
+- [ ] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
+- [ ] Terminal **Market** v1: Buy (CNC Schematic) + Sell (replaces the side-bar Shop)
 - [ ] Rejoin / duplicate-request test pass on orders and shop
 - [ ] First outside playtest (someone plays cold; note every confused moment)
 
@@ -114,7 +114,7 @@ PvE (contained missions using manufactured gear) → PvP (one bounded mode) → 
 
 ## Decisions needed, by phase
 - [ ] Phase 0: starter grant
-- [ ] Phase 1: machining machine name, Machined Metal tier names, first component, first 3 contracts + payouts, shop stock + prices
+- [ ] Phase 1: confirm the pack's proposals — ids, tier rarity, contracts + payouts, unlock vs kit, Market prices
 - [ ] Phase 2: XP sources, level curve, unlocks for levels 1–10, machine limit per level
 - [ ] Phase 3: 2nd/3rd resources, full component set, first firearm recipe
 - [ ] Phase 4: circuit/breaker rules, overload behavior
