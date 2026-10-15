@@ -52,17 +52,17 @@
 
 ### Locked 2026-10-15 (Luke; answers to [[Phase 1 - Audit and Design Pack]])
 - **Saved ids:** `CncMill` (CNC machine) and `MachinedMetal`.
-- **Machined Metal** is one resource, **Rare** only, **no tiers**. Later material families use the same 3 steps, e.g. Exotic Metal → Refined Exotic Metal → Machined Exotic Metal (fictional vs. real metal open).
-- **First component** is called **Mk1 Receiver** or **Mk1 Frame** (pick pending) — not "Frame Housing".
-- **No starter grant.** Players start with the Multitool and Scrap Piles only.
-- **Blueprints:** the CNC is unlocked by a **CNC Blueprint** bought in the shop. It goes into the backpack; one blueprint + the materials places **one** CNC; another CNC needs another blueprint.
+- **Machined Metal** is one resource, **Rare** only, **no tiers**. Next family: **Alumiscrap → Refined Aluminum → Machined Aluminum** (ids created at that milestone).
+- **First component: Mk1 Receiver**, id `Mk1Receiver` (`FrameHousing` kept for a later part).
+- ~~No starter grant~~ → **Starter grant = 1 E-Forge Blueprint + 1 Generator Blueprint**, nothing else. E-Forge and Generator are built from **Scrap Metal** (+ their blueprint), so a new player builds one of each.
+- **Blueprints for every machine:** bought in the Market (CNC Blueprint first), kept in the backpack; one blueprint + materials places **one** machine. **Moving** a placed machine is free; **destroying** it returns the materials but **not** the blueprint — rebuilding needs a new one.
 - **Side bar:** a **Shop for Robux** purchases, a **contract tracker** (max 3 contracts on screen), and the **Build** button with its controls shown. (Supersedes "Shop reserved H / D-pad Right" for a Cells shop.)
 - **Sell** exists but isn't encouraged before the CNC: metal can be sold (e.g. toward the blueprint) but Mk1 components are worth much more.
 
 ## Proposed, not locked
 - First order is deterministic and consumes/pays exactly once.
-- **Phase 1 pack (Claude, revised 2026-10-15) — see [[Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; **E-Forge + Generator cost Scrap Metal** (6 each) so new players aren't stuck without the starter grant; CNC cost = 1 CNC Blueprint + 6 Refined Metal, blueprint returned when the CNC is picked up; blueprint 200 Cells; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; new id for the Mk1 (don't reuse `FrameHousing`); Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
-- ~~Starter grant: 8 Refined Metal + 5 Scrap Metal~~ — removed (Luke, 2026-10-15). Needs the Scrap Metal build-cost change above, or new players can't build anything.
+- **Phase 1 pack (Claude, revised 2026-10-15) — see [[Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; 6 Scrap Metal per E-Forge/Generator, CNC = blueprint + 6 Refined Metal; CNC Blueprint 200 Cells, Generator Blueprint 100; moving allowed while a job runs; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
+- ~~Starter grant: 8 Refined Metal + 5 Scrap Metal~~ — replaced by 2 starter blueprints (Luke, 2026-10-15).
 - Prototype values (TBD): gas tank 900 s (was 300 s; Luke's Studio edit), fill 2.5 s, refuel reach 12 studs, Generator 15 kW, E-Forge 10 kW.
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
 - Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
@@ -73,7 +73,7 @@
 - Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?
 - Should resource sources ever yield higher rarities, and how (fixed per node, or a roll)?
 - ~~What is the second machine/component recipe?~~ / ~~What should the first order require?~~ — proposed in the Phase 1 pack; Luke to confirm.
-- Phase 1 still open: Mk1 **Receiver** or **Frame**? Build the E-Forge + Generator from Scrap Metal? Blueprint returned when a CNC is picked up? Exotic metal fictional or real?
+- Phase 1: nothing blocking. Numbers stay TBD until the first playtest.
 
 ## Answered
 - *Does the active branch already contain vendor/machine-kit purchases?* — No (verified 2026-10-13).

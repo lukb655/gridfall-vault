@@ -39,7 +39,8 @@ Each task below is sized to about **one chat session**.
 Goal: a new player gathers, makes one component, delivers it, gets Cells, buys something useful.
 - [x] Design chat (no code) → [[Phase 1 - Audit and Design Pack]] (2026-10-15; proposals await Luke)
 - [ ] Economy rules core: contracts, Market buy/sell, save fields, offline tests (no UI)
-- [ ] No starter grant + E-Forge/Generator from Scrap; CNC Mill + Machined Metal + Mk1 (reuse E-Forge deck/power/job code as data); CNC placed with a blueprint
+- [ ] Blueprints for every machine (starter E-Forge + Generator blueprints, Scrap costs), Move vs Destroy
+- [ ] CNC Mill + Machined Metal + Mk1 Receiver (reuse E-Forge deck/power/job code as data)
 - [ ] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
 - [ ] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
 - [ ] Terminal **Market** v1: Buy (CNC Blueprint) + Sell
@@ -114,9 +115,9 @@ PvE (contained missions using manufactured gear) → PvP (one bounded mode) → 
 
 ## Decisions needed, by phase
 - [ ] Phase 0: starter grant
-- [ ] Phase 1: Mk1 Receiver vs Frame; Scrap build costs; blueprint on pick-up; contract payouts + Market prices
+- [ ] Phase 1: contract payouts + Market prices (all design answers in)
 - [ ] Phase 2: XP sources, level curve, unlocks for levels 1–10, machine limit per level
-- [ ] Phase 3: 2nd/3rd material families (Exotic Metal: fictional or real?), full component set, first firearm recipe
+- [ ] Phase 3: 2nd/3rd material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum), full component set, first firearm recipe
 - [ ] Phase 4: circuit/breaker rules, overload behavior
 - [ ] Phase 7: rebirth keep vs reset
 

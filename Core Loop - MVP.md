@@ -13,7 +13,7 @@
 - Scrap Pile + Multitool → Scrap Metal (individual item)
 - Powered Forge/Refinery → Refined Metal (individual item)
 - CNC Mill → Machined Metal (one type, Rare)
-- CNC Mill → Mk1 Receiver/Frame (fictional component, name pending)
+- CNC Mill → Mk1 Receiver (fictional component)
 - Terminal Mail contract / Market Sell → Cells
 - Details: [[Phase 1 - Audit and Design Pack]] (proposals until Luke confirms)
 
