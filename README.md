@@ -1,7 +1,10 @@
 # GRIDFALL Obsidian Vault
 
-Open this folder as a vault in Obsidian. It uses plain Markdown so it can be versioned in Git and read by coding/planning agents.
+Open this folder as an Obsidian vault. Start at [[00 - START HERE/READ THIS FIRST]].
 
-This vault lives in its own private GitHub repo, `lukb655/gridfall-vault`, separate from the game code (`lukb655/ROBLOXGAME101226`). Obsidian syncs it with the **Obsidian Git** plugin; Claude reads and writes it through GitHub; ChatGPT can read the same repo through its GitHub connector. [[Home]] is the master page.
+- Human handoff: [[Human Workspace/Current State & Next Steps]]
+- Technical/game source of truth: [[AI & Game Workspace/README]]
+- Game design index: [[AI & Game Workspace/Game Design/Home]]
+- Reference library: [[AI & Game Workspace/References/Reference Library]]
 
-The v0.4 document is preserved as an imported reference snapshot. The concise pages ([[Project Status]], [[Roadmap]], [[Core Loop - MVP]], [[Decisions Log]], [[Test Plans]]) are the working pages.
+Original project documents are being consolidated under `AI & Game Workspace/`; concise handoff notes remain in `Human Workspace/`. Sync with Obsidian Git after pulling the latest GitHub changes.
