@@ -1,20 +1,20 @@
 # AI & Game Workspace
 
-This is the technical and game-authoring side of the vault. It is intentionally separate from the human-facing handoff notes.
+Technical and game-authoring source of truth. Human-facing summaries live separately in `Human Workspace/`.
 
-## Areas
-
-- **Game Design/** — core loop, economy, systems, progression, content definitions.
-- **Roblox Data/** — schemas, item/machine definitions, game data, implementation references.
-- **AI Instructions/** — persistent context and task rules for Claude/ChatGPT coding workflows.
-- **AI Research & Training/** — prompting patterns, asset-generation process, evaluation criteria, model limitations. This is workflow/context guidance, not actual model-weight training.
-- **References/** — approved visual references, image assets, STL files, UI concepts, and art direction.
-- **Rules & Standards/** — architecture rules, naming, quality gates, testing requirements, source-of-truth rules.
+## Folder map
+- [[AI & Game Workspace/Game Design/Home]] — project navigation.
+- [[AI & Game Workspace/Game Design/Project Status]] — implemented and verified status.
+- [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
+- [[AI & Game Workspace/Game Design/Long-Term Roadmap]] — longer development phases.
+- [[AI & Game Workspace/Game Design/Core Loop - MVP]] — MVP player journey.
+- [[AI & Game Workspace/Game Design/Decisions Log]] — locked decisions and open questions.
+- [[AI & Game Workspace/Game Design/Test Plans]] — Studio checklists.
+- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — current agent rules.
+- [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — concept/model creation and review rules.
+- [[AI & Game Workspace/References/Reference Library]] — visual direction and asset catalog.
+- [[AI & Game Workspace/Roblox Data/Data & Systems Index]] — systems/data navigation.
+- [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — quality gates.
 
 ## Quality bar
-
-- AI output is a draft until reviewed and tested.
-- Prefer small, reviewable changes over broad rewrites.
-- Do not claim Roblox Studio validation unless it actually happened.
-- Keep code and data modular, named, documented, and testable.
-- Treat reference images as visual targets, not as a substitute for a usable game asset.
+AI output is a draft until reviewed and tested. Prefer small, reversible changes; preserve accepted decisions; use data-driven systems; record tests honestly; never claim Studio validation unless it occurred.
