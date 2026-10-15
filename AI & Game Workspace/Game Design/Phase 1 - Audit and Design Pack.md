@@ -150,8 +150,8 @@ Doc fix to include in Task 1: `Inventory.luau` says it's "the ONLY place that ch
 
 0. **Luke:** run the Studio backlog in [[AI & Game Workspace/Game Design/Test Plans]]; answer [[#Still open]].
 1. **Task 1 — Economy rules core (no UI, offline-verifiable)** — ✅ done 2026-10-15 on review branch `feature/economy-core` (`044df96`, 73/73 offline tests; merge pending Luke). `Contracts.luau`, `Market.luau`, `EconomyRules.luau`, save fields, items (`MachinedMetal`, `Mk1Receiver`, the 3 blueprints), ~14 tests: deliver once, repeat refused, prerequisites, missing items change nothing, max 3 active, buy + same `requestId` twice = one blueprint, insufficient Cells, backpack full refuses buy, sell caps/lowest rarity first, garbage save fields cleaned.
-2. **Task 2 — Blueprints + Move** — built 2026-10-15 on branch `feature/blueprints` (85/85 offline tests), awaiting Studio test: blueprint items, new starter grant, blueprint + Scrap costs, destroy refunds materials only, `BuildService.move` + Move control in build mode. Tests: blueprint consumed on place, not returned on destroy, move keeps job/gas, no blueprint = refused. **Ship these together** — changing the grant without the costs strands new players.
-3. **Task 3 — CNC:** `CncMill` + recipes, panel "2 ×", CNC visuals.
+2. **Task 2 — Blueprints + Move** — ✅ done 2026-10-15 (Studio-tested by Luke, merged): blueprint items, new starter grant, blueprint + Scrap costs, destroy refunds materials only, `BuildService.move` + Move control in build mode. Tests: blueprint consumed on place, not returned on destroy, move keeps job/gas, no blueprint = refused. **Ship these together** — changing the grant without the costs strands new players.
+3. **Task 3 — CNC** — built 2026-10-15 on branch `feature/cnc-mill` (93/93 offline tests, + Studio Dev panel), awaiting Studio test: `CncMill` + recipes, panel "2 ×", CNC visuals.
 4. **Task 4 — Terminal remotes** with proximity checks; Cells on the desktop status bar.
 5. **Task 5 — UI:** Mail + Market apps (Field Unit kit), side bar Contracts tracker + Shop placeholder, build-mode control hints.
 6. **Task 6 — Studio playtest** + a cold playtest by someone new.

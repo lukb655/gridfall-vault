@@ -4,7 +4,37 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Blueprints + Move — Phase 1 Task 2 (2026-10-15) — not yet run
+## CNC Mill — Phase 1 Task 3 (2026-10-15) — not yet run
+
+Branch `feature/cnc-mill` (`eb17372`, built on top of `main` with Task 2). Setup (PowerShell): `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/cnc-mill`; press Play. **Broken?** `git switch main`.
+
+**Dev panel (Studio only)**
+- [ ] A **Dev** button sits at the bottom of the side bar. Click it → a list of kits. Each click adds what it says (status line turns green). Use it for: Starter kit, +1 CNC Blueprint, +8 Refined Metal, +4 Machined Metal, +200 Cells.
+- [ ] **I** opens/closes the inventory on keyboard now (D-pad Up still works).
+
+**Placing the CNC**
+- [ ] Build bar has a new tile **Kestrel VM-1 CNC** ("BP + 6 Refined Metal"). Without a CNC Blueprint → red, "Needs 1 CNC Blueprint (you have 0)".
+- [ ] Dev → +1 CNC Blueprint, +8 Refined Metal → place it: blueprint + 6 Refined gone. It has a window, spindle, pendant with a status lamp, chip tray, blue coolant tank on the side; front faces the way you rotated it.
+- [ ] Move works on it; destroy (twice) gives 6 Refined Metal back, no blueprint.
+
+**Milling**
+- [ ] Walk up → "Use" prompt → panel titled "Kestrel VM-1 CNC". LB/RB (or ◀ ▶) switches between **Mill Metal** and **Mill Mk1 Receiver**.
+- [ ] Mill Metal line reads "Refined Metal → Machined Metal · 30 s each · enough for N". Load 3, hold Start (needs a Generator with gas) → work light behind the window glows, lamp orange → after 30 s each, Collect gives **Machined Metal (Rare)**.
+- [ ] Switch to Mill Mk1 Receiver: "2 × Machined Metal → Mk1 Receiver · 45 s each · enough for N". With 3 Machined Metal, Load once works (2 used), a second Load says "No Machined Metal" and leaves the odd one in the backpack.
+- [ ] Start → 45 s → Collect → **1 Mk1 Receiver (Common)**.
+- [ ] Unload a loaded (not started) deck → every piece comes back.
+
+**Power budget**
+- [ ] One Generator with gas, E-Forge running → starting the CNC is refused with a power reason. Let the E-Forge finish (or place a second Generator with gas) → the CNC starts.
+
+**Persistence**
+- [ ] Start a CNC deck, leave, rejoin after it should be done → state Complete, Collect works once.
+
+---
+
+## Blueprints + Move — Phase 1 Task 2 (2026-10-15) — **passed** (Luke, 2026-10-15: "all good"; L2 move works)
+
+Notes from the run: **I** didn't open the inventory (fixed in Task 3); the command-bar `starter` line was hard to use (Task 3 adds a Studio-only Dev panel); Clients-and-Servers testing is too heavy for Luke's laptop — revisit later.
 
 Branch `feature/blueprints` (`bc11b8a`) in the game repo. Setup (PowerShell): `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/blueprints`. Script Sync loads it; press Play. **If anything breaks:** `git switch main` puts the old scripts back. Command bar lines run in **Server** view (Test tab).
 
