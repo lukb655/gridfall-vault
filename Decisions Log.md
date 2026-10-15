@@ -59,6 +59,13 @@
 - **Side bar:** a **Shop for Robux** purchases, a **contract tracker** (max 3 contracts on screen), and the **Build** button with its controls shown. (Supersedes "Shop reserved H / D-pad Right" for a Cells shop.)
 - **Sell** exists but isn't encouraged before the CNC: metal can be sold (e.g. toward the blueprint) but Mk1 components are worth much more.
 
+### Locked 2026-10-15 (Luke; power direction)
+- **Battery + Lithium come in Phase 2**, not Phase 1. Phase 1 players run the E-Forge and CNC one after another on one Generator.
+- **Battery charges only from excess grid power** — whatever the Generators make beyond what running machines use, large or small. Never from gas directly. It stores that energy for later use. Placed with a blueprint like every machine.
+- **Lithium:** a new material gathered like Scrap Metal but with a bit more effort / learning curve (proposal: wrecked EV battery packs at the yard edge, ~3 s hold, longer refill). Name and whether it gets refined/machined steps: open. Avoid "cells" in its name (currency).
+- **Gas is only for Generators** — the refuel chore is a deliberate small hoop that nudges new players to upgrade. Later power sources need no refuelling: **reactors, solar, wind**.
+- **Generator upgrades** wait until machine upgrades exist.
+
 ## Proposed, not locked
 - First order is deterministic and consumes/pays exactly once.
 - **Phase 1 pack (Claude, revised 2026-10-15) — see [[Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; 6 Scrap Metal per E-Forge/Generator, CNC = blueprint + 6 Refined Metal; CNC Blueprint 200 Cells, Generator Blueprint 100; moving allowed while a job runs; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
