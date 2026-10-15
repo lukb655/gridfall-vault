@@ -3,25 +3,32 @@
 > [!summary] Project in one minute
 > GRIDFALL is a Roblox industrial manufacturing/progression game. The goal is a genuinely playable, maintainable game with a cohesive art direction—not an AI-generated asset showcase.
 
-## Current state (vault reviewed 2026-10-14)
+## Current state (updated 2026-10-15 by Claude)
 
-- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226).
+- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `6717523`.
 - Obsidian vault: [gridfall-vault](https://github.com/lukb655/gridfall-vault).
-- The latest documented game-code `main` commit is `b94bb92` (2026-10-14), reported in Project Status as matching the scripts loaded in Studio at that time.
-- 58 Luau offline logic tests were reported passing on that main commit. Offline tests are not a substitute for the outstanding Studio checks below.
-- Implemented systems include build/placement/save, salvage with Multitool and Scrap Piles, a 24-slot inventory, E-Forge and Generator, power budget, and gas refueling. Several latest changes still need Luke's Studio test.
-- The next user-facing priority is to run the checklists in [[AI & Game Workspace/Game Design/Test Plans]] for the E-Forge v2, hotbar, inventory, 24-slot limit, build costs, gas generator, and plot ring.
-- The project has six visual reference/concept images and two Meshy STL prototypes ready to organize into the reference library.
+- On `main` since `b94bb92`: **Rugged Terminal v1** (place 1 per plot, log in, Mail + Market shells), the **Field Unit** UI look, machine detail parts and item icons. All still **need your Studio test**.
+- **Economy rules core** (3 contracts, Market buy/sell, blueprint items, save fields) is on review branch `feature/economy-core` — offline-tested 73/73, not merged yet. Nothing in the game calls it yet, so Studio looks the same after merging.
+- **Phase 1 design is locked** — full detail in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]].
+- Offline logic tests: 58/58 on `main`, 73/73 on `feature/economy-core`. Offline tests are not Studio verification.
+
+## Phase 1 in one minute (locked 2026-10-15)
+
+- **Terminal = the economy.** Mail brings contracts; Market buys blueprints and sells items. The side bar gets a contract tracker (max 3), a Robux Shop and the Build button.
+- **Every machine needs a blueprint.** You start with 1 E-Forge + 1 Generator blueprint and build them from Scrap Metal. Moving a machine is free; destroying it refunds materials, not the blueprint.
+- **Chain:** Scrap Metal → (E-Forge) Refined Metal → (CNC Mill) Machined Metal → (CNC Mill) **Mk1 Receiver**.
+- **Contracts:** C1 deliver 4 Refined Metal (200 Cells = the CNC Blueprint) → C2 deliver 2 Machined Metal (150) → C3 deliver 1 Mk1 Receiver (300). Numbers are TBD until playtest.
+- **Later (Phase 2):** Battery + Lithium for stored power; next material family Alumiscrap → Refined Aluminum → Machined Aluminum.
 
 ## Core game loop
 
 1. Salvage Scrap Metal with the Multitool.
 2. Process Scrap Metal into Refined Metal in the powered E-Forge.
-3. Later, machine Refined Metal into Machined Metal tiers and create a fictional component.
-4. Deliver the component through an order system and earn Cells exactly once.
-5. Reinvest in resources and meaningful upgrades; preserve save/rejoin behavior.
+3. Mill Refined Metal into Machined Metal, then into a Mk1 Receiver, at the CNC Mill.
+4. Deliver through a Terminal Mail contract and earn Cells exactly once.
+5. Reinvest in blueprints at the Terminal Market; save/rejoin keeps everything.
 
-The order-delivery → Cells → reinvestment chain is not yet complete. Do not describe the full loop as playable until it is implemented and Studio-tested.
+The contract → Cells → reinvestment chain is designed and its rules exist, but it isn't playable until the Terminal UI is built and Studio-tested.
 
 ## Art direction
 
@@ -32,20 +39,20 @@ The order-delivery → Cells → reinvestment chain is not yet complete. Do not 
 
 ## Next steps — in order
 
-1. **Studio verification:** use the existing [[AI & Game Workspace/Game Design/Test Plans]] checklists; record actual pass/fail results.
-2. **Close the core loop:** define and implement a second manufacturing step, one fictional component, deterministic order delivery, exactly-once Cells payout, and a meaningful reinvestment sink.
-3. **Keep architecture data-driven:** recipes, items, machine requirements, orders, and progression should be extensible without duplicating logic.
-4. **Asset pipeline:** inspect STL scale/topology/pivots/materials in Blender; simplify and import into Roblox Studio; verify collision, interaction footprint, readability, and performance.
-5. **UI redesign:** move from placeholder screens to Figma designs after core gameplay is stable, then implement and test them.
-6. **First-session playtest:** test whether a new player can understand and complete the loop without developer help.
+1. **Merge** `feature/economy-core` into game `main` (and this vault branch into vault `main`).
+2. **Studio verification:** run the unrun checklists in [[AI & Game Workspace/Game Design/Test Plans]] — Terminal v1, 24-slot/gas, Forge v2/hotbar, side bar shortcuts. Record pass/fail.
+3. **Claude, Task 2:** blueprints for every machine + new starter grant + Scrap build costs + Move in build mode.
+4. **Then:** CNC Mill → Terminal remotes → Mail/Market UI + tracker → Phase 1 playtest (pack §6).
+5. **Asset pipeline:** inspect STL scale/topology/pivots/materials in Blender; simplify and import into Studio.
+6. **First-session playtest:** can a new player finish the loop without help?
 
 ## Open decisions / risks
 
-- Starter grants and exact values still have open/TBD items in [[AI & Game Workspace/Game Design/Decisions Log]].
-- Character leveling and machine limits are deferred until progression exists.
-- Machined Metal tiers, the second machine/component recipe, first order and Cells payout are not fully designed/implemented.
-- UI is still placeholder; a first-session playtest has not been completed.
-- Server-hop job timing can vary by seconds; third-party audio can fall back; save caps and other risks are documented in [[AI & Game Workspace/Game Design/Project Status]].
+- Prices, rewards, times, kW and scrap costs are placeholders until the first playtest.
+- Character leveling and per-level machine limits are deferred until progression exists.
+- Changing the starter grant without the Scrap build costs would strand new players — they ship together in Task 2.
+- UI is still partly placeholder; no first-session playtest yet.
+- Server-hop job timing can vary by seconds; other risks are in [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Session checklist
 

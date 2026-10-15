@@ -12,6 +12,9 @@ Implementation truth lives in the game-code repository; accepted design truth li
 ## Needs Studio verification
 Consult [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Test Plans]]. Offline tests are not Studio verification.
 
+## Phase 1 data (designed 2026-10-15)
+Ids, recipes, contracts, prices and the reusable interfaces are in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]. Economy data + rules (`Contracts`, `Market`, `EconomyRules`, blueprint items) exist on review branch `feature/economy-core`, offline-tested only.
+
 ## Planned core-loop systems
 - Additional manufacturing step and a fictional component recipe
 - Order delivery that consumes output and awards Cells exactly once

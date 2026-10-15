@@ -4,10 +4,10 @@
 - GRIDFALL is a Roblox workshop/manufacturing progression game.
 - Firearms manufacturing is central, but product/component definitions are fictional and abstract.
 - Preserve working build/save systems; no rewrite from scratch.
-- Inventory uses individual item instances; quantity is always 1 (no quantity stacks).
-- Items/components have rarity metadata: Common, Uncommon, Rare, Epic, Legendary — stored **per instance**.
+- Inventory uses individual item instances; quantity is always 1 in the save (the UI groups up to 4 materials per slot).
+- Items/components have rarity metadata: Common, Uncommon, Rare, Epic, Legendary. ~~stored per instance~~ — superseded 2026-10-14: fixed per material type; per item only for components/weapons.
 - All machines require electricity.
-- First machine: Forge/Refinery, initially 1 Iron Ore → 1 Refined Metal.
+- First machine: Forge/Refinery (now **E-Forge**), ~~1 Iron Ore → 1 Refined Metal~~ — now 1 Scrap Metal → 1 Refined Metal (Iron Ore removed 2026-10-14).
 - First electricity pass is a facility-level supply/demand budget; physical wiring/panels/breakers come later.
 - PvE/PvP are future pillars, not core-loop dependencies.
 - UI polish must not block core-loop completion.
@@ -19,12 +19,12 @@
 - **Jobs** are saved with start/end timestamps and the exact consumed items; they finish while the player is offline; collect is required before a new start or removing the machine.
 - **Modes open from a left-edge side bar** (Build, Inventory; Shop later) with shortcuts: Build B / Y, Inventory I / D-pad Up, Shop reserved H / D-pad Right. Controls *inside* build mode stay on keys.
 - **UI visuals** will be designed in Figma; current screens are placeholders.
-- **Workflow:** Claude builds, pushes every change to GitHub and loads it into Studio directly, without asking; `main` always matches Studio. **Luke never runs git** — rollbacks come from GitHub history. **Luke runs the Studio playtests** from [[AI & Game Workspace/Game Design/Test Plans]] (Claude only playtests when asked).
+- ~~**Workflow:** Claude builds, pushes every change to GitHub and loads it into Studio directly; Luke never runs git.~~ — superseded 2026-10-14 (below). **Luke runs the Studio playtests** from [[AI & Game Workspace/Game Design/Test Plans]] (Claude only playtests when asked) — still current.
 - **Resource gathering uses the Multitool** (2026-10-13, Luke): an equippable tool every player carries. Players physically collect at resource nodes; the first node type is a **Scrap Pile** yielding **Scrap Metal** (not an ore cart, not Iron Ore). Each player has their own refill timer per node.
-- **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. Every base resource gets **at least 3 machined tiers**; tier names/IDs are not created until that milestone (saved IDs are permanent).
+- **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. ~~Every base resource gets at least 3 machined tiers~~ — superseded 2026-10-15: one Machined Metal, no tiers (below).
 - **World layout:** plots form a ring around a center spawn; the open middle is the resource area (salvage yard) with room for many nodes.
 - **Iron Ore** is no longer a Forge input; the item stays in the catalog for saved inventories and a possible future source.
-- **This vault is the single source of truth** (repo `lukb655/gridfall-vault`). The game repo's `docs/GSD.md` keeps technical change notes only.
+- **This vault is the single source of truth** (repo `lukb655/gridfall-vault`) for decisions, status, roadmap and tests. The game repo's `docs/GSD.md` keeps technical change notes + progress log only (repo `CLAUDE.md` aligned 2026-10-15).
 
 ### Locked 2026-10-13/14 (Luke; implemented on `main` `5f9c4a2`)
 - **Rarity by category:** materials/ores have one fixed rarity per type (Scrap Metal Common, Machined Metal Rare when it exists; Refined Metal Uncommon TBD). Only components and weapons have their own rarity per item. Supersedes "rarity stored per instance" and "output copies the ore's rarity" for materials.
@@ -41,20 +41,47 @@
 - **Generators run on gas.** Gas isn't collected; a generator shuts off after a set time (5 min TBD) and the player refuels it by holding RT / mouse next to it (~2.5 s TBD), with a glug sound, an engine-start sound, a short timer and a progress bar.
 - **Machine limit per character level** — wanted, but waits for character leveling/progression.
 
+### Locked 2026-10-14 (Luke; Rugged Terminal, `main` `37ebfd1`–`6717523`; logged here 2026-10-15 from `docs/GSD.md`)
+- **Workflow:** Luke commits and pushes himself. Claude writes files into the local repo (Script Sync loads them into Studio), gives Luke the git commands, and **never pushes or loads into Studio**. Supersedes the 2026-10-13 workflow.
+- **Rugged Terminal:** one desk + computer per plot, placed by the player anywhere on the plot (1 max, free, pick up to move). Replaces a contract board.
+- **Apps on one desktop:** Mail = contracts as emails from random survivors; Market = instant sell at base price. Later systems become more apps.
+- **Camera zoom + flat screen overlay** (green phosphor look), controls off while logged in.
+- **Terminal power:** internal battery keeps Mail + Market working; grid power from a running Generator unlocks extra features later.
+- **UI look:** "Field Unit" (olive + safety orange) from the Claude Design mockups; `Client/Theme.luau` is the kit.
+- Discussed, not built: CNC machine (working name Kestrel VM-1); first product sells for Cells first, later becomes part of the first pistol. Concrete proposal in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]].
+
+### Locked 2026-10-15 (Luke; answers to [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]])
+- **Saved ids:** `CncMill` (CNC machine) and `MachinedMetal`.
+- **Machined Metal** is one resource, **Rare** only, **no tiers**. Next family: **Alumiscrap → Refined Aluminum → Machined Aluminum** (ids created at that milestone).
+- **First component: Mk1 Receiver**, id `Mk1Receiver` (`FrameHousing` kept for a later part).
+- ~~No starter grant~~ → **Starter grant = 1 E-Forge Blueprint + 1 Generator Blueprint**, nothing else. E-Forge and Generator are built from **Scrap Metal** (+ their blueprint), so a new player builds one of each.
+- **Blueprints for every machine:** bought in the Market (CNC Blueprint first), kept in the backpack; one blueprint + materials places **one** machine. **Moving** a placed machine is free; **destroying** it returns the materials but **not** the blueprint — rebuilding needs a new one.
+- **Side bar:** a **Shop for Robux** purchases, a **contract tracker** (max 3 contracts on screen), and the **Build** button with its controls shown. (Supersedes "Shop reserved H / D-pad Right" for a Cells shop.)
+- **Sell** exists but isn't encouraged before the CNC: metal can be sold (e.g. toward the blueprint) but Mk1 components are worth much more.
+
+### Locked 2026-10-15 (Luke; power direction)
+- **Battery + Lithium come in Phase 2**, not Phase 1. Phase 1 players run the E-Forge and CNC one after another on one Generator.
+- **Battery charges only from excess grid power** — whatever the Generators make beyond what running machines use, large or small. Never from gas directly. It stores that energy for later use. Placed with a blueprint like every machine.
+- **Lithium:** **Lithium Scrap** (gathered like Scrap Metal but with a bit more effort — proposal: wrecked EV battery packs at the yard edge, ~3 s hold, longer refill) → refines into **Lithium**. Two steps only, no machined step. Refining machine: E-Forge (proposal).
+- **Battery size (starting values):** output **15 kW** (one machine alone, not E-Forge + CNC together; Generator + Battery = 30 kW runs both). Store **15 kW·min** (= 900 kW·s in code), shown to players as "15 kWh" — game-time power. Means: 15 kW for 60 s, or a 10 kW E-Forge for 90 s (a full 3-unit deck is 60 s → fits with spare). Fills in 60 s from 15 kW of spare power; ~3 min while the Generator is also running a 10 kW machine (5 kW spare). Tune in playtest.
+- **Gas is only for Generators** — the refuel chore is a deliberate small hoop that nudges new players to upgrade. Later power sources need no refuelling: **reactors, solar, wind**.
+- **Generator upgrades** wait until machine upgrades exist.
+
 ## Proposed, not locked
 - First order is deterministic and consumes/pays exactly once.
-- Starter grant: 8 Refined Metal + 5 Common Scrap Metal per new player (keep or change still open).
-- Prototype values (TBD): gas tank 300 s, fill 2.5 s, refuel reach 12 studs, Generator 15 kW, E-Forge 10 kW.
+- **Phase 1 pack (Claude, revised 2026-10-15) — see [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; 6 Scrap Metal per E-Forge/Generator, CNC = blueprint + 6 Refined Metal; CNC Blueprint 200 Cells, Generator Blueprint 100; moving allowed while a job runs; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
+- ~~Starter grant: 8 Refined Metal + 5 Scrap Metal~~ — replaced by 2 starter blueprints (Luke, 2026-10-15).
+- Prototype values (TBD): gas tank 900 s (was 300 s; Luke's Studio edit), fill 2.5 s, refuel reach 12 studs, Generator 15 kW, E-Forge 10 kW.
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
 - Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
 
 ## Open questions
-- Names, IDs and recipes for the 3+ Machined Metal tiers, and which machine does the machining.
+- ~~Names, IDs and recipes for the 3+ Machined Metal tiers~~ — answered: one `MachinedMetal`, made by the CNC Mill.
 - What other base resources come next, and what does the Multitool do beyond salvaging (modes/upgrades)?
 - Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?
 - Should resource sources ever yield higher rarities, and how (fixed per node, or a roll)?
-- What is the second machine/component recipe? Keep it fictional and abstract.
-- What item and payout should the first order require?
+- ~~What is the second machine/component recipe?~~ / ~~What should the first order require?~~ — proposed in the Phase 1 pack; Luke to confirm.
+- Phase 1: nothing blocking. Numbers stay TBD until the first playtest.
 
 ## Answered
 - *Does the active branch already contain vendor/machine-kit purchases?* — No (verified 2026-10-13).

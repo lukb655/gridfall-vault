@@ -2,6 +2,23 @@
 
 Use this as the quick human-readable handoff. Add a newest-first entry whenever a meaningful work session ends.
 
+## 2026-10-15 — Phase 1 audit, design locked, economy rules core (Claude)
+
+### Done
+- Audited the game repo against the vault: vault was 5 commits behind (`main` = `6717523`, Rugged Terminal + Field Unit look). Synced.
+- Resolved the git workflow conflict: **you commit and push; Claude never pushes to `main` or loads into Studio.**
+- Wrote and locked the Phase 1 design with you → [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]].
+- Built the economy rules core (no UI) on `feature/economy-core` — 73/73 offline tests.
+- Re-published these notes into the new Human / AI workspace layout (branch `claude/phase1-audit-v2`); the old `claude/phase1-audit` branch is replaced and can be deleted.
+
+### To verify
+- Nothing from today is Studio-tested. Run the Terminal v1 checklist and the older backlog in [[AI & Game Workspace/Game Design/Test Plans]].
+
+### Resume here
+1. Merge both branches (game + vault).
+2. Run the Studio backlog.
+3. Ask Claude for **Task 2 — Blueprints + Move**.
+
 ## 2026-10-15 — Vault organization and asset references
 
 ### Done / prepared

@@ -9,6 +9,7 @@
 - [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
 - [[AI & Game Workspace/Game Design/Long-Term Roadmap]] — longer phase plan.
 - [[AI & Game Workspace/Game Design/Core Loop - MVP]] — first complete gameplay loop.
+- [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] — current-state audit + Phase 1 design (2026-10-15).
 - [[AI & Game Workspace/Game Design/Resource Acquisition]] — resource collection mechanics.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — locked decisions and open questions.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Roblox Studio checklists.
@@ -18,7 +19,7 @@
 - [[AI & Game Workspace/References/Reference Library]] — visual reference catalog.
 
 ## Project identity
-GRIDFALL is a Roblox manufacturing/progression game in a post-grid-collapse Appalachian industrial setting. The central progression is resource acquisition → electric manufacturing → fictional component production → orders/rewards → reinvestment.
+GRIDFALL is a Roblox manufacturing/progression game in a post-grid-collapse Appalachian industrial setting. The central progression is resource acquisition → electric manufacturing → fictional component production → contracts at the Rugged Terminal → reinvestment.
 
 ## Shared-source rule
 Before proposing or implementing changes, review [[AI & Game Workspace/Game Design/Project Status]], [[AI & Game Workspace/Game Design/Roadmap]], and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested. Offline tests must never be described as Roblox Studio verification.

@@ -37,12 +37,14 @@ Each task below is sized to about **one chat session**.
 
 ## Phase 1 — Close the core loop (~3 weeks)
 Goal: a new player gathers, makes one component, delivers it, gets Cells, buys something useful.
-- [ ] Design chat (no code): machining machine name, Machined Metal I recipe, first fictional component → [[AI & Game Workspace/Game Design/Decisions Log]]
-- [ ] Machining machine + Machined Metal I (reuse E-Forge deck/power/job code as data)
-- [ ] First component recipe at the machining machine
-- [ ] Cells on the HUD
-- [ ] Order board v1: 3 fixed contracts; consumed once, paid once
-- [ ] Shop v1 (functional, placeholder UI): machine kits + basic materials for Cells; side bar, H / D-pad Right. Placing uses a kit; removing returns it
+- [x] Design chat (no code) → [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] (2026-10-15; proposals await Luke)
+- [ ] Economy rules core: contracts, Market buy/sell, save fields, offline tests (no UI)
+- [ ] Blueprints for every machine (starter E-Forge + Generator blueprints, Scrap costs), Move vs Destroy
+- [ ] CNC Mill + Machined Metal + Mk1 Receiver (reuse E-Forge deck/power/job code as data)
+- [ ] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
+- [ ] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
+- [ ] Terminal **Market** v1: Buy (CNC Blueprint) + Sell
+- [ ] Side bar: Contracts tracker (max 3) + Robux Shop placeholder; Build button control hints
 - [ ] Rejoin / duplicate-request test pass on orders and shop
 - [ ] First outside playtest (someone plays cold; note every confused moment)
 
@@ -50,6 +52,8 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 - [ ] XP + character level (from salvaging, crafting, contracts); on HUD; saved
 - [ ] Unlock table (data): machines, recipes, shop items by level
 - [ ] Per-level machine limit
+- [ ] **Lithium Scrap** node + harder gather (hold, fewer nodes, longer refill) → refines into **Lithium** — Luke 2026-10-15
+- [ ] **Battery** placeable (blueprint + materials incl. Lithium; 15 kW out, 15 kW·min store shown as "15 kWh"): charges only from excess grid power, discharges when machines need more than Generators give; saved as timestamps like gas (no per-frame loops); charge gauge; offline tests
 - [ ] Contracts v2: level-gated, rotating board
 - [ ] Beginner guide v1: objective tracker that IS the first contracts, plus arrows/highlights
 - [ ] Playtest: does a new player reach level 3 without help?
@@ -57,7 +61,6 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 ## Phase 3 — Content + first firearm (~3 weeks)
 - [ ] Content catalog sheet (resources, tiers, recipes, components, prices, unlock levels)
 - [ ] 2nd and 3rd resource nodes in the yard
-- [ ] Machined Metal tiers II and III
 - [ ] 4–6 fictional components with rarity + quality grade (C/B/A)
 - [ ] Assembly bench + assembly screen (slots, missing/incompatible feedback, abstract stats)
 - [ ] First complete fictional firearm + contracts for it
@@ -68,7 +71,7 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 - [ ] Design chat: circuits, breakers, battery, overload behavior
 - [ ] Electrical panel object + assigning machines to circuits
 - [ ] Breakers / overload with clear blocked reasons
-- [ ] Battery / stored energy (optional)
+- [ ] (Battery moved to Phase 2.) Later sources with no refuelling: reactor, solar, wind
 - [ ] Power UI: panel screen (generation, demand, per-circuit load, breaker state) + HUD readout
 
 ## Phase 5 — UI system + menus (~3 weeks)
@@ -114,10 +117,11 @@ PvE (contained missions using manufactured gear) → PvP (one bounded mode) → 
 
 ## Decisions needed, by phase
 - [ ] Phase 0: starter grant
-- [ ] Phase 1: machining machine name, Machined Metal tier names, first component, first 3 contracts + payouts, shop stock + prices
+- [ ] Phase 1: contract payouts + Market prices (all design answers in)
 - [ ] Phase 2: XP sources, level curve, unlocks for levels 1–10, machine limit per level
-- [ ] Phase 3: 2nd/3rd resources, full component set, first firearm recipe
-- [ ] Phase 4: circuit/breaker rules, overload behavior
+- [ ] Phase 3: 2nd/3rd material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum), full component set, first firearm recipe
+- [ ] Phase 2: battery fill/run times vs. gas tank (tune in playtest)
+- [ ] Phase 4: circuit/breaker rules, overload behavior; reactor/solar/wind order
 - [ ] Phase 7: rebirth keep vs reset
 
 ## Risks

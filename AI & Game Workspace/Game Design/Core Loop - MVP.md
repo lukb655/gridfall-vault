@@ -4,17 +4,18 @@
 1. **Acquire** individual raw resources from a salvage source.
 2. **Process** raw ore in an electric Forge/Refinery.
 3. **Manufacture** one fictional component at a second machine.
-4. **Deliver** the component to a simple order board.
+4. **Deliver** the component through a Mail contract at the Rugged Terminal.
 5. **Earn** Cells exactly once.
-6. **Reinvest** in another resource batch or a useful machine upgrade/kit.
+6. **Reinvest** at the Terminal's Market (first purchase: a CNC Blueprint — one per machine).
 7. **Save and return** with inventory, placed machines, currency, and job state intact.
 
 ## First-pass chain
 - Scrap Pile + Multitool → Scrap Metal (individual item)
 - Powered Forge/Refinery → Refined Metal (individual item)
-- (Later) machining → Machined Metal, 3+ tiers
-- Existing Printer or suitable greybox machine → one fictional component
-- Order board → Cells
+- CNC Mill → Machined Metal (one type, Rare)
+- CNC Mill → Mk1 Receiver (fictional component)
+- Terminal Mail contract / Market Sell → Cells
+- Details: [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] (proposals until Luke confirms)
 
 Keep component definitions fictional and data-driven. Do not encode real-world firearm dimensions, tolerances, or construction instructions.
 

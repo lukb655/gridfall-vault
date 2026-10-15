@@ -8,6 +8,7 @@ Technical and game-authoring source of truth. Human-facing summaries live separa
 - [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
 - [[AI & Game Workspace/Game Design/Long-Term Roadmap]] — longer development phases.
 - [[AI & Game Workspace/Game Design/Core Loop - MVP]] — MVP player journey.
+- [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] — Phase 1 audit, locked design and interfaces.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — locked decisions and open questions.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Studio checklists.
 - [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — current agent rules.
