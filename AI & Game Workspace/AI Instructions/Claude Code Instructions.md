@@ -15,8 +15,8 @@ Build GRIDFALL as a maintainable, playable Roblox game—not an AI-generated pro
 ## Git, Studio and logging workflow (current since 2026-10-14 — Luke)
 The game repo's `CLAUDE.md` holds the exact steps; this is the summary.
 - Claude writes changed files into Luke's local repo (`C:\Dev\gridfall`, via the device bridge); Roblox Studio **Script Sync** picks them up from disk.
-- **Claude does not push to `main` and does not load scripts into Studio.** Luke commits and pushes; Claude gives him the PowerShell commands.
-- Without the device bridge (Luke away from his PC), Claude works on a local clone. Never push to `main`, force-push or reset anyone's branch; push a separate review branch only when Luke says so, otherwise hand over files/patches.
+- **Since 2026-10-15:** Claude commits each task on a feature branch and **pushes that branch** to GitHub. Luke switches `C:\Dev\gridfall` to it, playtests in Studio (Script Sync), and **merges to `main` himself** when it passes; `git switch main` undoes a bad test.
+- Claude never pushes to `main`, force-pushes, resets anyone's branch, or loads scripts into Studio.
 - Luke runs the Studio playtests from [[AI & Game Workspace/Game Design/Test Plans]]; Claude playtests only when asked.
 - Logging: decisions, status, roadmap and test plans in this workspace; a short human handoff in `Human Workspace/` (Session Log + Current State); technical change notes in the game repo's `docs/GSD.md`. Update the vault only at milestones or when Luke asks.
 

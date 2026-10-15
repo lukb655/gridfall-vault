@@ -41,7 +41,7 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
 - [ ] Rugged Terminal v1 + Field Unit look — awaiting Luke's Studio test ([[AI & Game Workspace/Game Design/Test Plans]])
 - [ ] Phase 1 loop — designed in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] (Luke's answers locked 2026-10-15):
   - [x] Economy rules core (contracts, Market buy/sell, blueprint items, save fields) — **Implemented + offline-tested** (73/73) on review branch `feature/economy-core` (`044df96`, 2026-10-15); merge to `main` pending Luke. Nothing in the running game calls it yet, so no Studio change is expected.
-  - [ ] Blueprints for every machine (starter: E-Forge + Generator), Scrap costs, Move vs Destroy
+  - [ ] Blueprints for every machine (starter: E-Forge + Generator), Scrap costs, Move vs Destroy — **Implemented + offline-tested** (85/85) on branch `feature/blueprints` (`bc11b8a`); awaiting Luke's Studio test ([[AI & Game Workspace/Game Design/Test Plans]])
   - [ ] CNC Mill: Machined Metal + Mk1 Receiver
   - [ ] Terminal Mail contracts (3 fixed) consume output and pay Cells exactly once
   - [ ] Terminal Market: CNC Blueprint purchase + Sell; side bar contract tracker (≤ 3) + Robux Shop placeholder (verified 2026-10-15: **no contract, buy or sell code exists yet**)

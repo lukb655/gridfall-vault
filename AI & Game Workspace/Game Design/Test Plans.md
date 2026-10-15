@@ -4,6 +4,45 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Blueprints + Move — Phase 1 Task 2 (2026-10-15) — not yet run
+
+Branch `feature/blueprints` (`bc11b8a`) in the game repo. Setup (PowerShell): `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/blueprints`. Script Sync loads it; press Play. **If anything breaks:** `git switch main` puts the old scripts back. Command bar lines run in **Server** view (Test tab).
+
+**New player start**
+- [ ] Test → Clients and Servers, 1 player (Studio test players get a fresh save) → backpack has exactly **1 E-Forge Blueprint + 1 Generator Blueprint**, nothing else. Each blueprint takes its own slot.
+- [ ] Your own save (already got the old grant) gets nothing new. To give yourself the new grant: `game.ServerStorage.GridfallDev:Invoke("starter")`.
+
+**Build bar + placing**
+- [ ] E-Forge and Generator tiles show **"BP + 6 Scrap Metal"**, red while you can't afford it. Info line spells it out ("1 E-Forge Blueprint + 6 Scrap Metal").
+- [ ] With no E-Forge Blueprint (`Invoke("take", "EForgeBlueprint", 5)`) → ghost red, "Needs 1 E-Forge Blueprint (you have 0)"; placing refused.
+- [ ] Blueprint but only 5 Scrap → refused "Needs 6 Scrap Metal (you have 5)"; the blueprint is still in the backpack.
+- [ ] Blueprint + 6 Scrap → placed, toast "Placed E-Forge (-1 E-Forge Blueprint + 6 Scrap Metal)"; blueprint and Scrap gone.
+- [ ] A second E-Forge without another blueprint → refused.
+- [ ] Terminal, Workbench, Bin, Shelf, Printer still free.
+
+**Destroy**
+- [ ] Aim at the E-Forge, X (B on controller) once → red toast "Press X again to destroy - blueprint is lost, you get 6 Scrap Metal back"; nothing destroyed.
+- [ ] Wait 4 s, X → the warning again (the confirm expired).
+- [ ] X twice quickly → "Destroyed E-Forge (+6 Scrap Metal) - blueprint used up"; Scrap back, **no** blueprint back.
+- [ ] A machine placed before today (paid 4 Refined Metal) → destroy gives **4 Refined Metal** back.
+- [ ] Workbench / Terminal destroy with one press, like before.
+
+**Move**
+- [ ] Aim at a machine, **F** (L2, touch "Move") → orange outline on it, the ghost becomes that machine, info line "Moving E-Forge (free)". Rotation starts at its current rotation.
+- [ ] Drop it one cell over (overlapping its old spot) → "Moved E-Forge"; nothing paid.
+- [ ] R rotates while moving; dropping onto another object or off the plot → red, refused.
+- [ ] Cancel with F, with X / B (never destroys), and by switching item with Q / E.
+- [ ] Load the E-Forge deck, start it, move it mid-job → still running, finishes, Collect works.
+- [ ] Generator with gas: move it → gauge and kW keep going; machines stay powered.
+- [ ] Terminal: Move works; its "Log in" prompt works at the new spot.
+- [ ] Leave + rejoin → moved positions and your blueprint count are saved.
+
+**Controls**
+- [ ] Controller: L2 move, R2 drop, B cancel / destroy (twice), hints at the bottom match.
+- [ ] Touch: Move and Destroy buttons don't overlap the others.
+
+---
+
 ## Rugged Terminal v1, Field Unit look, machine detail parts (2026-10-14) — not yet run
 
 Written 2026-10-15 by Claude from the code on `main` `6717523` (no checklist existed). Setup: pull `main` locally so Script Sync matches `6717523`, then Play.
