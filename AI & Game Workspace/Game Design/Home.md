@@ -1,3 +1,24 @@
 # GRIDFALL — Project Home
 
-See the linked design and status pages in this folder. The E-Forge is an oven/furnace with no conveyor input or output.
+> [!abstract] Design principle
+> Build the smallest complete manufacturing loop first. Everything else should extend it—not become a dependency.
+
+## Working pages
+- [[AI & Game Workspace/Game Design/GRIDFALL Game Systems Design Document v0.4]] — design reference.
+- [[AI & Game Workspace/Game Design/Project Status]] — implementation and verification status.
+- [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
+- [[AI & Game Workspace/Game Design/Long-Term Roadmap]] — longer phase plan.
+- [[AI & Game Workspace/Game Design/Core Loop - MVP]] — first complete gameplay loop.
+- [[AI & Game Workspace/Game Design/Resource Acquisition]] — resource collection mechanics.
+- [[AI & Game Workspace/Game Design/Decisions Log]] — locked decisions and open questions.
+- [[AI & Game Workspace/Game Design/Test Plans]] — Roblox Studio checklists.
+- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — current agent workflow rules.
+- [[AI & Game Workspace/Game Design/Figma UI Workflow]] — design-to-implementation process.
+- [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — AI concept and model pipeline.
+- [[AI & Game Workspace/References/Reference Library]] — visual reference catalog.
+
+## Project identity
+GRIDFALL is a Roblox manufacturing/progression game in a post-grid-collapse Appalachian industrial setting. The central progression is resource acquisition → electric manufacturing → fictional component production → orders/rewards → reinvestment.
+
+## Shared-source rule
+Before proposing or implementing changes, review [[AI & Game Workspace/Game Design/Project Status]], [[AI & Game Workspace/Game Design/Roadmap]], and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested. Offline tests must never be described as Roblox Studio verification.
