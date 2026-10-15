@@ -2,6 +2,17 @@
 
 Use this as the quick human-readable handoff. Add a newest-first entry whenever a meaningful work session ends.
 
+## 2026-10-15 (evening) — Tasks 2 + 3 shipped
+
+### Done
+- Blueprints + Move and the CNC Mill built, Studio-tested by Luke, published to `main` (`ca867bf`).
+- Generator placeholder look, Refined Metal icon fix, destroy sound fix, Studio Dev panel, **I** opens the inventory.
+- Decided: CNC gets a Terminal-style screen (Materials / Parts tabs, locked entries); contracts unlock resource nodes + machining; E-Forge stays simple; firearms theme stays, semi-realistic, 16+ OK.
+
+### Resume here
+1. Pull `main` in `C:\Dev\gridfall` and in the vault.
+2. Ask Claude for **Task 4 — Terminal remotes**.
+
 ## 2026-10-15 — Phase 1 audit, design locked, economy rules core (Claude)
 
 ### Done

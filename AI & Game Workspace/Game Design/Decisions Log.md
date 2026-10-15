@@ -67,6 +67,13 @@
 - **Gas is only for Generators** — the refuel chore is a deliberate small hoop that nudges new players to upgrade. Later power sources need no refuelling: **reactors, solar, wind**.
 - **Generator upgrades** wait until machine upgrades exist.
 
+### Locked 2026-10-15 (Luke; CNC screen, unlocks, audience)
+- **CNC Mill gets its own full screen**, Terminal-style (Field Unit kit): a **Materials** tab (machining metals — every material shown, locked ones behind a lock icon so players want to unlock them all) and a **Parts** tab (receivers and later components, same lock treatment). Deck slots show what's inside, including "×2".
+- **E-Forge keeps its simple panel** — a deliberate distinction between basic material processing (E-Forge) and complex machining (CNC).
+- **Unlocks come from contracts:** finishing a contract unlocks a **resource node** and the ability to **machine that resource**.
+- **Catalog (later, maybe):** a resource / material / component catalog where players track everything they've unlocked and what's still locked. Only restructure the item data for it if needed.
+- **Theme stays firearms**, semi-realistic, never gory or perfectly realistic. A Moderate (16+ / 9–15 Select) maturity label is acceptable.
+
 ## Proposed, not locked
 - First order is deterministic and consumes/pays exactly once.
 - **Phase 1 pack (Claude, revised 2026-10-15) — see [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; 6 Scrap Metal per E-Forge/Generator, CNC = blueprint + 6 Refined Metal; CNC Blueprint 200 Cells, Generator Blueprint 100; moving allowed while a job runs; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.

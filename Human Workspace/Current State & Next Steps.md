@@ -3,14 +3,14 @@
 > [!summary] Project in one minute
 > GRIDFALL is a Roblox industrial manufacturing/progression game. The goal is a genuinely playable, maintainable game with a cohesive art direction—not an AI-generated asset showcase.
 
-## Current state (updated 2026-10-15 by Claude)
+## Current state (updated 2026-10-15 evening by Claude)
 
-- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `6717523`.
+- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `ca867bf`.
 - Obsidian vault: [gridfall-vault](https://github.com/lukb655/gridfall-vault).
 - On `main` since `b94bb92`: **Rugged Terminal v1** (place 1 per plot, log in, Mail + Market shells), the **Field Unit** UI look, machine detail parts and item icons. All still **need your Studio test**.
-- **Economy rules core** (3 contracts, Market buy/sell, blueprint items, save fields) is on review branch `feature/economy-core` — offline-tested 73/73, not merged yet. Nothing in the game calls it yet, so Studio looks the same after merging.
+- **On `main` (2026-10-15):** economy rules core (no UI yet), blueprints + Move, **CNC Mill** (Machined Metal → Mk1 Receiver), new Generator look, Studio-only Dev panel. Tasks 2 and 3 Studio-tested by you.
 - **Phase 1 design is locked** — full detail in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]].
-- Offline logic tests: 58/58 on `main`, 73/73 on `feature/economy-core`. Offline tests are not Studio verification.
+- Offline logic tests: 93/93 on `main`. Offline tests are not Studio verification.
 
 ## Phase 1 in one minute (locked 2026-10-15)
 
@@ -39,12 +39,11 @@ The contract → Cells → reinvestment chain is designed and its rules exist, b
 
 ## Next steps — in order
 
-1. **Merge** `feature/economy-core` into game `main` (and this vault branch into vault `main`).
-2. **Studio verification:** run the unrun checklists in [[AI & Game Workspace/Game Design/Test Plans]] — Terminal v1, 24-slot/gas, Forge v2/hotbar, side bar shortcuts. Record pass/fail.
-3. **Claude, Task 2:** blueprints for every machine + new starter grant + Scrap build costs + Move in build mode.
-4. **Then:** CNC Mill → Terminal remotes → Mail/Market UI + tracker → Phase 1 playtest (pack §6).
-5. **Asset pipeline:** inspect STL scale/topology/pivots/materials in Blender; simplify and import into Studio.
-6. **First-session playtest:** can a new player finish the loop without help?
+1. **Task 4 — Terminal remotes:** deliver contracts, buy blueprints, sell — only while standing at your Terminal; Cells on its status bar.
+2. **Task 5 — Mail + Market UI** and the side-bar contract tracker.
+3. **Task 5b — CNC screen:** Terminal-style, Materials + Parts tabs, locked entries behind a lock icon; finishing contracts unlocks resource nodes + machining them. E-Forge keeps its simple panel.
+4. **Phase 1 playtest**, then a cold playtest by someone new.
+5. *Later, maybe:* a catalog of every resource, material and component (unlocked vs locked).
 
 ## Open decisions / risks
 

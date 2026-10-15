@@ -4,7 +4,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## CNC Mill — Phase 1 Task 3 (2026-10-15) — not yet run
+## CNC Mill — Phase 1 Task 3 (2026-10-15) — **run by Luke** (2026-10-15): loads take 2 Machined Metal per Mk1 as designed; deck slot shows no "×2" (Task 5b). Also on the branch: Generator look, Refined Metal icon, destroy sound.
 
 Branch `feature/cnc-mill` (`eb17372`, built on top of `main` with Task 2). Setup (PowerShell): `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/cnc-mill`; press Play. **Broken?** `git switch main`.
 

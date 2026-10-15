@@ -8,12 +8,12 @@ Big picture (phases 0–7, estimates to soft launch): [[AI & Game Workspace/Game
 3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done
 4. ~~Add facility-level electricity and a powered Forge/Refinery.~~ Done
 5. ~~Make one server-authoritative timed recipe work end-to-end.~~ Done
-6. Add one fictional component manufacturing step: CNC Mill → Machined Metal → Mk1 Receiver (see [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]).
+6. ~~Add one fictional component manufacturing step: CNC Mill → Machined Metal → Mk1 Receiver.~~ Done 2026-10-15 (Luke tested).
 7. Add three fixed contracts in the Terminal's **Mail** app (replaces the order board): submit eligible output, consume it once, receive Cells once. First purchase (CNC Blueprint item) in the Terminal's **Market** app; contracts also show in a side-bar tracker (max 3).
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
-Next (2026-10-15): Luke runs the four unrun checklists in [[AI & Game Workspace/Game Design/Test Plans]] (Terminal v1, 24-slot/gas, Forge v2/hotbar, side bar shortcuts) and merges `feature/economy-core` (economy rules core, offline-tested, no UI). Phase 1 design answers are locked in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]. Next Claude task: **Task 2 — Blueprints + Move** (new starter grant, blueprint + Scrap costs, destroy refunds materials only, Move in build mode), then CNC, Terminal remotes and UI (pack §6).
+Next (2026-10-15, evening): Tasks 1–3 are on `main` (economy rules core, blueprints + move, CNC Mill). Next Claude task: **Task 4 — Terminal remotes** (deliver / buy / sell, stand-at-your-Terminal check, Cells on the status bar), then **Task 5** (Mail + Market UI, side-bar tracker) and **Task 5b** (CNC screen with Materials / Parts tabs and locked entries) — see pack §6.
 
 ## After the core loop
 - More material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum) and node types in the central yard.

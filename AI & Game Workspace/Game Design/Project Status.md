@@ -42,7 +42,8 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
 - [ ] Phase 1 loop — designed in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] (Luke's answers locked 2026-10-15):
   - [x] Economy rules core (contracts, Market buy/sell, blueprint items, save fields) — **Implemented + offline-tested** (73/73) on review branch `feature/economy-core` (`044df96`, 2026-10-15); merge to `main` pending Luke. Nothing in the running game calls it yet, so no Studio change is expected.
   - [x] Blueprints for every machine (starter: E-Forge + Generator), Scrap costs, Move vs Destroy — **Studio-tested by Luke** 2026-10-15, merged to `main` (`bc11b8a`)
-  - [ ] CNC Mill: Machined Metal + Mk1 Receiver — **Implemented + offline-tested** (93/93) on branch `feature/cnc-mill` (`eb17372`); awaiting Luke's Studio test
+  - [x] CNC Mill: Machined Metal + Mk1 Receiver — **Studio-tested by Luke** 2026-10-15 (each Mk1 load takes 2; deck slot lacks a "×2" badge → Task 5b); merged to `main` with the Generator look, Refined Metal icon fix, `snap.wav` destroy sound and the Studio Dev panel
+  - [ ] CNC screen (Terminal-style, Materials + Parts tabs, locked entries) — Task 5b
   - [ ] Terminal Mail contracts (3 fixed) consume output and pay Cells exactly once
   - [ ] Terminal Market: CNC Blueprint purchase + Sell; side bar contract tracker (≤ 3) + Robux Shop placeholder (verified 2026-10-15: **no contract, buy or sell code exists yet**)
 - [ ] First-session playtest by a new player
