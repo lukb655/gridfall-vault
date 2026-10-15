@@ -10,7 +10,7 @@
 - The latest documented game-code `main` commit is `b94bb92` (2026-10-14), reported in Project Status as matching the scripts loaded in Studio at that time.
 - 58 Luau offline logic tests were reported passing on that main commit. Offline tests are not a substitute for the outstanding Studio checks below.
 - Implemented systems include build/placement/save, salvage with Multitool and Scrap Piles, a 24-slot inventory, E-Forge and Generator, power budget, and gas refueling. Several latest changes still need Luke's Studio test.
-- The next user-facing priority is to run the checklists in `Test Plans.md` for the E-Forge v2, hotbar, inventory, 24-slot limit, build costs, gas generator, and plot ring.
+- The next user-facing priority is to run the checklists in [[AI & Game Workspace/Game Design/Test Plans]] for the E-Forge v2, hotbar, inventory, 24-slot limit, build costs, gas generator, and plot ring.
 - The project has six visual reference/concept images and two Meshy STL prototypes ready to organize into the reference library.
 
 ## Core game loop
@@ -32,7 +32,7 @@ The order-delivery → Cells → reinvestment chain is not yet complete. Do not 
 
 ## Next steps — in order
 
-1. **Studio verification:** use the existing `Test Plans.md` checklists; record actual pass/fail results.
+1. **Studio verification:** use the existing [[AI & Game Workspace/Game Design/Test Plans]] checklists; record actual pass/fail results.
 2. **Close the core loop:** define and implement a second manufacturing step, one fictional component, deterministic order delivery, exactly-once Cells payout, and a meaningful reinvestment sink.
 3. **Keep architecture data-driven:** recipes, items, machine requirements, orders, and progression should be extensible without duplicating logic.
 4. **Asset pipeline:** inspect STL scale/topology/pivots/materials in Blender; simplify and import into Roblox Studio; verify collision, interaction footprint, readability, and performance.
@@ -41,11 +41,11 @@ The order-delivery → Cells → reinvestment chain is not yet complete. Do not 
 
 ## Open decisions / risks
 
-- Starter grants and exact values still have open/TBD items in `Decisions Log.md`.
+- Starter grants and exact values still have open/TBD items in [[AI & Game Workspace/Game Design/Decisions Log]].
 - Character leveling and machine limits are deferred until progression exists.
 - Machined Metal tiers, the second machine/component recipe, first order and Cells payout are not fully designed/implemented.
 - UI is still placeholder; a first-session playtest has not been completed.
-- Server-hop job timing can vary by seconds; third-party audio can fall back; save caps and other risks are documented in `Project Status.md`.
+- Server-hop job timing can vary by seconds; third-party audio can fall back; save caps and other risks are documented in [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Session checklist
 
