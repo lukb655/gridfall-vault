@@ -53,7 +53,7 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 - [ ] Unlock table (data): machines, recipes, shop items by level
 - [ ] Per-level machine limit
 - [ ] **Lithium Scrap** node + harder gather (hold, fewer nodes, longer refill) → refines into **Lithium** — Luke 2026-10-15
-- [ ] **Battery** placeable (blueprint + materials incl. Lithium; 15 kW out, 15 kWh store): charges only from excess grid power, discharges when machines need more than Generators give; saved as timestamps like gas (no per-frame loops); charge gauge; offline tests
+- [ ] **Battery** placeable (blueprint + materials incl. Lithium; 15 kW out, 15 kW·min store shown as "15 kWh"): charges only from excess grid power, discharges when machines need more than Generators give; saved as timestamps like gas (no per-frame loops); charge gauge; offline tests
 - [ ] Contracts v2: level-gated, rotating board
 - [ ] Beginner guide v1: objective tracker that IS the first contracts, plus arrows/highlights
 - [ ] Playtest: does a new player reach level 3 without help?
