@@ -1,36 +1,60 @@
 # Current State & Next Steps
 
 > [!summary] Project in one minute
-> GRIDFALL is a Roblox industrial progression/base-building game. The intended experience is a real, expandable game with deliberate systems and coherent art direction—not a collection of disconnected AI-generated assets.
+> GRIDFALL is a Roblox industrial manufacturing/progression game. The goal is a genuinely playable, maintainable game with a cohesive art direction—not an AI-generated asset showcase.
 
-## Current state (last confirmed)
+## Current state (vault reviewed 2026-10-14)
 
-- The private game repository is [[https://github.com/lukb655/ROBLOXGAME101226|ROBLOXGAME101226]].
-- The private Obsidian vault is [[https://github.com/lukb655/gridfall-vault|gridfall-vault]].
-- A `feature/inventory-economy` implementation branch was previously pushed; offline checks passed, but Roblox Studio validation was not confirmed.
-- The design direction includes individual non-stacking items with rarities.
-- Core game pillars currently include resource acquisition, processing scrap into refined metal, power generation, crafting/components, and contracts.
-- The visual direction is a consistent low-poly / stylized industrial sci-fi look: dark graphite, safety orange, restrained emissive status lights, clear silhouettes, and simple geometry.
-- New E-Forge and Generator concept images and two Meshy-generated STL models have been supplied for the reference library.
+- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226).
+- Obsidian vault: [gridfall-vault](https://github.com/lukb655/gridfall-vault).
+- The latest documented game-code `main` commit is `b94bb92` (2026-10-14), reported in Project Status as matching the scripts loaded in Studio at that time.
+- 58 Luau offline logic tests were reported passing on that main commit. Offline tests are not a substitute for the outstanding Studio checks below.
+- Implemented systems include build/placement/save, salvage with Multitool and Scrap Piles, a 24-slot inventory, E-Forge and Generator, power budget, and gas refueling. Several latest changes still need Luke's Studio test.
+- The next user-facing priority is to run the checklists in `Test Plans.md` for the E-Forge v2, hotbar, inventory, 24-slot limit, build costs, gas generator, and plot ring.
+- The project has six visual reference/concept images and two Meshy STL prototypes ready to organize into the reference library.
 
-## Planned development direction
+## Core game loop
 
-1. **Verify the playable foundation** in Roblox Studio before expanding systems. Separate offline/unit checks from in-engine validation.
-2. **Lock the MVP loop:** acquire scrap → process it in the E-Forge → obtain refined metal/components → fulfill contracts or craft upgrades → earn progression/reinvest.
-3. **Make systems data-driven and modular:** item definitions, rarity, machine recipes, power requirements, contracts, and progression should be expandable without rewriting core logic.
-4. **Integrate inventory/economy carefully:** preserve the non-stacking item decision unless explicitly revised; test edge cases and persistence.
-5. **Build the visual kit consistently:** E-Forge, Generator, Terminal, scrap metal, refined metal, and operating/idle states. Treat concept art as guidance, not final geometry.
-6. **Validate every milestone in Roblox Studio:** placement, interaction, UI readability, performance, multiplayer/server authority, persistence, and exploit resistance.
-7. **Only then expand** into more recipes, machines, contracts, upgrades, and polish.
+1. Salvage Scrap Metal with the Multitool.
+2. Process Scrap Metal into Refined Metal in the powered E-Forge.
+3. Later, machine Refined Metal into Machined Metal tiers and create a fictional component.
+4. Deliver the component through an order system and earn Cells exactly once.
+5. Reinvest in resources and meaningful upgrades; preserve save/rejoin behavior.
 
-## Next session checklist
+The order-delivery → Cells → reinvestment chain is not yet complete. Do not describe the full loop as playable until it is implemented and Studio-tested.
 
-- [ ] Open the game repo and inspect current branch/working tree.
-- [ ] Run existing automated/offline checks and record the exact result.
-- [ ] Open the project in Roblox Studio and test the current inventory/economy branch.
-- [ ] Identify the single biggest blocker to a complete end-to-end MVP loop.
-- [ ] Update this page and [[Human Workspace/Session Log]] before stopping.
+## Art direction
 
-## Important distinction
+- Cohesive stylized industrial sci-fi; clear silhouettes and simplified geometry suitable for Roblox.
+- Dark graphite/slate structure, safety orange framing, cool metal, blue UI, green power/status indicators, orange heat.
+- E-Forge should read as an oven/furnace, without conveyor input/output. Generator must have a distinct silhouette.
+- Concept images guide design; Meshy STL files are prototypes requiring Blender inspection and optimization before Studio use.
 
-A passing offline test is not proof that the game works in Roblox Studio. Mark features as **implemented**, **offline-tested**, **Studio-tested**, or **released** separately.
+## Next steps — in order
+
+1. **Studio verification:** use the existing `Test Plans.md` checklists; record actual pass/fail results.
+2. **Close the core loop:** define and implement a second manufacturing step, one fictional component, deterministic order delivery, exactly-once Cells payout, and a meaningful reinvestment sink.
+3. **Keep architecture data-driven:** recipes, items, machine requirements, orders, and progression should be extensible without duplicating logic.
+4. **Asset pipeline:** inspect STL scale/topology/pivots/materials in Blender; simplify and import into Roblox Studio; verify collision, interaction footprint, readability, and performance.
+5. **UI redesign:** move from placeholder screens to Figma designs after core gameplay is stable, then implement and test them.
+6. **First-session playtest:** test whether a new player can understand and complete the loop without developer help.
+
+## Open decisions / risks
+
+- Starter grants and exact values still have open/TBD items in `Decisions Log.md`.
+- Character leveling and machine limits are deferred until progression exists.
+- Machined Metal tiers, the second machine/component recipe, first order and Cells payout are not fully designed/implemented.
+- UI is still placeholder; a first-session playtest has not been completed.
+- Server-hop job timing can vary by seconds; third-party audio can fall back; save caps and other risks are documented in `Project Status.md`.
+
+## Session checklist
+
+- [ ] Pull/sync the vault in Obsidian before assuming local notes are current.
+- [ ] Open game repository and verify the current branch/commit before editing.
+- [ ] Run offline tests and report results accurately.
+- [ ] Complete outstanding Roblox Studio test plans.
+- [ ] Update this page and `Human Workspace/Session Log.md` before stopping.
+
+## Status language
+
+Use **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Multiplayer-tested**, and **Released** distinctly. A passing offline test does not prove Roblox Studio behavior.
