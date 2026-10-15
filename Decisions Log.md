@@ -62,7 +62,8 @@
 ### Locked 2026-10-15 (Luke; power direction)
 - **Battery + Lithium come in Phase 2**, not Phase 1. Phase 1 players run the E-Forge and CNC one after another on one Generator.
 - **Battery charges only from excess grid power** — whatever the Generators make beyond what running machines use, large or small. Never from gas directly. It stores that energy for later use. Placed with a blueprint like every machine.
-- **Lithium:** a new material gathered like Scrap Metal but with a bit more effort / learning curve (proposal: wrecked EV battery packs at the yard edge, ~3 s hold, longer refill). Name and whether it gets refined/machined steps: open. Avoid "cells" in its name (currency).
+- **Lithium:** **Lithium Scrap** (gathered like Scrap Metal but with a bit more effort — proposal: wrecked EV battery packs at the yard edge, ~3 s hold, longer refill) → refines into **Lithium**. Two steps only, no machined step. Refining machine: E-Forge (proposal).
+- **Battery size:** output **15 kW** (enough for one machine alone, not E-Forge + CNC together; Generator + Battery = 30 kW runs both), capacity **15 kWh** (starting value). Fill/run times to tune in playtest: at 5 kW spare a full charge takes ~3 h of Generator time, and a full battery runs one 10 kW machine ~1.5 h — likely too slow vs. a 15-min gas tank, so expect to scale.
 - **Gas is only for Generators** — the refuel chore is a deliberate small hoop that nudges new players to upgrade. Later power sources need no refuelling: **reactors, solar, wind**.
 - **Generator upgrades** wait until machine upgrades exist.
 

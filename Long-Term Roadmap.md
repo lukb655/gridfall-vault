@@ -52,8 +52,8 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 - [ ] XP + character level (from salvaging, crafting, contracts); on HUD; saved
 - [ ] Unlock table (data): machines, recipes, shop items by level
 - [ ] Per-level machine limit
-- [ ] **Lithium** node + harder gather (hold, fewer nodes, longer refill) — Luke 2026-10-15
-- [ ] **Battery** placeable (blueprint + materials incl. Lithium): charges only from excess grid power, discharges when machines need more than Generators give; saved as timestamps like gas (no per-frame loops); charge gauge; offline tests
+- [ ] **Lithium Scrap** node + harder gather (hold, fewer nodes, longer refill) → refines into **Lithium** — Luke 2026-10-15
+- [ ] **Battery** placeable (blueprint + materials incl. Lithium; 15 kW out, 15 kWh store): charges only from excess grid power, discharges when machines need more than Generators give; saved as timestamps like gas (no per-frame loops); charge gauge; offline tests
 - [ ] Contracts v2: level-gated, rotating board
 - [ ] Beginner guide v1: objective tracker that IS the first contracts, plus arrows/highlights
 - [ ] Playtest: does a new player reach level 3 without help?
@@ -120,7 +120,7 @@ PvE (contained missions using manufactured gear) → PvP (one bounded mode) → 
 - [ ] Phase 1: contract payouts + Market prices (all design answers in)
 - [ ] Phase 2: XP sources, level curve, unlocks for levels 1–10, machine limit per level
 - [ ] Phase 3: 2nd/3rd material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum), full component set, first firearm recipe
-- [ ] Phase 2: Lithium name + chain; battery size/output
+- [ ] Phase 2: battery fill/run times vs. gas tank (tune in playtest)
 - [ ] Phase 4: circuit/breaker rules, overload behavior; reactor/solar/wind order
 - [ ] Phase 7: rebirth keep vs reset
 
