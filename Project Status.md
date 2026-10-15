@@ -37,13 +37,13 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
 - [ ] Forge v2, hotbar, grid inventory — awaiting Luke's Studio test ([[Test Plans]])
 - [ ] 24 slots, E-Forge, build costs, gas generator — awaiting Luke's Studio test ([[Test Plans]])
 - [ ] Character leveling + per-level machine limit (Luke: after leveling exists)
-- [ ] Machining: Refined Metal → Machined Metal (3+ tiers) — tier I proposed in [[Phase 1 - Audit and Design Pack]]; tiers II–III later
+- [ ] Machining: Refined Metal → Machined Metal (one type, Rare — Luke 2026-10-15) at the CNC Mill
 - [ ] Rugged Terminal v1 + Field Unit look — awaiting Luke's Studio test ([[Test Plans]])
 - [ ] Phase 1 loop — designed in [[Phase 1 - Audit and Design Pack]] (proposals, awaiting Luke's answers):
   - [ ] Economy rules core (contracts, Market buy/sell, save fields) + offline tests — **next Claude task**
-  - [ ] Kestrel VM-1 CNC: Machined Metal I + Mk1 Frame
+  - [ ] No starter grant + E-Forge/Generator from Scrap; CNC Mill (blueprint + Refined Metal): Machined Metal + Mk1
   - [ ] Terminal Mail contracts (3 fixed) consume output and pay Cells exactly once
-  - [ ] Terminal Market: CNC Schematic purchase + Sell (verified 2026-10-15: **no contract, buy or sell code exists yet**)
+  - [ ] Terminal Market: CNC Blueprint purchase + Sell; side bar contract tracker (≤ 3) + Robux Shop placeholder (verified 2026-10-15: **no contract, buy or sell code exists yet**)
 - [ ] First-session playtest by a new player
 - [ ] UI: Field Unit look chosen (Claude Design mockups, 2026-10-14); rebuild remaining screens with `Theme.luau` (see [[Figma UI Workflow]])
 

@@ -8,17 +8,17 @@ Big picture (phases 0–7, estimates to soft launch): [[Long-Term Roadmap]]. Thi
 3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done
 4. ~~Add facility-level electricity and a powered Forge/Refinery.~~ Done
 5. ~~Make one server-authoritative timed recipe work end-to-end.~~ Done
-6. Add one fictional component manufacturing step: Kestrel VM-1 CNC → Machined Metal I → Mk1 Frame (proposed in [[Phase 1 - Audit and Design Pack]]).
-7. Add three fixed contracts in the Terminal's **Mail** app (replaces the order board): submit eligible output, consume it once, receive Cells once. First purchase (CNC Schematic) in the Terminal's **Market** app.
+6. Add one fictional component manufacturing step: CNC Mill → Machined Metal → Mk1 Receiver/Frame (see [[Phase 1 - Audit and Design Pack]]).
+7. Add three fixed contracts in the Terminal's **Mail** app (replaces the order board): submit eligible output, consume it once, receive Cells once. First purchase (CNC Blueprint item) in the Terminal's **Market** app; contracts also show in a side-bar tracker (max 3).
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
 Next (2026-10-15): Luke runs the four unrun checklists in [[Test Plans]] (Terminal v1, 24-slot/gas, Forge v2/hotbar, side bar shortcuts) and answers the questions in [[Phase 1 - Audit and Design Pack]]. Then Claude's next task: **economy rules core** (contracts + Market rules, save fields, offline tests — no UI).
 
 ## After the core loop
-- Machined Metal tiers (3+ per base resource) and more base resources / node types in the central yard.
+- More material families (e.g. Exotic Metal → Refined Exotic → Machined Exotic) and node types in the central yard.
 - Expand recipes and component families.
-- More Market stock (materials, machine kits if chosen over unlocks).
+- More Market stock (more machine blueprints, materials); Robux Shop with monetization.
 - Improve authored machine models and environment.
 - Use Figma to systematize UI after core interaction requirements are stable.
 - Add deeper electrical systems (wiring, panels, breakers, circuits).

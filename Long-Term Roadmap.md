@@ -39,10 +39,11 @@ Each task below is sized to about **one chat session**.
 Goal: a new player gathers, makes one component, delivers it, gets Cells, buys something useful.
 - [x] Design chat (no code) → [[Phase 1 - Audit and Design Pack]] (2026-10-15; proposals await Luke)
 - [ ] Economy rules core: contracts, Market buy/sell, save fields, offline tests (no UI)
-- [ ] Kestrel VM-1 CNC + Machined Metal I + Mk1 Frame (reuse E-Forge deck/power/job code as data) + unlock gating
+- [ ] No starter grant + E-Forge/Generator from Scrap; CNC Mill + Machined Metal + Mk1 (reuse E-Forge deck/power/job code as data); CNC placed with a blueprint
 - [ ] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
 - [ ] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
-- [ ] Terminal **Market** v1: Buy (CNC Schematic) + Sell (replaces the side-bar Shop)
+- [ ] Terminal **Market** v1: Buy (CNC Blueprint) + Sell
+- [ ] Side bar: Contracts tracker (max 3) + Robux Shop placeholder; Build button control hints
 - [ ] Rejoin / duplicate-request test pass on orders and shop
 - [ ] First outside playtest (someone plays cold; note every confused moment)
 
@@ -57,7 +58,6 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 ## Phase 3 — Content + first firearm (~3 weeks)
 - [ ] Content catalog sheet (resources, tiers, recipes, components, prices, unlock levels)
 - [ ] 2nd and 3rd resource nodes in the yard
-- [ ] Machined Metal tiers II and III
 - [ ] 4–6 fictional components with rarity + quality grade (C/B/A)
 - [ ] Assembly bench + assembly screen (slots, missing/incompatible feedback, abstract stats)
 - [ ] First complete fictional firearm + contracts for it
@@ -114,9 +114,9 @@ PvE (contained missions using manufactured gear) → PvP (one bounded mode) → 
 
 ## Decisions needed, by phase
 - [ ] Phase 0: starter grant
-- [ ] Phase 1: confirm the pack's proposals — ids, tier rarity, contracts + payouts, unlock vs kit, Market prices
+- [ ] Phase 1: Mk1 Receiver vs Frame; Scrap build costs; blueprint on pick-up; contract payouts + Market prices
 - [ ] Phase 2: XP sources, level curve, unlocks for levels 1–10, machine limit per level
-- [ ] Phase 3: 2nd/3rd resources, full component set, first firearm recipe
+- [ ] Phase 3: 2nd/3rd material families (Exotic Metal: fictional or real?), full component set, first firearm recipe
 - [ ] Phase 4: circuit/breaker rules, overload behavior
 - [ ] Phase 7: rebirth keep vs reset
 

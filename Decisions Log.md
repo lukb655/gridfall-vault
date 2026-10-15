@@ -21,7 +21,7 @@
 - **UI visuals** will be designed in Figma; current screens are placeholders.
 - ~~**Workflow:** Claude builds, pushes every change to GitHub and loads it into Studio directly; Luke never runs git.~~ — superseded 2026-10-14 (below). **Luke runs the Studio playtests** from [[Test Plans]] (Claude only playtests when asked) — still current.
 - **Resource gathering uses the Multitool** (2026-10-13, Luke): an equippable tool every player carries. Players physically collect at resource nodes; the first node type is a **Scrap Pile** yielding **Scrap Metal** (not an ore cart, not Iron Ore). Each player has their own refill timer per node.
-- **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. Every base resource gets **at least 3 machined tiers**; tier names/IDs are not created until that milestone (saved IDs are permanent).
+- **Material chain:** Scrap Metal → (Forge) → Refined Metal → (future machining) → **Machined Metal**. ~~Every base resource gets at least 3 machined tiers~~ — superseded 2026-10-15: one Machined Metal, no tiers (below).
 - **World layout:** plots form a ring around a center spawn; the open middle is the resource area (salvage yard) with room for many nodes.
 - **Iron Ore** is no longer a Forge input; the item stays in the catalog for saved inventories and a possible future source.
 - **This vault is the single source of truth** (repo `lukb655/gridfall-vault`) for decisions, status, roadmap and tests. The game repo's `docs/GSD.md` keeps technical change notes + progress log only (repo `CLAUDE.md` aligned 2026-10-15).
@@ -50,21 +50,30 @@
 - **UI look:** "Field Unit" (olive + safety orange) from the Claude Design mockups; `Client/Theme.luau` is the kit.
 - Discussed, not built: CNC machine (working name Kestrel VM-1); first product sells for Cells first, later becomes part of the first pistol. Concrete proposal in [[Phase 1 - Audit and Design Pack]].
 
+### Locked 2026-10-15 (Luke; answers to [[Phase 1 - Audit and Design Pack]])
+- **Saved ids:** `CncMill` (CNC machine) and `MachinedMetal`.
+- **Machined Metal** is one resource, **Rare** only, **no tiers**. Later material families use the same 3 steps, e.g. Exotic Metal → Refined Exotic Metal → Machined Exotic Metal (fictional vs. real metal open).
+- **First component** is called **Mk1 Receiver** or **Mk1 Frame** (pick pending) — not "Frame Housing".
+- **No starter grant.** Players start with the Multitool and Scrap Piles only.
+- **Blueprints:** the CNC is unlocked by a **CNC Blueprint** bought in the shop. It goes into the backpack; one blueprint + the materials places **one** CNC; another CNC needs another blueprint.
+- **Side bar:** a **Shop for Robux** purchases, a **contract tracker** (max 3 contracts on screen), and the **Build** button with its controls shown. (Supersedes "Shop reserved H / D-pad Right" for a Cells shop.)
+- **Sell** exists but isn't encouraged before the CNC: metal can be sold (e.g. toward the blueprint) but Mk1 components are worth much more.
+
 ## Proposed, not locked
 - First order is deterministic and consumes/pays exactly once.
-- **Phase 1 pack (2026-10-15, Claude) — see [[Phase 1 - Audit and Design Pack]]:** Terminal is the only economy UI (Mail = contracts, Market = Buy + Sell; no order board, no Shop side-bar mode); second machine Kestrel VM-1 CNC (id `CncMill`); Machined Metal I (id `MachinedMetal1`); first component reuses `FrameHousing` ("Mk1 Frame"); 3 fixed intro contracts; first purchase = CNC Schematic unlock; economy actions require standing at your Terminal.
-- Starter grant: 8 Refined Metal + 5 Common Scrap Metal per new player (keep or change still open; pack recommends dropping the 5 Scrap so contract 1 teaches gathering).
+- **Phase 1 pack (Claude, revised 2026-10-15) — see [[Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; **E-Forge + Generator cost Scrap Metal** (6 each) so new players aren't stuck without the starter grant; CNC cost = 1 CNC Blueprint + 6 Refined Metal, blueprint returned when the CNC is picked up; blueprint 200 Cells; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; new id for the Mk1 (don't reuse `FrameHousing`); Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
+- ~~Starter grant: 8 Refined Metal + 5 Scrap Metal~~ — removed (Luke, 2026-10-15). Needs the Scrap Metal build-cost change above, or new players can't build anything.
 - Prototype values (TBD): gas tank 900 s (was 300 s; Luke's Studio edit), fill 2.5 s, refuel reach 12 studs, Generator 15 kW, E-Forge 10 kW.
 - Resources are always Common for now; whether sources can roll other rarities is still open (see below).
 - Prototype values (TBD): 1 Scrap Metal per collect, 20 s refill per pile, 8 piles, plot ring radius 220 studs, Multitool reach 11 studs.
 
 ## Open questions
-- Names, IDs and recipes for the 3+ Machined Metal tiers, and which machine does the machining.
+- ~~Names, IDs and recipes for the 3+ Machined Metal tiers~~ — answered: one `MachinedMetal`, made by the CNC Mill.
 - What other base resources come next, and what does the Multitool do beyond salvaging (modes/upgrades)?
 - Should players still spawn at the center and walk to their plot, or keep the current auto-move to their own plot on spawn?
 - Should resource sources ever yield higher rarities, and how (fixed per node, or a roll)?
 - ~~What is the second machine/component recipe?~~ / ~~What should the first order require?~~ — proposed in the Phase 1 pack; Luke to confirm.
-- Phase 1 pack questions: saved ids (`CncMill`, `MachinedMetal1`, reuse `FrameHousing`)? Machined Metal rarity per tier? CNC purchase as unlock or kit? What (if anything) gets the freed side-bar Shop shortcut (H / D-pad Right)? Keep Market Sell in Phase 1?
+- Phase 1 still open: Mk1 **Receiver** or **Frame**? Build the E-Forge + Generator from Scrap Metal? Blueprint returned when a CNC is picked up? Exotic metal fictional or real?
 
 ## Answered
 - *Does the active branch already contain vendor/machine-kit purchases?* — No (verified 2026-10-13).

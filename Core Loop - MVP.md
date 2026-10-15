@@ -6,14 +6,14 @@
 3. **Manufacture** one fictional component at a second machine.
 4. **Deliver** the component through a Mail contract at the Rugged Terminal.
 5. **Earn** Cells exactly once.
-6. **Reinvest** at the Terminal's Market (first purchase: CNC Schematic).
+6. **Reinvest** at the Terminal's Market (first purchase: a CNC Blueprint — one per machine).
 7. **Save and return** with inventory, placed machines, currency, and job state intact.
 
 ## First-pass chain
 - Scrap Pile + Multitool → Scrap Metal (individual item)
 - Powered Forge/Refinery → Refined Metal (individual item)
-- Kestrel VM-1 CNC → Machined Metal I (first of 3+ tiers)
-- Kestrel VM-1 CNC → Mk1 Frame (fictional component; reuses `FrameHousing`)
+- CNC Mill → Machined Metal (one type, Rare)
+- CNC Mill → Mk1 Receiver/Frame (fictional component, name pending)
 - Terminal Mail contract / Market Sell → Cells
 - Details: [[Phase 1 - Audit and Design Pack]] (proposals until Luke confirms)
 
