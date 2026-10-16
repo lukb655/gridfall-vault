@@ -4,7 +4,9 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Phase 1 UI — Tasks 4 + 5 + 5b together (2026-10-15) — not yet run
+## Phase 1 UI — Tasks 4 + 5 + 5b together (2026-10-15) — **passed** (Luke, 2026-10-15: "all good and works")
+
+Follow-ups from the run (fixed, on `main` `8394283`): CNC tab outline stayed white after switching tabs; Dev panel gained "Reset ALL contracts".
 
 Branch `feature/phase1-ui` (`2123fc4`): Terminal remotes, Mail + Market apps, contract tracker, Shop placeholder, CNC screen, contract unlocks. Setup: `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/phase1-ui`; Play. **Broken?** `git switch main`. Dev panel now scrolls; use it for kits (Scrap / Refined / Cells / blueprints) and "Mark next contract done".
 

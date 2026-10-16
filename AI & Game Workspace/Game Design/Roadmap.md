@@ -13,7 +13,7 @@ Big picture (phases 0–7, estimates to soft launch): [[AI & Game Workspace/Game
 8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
 9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
 
-Next (2026-10-15, evening): Tasks 1–3 are on `main` (economy rules core, blueprints + move, CNC Mill). Next Claude task: **Task 4 — Terminal remotes** (deliver / buy / sell, stand-at-your-Terminal check, Cells on the status bar), then **Task 5** (Mail + Market UI, side-bar tracker) and **Task 5b** (CNC screen with Materials / Parts tabs and locked entries) — see pack §6.
+Next (2026-10-15, night): Phase 1 Tasks 1–5b are on `main` and Studio-tested — the full intro loop (Scrap → E-Forge → Lights On → CNC Blueprint → Machined Metal → Bar Stock → Mk1 Receiver → First Mk1) works. Next: **Task 6** — a full Phase 1 playtest and a cold playtest by someone new; note every confused moment.
 
 ## After the core loop
 - More material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum) and node types in the central yard.

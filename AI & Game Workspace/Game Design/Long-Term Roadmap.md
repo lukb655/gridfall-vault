@@ -41,11 +41,11 @@ Goal: a new player gathers, makes one component, delivers it, gets Cells, buys s
 - [x] Economy rules core: contracts, Market buy/sell, save fields, offline tests (no UI)
 - [x] Blueprints for every machine (starter E-Forge + Generator blueprints, Scrap costs), Move vs Destroy
 - [x] CNC Mill + Machined Metal + Mk1 Receiver (reuse E-Forge deck/power/job code as data)
-- [ ] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
-- [ ] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
-- [ ] Terminal **Market** v1: Buy (CNC Blueprint) + Sell
-- [ ] Side bar: Contracts tracker (max 3) + Robux Shop placeholder; Build button control hints
-- [ ] **CNC screen** (Terminal-style): Materials + Parts tabs, locked entries with a lock icon, ×N deck badges; contract completion unlocks a resource node + machining it
+- [x] Terminal remotes (deliver / buy / sell, must stand at the Terminal); Cells on the Terminal status bar
+- [x] Terminal **Mail** v1: 3 fixed contracts; consumed once, paid once (replaces the order board)
+- [x] Terminal **Market** v1: Buy (CNC Blueprint) + Sell
+- [x] Side bar: Contracts tracker (max 3) + Robux Shop placeholder; Build button control hints
+- [x] **CNC screen** (Terminal-style): Materials + Parts tabs, locked entries with a lock icon, ×N deck badges; contract completion unlocks a resource node + machining it
 - [ ] *(Later, maybe)* resource / material / component catalog
 - [ ] Rejoin / duplicate-request test pass on orders and shop
 - [ ] First outside playtest (someone plays cold; note every confused moment)

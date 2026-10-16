@@ -2,6 +2,16 @@
 
 Use this as the quick human-readable handoff. Add a newest-first entry whenever a meaningful work session ends.
 
+## 2026-10-15 (night) — Phase 1 UI shipped
+
+### Done
+- Tasks 4 + 5 + 5b on one branch: Terminal remotes, Mail + Market apps, contract tracker, Shop placeholder, CNC screen with Materials / Parts tabs, contract unlocks. Studio-tested by Luke ("all good and works"), published to `main` (`8394283`).
+- Fixed the CNC tab outline; Dev panel can reset all contracts.
+
+### Resume here
+1. Pull `main` in `C:\Dev\gridfall` and in the vault.
+2. **Task 6:** full Phase 1 playtest + a cold playtest by someone new.
+
 ## 2026-10-15 (evening) — Tasks 2 + 3 shipped
 
 ### Done

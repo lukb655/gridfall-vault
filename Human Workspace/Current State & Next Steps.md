@@ -5,12 +5,13 @@
 
 ## Current state (updated 2026-10-15 evening by Claude)
 
-- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `ca867bf`.
+- Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `8394283`.
 - Obsidian vault: [gridfall-vault](https://github.com/lukb655/gridfall-vault).
 - On `main` since `b94bb92`: **Rugged Terminal v1** (place 1 per plot, log in, Mail + Market shells), the **Field Unit** UI look, machine detail parts and item icons. All still **need your Studio test**.
 - **On `main` (2026-10-15):** economy rules core (no UI yet), blueprints + Move, **CNC Mill** (Machined Metal → Mk1 Receiver), new Generator look, Studio-only Dev panel. Tasks 2 and 3 Studio-tested by you.
 - **Phase 1 design is locked** — full detail in [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]].
-- Offline logic tests: 93/93 on `main`. Offline tests are not Studio verification.
+- Offline logic tests: 101/101 on `main`.
+- **Phase 1 loop is playable and Studio-tested:** Terminal Mail (contracts) + Market (buy / sell), contract tracker, CNC screen with Materials / Parts tabs and contract unlocks. Offline tests are not Studio verification.
 
 ## Phase 1 in one minute (locked 2026-10-15)
 
@@ -39,11 +40,10 @@ The contract → Cells → reinvestment chain is designed and its rules exist, b
 
 ## Next steps — in order
 
-1. **Task 4 — Terminal remotes:** deliver contracts, buy blueprints, sell — only while standing at your Terminal; Cells on its status bar.
-2. **Task 5 — Mail + Market UI** and the side-bar contract tracker.
-3. **Task 5b — CNC screen:** Terminal-style, Materials + Parts tabs, locked entries behind a lock icon; finishing contracts unlocks resource nodes + machining them. E-Forge keeps its simple panel.
-4. **Phase 1 playtest**, then a cold playtest by someone new.
-5. *Later, maybe:* a catalog of every resource, material and component (unlocked vs locked).
+1. **Task 6 — Phase 1 playtest:** run the whole intro loop start to finish, then have someone new play it cold. Write down every moment they get stuck.
+2. Fix the biggest friction from that playtest.
+3. Then Phase 2 (leveling, per-level machine limits, Battery + Lithium) — see the Long-Term Roadmap.
+4. *Later, maybe:* a catalog of every resource, material and component (unlocked vs locked).
 
 ## Open decisions / risks
 

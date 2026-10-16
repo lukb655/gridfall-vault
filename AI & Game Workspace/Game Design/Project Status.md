@@ -44,7 +44,7 @@ Statuses: **Implemented** = code exists · **Studio verified** = exercised in Ro
   - [x] Blueprints for every machine (starter: E-Forge + Generator), Scrap costs, Move vs Destroy — **Studio-tested by Luke** 2026-10-15, merged to `main` (`bc11b8a`)
   - [x] CNC Mill: Machined Metal + Mk1 Receiver — **Studio-tested by Luke** 2026-10-15 (each Mk1 load takes 2; deck slot lacks a "×2" badge → Task 5b); merged to `main` with the Generator look, Refined Metal icon fix, `snap.wav` destroy sound and the Studio Dev panel
   - [ ] CNC screen (Terminal-style, Materials + Parts tabs, locked entries) — Task 5b
-  - [ ] Terminal remotes + Mail / Market apps + contract tracker + Shop placeholder + CNC screen + contract unlocks (Tasks 4, 5, 5b) — **Implemented + offline-tested** (101/101) on branch `feature/phase1-ui` (`2123fc4`); awaiting Luke's Studio test
+  - [x] Terminal remotes + Mail / Market apps + contract tracker + Shop placeholder + CNC screen + contract unlocks (Tasks 4, 5, 5b) — **Studio-tested by Luke** 2026-10-15, on `main` (`8394283`)
   - [ ] Terminal Mail contracts (3 fixed) consume output and pay Cells exactly once
   - [ ] Terminal Market: CNC Blueprint purchase + Sell; side bar contract tracker (≤ 3) + Robux Shop placeholder (verified 2026-10-15: **no contract, buy or sell code exists yet**)
 - [ ] First-session playtest by a new player
