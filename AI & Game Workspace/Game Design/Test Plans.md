@@ -4,6 +4,31 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Terminal remotes — Phase 1 Task 4 (2026-10-15) — not yet run
+
+Branch `feature/terminal-remotes` (`06ccabb`). Setup: `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/terminal-remotes`; Play. **Broken?** `git switch main`. There are no Mail / Market screens yet (Task 5) — use the **TERMINAL** buttons at the bottom of the **Dev** panel. They call the real game requests, with every real check.
+
+**Reading**
+- [ ] Away from the terminal: Dev → **Show contracts + Cells** → "0 Cells…" (or your balance) and "[IntroRefined] Lights On: Refined Metal x/4 -> 200 Cells". Works from anywhere.
+- [ ] The terminal's in-world screen says **1 CONTRACT WAITING** (not "NO NEW MESSAGES").
+
+**Must be at the terminal**
+- [ ] Across the plot from your terminal: **Deliver first contract** → "Use your Rugged Terminal for that"; nothing changes.
+- [ ] Stand right next to it (don't log in — the Dev panel hides behind the terminal screen): the same button works once you have the items.
+
+**Contract 1 → Cells → first blueprint**
+- [ ] With 3 Refined Metal: Deliver → refused ("Needs…" / not enough); items kept.
+- [ ] With 4 Refined Metal: Deliver → "+200 Cells"; 4 Refined gone; Cells on the leaderboard and the Terminal status bar go up; Show contracts now lists **IntroMachined**; screen still says 1 waiting.
+- [ ] Deliver again quickly (double-click) → only paid once.
+- [ ] **Buy CNC Blueprint (200)** → blueprint in the backpack, −200 Cells. Again with too few Cells → "Not enough Cells (…)".
+- [ ] **Sell 1 Scrap Metal** → +1 Cell, one Scrap gone. With none left → "You only have 0 Scrap Metal".
+- [ ] Mash any button fast → some answers say "Slow down"; nothing is paid twice.
+
+**Persistence**
+- [ ] Leave + rejoin → Cells, completed contract 1 and the blueprint are still there; contract 1 never comes back.
+
+---
+
 ## CNC Mill — Phase 1 Task 3 (2026-10-15) — **run by Luke** (2026-10-15): loads take 2 Machined Metal per Mk1 as designed; deck slot shows no "×2" (Task 5b). Also on the branch: Generator look, Refined Metal icon, destroy sound.
 
 Branch `feature/cnc-mill` (`eb17372`, built on top of `main` with Task 2). Setup (PowerShell): `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/cnc-mill`; press Play. **Broken?** `git switch main`.
