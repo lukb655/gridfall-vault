@@ -4,28 +4,37 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Terminal remotes — Phase 1 Task 4 (2026-10-15) — not yet run
+## Phase 1 UI — Tasks 4 + 5 + 5b together (2026-10-15) — not yet run
 
-Branch `feature/terminal-remotes` (`06ccabb`). Setup: `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/terminal-remotes`; Play. **Broken?** `git switch main`. There are no Mail / Market screens yet (Task 5) — use the **TERMINAL** buttons at the bottom of the **Dev** panel. They call the real game requests, with every real check.
+Branch `feature/phase1-ui` (`2123fc4`): Terminal remotes, Mail + Market apps, contract tracker, Shop placeholder, CNC screen, contract unlocks. Setup: `cd C:\Dev\gridfall` → `git fetch` → `git switch feature/phase1-ui`; Play. **Broken?** `git switch main`. Dev panel now scrolls; use it for kits (Scrap / Refined / Cells / blueprints) and "Mark next contract done".
 
-**Reading**
-- [ ] Away from the terminal: Dev → **Show contracts + Cells** → "0 Cells…" (or your balance) and "[IntroRefined] Lights On: Refined Metal x/4 -> 200 Cells". Works from anywhere.
-- [ ] The terminal's in-world screen says **1 CONTRACT WAITING** (not "NO NEW MESSAGES").
+**Contract tracker (side bar)**
+- [ ] A card on the right shows **CONTRACTS (1)**: Lights On · 200 Cells, "• Refined Metal 0 / 4". Gather / refine → the count goes up by itself; at 4 it turns ✓ and says "Ready - deliver at your Terminal".
+- [ ] **C** (keyboard) / **D-pad Down** hides and shows it. It hides while the inventory, a machine screen or build mode is open.
+- [ ] **Shop** button (H / D-pad Right) → "Robux items are coming soon" for a moment.
 
-**Must be at the terminal**
-- [ ] Across the plot from your terminal: **Deliver first contract** → "Use your Rugged Terminal for that"; nothing changes.
-- [ ] Stand right next to it (don't log in — the Dev panel hides behind the terminal screen): the same button works once you have the items.
+**Mail**
+- [ ] Log in: Mail icon badge shows **1**; in-world screen says "1 CONTRACT WAITING".
+- [ ] Mail: "Lights On" on the left; the letter, BRING Refined Metal x / 4 and PAYS 200 CELLS on the right. Not enough → button says NOT READY YET; pressing it → red reason, nothing taken.
+- [ ] With 4 Refined Metal → DELIVER → "+200 Cells" message, Cells in the status bar go up, 4 Refined gone; the list now shows "Bar Stock". Double-click → paid once.
+- [ ] Controller: D-pad up/down the list, right to DELIVER, A presses, B back.
 
-**Contract 1 → Cells → first blueprint**
-- [ ] With 3 Refined Metal: Deliver → refused ("Needs…" / not enough); items kept.
-- [ ] With 4 Refined Metal: Deliver → "+200 Cells"; 4 Refined gone; Cells on the leaderboard and the Terminal status bar go up; Show contracts now lists **IntroMachined**; screen still says 1 waiting.
-- [ ] Deliver again quickly (double-click) → only paid once.
-- [ ] **Buy CNC Blueprint (200)** → blueprint in the backpack, −200 Cells. Again with too few Cells → "Not enough Cells (…)".
-- [ ] **Sell 1 Scrap Metal** → +1 Cell, one Scrap gone. With none left → "You only have 0 Scrap Metal".
-- [ ] Mash any button fast → some answers say "Slow down"; nothing is paid twice.
+**Market**
+- [ ] BUY tab: CNC Blueprint 200, Generator 100, E-Forge 100 — greyed when you can't afford. BUY with enough Cells → blueprint in backpack, Cells drop. Too few → red "Not enough Cells".
+- [ ] SELL tab: only what you carry (Scrap, Refined, Machined, Mk1) with price each. SELL 1 / SELL ALL work; blueprints never appear.
+- [ ] LB / RB switch tabs on controller.
 
-**Persistence**
-- [ ] Leave + rejoin → Cells, completed contract 1 and the blueprint are still there; contract 1 never comes back.
+**CNC screen + unlocks**
+- [ ] Use the CNC → full olive screen (not the small E-Forge panel). Tabs MATERIALS / PARTS (click or LB/RB).
+- [ ] Before "Lights On" is done: **Machined Metal** card is dark with a lock and 'Locked - finish the "Lights On" contract'; LOAD refuses with the same text. **Machined Aluminum** shows "COMING SOON".
+- [ ] After delivering Lights On (or Dev → Mark next contract done): Machined Metal unlocks; load/start/collect work as before.
+- [ ] PARTS: **Mk1 Receiver** locked until "Bar Stock" is done; Frame Housing, Grip Assembly, Sighting Module show COMING SOON.
+- [ ] Load a Mk1 deck → each slot shows **×2**. Finished slots show the receiver with ✓.
+- [ ] E-Forge still opens its small panel.
+
+**Full loop (the Phase 1 goal)**
+- [ ] Scrap → E-Forge → 4 Refined → Mail: Lights On (+200) → Market: CNC Blueprint → place CNC (+6 Refined) → mill 2 Machined → Mail: Bar Stock (+150) → mill a Mk1 → Mail: First Mk1 (+300).
+- [ ] Rejoin at any point → Cells, contracts done, unlocks and blueprints are kept.
 
 ---
 
