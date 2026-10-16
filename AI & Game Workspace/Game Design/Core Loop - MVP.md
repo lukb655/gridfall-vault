@@ -12,7 +12,7 @@
 ## First-pass chain
 - Scrap Pile + Multitool → Scrap Metal (individual item)
 - Powered Forge/Refinery → Refined Metal (individual item)
-- CNC Mill → Machined Metal (one type, Rare)
+- CNC Mill → Metal Billet (id `MachinedMetal`; one type, Rare)
 - CNC Mill → Mk1 Receiver (fictional component)
 - Terminal Mail contract / Market Sell → Cells
 - Details: [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] (proposals until Luke confirms)

@@ -67,6 +67,9 @@
 - **Gas is only for Generators** — the refuel chore is a deliberate small hoop that nudges new players to upgrade. Later power sources need no refuelling: **reactors, solar, wind**.
 - **Generator upgrades** wait until machine upgrades exist.
 
+### Locked 2026-10-15 (Luke; naming)
+- **"Machined Metal" is renamed "Metal Billet"** for players (a billet = precise stock cut from refined metal, ready to be machined into parts). Saved ids stay `MachinedMetal` and `MillMetal`. Recipe shows as "Mill Billet". Later families follow the pattern: **Aluminum Billet** (Alumiscrap → Refined Aluminum → Aluminum Billet), etc.
+
 ### Locked 2026-10-15 (Luke; CNC screen, unlocks, audience)
 - **CNC Mill gets its own full screen**, Terminal-style (Field Unit kit): a **Materials** tab (machining metals — every material shown, locked ones behind a lock icon so players want to unlock them all) and a **Parts** tab (receivers and later components, same lock treatment). Deck slots show what's inside, including "×2".
 - **E-Forge keeps its simple panel** — a deliberate distinction between basic material processing (E-Forge) and complex machining (CNC).

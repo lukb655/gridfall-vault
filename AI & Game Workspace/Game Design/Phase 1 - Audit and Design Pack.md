@@ -81,6 +81,8 @@ Scrap Pile ─Multitool─▶ Scrap Metal ─E-Forge─▶ Refined Metal ─CNC 
 Display name "Kestrel VM-1" (TBD). Data-driven like the E-Forge: deck, power, gas, offline jobs and panel for free. Power 10 kW (TBD) → with the E-Forge on one 15 kW Generator they can't both run; the player learns to build a second Generator.
 
 ### Machined Metal — locked
+> **Renamed for players: "Metal Billet"** (Luke, 2026-10-15). Id stays `MachinedMetal`; next family's last step becomes **Aluminum Billet**. Older lines below keep the old name.
+
 **One type, `MachinedMetal`, always Rare. No tiers.** Supersedes "every base resource gets at least 3 machined tiers". Next material family (after Phase 1): **Alumiscrap → Refined Aluminum → Machined Aluminum** (Luke). Ids are created at that milestone.
 
 ### First component: Mk1 Receiver — locked
