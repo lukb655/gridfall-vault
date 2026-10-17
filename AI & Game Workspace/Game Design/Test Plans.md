@@ -4,6 +4,63 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Phase 1 — Task 6 full-loop playtest (2026-10-16) — **not yet run**
+
+Code: `main` (`2737b73`). Setup: `cd C:\Dev\gridfall` → `git switch main` → `git pull`; Play. Two parts: **A** Luke solo "pretend you're new" run, **B** cold playtest by someone new (script below; results go here when the feedback comes in).
+
+**Fresh save first** (the ~6 min goal only means something from zero). In **Edit mode, not Play** (with *Enable Studio Access to API Services* on), paste in the Command Bar: `game:GetService("DataStoreService"):GetDataStore("GridfallPlayer_v1"):RemoveAsync("u_" .. <your UserId>)`. This permanently erases your test save. ELI5: you're throwing away your character's backpack and plot so the game treats you like a stranger.
+
+### A1. First session, timed (start a stopwatch at spawn; no Dev panel)
+- [ ] Backpack holds exactly 1 E-Forge Blueprint + 1 Generator Blueprint. Cells = **100** (design pack proposed 0 — see "Decide" below). Terminal is on the plot; Mail badge 1; tracker shows "Lights On · Refined Metal 0 / 4".
+- [ ] Equip Multitool (1 / D-pad Left), salvage piles → Scrap Metal. Time to 12 scrap: ____ (piles refill 20 s each per player).
+- [ ] Build E-Forge (6 Scrap) + Generator (6 Scrap); both blueprints used up. A second E-Forge is refused (no blueprint) with a clear reason.
+- [ ] Refuel the Generator (hold RT / mouse): bar, glug + start sounds. Load 4 Scrap into the E-Forge, hold-to-start, collect 4 Refined Metal (20 s each). Tracker ticks up by itself and turns ✓.
+- [ ] Terminal → Mail → Deliver "Lights On": 4 Refined gone, +200 Cells, "Bar Stock" arrives. **Clock time at delivery: ____ (target ≤ 6 min).**
+- [ ] Write down every moment you had to *think* about what to do next (that's what a new player will stall on).
+
+### A2. Second machine + power
+- [ ] Market → buy CNC Blueprint (200): exactly 1 in the backpack, Cells drop once. Double-click / hold A doesn't buy two.
+- [ ] Build CNC (blueprint + 6 Refined Metal). CNC screen: Mill Billet unlocked; Mk1 Receiver shows locked with a lock icon.
+- [ ] Run E-Forge and CNC at the same time on one Generator → second one refuses with a clear power reason. Running them one after the other works.
+- [ ] Buy a Generator Blueprint (100), build it → both machines run together.
+- [ ] Mill 2 Metal Billet (Rare), deliver "Bar Stock" → +150, "First Mk1" arrives, Mk1 Receiver unlocks on the CNC Parts tab.
+- [ ] Mill 2 more billet, make 1 Mk1 Receiver (deck slot shows ×2), deliver "First Mk1" → +300. Tracker empties cleanly; Mail doesn't show a 4th contract or an error.
+- [ ] Total time for all 3 contracts: ____
+
+### A3. Try to break it
+- [ ] Deliver with 3 of 4 → refused, nothing taken, reason shown. Spam Deliver/Buy → paid / charged once.
+- [ ] Use the Terminal from far away (walk off mid-screen) → refused.
+- [ ] Fill all 24 slots, then: collect from a machine (takes only what fits), buy a blueprint (refused, Cells not taken), salvage (refused).
+- [ ] Sell: Scrap 1, Refined 4, Billet 10, Mk1 40 Cells; lowest rarity first; blueprints can't be sold.
+- [ ] Move the CNC with a job running → same job, keeps going. Destroy it → 6 Refined back, **no** blueprint; placing again refused. Confirm prompt warns the blueprint is lost.
+- [ ] Let a Generator run dry mid-job → machine stops/waits; refuel → resumes.
+
+### A4. Save survival
+- [ ] Leave mid-job, rejoin after the job time → finished output waiting.
+- [ ] Stop Play right after a delivery and right after a purchase → rejoin: no double pay, nothing lost, contracts/Cells/blueprints/machines all match.
+
+### A5. Controller + polish pass
+- [ ] Whole loop with only a controller (side bar, build, Terminal Mail/Market, CNC tabs, B to back out). Any dead end where you need the mouse = bug.
+- [ ] Output window: no red errors during the whole run (ignore the known `swoosh.wav` warning).
+
+### Decide after A
+- Starting Cells: keep 100 (a new player can buy a Generator Blueprint before contract 1) or 0 (contract 1 is the first money)?
+- Any number that felt slow/grindy (salvage refill, 6 scrap costs, 20/30/45 s jobs, rewards).
+
+### B. Cold playtest script (someone who's never seen it)
+**Before:** fresh save for them (or their own account in a published private test place). Say only: "It's a factory game. Play however you want — I won't help. Think out loud." Start a timer. Sit behind them; don't touch anything.
+**Watch and note (don't answer questions; reply "what would you try?"):**
+- [ ] Time to first scrap: ____ · first machine placed: ____ · first Refined Metal: ____ · C1 delivered: ____ (or where they gave up)
+- [ ] Did they find the Multitool on their own? The Terminal? Mail?
+- [ ] Did they understand blueprints are used up / the power limit / that the generator needs gas?
+- [ ] Where did they stop, frown, or say "huh?" (write the exact moment + what was on screen)
+- [ ] Anything they tried that the game didn't allow (those are feature ideas or confusing UI)
+- [ ] Did they try to keep going after C1, or stop?
+**After (ask, then just listen):** What was the game about? What was the most confusing part? When were you bored? What did you want to do next? Would you play again tomorrow — why / why not? One thing to change?
+**Rule for reading results:** one person confused = note it; two people stuck at the same spot = fix it.
+
+---
+
 ## Phase 1 UI — Tasks 4 + 5 + 5b together (2026-10-15) — **passed** (Luke, 2026-10-15: "all good and works")
 
 Follow-ups from the run (fixed, on `main` `8394283`): CNC tab outline stayed white after switching tabs; Dev panel gained "Reset ALL contracts".
