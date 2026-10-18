@@ -60,17 +60,30 @@ ELI5: you learn to carve the part by hand first. Once you're good at it, you buy
 - **Intro contracts:** rewritten around making parts (e.g. "First Cut": any Mk1 Receiver → "Clean Work": Uncommon+ → unlocks the Assembly Bench).
 - **Plots:** each gets a greybox garage workshop (answer 6). Built by script (`PlotService`) so it lives in git — parts placed by hand only live in the Studio place file.
 
-## Machine roster and order (proposal)
-| # | Machine | Style | Makes |
+## Machine roster and order (locked 2026-10-17, Luke)
+Every machine is a **3D close-up** of the real machine (RoPair-style workbench feel), with limited camera angles and very simple controls — never a flat Terminal-style screen. Machines share **three engines** so the list stays buildable:
+
+- **Cut engine** (remove material from a grid of depths): Bench Mill, Drill Press, Lathe (grid wrapped around spinning bar), Band Saw; the CNC is this engine running itself.
+- **Bench engine** (drag, rotate, snap, fasten): Assembly Bench + hand tools (screwdriver, hammer + punch for pins, file for deburring) — bench actions, not separate machines.
+- **Surface engine** (work on a part's skin): deburr / sand, Media Blaster, Finish Booth (paint → powder coat), Laser Engraver; maybe a Welding Table.
+- **Process machines** (settings + timing): E-Forge (heat treat, powder-coat cure), printers, Injection Molder, Recycler.
+
+| When | Machine | Engine | Makes / does |
 |---|---|---|---|
-| 1 | **Manual Mill** | hands-on: follow the template outline with the cutter | receivers, flat parts |
-| 2 | **Assembly Bench** | hands-on: place parts, drive fasteners | finished fictional firearms |
-| 3 | **E-Forge heat-treat tab** | settings + timing | hardened components (quality boost) |
-| 4 | **Manual Lathe** | hands-on: push the tool into spinning stock | barrels, pins, round parts |
-| 5 | **CNC Mill** (exists) | setup + run, deck automation | repeat mill parts, plus parts manual machines can't make |
-| 6 | **Recycler** | load scrap, get material back | Scrapped Part → Scrap Metal |
-| 7 | **FDM Printer** (placeholder exists) | settings + watch layers | polymer grips, small parts |
-| 8 | **Injection Molder** | mold + settings, batches | mass polymer parts |
+| Now | **Bench Mill** (saved id `ManualMill`) | Cut | receivers, flat parts — spec: [[AI & Game Workspace/Game Design/Bench Mill Spec]] |
+| Now | **Assembly Bench + hand tools** | Bench | first complete fictional firearm (receiver + bought hardware kit) |
+| Next | Drill Press | Cut | holes, pin seats; introduces depth |
+| Next | **Finish Booth** | Surface | spray paint first, then powder coat (cure in the E-Forge), patterns later — one booth, not two machines |
+| Next | Lathe | Cut | barrels, pins, round parts |
+| Later | Band Saw | Cut | cut cheap bar stock into billets (more work, better margin) |
+| Later | Media Blaster | Surface | prep before coating; better prep = better finish grade |
+| Later | Laser Engraver | Surface | names / logos on parts |
+| Later | FDM Printer → Injection Molder | Process | polymer grips and small parts, then mass production |
+| Late | Metal Printer (powder bed) | Process | parts nobody can machine by hand |
+| Late | CNC, Recycler | Cut / Process | automation; scrapped parts back to material |
+| Maybe | Welding Table | Surface | mounts, stands, shop upgrades |
+
+Build order: Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth → Lathe → the rest. One saw only; paint and powder coat share one booth.
 
 *Proposal:* a CNC program for a part unlocks after you've hand-made that part, and the CNC's best output is tied to your best manual result. Your skill is what you're automating.
 
@@ -96,7 +109,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 Bands (TBD): Common / Uncommon / Rare / Epic / Legendary.
 
-**Drawing it:** a top-down view of the grid with the template outline, cheap on console. A 3D close-up can come later. **Controls, gamepad first:** left stick = move the table (like the handwheels), RT hold = spindle / cut, B = exit; LB / RB = depth step once depth exists. Keyboard: WASD, Space, Q / E. Touch: on-screen stick + buttons.
+**Drawing it:** ~~a top-down 2D view~~ — superseded 2026-10-17: a **3D close-up** of the billet in the vise (EditableMesh), see [[AI & Game Workspace/Game Design/Bench Mill Spec]]. **Controls, gamepad first:** left stick = move the table (like the handwheels), RT hold = spindle / cut, B = exit; LB / RB = depth step once depth exists. Keyboard: WASD, Space, Q / E. Touch: on-screen stick + buttons.
 
 **Power:** the Manual Mill draws power only while the spindle runs.
 
@@ -110,7 +123,7 @@ Assembly later gets its own pair (`AssemblyRules` + controller).
 ## Where to start — task order
 Each is about one chat. Same git workflow (feature branch, Luke playtests and merges).
 
-1. **Design: Manual Mill spec + screen mockup** (no code). Grid size, controls, scoring bands, the first Mk1 Receiver template (abstract), screen layout in the Field Unit look (Claude Design).
+1. ~~**Design: Manual Mill spec + screen mockup**~~ — **done 2026-10-17:** [[AI & Game Workspace/Game Design/Bench Mill Spec]] (3D view, controls, scoring, Mk1 template, Blender list; mockups on the Claude Design canvas).
 2. **Code: "Buy, don't gather" cleanup** (`feature/buy-materials`). Remove salvage, Multitool, Hotbar; Market sells Scrap and Billet; E-Forge recipe Scrap → Billet (replaces Refine Scrap, removes CNC billet milling); Refined Metal out of the game, id kept; machines cost only blueprints; new starter grant (1000 Cells + 3 blueprints); temporary intro so the game stays playable. Small and safe — **the first Lua to write.**
 3. **Code: plot garage** (`feature/plot-garage`). Greybox workshop per plot from `PlotService`: walls, big open doors, windows, roof. Build placement stays inside it.
 4. **Code: `MachiningRules` + offline tests.** Pure logic: grid, segments, speed check, scoring, rarity, scrapped result.

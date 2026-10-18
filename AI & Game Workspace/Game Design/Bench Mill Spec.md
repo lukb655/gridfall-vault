@@ -1,0 +1,297 @@
+# Bench Mill Spec — Direction v2, task 1
+
+Written 2026-10-17 (Claude) for task 1 of [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]. Design only, no code. Built on game `main` = `2737b73`. Revised the same night after Luke's answers: **the machine is a 3D close-up, not a flat screen.**
+
+> [!success] Status: LOCKED (direction) — numbers TBD
+> Luke 2026-10-17: 3D interactive view (RoPair-style workbench feel, nothing like the Terminal); **limited camera angles, very simple controls**, easy to understand and hard to get lost in; **right stick = rotation**, LB / RB stay free for other binds; **benchtop mill shaped like a regular mill, styled futuristic**. Feeds, scores, bands and times are starting values for playtests.
+
+**Mockup:** Claude Design canvas *GRIDFALL Terminal Mockups*, bottom row — "Bench Mill — 3D machining view (gamepad)" and "Bench Mill — finish reveal". They're drawn illustrations of the in-game camera; the real look comes from the Blender models (section 6).
+
+> [!abstract] One line
+> The billet sits in the vise, painted blue with the part outline scratched into it. You steer the spinning cutter around the line and the groove appears in the metal as you go. Stay off the line, don't rush, and the part pops out of the block at the end. How clean you cut decides the rarity.
+
+---
+
+## 1. What you see (3D)
+
+### The machine view
+- Walk up and **Operate** → the character locks in place and the camera moves to a close **3/4 view of the vise**, about 55° down.
+- **The camera rides with the table.** On a real mill the table moves under a fixed spindle. Here the billet stays still on screen and the head appears to glide over it. ELI5: you're sitting on the table looking at your part, so the part never runs away from you.
+- **Limited look (right stick):** yaw ±35°, pitch 35°–75° from the default view, no zoom. It stays where you leave it; **R3 snaps back** to the default. You can never lose the part.
+- Behind the billet, the futuristic bench mill: handwheels turn, table and saddle slide, spindle spins, chips fly. Only a thin HUD sits on top (section 2).
+
+### The billet
+- A real 3D block in the vise: **3.2 × 2.0 studs, 0.6 thick** (0.1 stud per grid cell, see below).
+- **Blue layout dye** on top with the **part outline scribed in bright white**, and a **dashed cut-to line** at the edge of the cut zone. That's how machinists mark up stock: paint it, scratch the lines, cut to them.
+- Cutting removes the dye: **clean cuts show bright, smooth metal walls**; **rough cuts show dull, ragged walls**; **overcuts glow red** where the cutter bit into the part.
+- One pass = **through-cut** for now, so the leftover becomes a frame around the part. At Finish the **part lifts out of the frame** (the reveal), turns slowly, lit from below in its rarity colour.
+- Later depth levels (no code now): each level is a third of the thickness (0.2 studs), so steps, pockets and slots show as real ledges.
+
+### Under the hood it's still graph paper
+The 3D block is just a picture of a grid the server owns:
+- **32 × 20 cells**, each storing a **depth 0–3** (today 0 or 1). Same grid for scoring, saving and validation.
+- **Template grid** (per drawing): `#` part (must stay), `1`–`3` cut to that depth, `.` spare stock (cutting it is free).
+- The **cutter is round, 3 cells across** (radius 1.5), position continuous, cuts every cell whose centre is inside it.
+- **Spindle off = tool raised** (moves fast, cuts nothing). **Spindle on = tool down** (cuts what it touches; turning it on over the part is an overcut).
+
+ELI5: the server keeps score on graph paper; your screen shows a block of metal carved to match that paper.
+
+### How the 3D block is built (for the code tasks)
+- **EditableMesh** (Roblox lets a script build and reshape a mesh while the game runs). The client builds the billet mesh when a job starts: a top quad per cell at its height, plus walls wherever a neighbour is lower. Colours come from vertex colours: dye blue (uncut top), bright steel (clean wall/floor), dull steel (rough), red (overcut).
+- When cells change, only those cells and their neighbours' walls are rebuilt, never the whole mesh.
+- Budget: Roblox caps a mesh at **60k vertices / 20k triangles**; this billet needs a few thousand. Client memory is limited, so one EditableMesh per active job, destroyed on exit.
+- **Must switch on** the mesh/image API in **Experience Settings › Security** (Luke, once, in Studio) or it fails in the published game.
+- **Fallback** if EditableMesh misbehaves: one small Part per cell, removed as it's cut (640 parts; fine for one billet on screen).
+- The scribed lines are thin Parts / Beams laid on top of the billet, hidden as the cells under them go.
+- Chips: ParticleEmitter at the cutter, more and bigger when rough. Sounds: spindle hum, cutting whine, chatter when rough, a clunk on an overcut.
+
+---
+
+## 2. Controls (simple on purpose)
+
+### Feed (cells per second)
+| Mode | Speed | Notes |
+|---|---|---|
+| Rapid (spindle off) | up to **10** | tool raised |
+| Cutting | up to **8** | stick push = speed |
+| **Clean** | **≤ 5** | cells cut at or under this are clean |
+| Fine feed (hold) | caps at **2.5** | full stick = slow and clean; corners and the line |
+
+Faster than 5 while cutting = **rough** cells (chatter sound, stronger rumble). ELI5: push a saw too hard and the cut gets ragged.
+
+Stick directions always match the billet as seen from the default view (up = away from you), even while you look around, so moving never feels backwards.
+
+### Gamepad (first)
+| Input | Action |
+|---|---|
+| Left stick | Move the cutter |
+| **RT hold** | Spindle on / cut (0.3 s spin-up, the quill dips) |
+| LT hold | Fine feed |
+| Right stick | Look around (limited) |
+| R3 | Reset view |
+| D-pad | Nudge 1 cell per press |
+| **X hold 1 s** | Finish |
+| B | Pause: Resume / Finish / Abandon |
+| LB / RB | Free. Reserved for depth step when depth exists |
+
+Haptics: light rumble while cutting, stronger when rough, one sharp pulse on an overcut.
+
+### Keyboard + mouse
+| Input | Action |
+|---|---|
+| WASD | Move at clean speed (4.5) |
+| + Shift / + Ctrl | Fast (8, rough) / fine (2.5) |
+| Arrow keys | Nudge 1 cell |
+| Space or left mouse hold | Cut |
+| Right mouse drag | Look (same limits) · **R** resets |
+| F hold 1 s | Finish |
+| Esc / Backspace | Pause |
+
+### Touch
+- Left half: floating thumbstick. Bottom right: big **CUT** hold button (96 px) with **FINE** above it (64 px).
+- Drag anywhere else = look (same limits); double-tap = reset view.
+- Top right: PAUSE (Finish lives in the pause menu, hold to confirm). Taps ≥ 44 px.
+
+### The HUD (thin, never a panel)
+- Top left: **BENCH MILL · MK1 RECEIVER · T-01**. Top right: power lamp + kW, timer vs par.
+- Bottom left: **overcut pips** (x / 10) and **cleared %**. Bottom centre: **feed bar** (green clean / amber rough). Bottom right: **On pace: RARE**.
+- One line of button prompts along the bottom.
+
+### Flow at the machine
+1. Walk up → **Operate** (hold X / E / tap).
+2. Pick a drawing: a small card row over the machine (drawings you own, locked ones with a lock icon), with "Needs 1 Metal Billet" and the power state. ◀ ▶ (D-pad / A-D / tap) to pick, A to load.
+3. Server takes the billet → it drops into the vise, jaw closes → cut.
+4. Finish → **reveal** → **A Cut Another** or **B Done**.
+
+### Power
+- **5 kW only while the spindle runs** (TBD). No power: spindle won't start, lamp red.
+- Generator runs dry mid-cut: spindle stops, cut is kept, timer pauses, refuel and carry on.
+
+### Preview: Assembly Bench controls (designed properly in task 6)
+Same camera rules (limited, R3 reset). The difference: on the bench the **right stick rotates the held part or the assembly around 3 axes** — stick left/right = yaw, up/down = pitch, **hold LT + stick left/right = roll**; it softly snaps to 15° steps when you let go so parts line up. Left stick moves a hand cursor, A grabs/places, LB / RB stay free (e.g. cycle the parts tray).
+
+---
+
+## 3. Scoring → rarity → Scrapped Part
+
+### Live counters (HUD)
+- **Cut zone cleared** — required cells reached their target depth / all required cells.
+- **Overcuts** — part cells cut, counted once each. Pips out of the drawing's limit.
+- **Finish** — clean cells / all required cells cut.
+- **Feed** — current speed + clean / rough.
+- **Timer** vs **par**.
+- **On pace for** — the rarity you'd get if you kept this quality and finished.
+
+### When a cut becomes a Scrapped Part
+| Trigger | Result |
+|---|---|
+| Overcuts reach the drawing's limit (**Mk1: 10**) | **Ruined immediately**: spindle stops, the part cracks/dulls red, "PART RUINED". Warning at 7 (amber pips + beep). |
+| Finish pressed with **< 90 %** of the cut zone cleared | Scrapped. The Finish prompt warns first: "Part incomplete — finishing now scraps it." |
+| Abandon (pause menu) | Scrapped. |
+| Player leaves the game mid-cut | Scrapped (granted before the save on leave). Stops "rage-quit to re-roll". |
+
+Scrapped = the billet is gone, **+1 Scrapped Part** (id `ScrappedPart`, Material, Common, stacks 4, sells for a little; the Recycler later turns it back into Scrap Metal). One shared item for every failed part (locked).
+
+### Quality score (0–100) for a finished part
+| Part | Points | Formula |
+|---|---|---|
+| Accuracy | **40** | `(cleared − 0.90) / 0.10`, clamped 0–1. Below 90 % is scrapped, so 90 % = 0 pts, 100 % = 40. |
+| Overcuts | **25** | `1 − overcuts / limit` |
+| Finish | **25** | clean cells / required cells cut |
+| Time | **10** | full at or under par; falls to 0 at 2 × par. A bonus, never a penalty below 0. |
+
+### Rarity bands
+| Rarity | Score | Extra rule |
+|---|---|---|
+| Common | 0–49 | |
+| Uncommon | 50–69 | |
+| Rare | 70–84 | |
+| Epic | 85–94 | |
+| Legendary | 95–100 | **and zero overcuts** |
+
+Sanity checks with the formula:
+- New player: 95 % cleared, 6 overcuts, 50 % clean, slow → 20 + 10 + 12.5 + 0 = **42 Common**.
+- Decent: 99 %, 2 overcuts, 80 % clean, a bit over par → 36 + 20 + 20 + 5 = **81 Rare**.
+- The mockup's result card: 98.6 %, 4 overcuts, 81 %, 1:31 vs 1:15 par → 34 + 15 + 20 + 8 = **77 Rare**.
+- Near perfect: 100 %, 0, 96 %, under par → 40 + 25 + 24 + 10 = **99 Legendary**.
+
+### Server authority (for the code tasks)
+- Client sends cutter samples (x, y, spindle) at **20 Hz**, batched **every 0.25 s**.
+- Server rejects a batch if it holds more samples than the time since the last batch allows (+3 slack), or if any step is longer than `maxSpeed × 0.05 s × 1.25 + 0.25 cells`.
+- Server sweeps the cutter circle between samples (steps of 0.25 cells), marks cells, and decides clean / rough from **its own** speed measurement.
+- Finish, rarity and the Scrapped Part are computed only on the server's grid. The client's copy is just for smooth drawing.
+
+### What rarity does (proposal, later tasks)
+- Contracts already support `minRarity` ("deliver an Uncommon+ receiver").
+- Market sell price multiplier by rarity: ×1 / ×1.5 / ×2.5 / ×4 / ×7 (TBD).
+- Assembly later: a firearm's rarity comes from its parts plus how well it's assembled.
+
+---
+
+## 4. Drawing T-01 — Mk1 Receiver (fictional, abstract)
+
+A blocky, made-up silhouette: a body, a raised top rail, a rear lower step, a front lower lug and one window through the middle. No real-world dimensions or features (GSD 6.6).
+
+```
+     x: 0         1         2         3
+        01234567890123456789012345678901
+y 00    ................................
+  01    ....1111111111111111111111111...
+  02    ....1111111111111111111111111...
+  03    .111111111111111111111111111111.
+  04    .111111###################11111.    top rail
+  05    .111111###################11111.
+  06    .111########################111.    body
+  07    .111########################111.
+  08    .111#######1111111##########111.    window (pocket)
+  09    .111#######1111111##########111.
+  10    .111#######1111111##########111.
+  11    .111########################111.
+  12    .111########################111.
+  13    .111######11111111#######111111.    rear step | gap | front lug
+  14    .111######11111111#######111111.
+  15    .11111111111111111#######111111.
+  16    .111111111111..1111111111111....
+  17    .111111111111..1111111111111....
+  18    ...............1111111111111....
+  19    ................................
+```
+`#` part (218 cells) · `1` cut zone, 1 pass (285 cells, incl. the 21-cell window) · `.` spare stock.
+
+How it was built: the cut zone is every cell within 3 cells of the part (one cutter width), plus the window. **Checked by script: all 285 cut cells can be reached by the 3-cell cutter without touching the part**, so a perfect score is possible.
+
+Why a band instead of clearing the whole billet: it's how contour milling works (cut a slot around the part and it drops out), and it keeps a receiver to roughly a minute.
+
+### Data shape (`Shared/Data/Templates.luau`, written in task 4)
+```lua
+Mk1Receiver = {
+	id = "T01",                 -- drawing number shown on screen
+	displayName = "Mk1 Receiver",
+	output = "Mk1Receiver",     -- item id (exists)
+	input = { itemId = "MachinedMetal", count = 1 }, -- Metal Billet
+	machines = { "ManualMill" },-- machine tier gate (saved id; players see "Bench Mill"): which machines can cut it
+	width = 32, height = 20,
+	passes = 1,                 -- depth levels used (max 3)
+	cutterRadius = 1.5,         -- cells
+	overcutLimit = 10,
+	minCleared = 0.90,
+	par = 75,                   -- seconds
+	unlockedBy = nil,           -- starter drawing
+	rows = {
+		-- '#' part, '1'..'3' cut to depth, '.' spare (the grid above)
+	},
+},
+```
+Global tuning (feed speeds, score weights, bands) goes in one `MachiningConfig` table so playtests change numbers in one place.
+
+---
+
+## 5. Mockup
+
+On the canvas, two artboards (1280 × 720, Field Unit colours and fonts), drawn as the in-game camera would see them:
+- **3D machining view:** billet in the vise, blue dye, white scribed outline, dashed cut-to line, cut channels with bright walls, a rough strip, two red overcuts on the rail corner, the cutter throwing chips in the window pocket; thin HUD (overcut pips, cleared %, feed bar, On pace: RARE, timer, power) and one prompt line.
+- **Finish reveal:** the receiver lifting out of the leftover frame with a blue (Rare) glow under it and a compact score card.
+
+Not drawn: drawing picker, pause menu, touch overlay. They're small; worth a board before task 5 if wanted.
+
+---
+
+## 6. Blender model list
+
+General rules:
+- Roblox scale: 1 Blender unit = 1 stud (check the size in Roblox's 3D Importer).
+- **Every moving part is its own object**, origin (pivot) on its axis of motion, at rest, scale/rotation applied.
+- Names exactly as below (code finds parts by name). FBX per model.
+- Look: **a regular benchtop mill silhouette, styled near-future** — chamfered armour panels, enclosed motor housing with vents, sealed bellows way covers, LED light strips and glowing index rings in safety orange, graphite + olive panels (Field Unit). Grounded, not sci-fi chrome.
+- Low-poly, flat-shaded; each mesh under ~4k tris, the whole mill under ~12k.
+
+### Bench Mill (saved id `ManualMill`, display name "Bench Mill" — working name TBD)
+On its own steel bench / cabinet so it reads at plot scale. Footprint **2 × 1 cells (8 × 4 studs)** TBD, about 6.5 studs tall with the bench. Operator at the front (−Z). Roblox axes: X left/right, Y up, Z toward/away.
+
+| Object | Moves | Pivot / notes |
+|---|---|---|
+| `Mill_Bench` | static | steel cabinet, drawer fronts, orange kick strip |
+| `Mill_Base` | static | mill base bolted to the bench |
+| `Mill_Column` | static | upright with the head rail |
+| `Mill_Head` | **Y** slide (depth, later) | benchtop mills move the head, not a knee; motor housing on top |
+| `Mill_Saddle` | **Z** slide | on the base ways, bellows covers front/back |
+| `Mill_Table` | **X** slide | on the saddle; T-slots as grooves; **the camera parents here** |
+| `Mill_Vise` | rides with table | fixed jaw + body |
+| `Mill_ViseJaw` | small **Z** slide | closes when stock loads |
+| `Mill_Quill` | **Y** slide | dips 0.2 studs on spin-up |
+| `Mill_Spindle` | **rotate Y** | spins while cutting |
+| `Mill_Cutter` | rotate with spindle | separate so tools can swap later; end-mill look |
+| `Mill_Handwheel_X` | **rotate X** | table end; glowing orange index ring |
+| `Mill_Handwheel_Z` | **rotate Z** | saddle front |
+| `Mill_HeadCrank` | **rotate** | depth crank (later) |
+| `Mill_SpindleSwitch` | rotate (2 states) | flips with RT |
+| `Mill_ControlPod` | static | side pod: lamp face named `Lamp`, e-stop |
+| `Mill_EStop` | static | red mushroom, orange collar |
+| `Mill_HoloDRO` | static | thin transparent pane on an arm; face named `DROScreen` for a SurfaceGui (X / Y readout) |
+| `Mill_WorkLight` | static | light bar on the head; lens face `Lens` (emissive) |
+| `Mill_PowerConduit` | static | cable down to the floor (matches E-Forge) |
+| `Stock_Billet` | in the vise | placeholder only; the real billet is the EditableMesh |
+
+Motion is code-driven (no rigging): table / saddle follow the cutter, handwheels turn by distance moved, spindle + cutter spin on RT, quill dips on spin-up, jaw closes on load.
+
+### Mk1 Receiver (finished part)
+- One mesh `Mk1Receiver`, extruded from the drawing's part outline: about **2.4 × 1.2 studs**, **0.6 thick** (same as the billet), window cut through.
+- Small bevel on outer edges; machined flat faces; fictional details only (engraved "MK1", two dummy pin holes). Nothing real-world.
+- Under ~800 tris. Bright machined steel; optional blue dye left on the top face to match the cut.
+- **Attachments** (empties → Attachments) for the Assembly Bench: `Snap_Rail`, `Snap_Front`, `Snap_Rear`, `Snap_Pin_1`, `Snap_Pin_2`.
+- Rarity shows as light / UI colour, not a different mesh.
+
+### Nice to have
+- `MetalBillet` (bevelled block) and `ScrappedPart` (gouged, half-cut chunk).
+- Renders of all three on a flat background for item icons.
+
+---
+
+## Defaults Claude chose (say if you disagree)
+- **Cut style:** trace a cut zone around the part (about a minute per receiver), not clear the whole billet.
+- **1 Metal Billet per receiver.**
+- **Overcut limit ruins the part immediately** (clear feedback), with a warning at 7.
+- Leaving mid-cut = Scrapped Part; timer pauses when power drops; no mouse-follow steering (keeps controls simple).
+
+## Next
+Task 2 (`feature/buy-materials`) is the first code. The Bench Mill code is tasks 4 (`MachiningRules`) and 5 (playable slice); task 5 also needs the Experience Settings toggle above.
