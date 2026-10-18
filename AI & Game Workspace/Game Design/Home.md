@@ -4,6 +4,7 @@
 > Build the smallest complete manufacturing loop first. Everything else should extend it—not become a dependency.
 
 ## Working pages
+- [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]] — **current direction (2026-10-17)**: keep/cut list, technical plan, task order.
 - [[AI & Game Workspace/Game Design/GRIDFALL Game Systems Design Document v0.4]] — design reference.
 - [[AI & Game Workspace/Game Design/Project Status]] — implementation and verification status.
 - [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
@@ -19,7 +20,7 @@
 - [[AI & Game Workspace/References/Reference Library]] — visual reference catalog.
 
 ## Project identity
-GRIDFALL is a Roblox manufacturing/progression game in a post-grid-collapse Appalachian industrial setting. The central progression is resource acquisition → electric manufacturing → fictional component production → contracts at the Rugged Terminal → reinvestment.
+GRIDFALL is a Roblox hands-on manufacturing game in a post-grid-collapse Appalachian industrial setting. **Make it. Machine it. Assemble it.** The player personally runs the machines and assembles fictional firearms; skill decides quality (rarity). Progression: buy materials at the Rugged Terminal → machine parts by hand → assemble → deliver contracts → reinvest in better machines, power and automation. (Since 2026-10-17; resource gathering removed.)
 
 ## Shared-source rule
 Before proposing or implementing changes, review [[AI & Game Workspace/Game Design/Project Status]], [[AI & Game Workspace/Game Design/Roadmap]], and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested. Offline tests must never be described as Roblox Studio verification.

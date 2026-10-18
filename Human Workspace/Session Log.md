@@ -57,3 +57,16 @@ Use this as the quick human-readable handoff. Add a newest-first entry whenever 
 1. Open [[Current State & Next Steps]].
 2. Verify current game repository branch and Studio status.
 3. Test the inventory/economy foundation, then complete one full scrap-to-contract loop.
+
+## 2026-10-17 — Direction v2: hands-on manufacturing
+
+### Decided (Luke)
+- Hands-on machining + assembly is the whole game; blended model (manual = hands-on, CNC = setup + automation, assembly hands-on).
+- All materials bought; resource gathering removed. Keep electricity, machines, contracts. PvP dropped as a focus.
+
+### Done (Claude)
+- Analysed `main` (`2737b73`) and wrote the keep / cut / change list, technical plan and task order: [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
+
+### Resume here
+1. Answer the 6 open questions on that page.
+2. Start task 1: Manual Mill spec + screen mockup.

@@ -1,5 +1,8 @@
 # Long-Term Roadmap
 
+> [!warning] Phases 2+ need re-planning (2026-10-17)
+> Direction v2 makes hands-on machining and assembly the core. Phase 1 as written is done; the next phase is the Manual Mill + Assembly Bench slice from [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]. Dates below are from the old plan.
+
 Made 2026-10-13 (Claude). The phase plan from today to soft launch. [[AI & Game Workspace/Game Design/Roadmap]] stays the short list of the current milestone's next steps; this page is the big picture. Editable copy with a timeline chart: [GRIDFALL Roadmap doc](https://claude.ai/code/artifact/716829af-8fe7-440e-978c-23b3dfbd5a95).
 
 > [!summary] Estimate
