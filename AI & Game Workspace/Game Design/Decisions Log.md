@@ -94,7 +94,8 @@
 - **Machines are 3D interactive views**, RoPair-style (a 3D workbench you can rotate, dragging parts on and off) — **nothing like the Terminal UI**. The mill shows a real 3D billet being cut; the lathe the same; the Assembly Bench is the drag-and-snap workbench.
 - **Camera: limited angles, very simple controls** — easy to understand, hard to get lost in.
 - **Right stick = rotation** (around 3 axes on the Assembly Bench); **LB / RB stay free** for other binds.
-- **Mill = a benchtop mill** shaped like a regular mill, **styled futuristic**. Saved id stays `ManualMill`; display name "Bench Mill" (working).
+- **Mill = a benchtop mill** shaped like a regular mill, **styled futuristic**.
+- **Bench Mill cuts clear the whole block** (no spare stock): everything that isn't the part is milled away. Other defaults OK'd: 1 Metal Billet per receiver; hitting the overcut limit ruins the part immediately (warning first). Because nothing is left to grip, the stock sits on a **magnetic chuck** instead of a vise (Claude). Saved id stays `ManualMill`; display name "Bench Mill" (working).
 - **Machine roster and order** as in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]: Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth (paint → powder coat) → Lathe → Band Saw, Media Blaster, Laser Engraver, FDM Printer → Injection Molder, Metal Printer, CNC, Recycler; Welding Table maybe.
 
 ## Proposed, not locked
