@@ -13,15 +13,17 @@ Players want to shoot what they build. Luke, 2026-10-18: **no PvP**. Build a **w
 - PvE only; no PvP.
 - Wave defense first, test range second.
 - Players use the guns (and later ammo, armor, explosives) they manufactured.
+- **Wave defense is a "teleport"** to a different area of the game, or to a **separate server / place** if needed (2026-10-18).
+- **Ammo can be bought with Cells** at first so players can test right away, or they can wait and make their own; ammo crafting comes soon after the first gun (2026-10-18).
 
 ## Why this order works
 ELI5: wave defense needs everything — guns that fire, enemies that move and take damage, health, ammo, rounds. A test range is the same guns shooting at targets that don't fight back. Build the big one and the small one is mostly free.
 
 ## Wave defense (proposal)
-- **Where:** a separate arena reached from the plot (a "Defense Range" door or the Terminal). Players can't damage anyone's workshop.
+- **Where (locked):** players teleport to an arena — first a walled-off area of the same map (simplest; inventory and saves just work); move it to a **separate place** with `TeleportService` if performance or enemy counts need it. Either way nobody's workshop can be damaged. ELI5: like stepping through a door to the shooting arena; if the arena gets too busy for one server, it becomes its own server you're sent to.
 - **Enemies:** rogue grid drones and scavenger bots — machines, not people. Fits the Brownout setting, keeps it non-gory and 16+ friendly. They break into parts and sparks.
 - **Format:** waves get harder; every few waves a short break to reload and swap gear. Solo first, co-op with friends later.
-- **Loadout:** pick from guns in your inventory (and later armor, explosives). Stats come from parts + rarity. Basic ammo is free at first; crafted ammo is better and later required for hard waves.
+- **Loadout:** pick from guns in your inventory (and later armor, explosives). Stats come from parts + rarity. Ammo: **buy it with Cells** from the start, or make your own once the ammo line exists (soon after the first gun); *proposal:* crafted ammo is better.
 - **Rewards:** Cells, rare materials or blueprints by wave reached; an end-of-run card showing how each gun performed (damage dealt, accuracy) so players see what their build quality did.
 - **Tech:** server-authoritative hits (client shows the shot, server checks line of sight + fire rate + ammo). Enemies use Roblox pathfinding, a small number of NPC types with data-driven stats, capped counts for console performance.
 
@@ -35,7 +37,6 @@ ELI5: wave defense needs everything — guns that fire, enemies that move and ta
 2. A weapon framework: equip, fire, reload, recoil, hit check, stats from the item's parts.
 
 ## Open questions
-- Arena on the same map, or a separate place players teleport to?
 - Solo only at launch, or co-op from day one?
 - Do guns wear out (durability) or are they permanent?
 

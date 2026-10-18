@@ -20,6 +20,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Combat
 - **No PvP** (2026-10-18).
 - **PvE wave-defense mini game first**, then a **test range** built from it; players shoot what they built (2026-10-18).
+- Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
+- **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 
 ## Machines
 - **Blended model:** manual machines hands-on; CNC = setup + run, the automation upgrade; assembly hands-on all game (2026-10-17).
@@ -49,7 +51,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Contracts unlock recipes / materials and can require a minimum rarity (2026-10-15/17).
 - **Contracts start after the popup tutorial is finished** (2026-10-18).
 - **New player:** 1000 Cells + Generator, Bench Mill and E-Forge blueprints + the free Terminal (2026-10-17).
-- Side bar has a Robux Shop (2026-10-15).
+- The Robux Shop is a tab in the settings menu (2026-10-18; was a side-bar button).
 - A resource / material / component catalog is a "later, maybe" (2026-10-15).
 
 ## Power
@@ -57,12 +59,13 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Generators run on gas**; hold RT / mouse to refuel (glug + start sounds, timer, bar); gas is the only fuelled power — a deliberate small chore that nudges upgrades (2026-10-14/15).
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
-- An **Electricity screen**: simple, cartoony, easy supply-vs-demand comparison; on screen or in the Terminal — **location open** (2026-10-18).
+- **Electricity lives on the HUD** in the **top-center multi-bar**: simple, cartoony, easy supply-vs-demand comparison (2026-10-18).
 
 ## Facility and world
 - Plots in a ring around a center spawn; the center is open for a future map (2026-10-13/17).
 - Each plot has a **garage workshop** with large open doors and windows (2026-10-17, built 2026-10-18).
-- **Premade building expansions:** storage, display, power, assembly, paint rooms and more (2026-10-18).
+- **Premade building expansions:** storage, display, power, assembly, paint rooms and more, attached at **attachment points the player chooses** (Fallout Shelter style) (2026-10-18).
+- The **base plot can be a lot smaller** (2026-10-18).
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).
 - No wall drawing; authored facility tiers with **voluntary rebirth** to a larger building (v0.3, Oct 2026).
 - Machine limit per character level, once leveling exists (2026-10-14).
@@ -70,8 +73,10 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## UI
 - **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
-- **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips on the side bar use **controller button icons**; **contracts tracker in the top right** (2026-10-18).
-- **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings (2026-10-18).
+- **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips use **controller button icons** (2026-10-18).
+- **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
+- **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings, and the **Shop** as a tab (2026-10-18).
+- **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
 - **Popup tutorial** for controls and the basic idea, replacing contracts as the starting direction (2026-10-18).
 - Terminal UI is good for now; refine later (2026-10-18).
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
@@ -94,7 +99,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | PvE and PvP as future pillars; then PvP "dropped as a focus" | No PvP; PvE wave defense + range | 2026-10-17 → 10-18 |
 | Contracts as the first direction for new players | Popup tutorial first, contracts after | 2026-10-18 |
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
-| Contract tracker card on the right side | Top right | 2026-10-18 |
+| Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
+| Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |
 | Luke never runs git → Luke commits/pushes himself | Claude pushes feature branches; Luke tests and merges | 2026-10-13 → 10-15 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
 | Order board | Terminal Mail | 2026-10-14 |

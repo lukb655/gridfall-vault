@@ -32,15 +32,16 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 
 ## Phase B — Front door
 - [ ] Loading screen + main opening screen
-- [ ] Save-slot menu: load / delete / save on command (Lumber Tycoon style); migrate each player's current save into slot 1; safety autosave (*proposal*)
+- [ ] Save-slot menu: **3 slots**, load / delete / save on command (Lumber Tycoon style); safety autosave every 5 min + on machine placement; migrate each player's current save into slot 1; Shop tab
 - [ ] Popup tutorial (controls + basic idea); contracts unlock only after it's done
 - [ ] Stats / information / settings tabs in the menu (later in this phase or after)
+- [ ] Smaller base plot (resize the ring and garage before rooms exist)
 
 ## Phase C — HUD refresh + power
-- [ ] Cartoony side-bar icons (same Field Unit colours) via Claude Design
+- [ ] Side bar down to Inventory + Build with cartoony icons (same Field Unit colours) and control tips on the left; remove the Contracts and Shop buttons
 - [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)
-- [ ] Contracts tracker → top right
-- [ ] Electricity screen (supply vs demand, cartoony) — HUD or Terminal TBD
+- [ ] Top-center multi-bar: Electricity (supply vs demand, cartoony, opens a detail panel) + settings gear
+- [ ] One tracked contract, upper right (not the corner); pick it in Terminal Mail
 
 ## Phase D — Assembly Bench + first gun
 - [ ] Design: Assembly Bench spec (drag, rotate, snap, fasten; hand tools)
@@ -49,13 +50,15 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 
 ## Phase E — Wave defense (PvE)
 - [ ] Weapon framework: equip, fire, reload, server hit check, stats from parts
-- [ ] Wave defense arena, drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+- [ ] Ammo for sale in the Market (Cells)
+- [ ] Wave defense arena (teleport to another area; separate place if needed), drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+- [ ] Ammo crafting soon after
 
 ## Phase F — Test range
 - [ ] Target lanes + stat readouts on the wave-defense shooting code
 
 ## Phase G — Rooms + logistics
-- [ ] Premade rooms: storage, display, power, assembly, paint — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
+- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): storage, display, power, assembly, paint — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
 - [ ] Crates, forklift, shipping trucks for deliveries
 
 ## Phase H — More products and machines

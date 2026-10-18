@@ -1,6 +1,6 @@
 # Current State & Next Steps
 
-Updated 2026-10-18 (Claude).
+Updated 2026-10-18 (Claude, afternoon).
 
 > [!summary] GRIDFALL in one minute
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives. Your workshop grows with premade rooms; a forklift moves crates to shipping trucks. You test what you built in **PvE wave defense** and on a **test range** — **no PvP**. Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
@@ -10,7 +10,7 @@ Updated 2026-10-18 (Claude).
 - **No PvP.** **Wave defense first**, then a **test range** that reuses it → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]].
 - **Premade rooms** (storage, display, power, assembly, paint…), **crates, forklift, shipping trucks** → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]].
 - **Front door:** loading screen, main opening screen, **save-slot menu** (load / delete / save on command, Lumber Tycoon style; stats, info and settings later), **popup tutorial**; contracts start after the tutorial → [[AI & Game Workspace/Game Design/UI & Screens]].
-- **HUD refresh:** cartoony side-bar icons in the same colours, controller button icons for control tips, contracts in the top right, and a simple cartoony **Electricity screen** (supply vs demand). Terminal stays as is for now.
+- **HUD refresh:** cartoony icons in the same colours, controller button icons for control tips, a top-center bar with power + settings, one tracked contract upper right. Terminal stays as is for now.
 - The vault was combed: outdated and duplicate pages removed, every remaining page updated.
 
 ## Where things stand
@@ -26,12 +26,18 @@ Updated 2026-10-18 (Claude).
 5. **Phase D:** Assembly Bench + first gun → then wave defense → test range → rooms + forklift → more products.
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 
-## Decisions waiting on you
-- Electricity screen: on the HUD (from a small power pill) or in the Terminal? *Claude suggests HUD.*
-- Save slots: how many? Keep an automatic safety save as well as Save-on-command? *Claude suggests 3 slots + safety autosave.*
-- Wave defense: separate arena or on the main map? Solo first or co-op?
-- Rooms: fixed attach points or free placement around the garage? Do some machines require their room?
-- Ammo: free basic ammo at first, crafted ammo better? (*Claude suggests yes.*)
+## Answered today (2026-10-18)
+- **HUD:** left side only Inventory + Build (control tips on the left); Contracts and Shop buttons removed; **top-center multi-bar** with Electricity + settings gear; **one tracked contract**, upper right but not the corner.
+- **Electricity** lives on the HUD (the multi-bar).
+- **Saves:** 3 slots; safety autosave every 5 minutes and when a machine is placed. The **Shop** is a tab in the settings menu.
+- **Wave defense:** a teleport to another area, or a separate server if needed.
+- **Rooms:** attach at player-chosen attachment points, like Fallout Shelter; the base plot can be a lot smaller.
+- **Ammo:** buyable with Cells at first; crafting soon after the first gun.
+
+## Still open (no rush)
+- Wave defense solo first or co-op? Do guns wear out?
+- Must some machines live in their matching room?
+- Forklift: one per plot or upgrades?
 
 ## Status language
 **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Player-tested** are different things. A passing offline test is not a Studio test.

@@ -14,9 +14,11 @@ How the workshop grows and how goods move. Luke, 2026-10-18: **premade building 
 - Players expand with **premade rooms**: **storage, display, power, assembly, paint** rooms and more. No wall drawing (since the v0.3 design: authored facilities, players customise by placing machines and power).
 - A **forklift** moves **crates**; **shipping trucks** carry goods away.
 - Long-term: bigger authored facilities through **voluntary rebirth**.
+- **Rooms attach where the player chooses** from several available **attachment points**, like *Fallout Shelter* (2026-10-18).
+- **The base plot can be a lot smaller** (2026-10-18) — the garage plus room space is the workshop.
 
 ## Premade rooms (proposal)
-Rooms are modules that attach to fixed connection points on the garage (and later on each other). Bought with Cells at the Terminal, placed from a room preview like a blueprint.
+Rooms are modules. The garage (and later each room) shows its free **attachment points**; the player picks one, sees a ghost preview, and confirms — like building out a vault in *Fallout Shelter*. Bought with Cells at the Terminal. ELI5: the garage has sockets on its walls; you choose which socket your new room plugs into.
 
 | Room | What it adds |
 |---|---|
@@ -42,7 +44,6 @@ Rules: each room has its own build grid; some machines only work in a matching r
 - Never silently delete valuable inventory or paid items.
 
 ## Open questions
-- Do rooms attach in fixed spots, or can players choose where around the garage?
 - Must some machines live in a matching room, or is the room just space and looks?
 - Forklift: one per plot or buyable upgrades?
 

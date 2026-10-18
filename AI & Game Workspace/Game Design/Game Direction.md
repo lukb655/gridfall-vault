@@ -67,27 +67,28 @@ The workpiece is a **grid of cells**; each cell stores a depth (one pass now, da
 ELI5: you steer, the server watches over your shoulder and keeps the real score. A hacked client can only send moves, and moves that are too fast get thrown out.
 
 ## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built).
-- **Premade room expansions** bolt onto it: storage, display, power, assembly, paint and more. Players don't draw walls; they buy a room and fill it with machines.
+- Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
+- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: storage, display, power, assembly, paint and more. Players don't draw walls; they buy a room, choose where it plugs in and fill it with machines.
 - **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
 
 ## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **No PvP**, ever as a focus.
-- **Wave defense first** (the harder system), then the **test range** reuses its shooting code.
+- **Wave defense first** (the harder system) in an arena players **teleport** to (another area of the map, or a separate server if needed); then the **test range** reuses its shooting code.
+- **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity.
 
 ## Economy and progression
 - **Terminal Market** sells all materials (gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine; moving is free; destroying refunds materials, not the blueprint.
 - **Terminal Mail** brings contracts as emails from survivors. Contracts unlock recipes and materials and can demand a minimum rarity ("deliver an Uncommon-or-better receiver").
 - **Sell** works anywhere in the Market; contracts pay better.
-- Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (side bar).
+- Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).
 
 ## Power
-Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. The new **Electricity screen** shows supply vs demand at a glance — see [[AI & Game Workspace/Game Design/UI & Screens]].
+Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a cartoony supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Screens → [[AI & Game Workspace/Game Design/UI & Screens]]
-Loading screen → **main opening screen** → **save-slot menu** (load / delete / save on command, Lumber Tycoon style) → popup tutorial → game. HUD refresh: cartoony side-bar icons in the same colours, controller button icons for control tips, contracts in the top right. Machines are 3D views; the Terminal keeps its current look for now.
+Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → popup tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.
 
 ## Safe abstraction (non-negotiable)
 Every product is fictional and game-defined. Parts have snap points and abstract stats (handling, stability, reliability, damage, capacity, protection…). Never encode real dimensions, tolerances, formulas, compositions, assembly or operating instructions — this applies doubly to ammunition and explosives.
@@ -97,6 +98,6 @@ Every product is fictional and game-defined. Parts have snap points and abstract
 - **Combat before assembly is impossible:** you need a finished gun before there's anything to shoot. The Assembly Bench comes before wave defense.
 - **Console feel:** test every machine with a controller from the first build.
 - **Network:** batch moves a few times a second, never every frame.
-- **Saves:** save slots change persistence; migrate existing players' single save into slot 1, never reuse retired ids.
+- **Saves:** 3 save slots change persistence; migrate existing players' single save into slot 1, never reuse retired ids.
 
 Related: [[AI & Game Workspace/Game Design/Decisions Log]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Bench Mill Spec]] · [[AI & Game Workspace/Game Design/Project Status]]

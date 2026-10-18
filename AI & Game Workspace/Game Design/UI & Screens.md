@@ -2,7 +2,7 @@
 title: UI & Screens
 date: 2026-10-18
 tags: [design, ui]
-aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Figma UI Workflow]
+aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-bar, Figma UI Workflow]
 ---
 
 # UI & Screens
@@ -22,27 +22,39 @@ Shown while the game loads. *Proposal:* GRIDFALL logo, a slow pan of a workshop 
 The first real screen. *Proposal:* big logo over a live 3D background of the garage; buttons **Play**, **Settings**, **Updates**, and later **Shop** / **Credits**. Controller-first focus order.
 
 ## 3. Save-slot menu — "load / delete / save on command" (locked, Lumber Tycoon style)
-Opens from **Play** and from the in-game side bar.
+Opens from **Play** on the main screen and from the **gear icon** on the top-center bar in game.
 - **Load** a plot from a slot onto your plot; **Delete** a slot (press twice / hold to confirm); **Save** your current plot into the slot whenever you choose.
 - Each slot card shows: slot name, Cells, play time, last saved, a small snapshot.
 - Later in the same menu: **Stats** (items made, best rarity, waves survived), **Information** (how-tos), **Settings** (audio, camera sensitivity, UI scale, control hints).
-- *Proposals:* 3 free slots (more could be a game pass later); keep an **automatic safety save** when you leave or every few minutes so a crash never loses progress, plus the manual Save button; existing players' current save becomes **slot 1**.
+- **3 save slots** (locked 2026-10-18).
+- **Safety autosave** on top of Save-on-command (locked): every **5 minutes** and whenever a **machine is placed**, plus on leaving. A crash never loses more than a few minutes.
+- The **Shop** (Robux) lives in this menu as a tab (locked 2026-10-18), next to Stats / Information / Settings.
+- *Proposal:* existing players' current save becomes **slot 1**.
 - ELI5: like save files in a console game. Your workshop lives in a slot; you can keep several workshops and pick which one to play.
 
 ## 4. Popup tutorial (locked: replaces contracts as the starting direction)
 - Popups that teach **controls and the basic idea**, then hand over to contracts — **contracts appear only after the tutorial is finished**.
 - *Proposal, steps:* move / camera → open the side bar → place the Generator and refuel it → place the E-Forge → buy Scrap at the Terminal → make a Billet → place the Bench Mill and cut your first receiver → read Mail → first contract unlocks. Each step: short popup with the button icon, an arrow at the target, a Skip option for returning players.
 
-## 5. HUD (always on screen)
-- **Left side bar:** keep the layout; **fresh, more cartoony icons** in the same colours (locked). Control tips on the bar use **button icons** (locked).
-- **Contracts tracker moves to the top right** (locked; was a card on the right side). Max 3, collapsible.
-- *Proposal:* a small **power pill** (supply vs demand) near the contracts, which opens the Electricity screen.
-- Cells counter top right above contracts.
+## 5. HUD (always on screen) — layout locked 2026-10-18
+```
++----------------------------------------------------------+
+|              [ ⚡ power bar | other | ⚙ ]                  |
+|                (top-center multi-bar)       [contract]    |
+| [Inv]                                        (upper right,|
+| [Build]                                       not corner) |
+|                                                           |
++----------------------------------------------------------+
+```
+- **Left:** only **Inventory** and **Build** remain, each with its **control tip** (button icon) on the left. Fresh **cartoony icons, same Field Unit colours**.
+- **Removed from the side bar:** the **Contracts** tab (contracts live in the Terminal) and the **Shop** box (moved into the settings menu).
+- **Top center — the multi-bar:** the **Electricity** readout lives here, plus small slots for other things — first the **settings gear** (opens the player menu: save slots, Shop, stats, info, settings). *Proposal* for later slots: Cells, time of day, a notification bell.
+- **Upper right, not the corner:** **one tracked contract** at most (pick which in the Terminal Mail). Cells counter can sit in the multi-bar instead (*proposal*).
 
-## 6. Electricity screen (locked: needed, simple and cartoony)
-- Easy-to-read **supply vs demand**: two big bars or a gauge (green = enough, amber = close, red = over), with numbers in kW.
-- List of what makes power (each generator with its gas level) and what uses it (each machine, running or idle).
-- **Open decision:** on the HUD (open from the power pill) or as a Terminal app. *Proposal:* HUD — you need it while working, not only at the desk; the Terminal can show the same info later.
+## 6. Electricity (locked 2026-10-18: lives on the HUD)
+- **Always visible in the top-center multi-bar:** a simple, cartoony **supply vs demand** bar (green = enough, amber = close, red = over) with the kW numbers.
+- Tap / select it to open a bigger cartoony panel: each generator with its gas level, each machine using power (running or idle).
+- The Terminal may show the same info later, but the HUD is home.
 
 ## 7. Terminal (keep for now)
 Luke 2026-10-18: the Terminal UI is good for now; refine later. Mail (contracts, history), Market (Buy: materials, blueprints; Sell).
@@ -57,6 +69,6 @@ Luke 2026-10-18: the Terminal UI is good for now; refine later. Mail (contracts,
 4. Luke playtests on PC and controller.
 
 ## Build order
-Loading screen + main screen + save-slot menu → popup tutorial → HUD refresh (icons, glyph control tips, contracts top right) → Electricity screen. See [[AI & Game Workspace/Game Design/Roadmap]].
+Loading screen + main screen + save-slot menu (3 slots, autosave, Shop tab) → popup tutorial → HUD refresh (left Inventory + Build with control tips, top-center multi-bar with power + gear, one tracked contract upper right). See [[AI & Game Workspace/Game Design/Roadmap]].
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/References/Reference Library]] · [[AI & Game Workspace/Game Design/Roadmap]]

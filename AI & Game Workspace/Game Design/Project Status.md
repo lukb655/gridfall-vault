@@ -27,8 +27,8 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | E-Forge: Scrap Metal → Metal Billet (`ForgeBillet`) | Studio-tested | Simple panel; heat-treat tab later. |
 | CNC Mill ("Kestrel VM-1 CNC"): Metal Billet → Mk1 Receiver, Materials / Parts screen with locked entries | Studio-tested | Becomes the automation tier later. |
 | Rugged Terminal: Mail (contracts + finished history, empty-inbox state), Market (Materials / blueprints / Sell) | Studio-tested | UI kept as is for now. |
-| Contracts, contract tracker (≤ 3, right side), unlocks, temporary intro chain | Studio-tested | Tracker moves top right in Phase C; contracts move behind the tutorial in Phase B. |
-| Side bar (Build, Inventory, Contracts, Robux Shop placeholder) | Studio-tested | Icons get the cartoony refresh in Phase C. |
+| Contracts, contract tracker (≤ 3, right side), unlocks, temporary intro chain | Studio-tested | Phase C: one tracked contract, upper right; contracts move behind the tutorial in Phase B. |
+| Side bar (Build, Inventory, Contracts, Robux Shop placeholder) | Studio-tested | Phase C: down to Inventory + Build with new icons; Shop moves to the settings menu; power + gear go in a top-center bar. |
 | Studio-only Dev panel (kits, reset contracts) | Studio-tested | |
 | `MachiningRules` + data (`MachiningTools`, `Templates` T-01, `MachiningConfig`), Scrapped Part item | Offline-tested | Logic only; nothing in the game calls it until task 5b. |
 | Placeholder placeables: Workbench, FDM Printer, Material Bin, Parts Shelf | Implemented | Older placeholders; will be replaced by real machines and rooms. |

@@ -20,14 +20,14 @@ Parts are machined (Cut engine) → finished (Surface engine) → assembled (Ben
 | Family | Examples (fictional) | Made on | Used for | When |
 |---|---|---|---|---|
 | **Firearms / weapons** | Mk1 sidearm (receiver + hardware kit), later rifles, shotguns, energy-style "pulse" weapons | Bench Mill, Drill Press, Lathe (barrels), Assembly Bench, Finish Booth | Contracts, display, wave defense, range | **First** — Mk1 Receiver exists; Mk1 sidearm with the Assembly Bench |
-| **Ammunition** | Generic calibre classes ("Light", "Heavy", "Shell", "Cell"), crated in boxes | *Proposal:* a press/loader station (Bench engine) from bought casings + components | Feeding guns in wave defense and the range; bulk contracts | After the first gun can shoot |
+| **Ammunition** | Generic calibre classes ("Light", "Heavy", "Shell", "Cell"), crated in boxes | **Buy with Cells** from the start (locked); later craft at a press/loader station (Bench engine, *proposal*) | Feeding guns in wave defense and the range; bulk contracts | Buyable with the first gun; crafting **soon after** (locked) |
 | **Armor** | Plate carriers, helmets, plates with a protection stat | Band Saw / mill for plates, Finish Booth, Assembly Bench | Wave defense survival; contracts | After wave defense exists |
 | **Accessories** | Optics, grips, rails, lights, suppressor-style "muzzle devices" as stat mods, slings | Printers / Injection Molder (polymer), Bench Mill, Engraver | Snap onto guns to change stats; cosmetics | With the Assembly Bench v2 |
 | **Explosives** | Stylized "breach charges", "pulse grenades", mines for wave defense | *Proposal:* a dedicated Charge Bench (Bench engine), components bought from the Market | Wave defense; high-value contracts | Late |
 | **And more** | Display stands, tool upgrades, shop furniture, vehicle parts | Welding Table, printers | Rooms, display rooms, contracts | Later |
 
 ## Open
-- Does ammo get manufactured from the start of wave defense, or do players get basic ammo free at first? *Proposal:* free basic ammo at first; crafted ammo is better and needed for hard waves.
+- ~~Free basic ammo?~~ Answered 2026-10-18: ammo is **bought with Cells** at first; crafting comes soon after the first gun. *Proposal:* crafted ammo is better than bought.
 - Which machine makes ammo and explosives (new machines vs Bench-engine stations)?
 
 Related: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] · [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Bench Mill Spec]]

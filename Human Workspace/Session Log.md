@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-18 (later afternoon) — HUD layout, saves, rooms, arena, ammo
+- **Decided (Luke):** HUD = Inventory + Build on the left with control tips; Contracts and Shop buttons removed (contracts in the Terminal, Shop in the settings menu); top-center multi-bar with Electricity + settings gear; max one tracked contract upper right (not the corner). 3 save slots + safety autosave every 5 min and on machine placement. Wave defense = teleport to another area or a separate server. Rooms attach at player-chosen points (Fallout Shelter style); smaller base plot. Ammo buyable with Cells first, crafting soon after the first gun.
+- **Done (Claude):** recorded on UI & Screens, Facility Rooms & Logistics, Wave Defense & Test Range, Products Catalog, Game Direction, Decisions Log, Roadmap, Project Status, Current State; merged the vault (PR #7).
+- **Resume here:** pull the vault in Obsidian; import the 5a models into Studio ([[AI & Game Workspace/Game Design/Test Plans]]).
+
 ## 2026-10-18 (afternoon) — Direction v3 + vault clean-up
 
 ### Decided (Luke)
@@ -17,7 +22,7 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 - Removed 12 outdated / duplicate files (Phase 1 pack, design doc v0.4, Core Loop MVP, Resource Acquisition, Figma workflow, legacy instructions, duplicate READMEs, an old session note, a stray empty file).
 
 ### Resume here
-1. Merge the vault branch `claude/direction-v3` after a skim.
+1. ~~Merge the vault branch~~ (done, PR #7).
 2. Import the 5a models into Studio ([[AI & Game Workspace/Game Design/Test Plans]]).
 3. Answer the open decisions on [[Human Workspace/Current State & Next Steps]].
 
