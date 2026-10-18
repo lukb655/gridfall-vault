@@ -69,4 +69,5 @@ Use this as the quick human-readable handoff. Add a newest-first entry whenever 
 
 ### Resume here
 1. ~~Answer the 6 open questions~~ — answered the same night (1000 Cells start, Recycler later, one pass + templates, tier gates components, E-Forge kept + heat treat, plot garage).
-2. Confirm the 3 small follow-ups under "Still open", then start task 1: Manual Mill spec + screen mockup.
+2. ~~Confirm the 3 follow-ups~~ — confirmed: starter = Generator + Mill + E-Forge blueprints + Terminal; E-Forge makes billets from scrap; Refined Metal removed (id kept); one Scrapped Part item.
+3. Start task 1: Manual Mill spec + screen mockup.
