@@ -259,7 +259,7 @@ On its own steel bench / cabinet so it reads at plot scale. Footprint **2 × 1 c
 | `Mill_MagChuck` | rides with table | magnetic chuck plate; top face named `ChuckFace` (grid pattern, glows orange when on) |
 | `Mill_Quill` | **Y** slide | dips 0.2 studs on spin-up |
 | `Mill_Spindle` | **rotate Y** | spins while cutting |
-| `Mill_Cutter` | rotate with spindle | separate so tools can swap later; end-mill look |
+| `Mill_Cutter` | rotate with spindle | separate so tools can swap later; end-mill look; **diameter must match the tool table** (see below) |
 | `Mill_Handwheel_X` | **rotate X** | table end; glowing orange index ring |
 | `Mill_Handwheel_Z` | **rotate Z** | saddle front |
 | `Mill_HeadCrank` | **rotate** | depth crank (later) |
@@ -270,6 +270,8 @@ On its own steel bench / cabinet so it reads at plot scale. Footprint **2 × 1 c
 | `Mill_WorkLight` | static | light bar on the head; lens face `Lens` (emissive) |
 | `Mill_PowerConduit` | static | cable down to the floor (matches E-Forge) |
 | `Stock_Billet` | on the chuck | placeholder only; the real billet is the EditableMesh |
+
+**Cutter size = tool table** (Luke, 2026-10-18): the `Mill_Cutter` mesh's diameter must match its tool's `diameter` in `Shared/Data/MachiningTools.luau` × 0.1 stud per cell. `EndMill3` = 3 cells = **0.3 studs (0.3 Blender units)**. ELI5: the server cuts with an invisible circle of that size; if the model is bigger or smaller, players see the cutter touch metal it didn't cut (or cut metal it didn't touch). Each later cutter (roughing / finishing) gets its own mesh at its own table diameter. If a model and the table disagree, the table wins and the model gets fixed.
 
 Motion is code-driven (no rigging): table / saddle follow the cutter, handwheels turn by distance moved, spindle + cutter spin on RT, quill dips on spin-up, chuck face glows on load.
 
