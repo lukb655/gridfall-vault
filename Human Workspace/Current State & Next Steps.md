@@ -35,13 +35,12 @@ Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Ammo:** buyable with Cells at first; crafting soon after the first gun.
 - **Wave defense is multiplayer.** **Guns wear out:** Pristine → Worn → Damaged → Broken.
 - **Rooms:** machines go anywhere; some specialized rooms, some empty ones to design yourself; **hallways** let you add more rooms than the square allows.
-- **Forklift:** 1 per plot, own room slot, upgrades; you start with it **broken in the corner**. Repair = one machine per step: E-Forge + mill (cylinder head) → Drill Press (holes) → Lathe (axle shaft) → glowing snap-in assembly (no Assembly Bench). Then printers and electrical machines.
+- **Forklift:** 1 per plot, own room slot, upgrades; you start with it **broken in the corner**. Repair = one machine per step: E-Forge + Bench Mill (cylinder head) → Drill Press (holes) → Lathe (axle shaft) → glowing snap-in assembly (no Assembly Bench). Then printers and electrical machines.
 - **Rooms** are one standard size (special rooms bigger); **hallways** are room-sized.
 
 ## Still open (no rush)
 - Wave-defense party size; repair cost per durability step.
 - What each specialized room adds; how big special rooms are; hallway shapes and limits.
-- Forklift step 1: Bench Mill or CNC? (Claude suggests the Bench Mill.)
 
 ## Status language
 **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Player-tested** are different things. A passing offline test is not a Studio test.
