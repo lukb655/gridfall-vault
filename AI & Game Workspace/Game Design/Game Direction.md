@@ -57,7 +57,7 @@ Machines share four engines so the list stays buildable:
 | **Surface** | work on a part's skin | Media Blaster, Finish Booth (paint → powder coat), Laser Engraver, maybe Welding Table |
 | **Process** | settings + timing | E-Forge (refine, heat treat, powder-coat cure), FDM Printer → Injection Molder, Metal Printer, Recycler |
 
-Build order: **Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth → Lathe** → Band Saw, Media Blaster, Laser Engraver, printers, Injection Molder, CNC, Recycler. Ammo, armor, accessory and explosive lines add their own machines when those product families arrive (see [[AI & Game Workspace/Game Design/Products Catalog]]).
+Build order (updated 2026-10-18 for the forklift repair chain): **Bench Mill → Drill Press → Lathe** (one per forklift repair step) → **Assembly Bench + hand tools** → Finish Booth → printers and electrical-component machines, Band Saw, Media Blaster, Laser Engraver, Injection Molder, CNC, Recycler. Ammo, armor, accessory and explosive lines add their own machines when those product families arrive (see [[AI & Game Workspace/Game Design/Products Catalog]]).
 
 Bench Mill detail: [[AI & Game Workspace/Game Design/Bench Mill Spec]].
 
@@ -68,8 +68,8 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
 - Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
-- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: specialized rooms (storage, display, power, assembly, paint…) and **simple empty rooms** to design yourself. **Machines can go anywhere.** **Hallways** add more attachment points so the workshop can grow past the plot square.
-- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner** and players **machine parts to fix it**; upgrades later.
+- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: specialized rooms (storage, display, power, assembly, paint…) and **simple empty rooms** to design yourself. **Machines can go anywhere.** **Hallways** add more attachment points so the workshop can grow past the plot square. Rooms are all one size (some special rooms bigger); hallways are room-sized too.
+- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner**. Fixing it is the **machine-progression chain**: E-Forge + mill (cylinder head) → Drill Press (holes in the head) → Lathe (axle shaft) → glowing snap-into-place assembly. Then printers and electrical machines. Upgrades later use the same snap.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
 
 ## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]

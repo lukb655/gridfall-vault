@@ -107,7 +107,7 @@ Haptics: light rumble while cutting, stronger when rough, one sharp pulse on an 
 - **5 kW only while the spindle runs** (TBD). No power: spindle won't start, lamp red.
 - Generator runs dry mid-cut: spindle stops, cut is kept, timer pauses, refuel and carry on.
 
-### Preview: Assembly Bench controls (designed properly in Phase D)
+### Preview: Assembly Bench controls (designed properly in Phase E)
 Same camera rules (limited, R3 reset). The difference: on the bench the **right stick rotates the held part or the assembly around 3 axes** — stick left/right = yaw, up/down = pitch, **hold LT + stick left/right = roll**; it softly snaps to 15° steps when you let go so parts line up. Left stick moves a hand cursor, A grabs/places, LB / RB stay free (e.g. cycle the parts tray).
 
 ---

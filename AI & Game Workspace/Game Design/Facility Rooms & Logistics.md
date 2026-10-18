@@ -19,6 +19,8 @@ How the workshop grows and how goods move. Luke, 2026-10-18: **premade building 
 - **Machines can sit anywhere.** Some rooms are **specialized**; others are **simple empty rooms** players fill to build their own space (2026-10-18).
 - **Hallways** connect rooms so a player can add more rooms than the plot square allows (2026-10-18).
 - **Forklift:** **1 per plot**, with **upgrades**; it comes with its own **room slot**; **every player starts with it — sitting broken in the corner**, and they **machine parts to fix it** (2026-10-18).
+- **Room sizes:** all standard rooms are **identical in size**; some special rooms are **bigger** (2026-10-18).
+- **Hallways are the same size as a room.** In practice they expand the plot, but they're presented as hallways, not as "plot expansions" (2026-10-18).
 
 ## Premade rooms (proposal)
 Rooms are modules. The garage (and later each room) shows its free **attachment points**; the player picks one, sees a ghost preview, and confirms — like building out a vault in *Fallout Shelter*. Bought with Cells at the Terminal. ELI5: the garage has sockets on its walls; you choose which socket your new room plugs into.
@@ -37,12 +39,23 @@ Rooms are modules. The garage (and later each room) shows its free **attachment 
 Rules: each room has its own build grid; **any machine can go in any room**. Specialized rooms add something extra (*proposal:* a bonus or built-in fixtures — e.g. the paint room's extraction fans speed up drying, the power room holds more batteries); **empty rooms** are blank space to design yourself. Room count per facility tier is limited (TBD).
 
 ### Hallways (locked)
-A hallway is a cheap connector piece with attachment points on its far end. ELI5: when the garage's sockets are full, a hallway is an extension cord — it gives you new sockets further out, so the workshop can keep growing past the edge of the original square. *Proposal:* straight, corner and T-junction hallways; rooms and hallways must stay inside the plot boundary or a tier limit.
+A hallway is a **room-sized** connector tile with attachment points on its other sides. ELI5: when the garage's sockets are full, a hallway is an extension cord — it gives you new sockets further out, so the workshop keeps growing past the edge of the original square. Under the hood it's a plot expansion; players just see a hallway. Because rooms and hallways share one size (special rooms take 2+ slots), the layout is a simple grid of slots, like *Fallout Shelter*. *Proposal:* straight, corner and T-junction hallways; a per-tier slot limit.
 
 ## Crates, forklift, trucks (proposal)
 - **Crates** hold many items of one product (e.g. 10 receivers) or a contract's full order.
 - **Forklift (locked: 1 per plot, starts broken, upgradeable):** a drivable Roblox vehicle with lift/lower; controller-first (left stick drive, RT/LT lift). Crates are physical, server-owned objects.
-  - **Starts broken in the corner.** *Proposal:* fixing it is an early goal right after the tutorial — machine 2–3 simple parts on the Bench Mill (e.g. a bracket, a lever, a mount) and fit them on the Assembly Bench. It teaches the machines with a reward you can drive.
+  - **Starts broken in the corner.** Repairing it is the early **machine-progression chain**: **each repair step focuses on a separate machine** (locked 2026-10-18):
+
+    | Step | Machine | Part (fictional) |
+    |---|---|---|
+    | 1 | **E-Forge + mill** | make a billet, then mill a new **cylinder head** |
+    | 2 | **Drill Press** | **drill the holes** in the head |
+    | 3 | **Lathe** | **turn a new axle shaft** |
+    | 4 | **Snap assembly** | fit the parts on the forklift |
+
+    After the forklift runs, the game introduces the **printer and other technical machines that use electrical components**.
+  - **Assembly is a glowing snap-into-place:** hold a part near the forklift, a glowing ghost shows where it goes, it clicks in. **No Assembly Bench needed**; the same snap is only used again for **upgrades** (locked 2026-10-18).
+  - ELI5: the broken forklift is a step-by-step lesson. Each fix teaches you one new machine, and the reward for finishing is a working forklift.
   - **Upgrades** (*proposal*): lift height, speed, battery, forks that carry two crates.
 - **Shipping trucks** arrive at the plot's loading spot for contract deliveries and bulk sales; load the crate, the truck drives off, payment arrives.
 - Small orders can still be delivered at the Terminal so the forklift is a step up, not a chore.
@@ -55,7 +68,8 @@ A hallway is a cheap connector piece with attachment points on its far end. ELI5
 
 ## Open questions
 - What does each specialized room add (bonus, fixtures, or just looks)?
-- Which parts repair the forklift, and does it need the Assembly Bench (Phase D) or only the Bench Mill?
-- Hallway shapes, prices and the per-plot limit.
+- Step 1 says "CNC mill" (Luke): is that the hands-on **Bench Mill** or the CNC? *Proposal:* the Bench Mill, since the CNC is the automation upgrade.
+- How big are special rooms (2 slots? 4?), and which rooms are special?
+- Hallway shapes, prices and the per-tier slot limit.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/UI & Screens]] · [[AI & Game Workspace/Game Design/Roadmap]]

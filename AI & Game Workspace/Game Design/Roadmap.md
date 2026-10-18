@@ -13,6 +13,7 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 1. **Prove the core is fun first** (the Bench Mill) before adding breadth.
 2. **Front door before strangers:** a new player needs a start screen, saves and a tutorial before any outside playtest.
 3. **Something to shoot before shooting:** the Assembly Bench and a finished gun come before wave defense.
+3b. **The forklift teaches the machines:** its repair chain brings in the Drill Press and Lathe one at a time, before the Assembly Bench.
 4. **Hard version first, then reuse:** wave defense, then the test range on the same code (Luke).
 5. **Systems before content:** build an engine once; new products are rows of data.
 6. **Playtest at the end of every phase.**
@@ -43,32 +44,41 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 - [ ] Top-center multi-bar: Electricity (supply vs demand, cartoony, opens a detail panel) + settings gear
 - [ ] One tracked contract, upper right (not the corner); pick it in Terminal Mail
 
-## Phase D — Assembly Bench + first gun
+## Phase D — Forklift repair chain (machine progression)
+The broken forklift teaches one machine per step — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]].
+- [ ] Forklift (broken) in its bay on every plot + glowing snap-into-place system (reused for upgrades)
+- [ ] Step 1: cylinder head — E-Forge billet + mill
+- [ ] Step 2: **Drill Press** (Cut engine, depth) — drill the head
+- [ ] Step 3: **Lathe** (Cut engine wrapped round a spinning bar) — turn the axle shaft
+- [ ] Step 4: snap everything in → driveable forklift (lift/lower, crates)
+- [ ] Then: printer and electrical-component machines
+
+## Phase E — Assembly Bench + first gun
 - [ ] Design: Assembly Bench spec (drag, rotate, snap, fasten; hand tools)
-- [ ] Hardware kit in the Market; Mk1 sidearm = receiver + kit
+- [ ] Hardware kit in the Market; Mk1 sidearm = receiver + kit (barrel from the Lathe)
 - [ ] Playable Assembly Bench; product rarity from parts + assembly
 
-## Phase E — Wave defense (PvE)
+## Phase F — Wave defense (PvE)
 - [ ] Weapon framework: equip, fire, reload, server hit check, stats from parts
 - [ ] Ammo for sale in the Market (Cells)
 - [ ] Gun durability: Pristine / Worn / Damaged / Broken + repair
 - [ ] Multiplayer co-op wave defense arena (teleport to another area; separate place if needed), drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - [ ] Ammo crafting soon after
 
-## Phase F — Test range
+## Phase G — Test range
 - [ ] Target lanes + stat readouts on the wave-defense shooting code
 
-## Phase G — Rooms + logistics
-- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): specialized (storage, display, power, assembly, paint) + empty rooms; machines anywhere
-- [ ] Hallways for more attachment points — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- [ ] Crates, forklift (1 per plot, own room slot, starts broken — repair by machining parts; upgrades), shipping trucks for deliveries
+## Phase H — Rooms + logistics
+- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): one standard size (special rooms bigger); specialized (storage, display, power, assembly, paint) + empty rooms; machines anywhere
+- [ ] Room-sized hallways for more attachment points — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
+- [ ] Crates, forklift upgrades, shipping trucks for deliveries
 
-## Phase H — More products and machines
-- [ ] Drill Press → Finish Booth (paint → powder coat) → Lathe (barrels)
+## Phase I — More products and machines
+- [ ] Finish Booth (paint → powder coat)
 - [ ] Ammunition, armor, accessories, explosives — [[AI & Game Workspace/Game Design/Products Catalog]]
 - [ ] E-Forge heat-treat tab; CNC rework (programs from hand-made parts); Recycler; Band Saw, Media Blaster, Engraver, printers
 
-## Phase I — Progression
+## Phase J — Progression
 - [ ] Character level + per-level machine limit + unlock table
 - [ ] Battery (charges from spare grid power); later reactor / solar / wind; panels and breakers
 - [ ] Facility tier 2 + voluntary rebirth
