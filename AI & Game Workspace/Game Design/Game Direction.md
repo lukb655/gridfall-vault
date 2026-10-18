@@ -68,15 +68,16 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
 - Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
-- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: storage, display, power, assembly, paint and more. Players don't draw walls; they buy a room, choose where it plugs in and fill it with machines.
-- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out.
+- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: specialized rooms (storage, display, power, assembly, paint…) and **simple empty rooms** to design yourself. **Machines can go anywhere.** **Hallways** add more attachment points so the workshop can grow past the plot square.
+- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner** and players **machine parts to fix it**; upgrades later.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
 
 ## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **No PvP**, ever as a focus.
 - **Wave defense first** (the harder system) in an arena players **teleport** to (another area of the map, or a separate server if needed); then the **test range** reuses its shooting code.
 - **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
-- You bring guns, ammo and armor you built; their stats come from their parts and rarity.
+- **Multiplayer co-op** wave defense.
+- You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.
 
 ## Economy and progression
 - **Terminal Market** sells all materials (gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine; moving is free; destroying refunds materials, not the blueprint.
