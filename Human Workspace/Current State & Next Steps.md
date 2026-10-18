@@ -6,9 +6,10 @@
 ## Direction change (2026-10-17)
 
 - **GRIDFALL is now a hands-on manufacturing game:** you run the mill yourself, assemble the gun on a bench, and your skill decides the part's rarity. CNC comes later as the automation upgrade.
-- **Gathering is gone:** all materials are bought in the Terminal Market.
+- **Gathering is gone:** all materials are bought in the Terminal Market. Buy cheap scrap and turn it into billets in the E-Forge for better margins, or buy billets directly. Refined Metal is out for now. The E-Forge also becomes a heat-treat oven.
+- **New players start with 1000 Cells** + Generator, Manual Mill and E-Forge blueprints. Each plot gets a garage workshop.
 - **Kept:** power, machines, contracts, Terminal, build/save, inventory.
-- **Next, in order:** design the Manual Mill (no code) → "buy, don't gather" cleanup → machining rules + tests → Manual Mill playable → Assembly Bench → CNC rework.
+- **Next, in order:** design the Manual Mill (no code) → "buy, don't gather" cleanup → plot garage → machining rules + tests → Manual Mill playable → Assembly Bench → E-Forge heat treat → CNC rework.
 - Full plan and open questions: [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
 
 ## Current state (updated 2026-10-15 evening by Claude)
