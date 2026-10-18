@@ -1,35 +1,24 @@
 # Reference Library
 
+Visual direction and the reference files in `Assets/`. Updated 2026-10-18.
+
 ## Visual direction
+- **World and machines:** stylized industrial near-future, chunky readable silhouettes, grounded (weathered steel, olive and graphite panels, safety-orange trim). Machines share a family look but never the same silhouette.
+- **UI:** the **Field Unit** scheme — olive, graphite, safety orange — made **more modern and cartoony** on the HUD and menus (rounded chunky icons, thick outlines, big numbers). The Terminal keeps its rugged green-screen look. Details: [[AI & Game Workspace/Game Design/UI & Screens]].
+- **Light as state:** orange = heat / working, green = powered / ready; rarity shows as a coloured glow. Never colour alone — add an icon or text.
+- Keep detail restrained: no pipe-and-cable clutter, no tiny fake text.
 
-- Stylized industrial sci-fi, readable silhouettes, chunky simple geometry.
-- Palette: safety orange (`#FF8A00`-like), graphite/dark slate, cool light metal, blue UI, green power/status lights.
-- Emissive color communicates state: orange = heat/processing, green = power/ready, blue = interface/interaction.
-- Keep accessories restrained; avoid unnecessary pipes, wires, micro-details, and noisy surface text.
-- Machines should share a family resemblance without being identical silhouettes.
+## Reference files (`Assets/`)
+These are references from 2026-10-14/15, not final assets.
 
-## Current reference assets
+| File | Use |
+|---|---|
+| `Futuristic Glowing Industrial Furnace.png` | E-Forge shape and glowing chamber (no conveyor) |
+| `Orange-Trimmed Sci-Fi Generator.png` | Generator body, vents, green lights |
+| `Industrial Factory Asset Sheet.png` | Machine states and shared palette |
+| `Futuristic Game Asset Concept Sheet.png` | Machine / item / UI family cohesion |
+| `Industrial Sci-Fi Asset Showcase.png` | Mood; reduce detail for Roblox |
+| `Meshy_AI_Neon_Forge_Station_20261014_texture.stl` | Generated E-Forge draft (needs Blender clean-up) |
+| `Meshy_AI_Neon_Power_Core_20261014_texture.stl` | Generated Generator draft (needs Blender clean-up) |
 
-| Asset | Intended use | Notes |
-|---|---|---|
-| Futuristic Glowing Industrial Furnace.png | E-Forge shape, front window, orange heat chamber | Prefer oven/furnace silhouette; no conveyor input/output on the current E-Forge direction |
-| Orange-Trimmed Sci-Fi Generator.png | Generator body, vents, green power indicators | Distinct silhouette from the E-Forge |
-| Industrial Factory Asset Sheet.png | General machine-state and palette guide | Compare idle/operating states |
-| Futuristic Game Asset Concept Sheet.png | Machine/resource/UI family | Use for cohesion, not literal duplication |
-| Industrial Sci-Fi Asset Showcase.png | Higher-detail mood and in-world presentation | Reduce detail for Roblox readability/performance |
-| Meshy_AI_Neon_Forge_Station_20261014_texture.stl | Generated 3D starting point for E-Forge | Inspect topology, scale, pivots, materials, and polygon budget in Blender |
-| Meshy_AI_Neon_Power_Core_20261014_texture.stl | Generated 3D starting point for Generator/power unit | Inspect and simplify before Roblox import |
-
-## Import location
-
-Place the seven supplied files under `Assets/` in this folder. Keep their original filenames. This makes Obsidian embeds and relative links predictable.
-
-## Asset review checklist
-
-- [ ] Silhouette reads clearly from gameplay camera distance.
-- [ ] Idle and operating states are distinguishable without relying on color alone.
-- [ ] Geometry and materials are feasible for Roblox Studio.
-- [ ] Scale, pivot, collision, and interaction footprint are planned.
-- [ ] No AI-generated text/logo artifacts remain.
-- [ ] Textures/materials are optimized and do not inflate memory unnecessarily.
-- [ ] Model has a clean hierarchy and documented source file.
+Game models now come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]]. The UI mockups live on the Claude Design canvas (*GRIDFALL Terminal Mockups*).

@@ -5,6 +5,7 @@
 - **Implemented** — code exists.
 - **Offline-tested** — automated/scripted checks passed outside Roblox Studio.
 - **Studio-tested** — verified in Roblox Studio.
+- **Player-tested** — someone new played it cold.
 - **Multiplayer-tested** — tested with multiple clients/server behavior.
 - **Released** — shipped to players.
 
@@ -14,12 +15,13 @@ Never collapse these labels into a generic “done.”
 - [ ] Read existing implementation and system docs first.
 - [ ] Define acceptance criteria.
 - [ ] Keep scope small and reversible.
-- [ ] Preserve server authority for important economy/inventory operations.
+- [ ] Preserve server authority for economy, inventory, machining scores and combat hits.
+- [ ] Works on gamepad, keyboard/mouse and touch.
 - [ ] Validate malformed input, edge cases, and exploit attempts.
 - [ ] Test save/load and reconnect behavior where persistence is involved.
 - [ ] Run relevant automated checks.
 - [ ] Verify in Roblox Studio for engine-dependent behavior.
-- [ ] Update docs and the human handoff page.
+- [ ] Log the change in the game repo's `docs/GSD.md`; update the vault at milestones (Project Status, Session Log, Current State).
 - [ ] Summarize exactly what remains unverified.
 
 ## Asset checklist
@@ -28,3 +30,5 @@ Never collapse these labels into a generic “done.”
 - [ ] Sensible scale, pivot, collision, and hierarchy.
 - [ ] Idle/active feedback is consistent and accessible.
 - [ ] No fake text or accidental brand marks.
+
+Related: [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] · [[AI & Game Workspace/Game Design/Test Plans]]

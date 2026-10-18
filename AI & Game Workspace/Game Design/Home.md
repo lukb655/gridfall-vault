@@ -1,26 +1,45 @@
+---
+title: GRIDFALL — Project Home
+date: 2026-10-18
+tags: [index]
+aliases: [home, Master outline]
+---
+
 # GRIDFALL — Project Home
 
-> [!abstract] Design principle
-> Build the smallest complete manufacturing loop first. Everything else should extend it—not become a dependency.
+The master outline. Every page in the vault is one click from here.
 
-## Working pages
-- [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]] — **current direction (2026-10-17)**: keep/cut list, technical plan, task order.
-- [[AI & Game Workspace/Game Design/GRIDFALL Game Systems Design Document v0.4]] — design reference.
-- [[AI & Game Workspace/Game Design/Project Status]] — implementation and verification status.
-- [[AI & Game Workspace/Game Design/Roadmap]] — current milestone.
-- [[AI & Game Workspace/Game Design/Long-Term Roadmap]] — longer phase plan.
-- [[AI & Game Workspace/Game Design/Core Loop - MVP]] — first complete gameplay loop.
-- [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]] — current-state audit + Phase 1 design (2026-10-15).
-- [[AI & Game Workspace/Game Design/Resource Acquisition]] — resource collection mechanics.
-- [[AI & Game Workspace/Game Design/Decisions Log]] — locked decisions and open questions.
-- [[AI & Game Workspace/Game Design/Test Plans]] — Roblox Studio checklists.
-- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — current agent workflow rules.
-- [[AI & Game Workspace/Game Design/Figma UI Workflow]] — design-to-implementation process.
-- [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — AI concept and model pipeline.
-- [[AI & Game Workspace/References/Reference Library]] — visual reference catalog.
+> [!abstract] In one line
+> **Make it. Machine it. Assemble it. Fire it.** A Roblox hands-on manufacturing game: you run every machine yourself, build fictional weapons, ammo, armor, accessories and explosives in a workshop that grows room by room, then test them in PvE wave defense and on a range. No PvP.
 
-## Project identity
-GRIDFALL is a Roblox hands-on manufacturing game in a post-grid-collapse Appalachian industrial setting. **Make it. Machine it. Assemble it.** The player personally runs the machines and assembles fictional firearms; skill decides quality (rarity). Progression: buy materials at the Rugged Terminal → machine parts by hand → assemble → deliver contracts → reinvest in better machines, power and automation. (Since 2026-10-17; resource gathering removed.)
+## Start here
+- [[Human Workspace/Current State & Next Steps]] — where things stand and what's next (short, for Luke).
+- [[Human Workspace/Session Log]] — latest handoffs.
+
+## Design (what the game is)
+- [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
+- [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
+- [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
+- [[AI & Game Workspace/Game Design/UI & Screens]] — loading / main screen, save slots, tutorial, HUD, Electricity screen.
+- [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] — PvE combat.
+- [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] — premade rooms, crates, forklift, trucks, rebirth.
+- [[AI & Game Workspace/Game Design/Decisions Log]] — every current decision + what changed.
+
+## Plan and status
+- [[AI & Game Workspace/Game Design/Roadmap]] — phases and tasks, current task marked.
+- [[AI & Game Workspace/Game Design/Project Status]] — what's on `main` and how it was tested.
+- [[AI & Game Workspace/Game Design/Test Plans]] — Luke's Studio checklists.
+- [[AI & Game Workspace/Roblox Data/Data & Systems Index]] — code modules, data files, saved ids.
+
+## How we work
+- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — agent rules, git + Studio workflow.
+- [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — status labels and checklists.
+- [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — Blender model pipeline.
+- [[AI & Game Workspace/References/Reference Library]] — visual direction and reference images.
+
+## Repos
+- Game code: `lukb655/ROBLOXGAME101226` (local `C:\Dev\gridfall`); technical change notes in its `docs/GSD.md`.
+- This vault: `lukb655/gridfall-vault` — the single source of truth for decisions, status, plan and tests. Pull with Obsidian Git after Claude or ChatGPT push.
 
 ## Shared-source rule
-Before proposing or implementing changes, review [[AI & Game Workspace/Game Design/Project Status]], [[AI & Game Workspace/Game Design/Roadmap]], and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested. Offline tests must never be described as Roblox Studio verification.
+Before proposing or building anything, read [[AI & Game Workspace/Game Design/Game Direction]], [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested; offline tests are never Studio verification.

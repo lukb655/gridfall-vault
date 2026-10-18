@@ -1,32 +1,81 @@
+---
+title: Roadmap
+date: 2026-10-18
+tags: [plan, roadmap]
+aliases: [Long-Term Roadmap, Task order]
+---
+
 # Roadmap
 
-Big picture (phases 0–7, estimates to soft launch): [[AI & Game Workspace/Game Design/Long-Term Roadmap]]. This page is the current milestone only.
+The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. Each task is about **one chat**; each gets its own feature branch; Luke playtests before it merges. No dates yet — they get re-estimated after the Bench Mill playtest.
 
-> [!important] Direction v2 (2026-10-17)
-> Next work follows the task order in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]: 1) Manual Mill design + mockup, 2) "Buy, don't gather" cleanup, 3) plot garage, 4) `MachiningRules` + offline tests, 5) Manual Mill playable slice + playtest gate, 6) Assembly Bench, 7) E-Forge heat-treat screen, 8) CNC rework. The Phase 1 milestone below is history; Task 6 playtest is replaced by the Manual Mill playtest gate.
+## Ordering rules
+1. **Prove the core is fun first** (the Bench Mill) before adding breadth.
+2. **Front door before strangers:** a new player needs a start screen, saves and a tutorial before any outside playtest.
+3. **Something to shoot before shooting:** the Assembly Bench and a finished gun come before wave defense.
+4. **Hard version first, then reuse:** wave defense, then the test range on the same code (Luke).
+5. **Systems before content:** build an engine once; new products are rows of data.
+6. **Playtest at the end of every phase.**
 
-## Previous milestone — Complete the core loop
-1. ~~Confirm current branch and inventory/UI work in Studio; preserve a known-good commit.~~ Done — Studio work synced to git (`b898962`).
-2. ~~Add a simple resource acquisition mechanic.~~ Done — Multitool + Scrap Piles (Luke: works). 2b. UI/usability pass from Luke's feedback: Forge v2, hotbar, grid inventory — **implemented, awaiting Luke's test**.
-3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done
-4. ~~Add facility-level electricity and a powered Forge/Refinery.~~ Done
-5. ~~Make one server-authoritative timed recipe work end-to-end.~~ Done
-6. ~~Add one fictional component manufacturing step: CNC Mill → Machined Metal → Mk1 Receiver.~~ Done 2026-10-15 (Luke tested).
-7. Add three fixed contracts in the Terminal's **Mail** app (replaces the order board): submit eligible output, consume it once, receive Cells once. First purchase (CNC Blueprint item) in the Terminal's **Market** app; contracts also show in a side-bar tracker (max 3).
-8. Test persistence, duplicate requests, build/remove, and rejoin. (Done for items/Forge; repeat for steps 2, 6, 7.)
-9. Conduct a first-session playtest and fix the largest comprehension/friction issues.
+## Done
+- Phase 1 loop (Terminal, Mail + Market, contracts, CNC screen, blueprints) — on `main` 2026-10-15.
+- Direction v2 task 1: Bench Mill spec — [[AI & Game Workspace/Game Design/Bench Mill Spec]].
+- Task 2: buy, don't gather (PR #1) · Task 3: plot garage + Mail history (PR #2) · Task 4: `MachiningRules` + 115 offline tests (PR #3). All on `main` (`9909a48`).
 
-Next (2026-10-15, night): Phase 1 Tasks 1–5b are on `main` and Studio-tested — the full intro loop (Scrap → E-Forge → Lights On → CNC Blueprint → Machined Metal → Bar Stock → Mk1 Receiver → First Mk1) works. Next: **Task 6** — a full Phase 1 playtest and a cold playtest by someone new; note every confused moment.
+## Phase A — Bench Mill playable ← **now**
+- [x] **5a** Blender models (Bench Mill, Mk1 Receiver, Metal Billet, Scrapped Part) built and exported — branch `feature/bench-mill-models`
+- [ ] **5a, last step (Luke):** import the FBX files into Studio (Import 3D, scale = Stud) into a `Models` folder → Claude checks names, sizes, pivots
+- [ ] **Luke, once:** Game Settings › Security — allow scripts to build/reshape meshes at runtime (needed for the carved billet)
+- [ ] **5b** Server: `MachiningService` (remotes, sessions, power, inventory), Bench Mill placeable + blueprint
+- [ ] **5c** Client: 3D machine view, controls (gamepad / keyboard / touch), thin HUD, finish reveal, new intro contracts
+- [ ] **Playtest gate:** fun on the 10th receiver? Does skill visibly change rarity?
 
-## After the core loop
-- More material families (next: Alumiscrap → Refined Aluminum → Machined Aluminum) and node types in the central yard.
-- Expand recipes and component families.
-- More Market stock (more machine blueprints, materials); Robux Shop with monetization.
-- Improve authored machine models and environment.
-- Use Figma to systematize UI after core interaction requirements are stable.
-- Add deeper electrical systems (wiring, panels, breakers, circuits).
-- Add facility tiers and progression.
-- PvE and PvP remain long-term pillars, not prerequisites.
+## Phase B — Front door
+- [ ] Loading screen + main opening screen
+- [ ] Save-slot menu: load / delete / save on command (Lumber Tycoon style); migrate each player's current save into slot 1; safety autosave (*proposal*)
+- [ ] Popup tutorial (controls + basic idea); contracts unlock only after it's done
+- [ ] Stats / information / settings tabs in the menu (later in this phase or after)
 
-## Scope guard
-No open-world combat, PvP, dynamic economy, detailed wiring, large recipe catalog, rebirth, or broad visual-polish pass is required to prove the first loop.
+## Phase C — HUD refresh + power
+- [ ] Cartoony side-bar icons (same Field Unit colours) via Claude Design
+- [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)
+- [ ] Contracts tracker → top right
+- [ ] Electricity screen (supply vs demand, cartoony) — HUD or Terminal TBD
+
+## Phase D — Assembly Bench + first gun
+- [ ] Design: Assembly Bench spec (drag, rotate, snap, fasten; hand tools)
+- [ ] Hardware kit in the Market; Mk1 sidearm = receiver + kit
+- [ ] Playable Assembly Bench; product rarity from parts + assembly
+
+## Phase E — Wave defense (PvE)
+- [ ] Weapon framework: equip, fire, reload, server hit check, stats from parts
+- [ ] Wave defense arena, drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+
+## Phase F — Test range
+- [ ] Target lanes + stat readouts on the wave-defense shooting code
+
+## Phase G — Rooms + logistics
+- [ ] Premade rooms: storage, display, power, assembly, paint — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
+- [ ] Crates, forklift, shipping trucks for deliveries
+
+## Phase H — More products and machines
+- [ ] Drill Press → Finish Booth (paint → powder coat) → Lathe (barrels)
+- [ ] Ammunition, armor, accessories, explosives — [[AI & Game Workspace/Game Design/Products Catalog]]
+- [ ] E-Forge heat-treat tab; CNC rework (programs from hand-made parts); Recycler; Band Saw, Media Blaster, Engraver, printers
+
+## Phase I — Progression
+- [ ] Character level + per-level machine limit + unlock table
+- [ ] Battery (charges from spare grid power); later reactor / solar / wind; panels and breakers
+- [ ] Facility tier 2 + voluntary rebirth
+
+## Polish → alpha → launch
+- [ ] Bug bash, performance with many placed objects, balance pass
+- [ ] Experience setup: icon, thumbnails, description, **Maturity & Compliance questionnaire** (weapons + explosives content → Moderate label expected), console settings
+- [ ] Private alpha (5–10 players), then soft launch; Robux shop / passes
+
+## Risks
+- **Breadth before fun** — hold the line on Phase A's playtest gate.
+- Menus, art and combat are slower per item than systems.
+- Save slots touch every player's data: back up and migrate carefully.
+
+Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Project Status]] · [[Human Workspace/Current State & Next Steps]]
