@@ -292,5 +292,8 @@ Motion is code-driven (no rigging): table / saddle follow the cutter, handwheels
 - **Overcut limit ruins the part immediately** (clear feedback), with a warning at 7.
 - Leaving mid-cut = Scrapped Part; timer pauses when power drops; no mouse-follow steering (keeps controls simple).
 
+## Later ideas (not now)
+- **Two cutters — roughing (big, fast) + finishing (small, precise)** (Luke, 2026-10-18). A big roughing end mill clears the bulk of the block quickly but leaves rough walls; a small finishing end mill is slower but cuts clean right up to the line and into tight corners. That's how real shops do it, and it adds a choice: rough it out fast, then come back with the finisher. The code is ready for it: cutters are rows of data in `Shared/Data/MachiningTools.luau` (diameter, depth per pass, feeds), so the pair is two more rows plus a way to swap tools at the machine. A slow pass over a rough wall already upgrades it to clean in `MachiningRules`. Numbers, swap control and whether the second cutter is bought or unlocked: TBD.
+
 ## Next
 Task 2 (`feature/buy-materials`) is the first code. The Bench Mill code is tasks 4 (`MachiningRules`) and 5 (playable slice); task 5 also needs the Experience Settings toggle above.
