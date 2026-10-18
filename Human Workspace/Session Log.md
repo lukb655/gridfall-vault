@@ -68,5 +68,5 @@ Use this as the quick human-readable handoff. Add a newest-first entry whenever 
 - Analysed `main` (`2737b73`) and wrote the keep / cut / change list, technical plan and task order: [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
 
 ### Resume here
-1. Answer the 6 open questions on that page.
-2. Start task 1: Manual Mill spec + screen mockup.
+1. ~~Answer the 6 open questions~~ — answered the same night (1000 Cells start, Recycler later, one pass + templates, tier gates components, E-Forge kept + heat treat, plot garage).
+2. Confirm the 3 small follow-ups under "Still open", then start task 1: Manual Mill spec + screen mockup.
