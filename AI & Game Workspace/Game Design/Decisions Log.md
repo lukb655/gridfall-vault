@@ -71,7 +71,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Machines can sit anywhere**; some rooms are **specialized**, others are **simple empty rooms** for players to build their own space (2026-10-18).
 - **Hallways** connect rooms so players can add more rooms than the plot square allows (2026-10-18).
 - **Forklift:** **1 per plot** with **upgrades**, in its own **room slot**; **every player starts with it broken in the corner** and **machines parts to fix it** (2026-10-18).
-- **Forklift repair = machine progression:** each step uses a separate machine — **E-Forge + mill** (cylinder head) → **Drill Press** (drill holes in the head) → **Lathe** (turn a new axle shaft) → **assemble**. Then the printer and other technical machines with electrical components (2026-10-18).
+- **Forklift repair = machine progression:** each step uses a separate machine — **E-Forge + Bench Mill** (cylinder head) → **Drill Press** (drill holes in the head) → **Lathe** (turn a new axle shaft) → **assemble**. Then the printer and other technical machines with electrical components (2026-10-18).
 - **Forklift assembly is a glowing snap-into-place**, no Assembly Bench; used again only for upgrades (2026-10-18).
 - **Rooms are all identical in size**; some special rooms are bigger. **Hallways are room-sized**; they work as plot expansion but are presented as hallways (2026-10-18).
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).

@@ -47,7 +47,7 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 ## Phase D — Forklift repair chain (machine progression)
 The broken forklift teaches one machine per step — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]].
 - [ ] Forklift (broken) in its bay on every plot + glowing snap-into-place system (reused for upgrades)
-- [ ] Step 1: cylinder head — E-Forge billet + mill
+- [ ] Step 1: cylinder head — E-Forge billet + Bench Mill
 - [ ] Step 2: **Drill Press** (Cut engine, depth) — drill the head
 - [ ] Step 3: **Lathe** (Cut engine wrapped round a spinning bar) — turn the axle shaft
 - [ ] Step 4: snap everything in → driveable forklift (lift/lower, crates)

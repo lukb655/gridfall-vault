@@ -48,7 +48,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
     | Step | Machine | Part (fictional) |
     |---|---|---|
-    | 1 | **E-Forge + mill** | make a billet, then mill a new **cylinder head** |
+    | 1 | **E-Forge + Bench Mill** | make a billet, then mill a new **cylinder head** |
     | 2 | **Drill Press** | **drill the holes** in the head |
     | 3 | **Lathe** | **turn a new axle shaft** |
     | 4 | **Snap assembly** | fit the parts on the forklift |
@@ -68,7 +68,6 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 ## Open questions
 - What does each specialized room add (bonus, fixtures, or just looks)?
-- Step 1 says "CNC mill" (Luke): is that the hands-on **Bench Mill** or the CNC? *Proposal:* the Bench Mill, since the CNC is the automation upgrade.
 - How big are special rooms (2 slots? 4?), and which rooms are special?
 - Hallway shapes, prices and the per-tier slot limit.
 
