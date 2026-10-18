@@ -2,7 +2,10 @@
 
 Big picture (phases 0–7, estimates to soft launch): [[AI & Game Workspace/Game Design/Long-Term Roadmap]]. This page is the current milestone only.
 
-## Current milestone — Complete the core loop
+> [!important] Direction v2 (2026-10-17)
+> Next work follows the task order in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]: 1) Manual Mill design + mockup, 2) "Buy, don't gather" cleanup, 3) `MachiningRules` + offline tests, 4) Manual Mill playable slice + playtest gate, 5) Assembly Bench, 6) CNC rework. The Phase 1 milestone below is history; Task 6 playtest is replaced by the Manual Mill playtest gate.
+
+## Previous milestone — Complete the core loop
 1. ~~Confirm current branch and inventory/UI work in Studio; preserve a known-good commit.~~ Done — Studio work synced to git (`b898962`).
 2. ~~Add a simple resource acquisition mechanic.~~ Done — Multitool + Scrap Piles (Luke: works). 2b. UI/usability pass from Luke's feedback: Forge v2, hotbar, grid inventory — **implemented, awaiting Luke's test**.
 3. ~~Add/confirm individual-item inventory migration and rarity.~~ Done

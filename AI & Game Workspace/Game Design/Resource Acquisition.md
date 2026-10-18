@@ -1,3 +1,6 @@
+> [!warning] Superseded 2026-10-17
+> Luke removed resource gathering: all materials are bought at the Terminal Market. See [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]. Kept for history.
+
 # Resource Acquisition
 
 ## Current design (locked 2026-10-13)

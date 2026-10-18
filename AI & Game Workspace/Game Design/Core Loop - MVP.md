@@ -1,3 +1,6 @@
+> [!warning] Superseded 2026-10-17
+> New loop: buy stock → machine it by hand → assemble → deliver → reinvest. See [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
+
 # Core Loop — MVP
 
 ## Player journey

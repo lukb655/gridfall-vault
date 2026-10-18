@@ -3,6 +3,14 @@
 > [!summary] Project in one minute
 > GRIDFALL is a Roblox industrial manufacturing/progression game. The goal is a genuinely playable, maintainable game with a cohesive art direction—not an AI-generated asset showcase.
 
+## Direction change (2026-10-17)
+
+- **GRIDFALL is now a hands-on manufacturing game:** you run the mill yourself, assemble the gun on a bench, and your skill decides the part's rarity. CNC comes later as the automation upgrade.
+- **Gathering is gone:** all materials are bought in the Terminal Market.
+- **Kept:** power, machines, contracts, Terminal, build/save, inventory.
+- **Next, in order:** design the Manual Mill (no code) → "buy, don't gather" cleanup → machining rules + tests → Manual Mill playable → Assembly Bench → CNC rework.
+- Full plan and open questions: [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
+
 ## Current state (updated 2026-10-15 evening by Claude)
 
 - Game code repository: [ROBLOXGAME101226](https://github.com/lukb655/ROBLOXGAME101226) — `main` = `8394283`.
