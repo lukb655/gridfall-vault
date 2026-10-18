@@ -2,6 +2,10 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-18 (evening, later) — forklift repair chain, room sizes
+- **Decided (Luke):** each forklift repair step uses a separate machine — E-Forge + mill (cylinder head) → Drill Press (holes) → Lathe (axle shaft) → assemble; then printers and electrical machines. Forklift parts snap in with a glowing guide (no Assembly Bench; reused for upgrades). Rooms one standard size, some special rooms bigger; hallways room-sized (a plot expansion, presented as hallways).
+- **Done (Claude):** Facility Rooms & Logistics, Game Direction, Decisions Log, Roadmap (new Phase D: forklift repair chain; later phases renumbered), Current State; merged (PR #9).
+
 ## 2026-10-18 (evening) — co-op, durability, rooms, hallways, forklift
 - **Decided (Luke):** multiplayer wave defense; guns wear out (Pristine, Worn, Damaged, Broken); machines can sit anywhere, with specialized rooms and simple empty rooms; hallways to add more rooms than the square allows; 1 forklift per plot with upgrades and its own room slot, starting broken in the corner — players machine parts to fix it.
 - **Done (Claude):** recorded on Wave Defense & Test Range, Facility Rooms & Logistics, Products Catalog, Game Direction, Decisions Log, Roadmap, Current State; merged the vault (PR #8).

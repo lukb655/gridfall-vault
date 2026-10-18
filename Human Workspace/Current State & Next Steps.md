@@ -23,7 +23,7 @@ Updated 2026-10-18 (Claude, afternoon).
 2. **Claude:** check the imported models, then **5b** (server) and **5c** (3D mill view) → playtest the Bench Mill.
 3. **Phase B:** loading screen, main screen, save slots, popup tutorial.
 4. **Phase C:** HUD refresh + Electricity screen.
-5. **Phase D:** Assembly Bench + first gun → then wave defense → test range → rooms + forklift → more products.
+5. **Phase D:** forklift repair chain (Drill Press, Lathe, snap assembly) → **Phase E:** Assembly Bench + first gun → wave defense → test range → rooms + logistics → more products.
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Answered today (2026-10-18)
@@ -35,12 +35,13 @@ Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Ammo:** buyable with Cells at first; crafting soon after the first gun.
 - **Wave defense is multiplayer.** **Guns wear out:** Pristine → Worn → Damaged → Broken.
 - **Rooms:** machines go anywhere; some specialized rooms, some empty ones to design yourself; **hallways** let you add more rooms than the square allows.
-- **Forklift:** 1 per plot, own room slot, upgrades; you start with it **broken in the corner** and machine parts to fix it.
+- **Forklift:** 1 per plot, own room slot, upgrades; you start with it **broken in the corner**. Repair = one machine per step: E-Forge + mill (cylinder head) → Drill Press (holes) → Lathe (axle shaft) → glowing snap-in assembly (no Assembly Bench). Then printers and electrical machines.
+- **Rooms** are one standard size (special rooms bigger); **hallways** are room-sized.
 
 ## Still open (no rush)
 - Wave-defense party size; repair cost per durability step.
-- What each specialized room adds; hallway shapes and limits.
-- Which parts fix the forklift (Bench Mill only, or also the Assembly Bench)?
+- What each specialized room adds; how big special rooms are; hallway shapes and limits.
+- Forklift step 1: Bench Mill or CNC? (Claude suggests the Bench Mill.)
 
 ## Status language
 **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Player-tested** are different things. A passing offline test is not a Studio test.
