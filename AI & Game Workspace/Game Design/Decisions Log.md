@@ -90,8 +90,16 @@
   - **One shared Scrapped Part item** for every failed part.
   - Map centre stays open; a new map comes later. **Each plot gets a placeholder garage-style workshop** with large open doors and windows.
 
+### Locked 2026-10-17 (Luke; 3D machines + roster — see [[AI & Game Workspace/Game Design/Bench Mill Spec]])
+- **Machines are 3D interactive views**, RoPair-style (a 3D workbench you can rotate, dragging parts on and off) — **nothing like the Terminal UI**. The mill shows a real 3D billet being cut; the lathe the same; the Assembly Bench is the drag-and-snap workbench.
+- **Camera: limited angles, very simple controls** — easy to understand, hard to get lost in.
+- **Right stick = rotation** (around 3 axes on the Assembly Bench); **LB / RB stay free** for other binds.
+- **Mill = a benchtop mill** shaped like a regular mill, **styled futuristic**.
+- **Bench Mill cuts clear the whole block** (no spare stock): everything that isn't the part is milled away. Other defaults OK'd: 1 Metal Billet per receiver; hitting the overcut limit ruins the part immediately (warning first). Because nothing is left to grip, the stock sits on a **magnetic chuck** instead of a vise (Claude). Saved id stays `ManualMill`; display name "Bench Mill" (working).
+- **Machine roster and order** as in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]: Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth (paint → powder coat) → Lathe → Band Saw, Media Blaster, Laser Engraver, FDM Printer → Injection Molder, Metal Printer, CNC, Recycler; Welding Table maybe.
+
 ## Proposed, not locked
-- **Direction v2 (Claude, 2026-10-17):** skill → rarity; Market sells Scrap and Billet; machines cost only their blueprint; machine order Manual Mill → Assembly Bench → E-Forge heat treat → Manual Lathe → CNC (automation) → Recycler → Printer → Molder; CNC programs unlock from hand-made parts. Details and open questions in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
+- **Direction v2 (Claude, 2026-10-17):** skill → rarity; Market sells Scrap and Billet; machines cost only their blueprint; ~~machine order~~ (locked 2026-10-17, above); CNC programs unlock from hand-made parts. Details and open questions in [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]].
 - First order is deterministic and consumes/pays exactly once.
 - **Phase 1 pack (Claude, revised 2026-10-15) — see [[AI & Game Workspace/Game Design/Phase 1 - Audit and Design Pack]]:** Terminal = Cells economy (Mail = contracts, Market = buy blueprints + sell), side bar Shop = Robux only; 6 Scrap Metal per E-Forge/Generator, CNC = blueprint + 6 Refined Metal; CNC Blueprint 200 Cells, Generator Blueprint 100; moving allowed while a job runs; 3 fixed intro contracts (200 / 150 / 300 Cells); starting Cells 0; Contracts shortcut C / D-pad Down; economy actions require standing at your Terminal.
 - ~~Starter grant: 8 Refined Metal + 5 Scrap Metal~~ — replaced by 2 starter blueprints (Luke, 2026-10-15).
