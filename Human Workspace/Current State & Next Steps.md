@@ -33,11 +33,14 @@ Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Wave defense:** a teleport to another area, or a separate server if needed.
 - **Rooms:** attach at player-chosen attachment points, like Fallout Shelter; the base plot can be a lot smaller.
 - **Ammo:** buyable with Cells at first; crafting soon after the first gun.
+- **Wave defense is multiplayer.** **Guns wear out:** Pristine → Worn → Damaged → Broken.
+- **Rooms:** machines go anywhere; some specialized rooms, some empty ones to design yourself; **hallways** let you add more rooms than the square allows.
+- **Forklift:** 1 per plot, own room slot, upgrades; you start with it **broken in the corner** and machine parts to fix it.
 
 ## Still open (no rush)
-- Wave defense solo first or co-op? Do guns wear out?
-- Must some machines live in their matching room?
-- Forklift: one per plot or upgrades?
+- Wave-defense party size; repair cost per durability step.
+- What each specialized room adds; hallway shapes and limits.
+- Which parts fix the forklift (Bench Mill only, or also the Assembly Bench)?
 
 ## Status language
 **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Player-tested** are different things. A passing offline test is not a Studio test.

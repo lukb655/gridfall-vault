@@ -2,6 +2,10 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-18 (evening) — co-op, durability, rooms, hallways, forklift
+- **Decided (Luke):** multiplayer wave defense; guns wear out (Pristine, Worn, Damaged, Broken); machines can sit anywhere, with specialized rooms and simple empty rooms; hallways to add more rooms than the square allows; 1 forklift per plot with upgrades and its own room slot, starting broken in the corner — players machine parts to fix it.
+- **Done (Claude):** recorded on Wave Defense & Test Range, Facility Rooms & Logistics, Products Catalog, Game Direction, Decisions Log, Roadmap, Current State; merged the vault (PR #8).
+
 ## 2026-10-18 (later afternoon) — HUD layout, saves, rooms, arena, ammo
 - **Decided (Luke):** HUD = Inventory + Build on the left with control tips; Contracts and Shop buttons removed (contracts in the Terminal, Shop in the settings menu); top-center multi-bar with Electricity + settings gear; max one tracked contract upper right (not the corner). 3 save slots + safety autosave every 5 min and on machine placement. Wave defense = teleport to another area or a separate server. Rooms attach at player-chosen points (Fallout Shelter style); smaller base plot. Ammo buyable with Cells first, crafting soon after the first gun.
 - **Done (Claude):** recorded on UI & Screens, Facility Rooms & Logistics, Wave Defense & Test Range, Products Catalog, Game Direction, Decisions Log, Roadmap, Project Status, Current State; merged the vault (PR #7).

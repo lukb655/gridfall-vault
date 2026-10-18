@@ -22,6 +22,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **PvE wave-defense mini game first**, then a **test range** built from it; players shoot what they built (2026-10-18).
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
+- Wave defense is **multiplayer** (co-op) (2026-10-18).
+- **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
 
 ## Machines
 - **Blended model:** manual machines hands-on; CNC = setup + run, the automation upgrade; assembly hands-on all game (2026-10-17).
@@ -66,6 +68,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Each plot has a **garage workshop** with large open doors and windows (2026-10-17, built 2026-10-18).
 - **Premade building expansions:** storage, display, power, assembly, paint rooms and more, attached at **attachment points the player chooses** (Fallout Shelter style) (2026-10-18).
 - The **base plot can be a lot smaller** (2026-10-18).
+- **Machines can sit anywhere**; some rooms are **specialized**, others are **simple empty rooms** for players to build their own space (2026-10-18).
+- **Hallways** connect rooms so players can add more rooms than the plot square allows (2026-10-18).
+- **Forklift:** **1 per plot** with **upgrades**, in its own **room slot**; **every player starts with it broken in the corner** and **machines parts to fix it** (2026-10-18).
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).
 - No wall drawing; authored facility tiers with **voluntary rebirth** to a larger building (v0.3, Oct 2026).
 - Machine limit per character level, once leveling exists (2026-10-14).
@@ -101,6 +106,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
 | Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
 | Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |
+| Wave defense solo first, co-op later (proposal) | Multiplayer co-op | 2026-10-18 |
+| Some machines only in matching rooms (proposal) | Machines anywhere; specialized + empty rooms | 2026-10-18 |
 | Luke never runs git → Luke commits/pushes himself | Claude pushes feature branches; Luke tests and merges | 2026-10-13 → 10-15 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
 | Order board | Terminal Mail | 2026-10-14 |

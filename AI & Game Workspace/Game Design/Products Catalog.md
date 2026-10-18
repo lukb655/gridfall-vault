@@ -15,6 +15,8 @@ What players manufacture, by family. Direction from Luke, 2026-10-18; the famili
 ## How a product is built
 Parts are machined (Cut engine) → finished (Surface engine) → assembled (Bench engine). Each part has a rarity from how well it was made; the product's rarity and stats come from its parts plus assembly quality. Stats are game numbers: damage, fire rate, handling, stability, reliability, capacity, protection, blast radius.
 
+**Durability (guns, locked 2026-10-18):** Pristine → Worn → Damaged → Broken, shown by colour + word; broken guns need repair before they fire. Details: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]].
+
 ## Families
 
 | Family | Examples (fictional) | Made on | Used for | When |

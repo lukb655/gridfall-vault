@@ -51,15 +51,17 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 ## Phase E — Wave defense (PvE)
 - [ ] Weapon framework: equip, fire, reload, server hit check, stats from parts
 - [ ] Ammo for sale in the Market (Cells)
-- [ ] Wave defense arena (teleport to another area; separate place if needed), drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+- [ ] Gun durability: Pristine / Worn / Damaged / Broken + repair
+- [ ] Multiplayer co-op wave defense arena (teleport to another area; separate place if needed), drone/bot enemies, waves, rewards, end-of-run card — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - [ ] Ammo crafting soon after
 
 ## Phase F — Test range
 - [ ] Target lanes + stat readouts on the wave-defense shooting code
 
 ## Phase G — Rooms + logistics
-- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): storage, display, power, assembly, paint — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- [ ] Crates, forklift, shipping trucks for deliveries
+- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): specialized (storage, display, power, assembly, paint) + empty rooms; machines anywhere
+- [ ] Hallways for more attachment points — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
+- [ ] Crates, forklift (1 per plot, own room slot, starts broken — repair by machining parts; upgrades), shipping trucks for deliveries
 
 ## Phase H — More products and machines
 - [ ] Drill Press → Finish Booth (paint → powder coat) → Lathe (barrels)
