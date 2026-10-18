@@ -1,10 +1,8 @@
 # GRIDFALL Obsidian Vault
 
-Open this folder as an Obsidian vault. Start at [[00 - START HERE/READ THIS FIRST]].
+Open this folder as an Obsidian vault. Start at [[00 - START HERE/READ THIS FIRST]], or go straight to the master outline: [[AI & Game Workspace/Game Design/Home]].
 
-- Human handoff: [[Human Workspace/Current State & Next Steps]]
-- Technical/game source of truth: [[AI & Game Workspace/README]]
-- Game design index: [[AI & Game Workspace/Game Design/Home]]
-- Reference library: [[AI & Game Workspace/References/Reference Library]]
+- **Human Workspace/** — short status and handoffs for Luke.
+- **AI & Game Workspace/** — game design, plan, status, tests, agent rules, references.
 
-Original project documents are being consolidated under `AI & Game Workspace/`; concise handoff notes remain in `Human Workspace/`. Sync with Obsidian Git after pulling the latest GitHub changes.
+Game code lives in a separate repo (`lukb655/ROBLOXGAME101226`). Sync this vault with Obsidian Git after pulling the latest GitHub changes.

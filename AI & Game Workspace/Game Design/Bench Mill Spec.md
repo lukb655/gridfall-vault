@@ -1,6 +1,6 @@
-# Bench Mill Spec — Direction v2, task 1
+# Bench Mill Spec
 
-Written 2026-10-17 (Claude) for task 1 of [[AI & Game Workspace/Game Design/Direction v2 - Hands-on Manufacturing]]. Design only, no code. Built on game `main` = `2737b73`. Revised the same night after Luke's answers: **the machine is a 3D close-up, not a flat screen.**
+Written 2026-10-17 (Claude) for task 1 of the hands-on direction ([[AI & Game Workspace/Game Design/Game Direction]]). Design only, no code. Built on game `main` = `2737b73`. Revised the same night after Luke's answers: **the machine is a 3D close-up, not a flat screen.**
 
 > [!success] Status: LOCKED (direction) — numbers TBD
 > Luke 2026-10-17: 3D interactive view (RoPair-style workbench feel, nothing like the Terminal); **limited camera angles, very simple controls**, easy to understand and hard to get lost in; **right stick = rotation**, LB / RB stay free for other binds; **benchtop mill shaped like a regular mill, styled futuristic**. Feeds, scores, bands and times are starting values for playtests.
@@ -107,7 +107,7 @@ Haptics: light rumble while cutting, stronger when rough, one sharp pulse on an 
 - **5 kW only while the spindle runs** (TBD). No power: spindle won't start, lamp red.
 - Generator runs dry mid-cut: spindle stops, cut is kept, timer pauses, refuel and carry on.
 
-### Preview: Assembly Bench controls (designed properly in task 6)
+### Preview: Assembly Bench controls (designed properly in Phase D)
 Same camera rules (limited, R3 reset). The difference: on the bench the **right stick rotates the held part or the assembly around 3 axes** — stick left/right = yaw, up/down = pitch, **hold LT + stick left/right = roll**; it softly snaps to 15° steps when you let go so parts line up. Left stick moves a hand cursor, A grabs/places, LB / RB stay free (e.g. cycle the parts tray).
 
 ---
@@ -170,7 +170,7 @@ Sanity checks with the formula:
 
 ## 4. Drawing T-01 — Mk1 Receiver (fictional, abstract)
 
-A blocky, made-up silhouette: a body, a raised top rail, a rear lower step, a front lower lug and one window through the middle. No real-world dimensions or features (GSD 6.6).
+A blocky, made-up silhouette: a body, a raised top rail, a rear lower step, a front lower lug and one window through the middle. No real-world dimensions or features (safe-abstraction rule, [[AI & Game Workspace/Game Design/Game Direction]]).
 
 ```
      x: 0         1         2         3
@@ -297,5 +297,9 @@ Motion is code-driven (no rigging): table / saddle follow the cutter, handwheels
 ## Later ideas (not now)
 - **Two cutters — roughing (big, fast) + finishing (small, precise)** (Luke, 2026-10-18). A big roughing end mill clears the bulk of the block quickly but leaves rough walls; a small finishing end mill is slower but cuts clean right up to the line and into tight corners. That's how real shops do it, and it adds a choice: rough it out fast, then come back with the finisher. The code is ready for it: cutters are rows of data in `Shared/Data/MachiningTools.luau` (diameter, depth per pass, feeds), so the pair is two more rows plus a way to swap tools at the machine. A slow pass over a rough wall already upgrades it to clean in `MachiningRules`. Numbers, swap control and whether the second cutter is bought or unlocked: TBD.
 
-## Next
-Task 2 (`feature/buy-materials`) is the first code. The Bench Mill code is tasks 4 (`MachiningRules`) and 5 (playable slice); task 5 also needs the Experience Settings toggle above.
+## Status (2026-10-18)
+- Tasks 2–4 are on `main` (buy-don't-gather, plot garage, `MachiningRules` + 115 offline tests).
+- **5a models:** built from `assets/blender/build_bench_mill.py` on `feature/bench-mill-models` and exported as FBX; **Luke imports them into Studio next** (checklist in [[AI & Game Workspace/Game Design/Test Plans]]). Mill: 24 named parts, ~2,300 tris.
+- **5b** server (`MachiningService`, placeable + blueprint) and **5c** client (3D view, controls, HUD, finish reveal) follow; 5c needs the Experience Settings toggle for runtime mesh editing.
+
+Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]]

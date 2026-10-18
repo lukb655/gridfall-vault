@@ -1,0 +1,103 @@
+---
+title: Game Direction
+date: 2026-10-18
+tags: [design, direction]
+aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
+---
+
+# Game Direction
+
+**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3). It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+
+> [!abstract] The pitch
+> **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you take what you built to the wave-defense arena or the test range and see how it performs. How well you machined and assembled it decides how good it is.
+
+ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFALL you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
+
+## Setting and tone
+- **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
+- **Kessler Valley, ~20 years later:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.
+- **Power is scarce.** **Cells** (stored energy) are the currency.
+- **Tone:** practical, weathered, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
+- **Story arrives through** emails at the Terminal, the tutorial, and environment details — no cutscenes.
+
+## Pillars
+1. **Hands-on machines.** Every machine is a 3D, player-operated view (RoPair-style workbench feel): you cut, drill, turn, paint and assemble yourself. This is the main difference from other games.
+2. **Skill → quality → rarity.** A part's rarity comes from how accurately it was made; a finished product's from its parts and how well it was assembled (like blade-smith games). **Machine tier decides which items a machine can make**, not the rarity cap.
+3. **A workshop that grows.** Start in a garage; add **premade rooms** (storage, display, power, assembly, paint…) and move crates around with a **forklift**.
+4. **Use what you make.** **PvE wave defense** and a **test range** let players shoot what they built. **No PvP.**
+5. **Power matters.** Generators, gas, a supply-vs-demand budget; later batteries and fuel-free sources.
+
+## What players make → [[AI & Game Workspace/Game Design/Products Catalog]]
+Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, **explosives** and more. All of it is game-defined and abstract: parts snap together and have game stats, never real-world dimensions, recipes or build steps.
+
+## The core loop
+1. **Buy** stock at the Terminal Market (cheap Scrap Metal → refine it yourself for better margins, or pricier Metal Billet ready to cut).
+2. **Machine** parts by hand on the Bench Mill (later Drill Press, Lathe, printers…).
+3. **Assemble** them on the Assembly Bench.
+4. **Finish** them (paint, powder coat, engrave) for value and looks.
+5. **Deliver** contracts (Terminal Mail) by **shipping truck**, sell at the Market, or **test** them at the range / in wave defense.
+6. **Reinvest** Cells in machines, rooms, power and automation (the CNC).
+
+**Starting a new save:** 1000 Cells, Generator + Bench Mill + E-Forge blueprints and the free Rugged Terminal. A **popup tutorial** teaches controls and the basic idea first; **contracts start once the tutorial is finished**.
+
+## The blended machine model (locked 2026-10-17)
+- **Manual machines are hands-on:** you drive the cutter, following a drawing template. Early game, where skill shows.
+- **CNC is setup + run:** pick the program, set up stock, run and watch. It's the **automation upgrade** — by the time hand-cutting gets old you've earned the machine that does it for you. *Proposal:* a CNC program unlocks after you've hand-made that part, and its best output is tied to your best manual result.
+- **Assembly stays hands-on all game:** move parts into place, rotate, snap, drive fasteners.
+- **3D views, simple controls:** limited camera angles, hard to get lost; right stick = rotation; LB / RB kept free.
+
+### Machine roster (order locked 2026-10-17)
+Machines share four engines so the list stays buildable:
+
+| Engine | What it does | Machines |
+|---|---|---|
+| **Cut** | remove material from a grid of depths | Bench Mill, Drill Press, Lathe, Band Saw; the CNC is this engine running itself |
+| **Bench** | drag, rotate, snap, fasten | Assembly Bench + hand tools (screwdriver, hammer + punch, file) |
+| **Surface** | work on a part's skin | Media Blaster, Finish Booth (paint → powder coat), Laser Engraver, maybe Welding Table |
+| **Process** | settings + timing | E-Forge (refine, heat treat, powder-coat cure), FDM Printer → Injection Molder, Metal Printer, Recycler |
+
+Build order: **Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth → Lathe** → Band Saw, Media Blaster, Laser Engraver, printers, Injection Molder, CNC, Recycler. Ammo, armor, accessory and explosive lines add their own machines when those product families arrive (see [[AI & Game Workspace/Game Design/Products Catalog]]).
+
+Bench Mill detail: [[AI & Game Workspace/Game Design/Bench Mill Spec]].
+
+### How hands-on machining works (technical summary)
+The workpiece is a **grid of cells**; each cell stores a depth (one pass now, data allows 3). A **drawing template** marks which cells to clear. The client sends short cutter moves a few times a second; the **server** checks each (powered, owns the session, not too fast, no teleporting), applies it to its own grid and does the scoring. Accuracy, overcuts, finish and time → a quality score → rarity, or a **Scrapped Part**. Code: `Shared/Data/{Templates,MachiningTools,MachiningConfig}`, `Server/MachiningRules` (pure, offline-tested), then `Server/MachiningService` + `Client/ManualMillController` (task 5).
+
+ELI5: you steer, the server watches over your shoulder and keeps the real score. A hacked client can only send moves, and moves that are too fast get thrown out.
+
+## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
+- Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
+- **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: storage, display, power, assembly, paint and more. Players don't draw walls; they buy a room, choose where it plugs in and fill it with machines.
+- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out.
+- Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
+
+## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+- **No PvP**, ever as a focus.
+- **Wave defense first** (the harder system) in an arena players **teleport** to (another area of the map, or a separate server if needed); then the **test range** reuses its shooting code.
+- **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
+- You bring guns, ammo and armor you built; their stats come from their parts and rarity.
+
+## Economy and progression
+- **Terminal Market** sells all materials (gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine; moving is free; destroying refunds materials, not the blueprint.
+- **Terminal Mail** brings contracts as emails from survivors. Contracts unlock recipes and materials and can demand a minimum rarity ("deliver an Uncommon-or-better receiver").
+- **Sell** works anywhere in the Market; contracts pay better.
+- Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).
+
+## Power
+Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a cartoony supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
+
+## Screens → [[AI & Game Workspace/Game Design/UI & Screens]]
+Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → popup tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.
+
+## Safe abstraction (non-negotiable)
+Every product is fictional and game-defined. Parts have snap points and abstract stats (handling, stability, reliability, damage, capacity, protection…). Never encode real dimensions, tolerances, formulas, compositions, assembly or operating instructions — this applies doubly to ammunition and explosives.
+
+## Risks
+- **Scope.** This is a big game. One engine at a time; prove it's fun, then reuse it. See [[AI & Game Workspace/Game Design/Roadmap]].
+- **Combat before assembly is impossible:** you need a finished gun before there's anything to shoot. The Assembly Bench comes before wave defense.
+- **Console feel:** test every machine with a controller from the first build.
+- **Network:** batch moves a few times a second, never every frame.
+- **Saves:** 3 save slots change persistence; migrate existing players' single save into slot 1, never reuse retired ids.
+
+Related: [[AI & Game Workspace/Game Design/Decisions Log]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Bench Mill Spec]] · [[AI & Game Workspace/Game Design/Project Status]]

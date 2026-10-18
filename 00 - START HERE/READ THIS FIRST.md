@@ -1,15 +1,12 @@
 # GRIDFALL Vault — Read This First
 
-## Start here when you return
-1. [[Human Workspace/Current State & Next Steps]] — current status and next actions.
-2. [[Human Workspace/Session Log]] — latest handoff.
-3. [[AI & Game Workspace/Game Design/Home]] — technical/game navigation.
-4. [[AI & Game Workspace/Game Design/Project Status]] — implemented and verified status.
-5. [[AI & Game Workspace/Game Design/Roadmap]] — next milestone.
-6. [[AI & Game Workspace/References/Reference Library]] — approved visual direction and assets.
+## When you come back
+1. [[Human Workspace/Current State & Next Steps]] — where things stand, what to do next.
+2. [[Human Workspace/Session Log]] — the latest handoff.
+3. [[AI & Game Workspace/Game Design/Home]] — the master outline (every page is linked from there).
 
 ## The split
-- **Human Workspace/**: concise summaries, decisions needing your attention, and session handoffs.
-- **AI & Game Workspace/**: all game design, technical documents, Roblox data, agent instructions, rules, tests, AI workflows, reference pictures, and 3D files.
+- **Human Workspace/** — short pages you read: status, next steps, session handoffs.
+- **AI & Game Workspace/** — everything the AIs and the game need: design, plan, status, tests, agent rules, references and 3D files.
 
-The original design, roadmap, decision, status, and test documents are being consolidated under AI & Game Workspace. The Human Workspace is intentionally short and easy to scan.
+Cleaned up 2026-10-18: retired pages (old design document v0.4, Phase 1 pack, gathering, Figma, legacy instructions) were removed; their still-true parts live in [[AI & Game Workspace/Game Design/Game Direction]] and [[AI & Game Workspace/Game Design/Decisions Log]], and everything is still in git history.
