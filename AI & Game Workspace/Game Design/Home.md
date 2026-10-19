@@ -1,6 +1,6 @@
 ---
 title: GRIDFALL — Project Home
-date: 2026-10-19
+date: 2026-10-18
 tags: [index]
 aliases: [home, Master outline]
 ---
@@ -18,7 +18,6 @@ The master outline. Every page in the vault is one click from here.
 
 ## Design (what the game is)
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
-- [[AI & Game Workspace/Game Design/Art Direction & World]] — **the look and the world**: style hierarchy, visual rules, palette draft, Home District + future regions.
 - [[AI & Game Workspace/Game Design/Progression & Campaign]] — *draft:* end goal, acts, machine unlock order, factions, skill trees, events.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
@@ -37,7 +36,7 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — agent rules, git + Studio workflow.
 - [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — status labels and checklists.
 - [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — Blender model pipeline.
-- [[AI & Game Workspace/References/Reference Library]] — reference images (style rules are on Art Direction & World).
+- [[AI & Game Workspace/References/Reference Library]] — visual direction and reference images.
 
 ## Repos
 - Game code: `lukb655/ROBLOXGAME101226` (local `C:\Dev\gridfall`); technical change notes in its `docs/GSD.md`.

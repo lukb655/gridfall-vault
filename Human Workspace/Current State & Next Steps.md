@@ -1,15 +1,9 @@
 # Current State & Next Steps
 
-Updated 2026-10-19 (Claude, evening).
+Updated 2026-10-19 (Claude, morning).
 
 > [!summary] GRIDFALL in one minute
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives. Your workshop grows with premade rooms; a forklift moves crates to shipping trucks. You test what you built in **PvE wave defense** and on a **test range** — **no PvP**. Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
-
-## New (2026-10-19, evening) — look and world
-- **New identity:** *Alternate-History American Industrial Retro-Futurism* — a familiar American factory-town world with cassette-era tech, technical-manual graphics, and atompunk / solarpunk / Y2K used only where they fit → [[AI & Game Workspace/Game Design/Art Direction & World]].
-- Gameplay, roadmap and MVP scope **unchanged**; Kessler is the Home District; other American regions are future ideas.
-- **Answered:** Brownout late 2030s; survivors stays, shops work together; Home District = old middle-class farming town with not-yet-existing tech; tech-tier ladder locked; one house style for all models, map and UI (period-right, Roblox-simple); orange `#FF7A1A` stays; old neon references deleted.
-- **Your call:** pick palette **A, B or C** (Art Direction §3); OK building the shared detail kit before the next models; region names later.
 
 ## New (2026-10-19)
 - **Front door works:** loading screen + start screen merged (game PR #10). Rojo is in use.
