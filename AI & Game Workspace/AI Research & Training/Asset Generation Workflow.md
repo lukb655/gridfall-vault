@@ -14,6 +14,7 @@ How GRIDFALL 3D models and icons get made. Look and palette: [[AI & Game Workspa
 Meshy / generated meshes and concept images are optional starting points only: anything generated must go through Blender clean-up (scale, pivots, topology, materials, collision, poly budget) before Studio.
 
 ## Locked asset rules
+- **Every model follows the one-style rules** in [[AI & Game Workspace/References/Reference Library]]: same detail kit and colours as the map and UI, fits Kessler Valley's time and place, Roblox-simple (2026-10-19).
 - **E-Forge:** oven/furnace with a front-loading chamber; **no conveyor input or output**; distinct from the Generator.
 - **Generator:** vents, green power/status lights, its own silhouette.
 - **Terminal:** readable screen, restrained glow, no fake text.
@@ -24,6 +25,7 @@ Meshy / generated meshes and concept images are optional starting points only: a
 Item and side-bar icons: renders of the models on a flat background, or drawn on the Claude Design canvas in the **cartoony Field Unit style** (thick outlines, chunky shapes, olive / graphite / safety orange). See [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Checklist
+- [ ] Matches the shared style, fits the time and place, Roblox-simple.
 - [ ] Names and pivots match the spec.
 - [ ] Reads clearly at gameplay distance; idle vs active readable without colour alone.
 - [ ] Under the triangle budget; one palette texture.

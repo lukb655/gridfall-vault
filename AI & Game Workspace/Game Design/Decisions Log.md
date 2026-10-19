@@ -91,7 +91,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Machine limit per character level, once leveling exists (2026-10-14).
 
 ## UI
-- **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14).
+- **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14), until Luke picks from the colour options in [[AI & Game Workspace/References/Reference Library]].
+- **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
+- **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
 - **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips use **controller button icons** (2026-10-18).
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
