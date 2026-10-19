@@ -1,6 +1,6 @@
 # Asset Generation Workflow
 
-How GRIDFALL 3D models and icons get made. Look and palette: [[AI & Game Workspace/References/Reference Library]]. Updated 2026-10-18.
+How GRIDFALL 3D models and icons get made. **Look, palette and style rules: [[AI & Game Workspace/Game Design/Art Direction & World]]** (reference files: [[AI & Game Workspace/References/Reference Library]]). Updated 2026-10-19.
 
 ## Current pipeline (since 2026-10-17)
 1. **Spec first.** The topic page lists every object by name, what moves, pivots and the triangle budget (example: [[AI & Game Workspace/Game Design/Bench Mill Spec]] section 6). Code finds parts by name, so names are fixed before modelling.
@@ -14,16 +14,18 @@ How GRIDFALL 3D models and icons get made. Look and palette: [[AI & Game Workspa
 Meshy / generated meshes and concept images are optional starting points only: anything generated must go through Blender clean-up (scale, pivots, topology, materials, collision, poly budget) before Studio.
 
 ## Locked asset rules
+- **Every asset follows the Art Direction page:** function before decoration, a readable silhouette, cassette-futurist controls (switches, lamps, dials, CRT-style readouts), purposeful wear, and the style assigned to that kind of object (e.g. Y2K accents only on high-tier tech, solarpunk on restored power). Existing built models stay as they are.
 - **E-Forge:** oven/furnace with a front-loading chamber; **no conveyor input or output**; distinct from the Generator.
 - **Generator:** vents, green power/status lights, its own silhouette.
 - **Terminal:** readable screen, restrained glow, no fake text.
-- **Bench Mill:** a regular benchtop-mill silhouette, styled near-future (chamfered panels, safety-orange LED rings), grounded, not chrome sci-fi.
+- **Bench Mill:** a regular benchtop-mill silhouette, styled near-future (chamfered panels, safety-orange LED rings that read as status lamps), grounded, not chrome sci-fi. Built 2026-10-18; no rebuild needed for the new direction.
 - **Products** (receivers, guns, ammo, armor, explosives): fictional details only, nothing real-world; rarity shows as light / UI colour, not a different mesh.
 
 ## Icons
-Item and side-bar icons: renders of the models on a flat background, or drawn on the Claude Design canvas in the **cartoony Field Unit style** (thick outlines, chunky shapes, olive / graphite / safety orange). See [[AI & Game Workspace/Game Design/UI & Screens]].
+Item and side-bar icons: renders of the models on a flat background, or drawn on the Claude Design canvas in the **cartoony Field Unit style** (thick outlines, chunky shapes, olive / graphite / safety orange). Catalog and part-inspection views may use a technical-drawing look (Retro Technical Publishing). See [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Checklist
+- [ ] Fits the style hierarchy and consistency rules on the Art Direction page.
 - [ ] Names and pivots match the spec.
 - [ ] Reads clearly at gameplay distance; idle vs active readable without colour alone.
 - [ ] Under the triangle budget; one palette texture.

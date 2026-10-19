@@ -1,6 +1,6 @@
 ---
 title: UI & Screens
-date: 2026-10-18
+date: 2026-10-19
 tags: [design, ui]
 aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-bar, Figma UI Workflow]
 ---
@@ -10,7 +10,8 @@ aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-ba
 Every screen the player sees, in the order they meet them. Luke, 2026-10-18. Locked items are his; the rest are *proposals*. Replaces the old Figma UI Workflow page — UI is designed on the **Claude Design** canvas, then built in Roblox with the Field Unit kit (`Client/Theme.luau`).
 
 ## Look
-- **Colour scheme stays Field Unit:** olive, graphite, safety orange (locked 2026-10-14).
+- **Art direction (2026-10-19):** [[AI & Game Workspace/Game Design/Art Direction & World]] §4 UI — **neo-brutalist layout** (thick borders, blocky panels, strong hierarchy, high contrast) for inventory, pickers, contract/mission dashboards, catalogs and menus; **cassette-futurist CRT look** for in-world screens (Terminal, machine displays); **retro technical-publishing** callouts, templates and exploded views in machine and assembly views. Effects (scanlines, VHS) never on manufacturing screens.
+- **Colour scheme stays Field Unit:** olive, graphite, safety orange (locked 2026-10-14) — inside the draft palette; final values pending Luke's approval.
 - **Style:** more modern and **cartoony** — chunky rounded icons, thick outlines, soft shadows, big readable numbers. *Proposal:* the cartoony style applies to the HUD, menus and Electricity screen; the Terminal keeps its rugged green-screen look as an in-world computer.
 - **Controller glyphs:** control tips show the actual **button icons** (A / B / X / Y, LB / RB, LT / RT, sticks, D-pad) for gamepad, key caps for keyboard, and touch icons on mobile — swapped automatically by the last input used.
 - Rules kept from before: no item ids on screen; never show state by colour alone (icon + text too); works on PC, console and mobile.

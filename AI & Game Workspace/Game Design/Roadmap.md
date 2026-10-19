@@ -1,6 +1,6 @@
 ---
 title: Roadmap
-date: 2026-10-18
+date: 2026-10-19
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
@@ -40,6 +40,7 @@ Split into B1–B5 (2026-10-18).
 - [ ] Smaller base plot (resize the ring and garage before rooms exist)
 
 ## Phase C — HUD refresh + power
+- Look follows [[AI & Game Workspace/Game Design/Art Direction & World]] (neo-brutalist layout, Field Unit colours until the final palette is approved).
 - [ ] Side bar down to Inventory + Build with cartoony icons (same Field Unit colours) and control tips on the left; remove the Contracts and Shop buttons
 - [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)
 - [ ] Top-center multi-bar: Electricity (supply vs demand, cartoony, opens a detail panel) + settings gear

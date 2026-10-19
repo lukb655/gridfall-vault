@@ -1,15 +1,12 @@
 # Reference Library
 
-Visual direction and the reference files in `Assets/`. Updated 2026-10-18.
+Reference files in `Assets/`. Updated 2026-10-19.
 
 ## Visual direction
-- **World and machines:** stylized industrial near-future, chunky readable silhouettes, grounded (weathered steel, olive and graphite panels, safety-orange trim). Machines share a family look but never the same silhouette.
-- **UI:** the **Field Unit** scheme — olive, graphite, safety orange — made **more modern and cartoony** on the HUD and menus (rounded chunky icons, thick outlines, big numbers). The Terminal keeps its rugged green-screen look. Details: [[AI & Game Workspace/Game Design/UI & Screens]].
-- **Light as state:** orange = heat / working, green = powered / ready; rarity shows as a coloured glow. Never colour alone — add an icon or text.
-- Keep detail restrained: no pipe-and-cable clutter, no tiny fake text.
+The authoritative look is [[AI & Game Workspace/Game Design/Art Direction & World]] (2026-10-19): **Alternate-History American Industrial Retro-Futurism** — Industrial Americana foundation, Cassette Futurism for tech, Retro Technical Publishing for part and assembly graphics, with Neo-Brutalism, Atompunk, Solarpunk, Y2K and VHS used only in their assigned places. This page only indexes reference files; it holds no style rules of its own.
 
 ## Reference files (`Assets/`)
-These are references from 2026-10-14/15, not final assets.
+These are references from 2026-10-14/15, not final assets. They **predate the 2026-10-19 direction**: use them for shape, layout and function only — their neon, glossy sci-fi styling is superseded (keep or retire: open decision on the Art Direction page).
 
 | File | Use |
 |---|---|

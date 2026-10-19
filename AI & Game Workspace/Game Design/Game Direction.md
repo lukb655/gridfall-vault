@@ -1,25 +1,26 @@
 ---
 title: Game Direction
-date: 2026-10-18
+date: 2026-10-19
 tags: [design, direction]
 aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 ---
 
 # Game Direction
 
-**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3). It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3); setting and look updated 2026-10-19. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
 
 > [!abstract] The pitch
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you take what you built to the wave-defense arena or the test range and see how it performs. How well you machined and assembled it decides how good it is.
 
 ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFALL you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
-## Setting and tone
-- **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
-- **Kessler Valley, ~20 years later:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.
+## Setting, look and tone → [[AI & Game Workspace/Game Design/Art Direction & World]]
+- **Identity (2026-10-19):** **Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world of towns, machine shops, rail, ports and power plants, shaped by manufacturing, repair culture, industrial decline and technological renewal. Industrial Americana is the foundation; Cassette Futurism shapes the tech, Retro Technical Publishing the part/assembly graphics; Neo-Brutalism (UI), Atompunk, Solarpunk, Y2K and VHS are used on purpose in their own places. The style hierarchy and rules live on the Art Direction page only.
+- **Home District (MVP):** a middle-class American industrial town — currently named **Kessler**, with its dark substation, rail and your garage workshop. Appalachian steel-and-rail details can stay as local flavour, not the whole game's identity. Other American regions are future ideas, not MVP scope.
+- **The Brownout:** an AI-run grid failure that caused the decline; it leads to the locked Relight + MERIDIAN campaign ([[AI & Game Workspace/Game Design/Progression & Campaign]]). Its **date (was 2079), severity and the wider history are open** — see Art Direction §6.
 - **Power is scarce.** **Cells** (stored energy) are the currency.
-- **Tone:** practical, weathered, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
-- **Story arrives through** emails at the Terminal, the tutorial, and environment details — no cutscenes.
+- **Tone:** practical, weathered but not ruined, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
+- **Story arrives through** emails at the Terminal, the tutorial, Merv and environment details — no cutscenes.
 
 ## Pillars
 1. **Hands-on machines.** Every machine is a 3D, player-operated view (RoPair-style workbench feel): you cut, drill, turn, paint and assemble yourself. This is the main difference from other games.

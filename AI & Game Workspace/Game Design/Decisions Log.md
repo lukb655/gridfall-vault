@@ -1,6 +1,6 @@
 ---
 title: Decisions Log
-date: 2026-10-18
+date: 2026-10-19
 tags: [decisions]
 ---
 
@@ -16,6 +16,15 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
+
+## Setting and art direction (2026-10-19)
+- **Identity: Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal; not a generic tycoon, survival or sci-fi look — [[AI & Game Workspace/Game Design/Art Direction & World]].
+- **Style hierarchy:** foundation Industrial Americana + Industrial Retro-Futurism; primary Cassette Futurism (technology) and Retro Technical Publishing (graphics); secondary Neo-Brutalism (UI/graphic design only), Atompunk (legacy/experimental, old brands), Solarpunk (restoration, renewables); selective Y2K (advanced tech accents); supporting VHS / analog / retro comic (story media, loading, promo — never over gameplay).
+- **Ten visual consistency rules** (function before decoration … references inspire, never copy) on the Art Direction page.
+- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler). Appalachian details only as local flavour.
+- **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
+- **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
+- **Palette:** a draft only (charcoal, concrete gray, earth tones, aged cream, safety orange, amber/green indicators; blues/teals/greens for coast and renewal); final values after Luke's approval. Field Unit UI colours stay meanwhile.
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -112,6 +121,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = Home District; Brownout date/severity open | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |
