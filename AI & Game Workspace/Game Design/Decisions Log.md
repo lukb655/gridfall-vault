@@ -38,11 +38,11 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; destroying refunds materials, not the blueprint; machines cost only their blueprint (2026-10-15/17).
 
 ## Progression (2026-10-19)
-- **Companions:** hired **Crew** + **Relay**, the drone guide (2026-10-19).
+- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
-- "Relay" is a working name for the drone guide (2026-10-19).
+- **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).

@@ -2,7 +2,7 @@
 title: Progression & Campaign
 date: 2026-10-19
 tags: [design, progression, campaign]
-aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees, Relight]
+aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order, Skill trees, Relight]
 ---
 
 # Progression & Campaign
@@ -10,11 +10,11 @@ aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees,
 **v2 — 2026-10-19.** The structure is locked by Luke (see the box below); numbers and small details marked *proposal* get tuned in playtests.
 
 > [!success] Locked by Luke (2026-10-19)
-> - **Companions: Crew + Relay drone** (§5).
+> - **Companions: Crew + Merv drone** (§5).
 > - **Skill trees: four Trades, and players *can* max them all** (order is the choice, not exclusion).
 > - **Launch with fewer than 12 machines** (§3 now proposes 9).
 > - **End goal: Relight + MERIDIAN** (A + B in §1b).
-> - **Relay** is a working name for the drone guide; it can be renamed later.
+> - **The drone guide is Merv.** Its scratched chassis label reads **MER-1**; players think it's just a nickname until the twist shows it's a fragment of MERIDIAN.
 > - **Order: FDM Printer → Assembly Bench** (printer first in Act 2).
 > - **Drone attacks hit your plot** — plot raids (§6b).
 > - **Factions: the 23rd Regiment, Brownstone Logistics, the Wire Jockeys** (§4), with the machining focuses in §4.
@@ -32,17 +32,17 @@ ELI5: right now the game is "unlock things until there's nothing left." This pag
 - The **Kessler Substation** sits dark in the map centre (the centre was left open for a new map — this is its landmark).
 - The **AI-run grid** that caused the Brownout still sends **grid drones** — these are the wave-defense enemies, so combat has a reason to exist.
 - The final campaign chain asks for **one masterwork from each product family + grid components** (transformer core, breaker gantry, perimeter defence kits), delivered by truck.
-- **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Relay turns out to be a broken-off piece of MERIDIAN — it's been helping you because it remembers what the grid was *for*.
-- **Finale: "Relight Night"** — two parts: (1) hold your plot and the substation while it powers up; (2) push into MERIDIAN's core under the substation and shut it down (co-op). Win → the valley lights come on, Relay chooses to stay with you, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
+- **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Merv turns out to be a broken-off piece of MERIDIAN — it's been helping you because it remembers what the grid was *for*.
+- **Finale: "Relight Night"** — two parts: (1) hold your plot and the substation while it powers up; (2) push into MERIDIAN's core under the substation and shut it down (co-op). Win → the valley lights come on, Merv chooses to stay with you, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
 - **Rebirth reason:** MERIDIAN had backups in other valleys — the next sector is one of them.
 
-**How the story drips out (no cutscenes, locked):** Relay's lines, Terminal emails, and raid behaviour. Early drones are dumb scavengers; as you progress they get organised and start targeting your power — a hint that something is steering them. Relay glitches more often as you get closer to the substation.
+**How the story drips out (no cutscenes, locked):** Merv's lines, Terminal emails, and raid behaviour. Early drones are dumb scavengers; as you progress they get organised and start targeting your power — a hint that something is steering them. Merv glitches more often as you get closer to the substation.
 - After the ending the game keeps going (§8), but the player *finished* something.
 
 ## 1b. Other end-goal options (to compare)
-Each works with Relay as the guide and gives rebirth a story reason.
+Each works with Merv as the guide and gives rebirth a story reason.
 
-| # | End goal | The story | Relay's role | What rebirth means |
+| # | End goal | The story | Merv's role | What rebirth means |
 |---|---|---|---|---|
 | A | **Relight** (current draft) | Power the Kessler Substation back on | A salvaged grid drone that wants the lights on | Move to the next dark sector |
 | B | **Shut down MERIDIAN** | The AI that ran the grid is still alive under the substation, sending the drones. Build your way to its core and switch it off | A piece of MERIDIAN that broke away — and slowly remembers what it was. Twist at the end | MERIDIAN had backups in other valleys |
@@ -50,7 +50,7 @@ Each works with Relay as the guide and gives rebirth a story reason.
 | D | **Restart the Foundry** | Bring Kessler Works, the giant dead steel mill, back to life | Old Foundry maintenance drone | The Foundry *becomes* your new facility |
 | E | **Signal Out** | Build a long-range transmitter tower to contact whoever is left in the world | A comms drone that heard a reply once | The answer leads to a new region |
 
-**Locked: A + B.** (Was Claude's pick: — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Relay's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.) C–E stay here as ideas for later sectors.
+**Locked: A + B.** (Was Claude's pick: — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Merv's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.) C–E stay here as ideas for later sectors.
 
 ## 2. The campaign in four acts
 Target play time to the ending: **~15 hours** for a normal player. Times are rough targets for tuning.
@@ -141,7 +141,7 @@ ELI5: each faction is a customer who cares about a different part of the craft. 
 - **Raid link:** convoys and the Rail Depot; raids that target your crates and loading spot.
 
 ### The Wire Jockeys — electrical and printed parts (Process engine + power)
-- **Who:** former grid line-workers and scavenger techs who jury-rig anything that holds a charge and climb dead towers nobody else will touch. Still trying to get the lights back on. Relay's favourite people.
+- **Who:** former grid line-workers and scavenger techs who jury-rig anything that holds a charge and climb dead towers nobody else will touch. Still trying to get the lights back on. Merv's favourite people.
 - **Machining focus:** **printing + wiring.** Contracts want printed housings and grips, Wiring Bench electronics (optics, battery packs, "pulse" accessories), and power gear. Fewer metal cuts, more puzzle-like wiring and print settings.
 - **Ranks:** 1 Wiring Bench + Breaker Panel → 2 optics + pulse accessories → 3 Solar Array + battery upgrades → 4 transformer specs for Relight.
 - **Perk of backing them:** machines draw less power; flare storms hurt you less.
@@ -163,7 +163,7 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 2. **Maker's Mark + build sheets.** Every product remembers who made it and each part's quality. The Laser Engraver stamps your mark; customers email back about it; the display room shows it off.
 3. **Spec contracts.** Late-game contracts ask for stats, so the player designs the build instead of following a recipe.
 4. **Crew (companions) — Locked.** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
-5. **Relay, the drone guide — Locked.** A salvaged grid drone you repair in Act 1 becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
+5. **Merv, the drone guide — Locked.** A salvaged grid drone you repair in Act 1 becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
 6. **Skill trees ("Trades") — Locked: maxable.** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
    - Machinist: steadier cutter, wider tolerance warning, second cutter size, extra CNC program slot.
    - Assembler: snap assist, fastener speed, better assembly quality bonus.
@@ -190,7 +190,7 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger, harder mode with better rewards; **raids** are the frequent, small fights at home.
 
 **How a raid works (*proposal*):**
-1. **Warning first.** Relay chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
+1. **Warning first.** Merv chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
 3. **What they go for:** your **generators/power**, then **machines**, then **crates** at the loading spot. Never the inventory.
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
@@ -223,7 +223,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 - **New Grid (rebirth):** voluntary, preview what resets and what stays (locked rules). You move to **Sector 2**, a bigger authored facility with more room slots and power cap; unlocks, rep, Maker's Mark history and paid items stay.
 - Each sector adds a **harder spec-contract tier** and one new product line.
 - **Endgame loops:** masterwork hunting (best-quality leaderboards per part), display room, weekly Valley events, harder wave tiers.
-- **Monetisation that fits** (*proposal*): cosmetic finishes, Relay skins, workshop decor, an extra save slot. Nothing that skips skill.
+- **Monetisation that fits** (*proposal*): cosmetic finishes, Merv skins, workshop decor, an extra save slot. Nothing that skips skill.
 
 ## 9. Diagram
 ```mermaid
@@ -250,12 +250,11 @@ flowchart TD
 ```
 
 ## 10. Open decisions for Luke
-1. A final name for Relay (whenever you like).
-2. Numbers still to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths.
-~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ — all answered 2026-10-19.
+1. Numbers to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths.
+~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ · ~~Drone name (Merv)~~ — all answered 2026-10-19.
 
 ## How this changes the roadmap (once locked)
-- Phase B3 (tutorial) uses Act 1's story contracts and Relay.
+- Phase B3 (tutorial) uses Act 1's story contracts and Merv.
 - Phase D (forklift) = Act 1 steps 4–7.
 - Phase E becomes FDM Printer + Battery → Assembly Bench → first gun.
 - Phase F (combat) starts with **plot raids** (weapon framework + drones at home), then the co-op arena reuses them.
