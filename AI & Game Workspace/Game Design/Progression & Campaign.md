@@ -7,24 +7,34 @@ aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees,
 
 # Progression & Campaign
 
-**Draft v1 — 2026-10-19 (Claude).** Everything on this page is a *proposal* until Luke locks it, except the lines marked **Locked**.
+**Draft v2 — 2026-10-19 (Claude).** Everything on this page is a *proposal* until Luke locks it, except the lines marked **Locked**.
 
 > [!success] Locked by Luke (2026-10-19)
 > - **Companions: Crew + Relay drone** (§5).
 > - **Skill trees: four Trades, and players *can* max them all** (order is the choice, not exclusion).
 > - **Launch with fewer than 12 machines** (§3 now proposes 9).
-> - **Relight is liked**, but Luke wants other fictional end-goal options to compare (§1b). It builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
+> - **End goal: Relight + MERIDIAN** (A + B in §1b).
+> - **Relay** is a working name for the drone guide; it can be renamed later.
+> - **Order: FDM Printer → Assembly Bench** (printer first in Act 2).
+> - **Drone attacks hit your plot** — plot raids (§6b).
+> - Faction names and each faction's machining focus: Claude to propose (§4).
+
+This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
 > [!abstract] In one line
 > **Relight the Valley.** You start in a dead garage, fix a forklift, build your first gun, back the survivor factions you choose, and end the campaign by powering the Kessler Substation back on. Then you can rebirth into a bigger facility and keep going.
 
 ELI5: right now the game is "unlock things until there's nothing left." This page gives it a story with a finish line. Every machine you unlock is a step toward turning the lights back on in the valley.
 
-## 1. The end goal — "Relight"
+## 1. The end goal — Relight, then MERIDIAN (Locked: A + B)
 - The **Kessler Substation** sits dark in the map centre (the centre was left open for a new map — this is its landmark).
 - The **AI-run grid** that caused the Brownout still sends **grid drones** — these are the wave-defense enemies, so combat has a reason to exist.
 - The final campaign chain asks for **one masterwork from each product family + grid components** (transformer core, breaker gantry, perimeter defence kits), delivered by truck.
-- **Finale: "Relight Night"** — a co-op wave defense at the substation while it powers up. Win → the valley lights come on, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
+- **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Relay turns out to be a broken-off piece of MERIDIAN — it's been helping you because it remembers what the grid was *for*.
+- **Finale: "Relight Night"** — two parts: (1) hold your plot and the substation while it powers up; (2) push into MERIDIAN's core under the substation and shut it down (co-op). Win → the valley lights come on, Relay chooses to stay with you, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
+- **Rebirth reason:** MERIDIAN had backups in other valleys — the next sector is one of them.
+
+**How the story drips out (no cutscenes, locked):** Relay's lines, Terminal emails, and raid behaviour. Early drones are dumb scavengers; as you progress they get organised and start targeting your power — a hint that something is steering them. Relay glitches more often as you get closer to the substation.
 - After the ending the game keeps going (§8), but the player *finished* something.
 
 ## 1b. Other end-goal options (to compare)
@@ -38,7 +48,7 @@ Each works with Relay as the guide and gives rebirth a story reason.
 | D | **Restart the Foundry** | Bring Kessler Works, the giant dead steel mill, back to life | Old Foundry maintenance drone | The Foundry *becomes* your new facility |
 | E | **Signal Out** | Build a long-range transmitter tower to contact whoever is left in the world | A comms drone that heard a reply once | The answer leads to a new region |
 
-Claude's pick: **A + B combined** — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Relay's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.
+**Locked: A + B.** (Was Claude's pick: — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Relay's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.) C–E stay here as ideas for later sectors.
 
 ## 2. The campaign in four acts
 Target play time to the ending: **~15 hours** for a normal player. Times are rough targets for tuning.
@@ -46,7 +56,7 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 | Act | Name | Levels | Time | How guided | Ends with |
 |---|---|---|---|---|---|
 | 1 | **Lights On** | 1–5 | ~45 min | Fully guided, one story contract at a time | Forklift runs, first truck delivery |
-| 2 | **First Iron** | 5–12 | ~2 h | Light guidance; side contracts appear | First gun built + first co-op wave defense |
+| 2 | **First Iron** | 5–12 | ~2 h | Light guidance; side contracts appear | First gun built + first plot raid survived |
 | 3 | **Open Valley** | 12–30 | ~6–10 h | **Player's choice** — three faction paths in any order | Rank 3 with all three factions |
 | 4 | **Relight** | 30–40 | ~3–5 h | Story chain again, big goals | Relight Night → ending → New Grid |
 
@@ -61,9 +71,9 @@ All locked decisions; only the contract wording is new.
 7. **Forklift step 4** — snap the parts in; drive the first crate to the first **shipping truck**.
 
 ### Act 2 — First Iron (light guidance)
-1. **Assembly Bench** unlocks → build the **Mk1 sidearm** (receiver + Lathe barrel + Market hardware kit).
-2. **FDM Printer** unlocks → print a grip; printer power draw is the moment the **Battery** gets introduced (power lesson).
-3. Ammo bought with Cells (locked) → **first co-op wave defense** with a gun you made. This is the Act 2 climax.
+1. **FDM Printer** unlocks → print a grip; printer power draw is the moment the **Battery** gets introduced (power lesson). *(Locked: printer before Assembly Bench.)*
+2. **Assembly Bench** unlocks → build the **Mk1 sidearm** (receiver + Lathe barrel + printed grip + Market hardware kit).
+3. Ammo bought with Cells (locked) → **first plot raid**: a small, scripted drone attack on your garage, beaten with the gun you just built. This is the Act 2 climax. The co-op arena unlocks right after.
 4. Side contracts start arriving from three factions → the player **picks who to back first** (§4). This is the first real decision.
 
 ### Act 3 — Open Valley (the player decides)
@@ -75,7 +85,7 @@ The story chain returns: build the substation parts, unlock the late machines, p
 ## 3. The machine list — exact, in unlock order
 **17 production machines + 5 power + the Terminal.** **Launch with 9** (Luke: fewer than 12): the six core machines + one machine per faction, so all three paths exist on day one. The rest arrive as updates — each update is a reason for players to come back.
 
-**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, Assembly Bench, FDM Printer, Wiring Bench (Lineworkers), Round Press (Militia), Finish Booth (Haulers). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
+**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Lamplighters), Round Press (Ironbacks), Finish Booth (Switchyard). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
 
 **Update order (proposal):** 1) CNC rework + Crew together (automation update) · 2) Band Saw + armor · 3) Laser Engraver + Maker's Mark · 4) Media Blaster, Recycler, Injection Molder · 5) Metal Printer + Charge Bench with the next campaign chapter.
 
@@ -87,36 +97,55 @@ At launch the Relight chain only asks for things the 9 machines can make (guns, 
 | 2 | **Bench Mill** | Cut | Starter | 1 | Receivers, heads, plates | launch (exists) |
 | 3 | **Drill Press** | Cut (depth) | Forklift step 2 | 1 | Holes, pins | launch |
 | 4 | **Lathe** | Cut (round) | Forklift step 3 | 1 | Barrels, shafts | launch |
-| 5 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | launch |
-| 6 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | launch |
-| 7 | **Wiring Bench** *(new)* | Bench (small) | Lineworkers rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
-| 8 | **Round Press** *(new name)* | Bench (station) | Militia rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
-| 9 | **Finish Booth** | Surface | Haulers rank 1 | 3 | Paint → powder coat | launch |
-| 10 | **Band Saw** | Cut (2D) | Militia rank 2 | 3 | Armor plates | update 2 |
+| 5 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | launch |
+| 6 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | launch |
+| 7 | **Wiring Bench** *(new)* | Bench (small) | Lamplighters rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
+| 8 | **Round Press** *(new name)* | Bench (station) | Ironbacks rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
+| 9 | **Finish Booth** | Surface | Switchyard rank 1 | 3 | Paint → powder coat | launch |
+| 10 | **Band Saw** | Cut (2D) | Ironbacks rank 2 | 3 | Armor plates | update 2 |
 | 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | exists; rework = update 1 |
-| 12 | **Laser Engraver** | Surface | Haulers rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
-| 13 | Media Blaster | Surface | Haulers rank 3 | 3 | Surface prep → better finish quality | update |
+| 12 | **Laser Engraver** | Surface | Switchyard rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
+| 13 | Media Blaster | Surface | Switchyard rank 3 | 3 | Surface prep → better finish quality | update |
 | 14 | Injection Molder | Process | Level 24 | 3 | Mass polymer parts | update |
 | 15 | Recycler | Process | Level 20 | 3 | Scrapped Parts → material | update |
 | 16 | Metal Printer | Process | Act 4 story | 4 | Complex parts, transformer core | update |
 | 17 | Charge Bench | Bench | Act 4 story | 4 | Stylized charges for wave defense | update |
 
-**Power (separate track):** Generator (starter) → Battery Bank (Act 2) → Breaker Panel (Lineworkers 1, protects from flares) → Solar Array (Lineworkers 3) → Micro-Reactor (Act 4).
+**Power (separate track):** Generator (starter) → Battery Bank (Act 2) → Breaker Panel (Lamplighters 1, protects from flares) → Solar Array (Lamplighters 3) → Micro-Reactor (Act 4).
 
-> [!note] Order conflict to settle
-> The Oct 17 roster in the Decisions Log puts the Assembly Bench before the Drill Press; the Oct 18 forklift chain puts Drill Press + Lathe first and says "printers and electrical machines" come after the forklift. This page follows the newer forklift order and puts the **Assembly Bench before the printer** so the first gun (the big payoff) isn't delayed. Luke to confirm.
+> [!success] Order settled (Luke, 2026-10-19)
+> Forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench**. This replaces the Oct 17 roster order in the Decisions Log.
 
 ### Machine limits by level (locked idea, numbers proposed)
 Character level caps how many **production** machines you can place (power and Terminal don't count): Lv 1 = 3 · Lv 5 = 5 · Lv 10 = 7 · Lv 15 = 9 · Lv 20 = 11 · Lv 30 = 14 · Lv 40 = 18. Duplicates allowed (two Bench Mills) — that's a real choice.
 
 ## 4. Factions and contracts
-Three survivor groups email you at the Terminal. Names are placeholders.
+Three survivor groups email you at the Terminal. *Proposal* names, each built around one **machining focus** so backing a faction changes *how* you work, not just what you unlock.
 
-| Faction | Wants | Unlocks (rank 1 → 4) | Feel |
-|---|---|---|---|
-| **Valley Militia** | Guns, ammo, armor | Round Press → Band Saw + armor → rifles → defence kits for Relight | Combat-focused |
-| **Rail Haulers** | Logistics, finishes, volume | Finish Booth → Engraver + crates/trucks/storage room → Media Blaster + forklift upgrades → breaker gantry | Business-focused |
-| **Lineworkers** | Electrical, power | Wiring Bench + Breaker → optics/pulse accessories → Solar → transformer specs | Tech-focused |
+ELI5: each faction is a customer who cares about a different part of the craft. One wants perfect cuts, one wants beautiful finishes delivered on time, one wants clever electrical parts.
+
+### The Ironbacks — precision metal (Cut engine)
+- **Who:** the valley's militia, holed up in an old armory. Blunt, practical, pay well for quality.
+- **Machining focus:** **tight cuts.** Their contracts ask for **higher-rarity** milled, drilled and turned parts — receivers, barrels, plates. Harder drawing templates (more holes, tighter outlines) unlock with rank.
+- **Ranks:** 1 Round Press (ammo) → 2 Band Saw + armor plates → 3 rifle receivers + long barrels on the Lathe → 4 perimeter defence kits for Relight.
+- **Perk of backing them:** wider overcut warning on Cut machines for their jobs; first access to armor.
+- **Raid link:** most of their contracts arm *you* too — they're the "survive the raids" path.
+
+### Switchyard — finish, volume and delivery (Surface engine + logistics)
+- **Who:** rail and truck haulers running the old switchyard and the Rail Depot. Business-minded, deadline-driven.
+- **Machining focus:** **finish and repeatability.** Contracts want **batches** (5–20 of the same part, same finish), paint/powder-coat colours, engraving, crated and trucked. Rewards consistency over a single masterpiece.
+- **Ranks:** 1 Finish Booth → 2 Laser Engraver + storage room + bigger crates → 3 Media Blaster + forklift upgrades + second truck bay → 4 breaker gantry for Relight (heavy truck delivery).
+- **Perk of backing them:** better sell prices and Rush bonuses; trucks arrive faster.
+- **Raid link:** convoys and the Rail Depot; raids that target your crates and loading spot.
+
+### The Lamplighters — electrical and printed parts (Process engine + power)
+- **Who:** former grid line-workers who never stopped trying to get the lights back on. Idealistic, technical, Relay's favourite people.
+- **Machining focus:** **printing + wiring.** Contracts want printed housings and grips, Wiring Bench electronics (optics, battery packs, "pulse" accessories), and power gear. Fewer metal cuts, more puzzle-like wiring and print settings.
+- **Ranks:** 1 Wiring Bench + Breaker Panel → 2 optics + pulse accessories → 3 Solar Array + battery upgrades → 4 transformer specs for Relight.
+- **Perk of backing them:** machines draw less power; flare storms hurt you less.
+- **Raid link:** later raids go for your power; the Lamplighters' gear is how you keep the lights on during one.
+
+All three are required for Act 4, so the choice is **order and depth**. A player who backs the Ironbacks first becomes a precision machinist early; Switchyard first becomes a trader; Lamplighters first becomes the power/tech player.
 
 **Contract types:**
 - **Story** — one at a time, drives the acts, always pinned.
@@ -149,11 +178,30 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 |---|---|---|
 | **Flare storm** | Sky flickers; power surges trip unprotected machines | Teaches the Breaker Panel; solar output boosted after |
 | **Supply convoy** | Train at the Rail Depot sells rare stock / discounts for a few minutes | Reason to visit the hub |
-| **Drone incursion** | Drones push toward the hub; nearby players defend together | Reuses wave-defense code in the open world |
+| **Plot raid** | Drones attack your workshop (§6b) | The main combat in your own space |
 | **Walk-in survivor** | An NPC shows up at your garage with a personal request | Story flavour, rep |
 | **Market swing** | One product family pays more today | Gives sell-vs-contract decisions |
 
 *Proposal:* events start in Act 2, max one at a time, and none can destroy player items.
+
+## 6b. Plot raids (Locked: drones attack your plot)
+Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger, harder mode with better rewards; **raids** are the frequent, small fights at home.
+
+**How a raid works (*proposal*):**
+1. **Warning first.** Relay chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
+2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
+3. **What they go for:** your **generators/power**, then **machines**, then **crates** at the loading spot. Never the inventory.
+4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
+5. **If you win:** **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
+6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix with a short hold-to-repair (or a small part from the Wiring Bench later). A raided crate loses a little of its value. **No item is ever deleted.**
+
+**Defences (later, as products):** turrets (Ironbacks), shield/jammer pylons (Lamplighters), reinforced doors and crate cages (Switchyard), and **Crew** can man a turret.
+
+**Pacing:** first raid is scripted (Act 2 climax). After that, roughly one raid per 20–30 minutes of play, scaling with level and Relight progress; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
+
+**Story link:** early raids are scavenger drones; mid-game they target power on purpose; after the substation powers up, MERIDIAN's drones arrive in formation — Relight Night is the biggest raid of all.
+
+ELI5: every so often robots try to break into your shop. You get a warning, you grab the gun you made, and you defend it. If they win, your machines just need a quick fix — you never lose your stuff.
 
 ## 7. When the player gets to decide
 - **0–45 min (Act 1): no choices.** One goal at a time; learn the mill, drill, lathe, snap.
@@ -183,33 +231,34 @@ flowchart TD
   F1 --> DP[Drill Press]
   DP --> LA[Lathe]
   LA --> FK[Forklift runs<br/>first truck]
-  FK --> AB[Assembly Bench<br/>Mk1 sidearm]
-  AB --> PR[FDM Printer + Battery]
-  PR --> WD[First wave defense]
+  FK --> PR[FDM Printer + Battery]
+  PR --> AB[Assembly Bench<br/>Mk1 sidearm]
+  AB --> WD[First plot raid]
   WD --> CH{Pick a faction first}
-  CH --> MI[Militia<br/>Round Press, Band Saw, armor]
-  CH --> HA[Haulers<br/>Finish Booth, Engraver, logistics]
-  CH --> LW[Lineworkers<br/>Wiring Bench, Breaker, Solar]
+  CH --> MI[Ironbacks<br/>precision cuts, ammo, armor]
+  CH --> HA[Switchyard<br/>finishes, batches, logistics]
+  CH --> LW[Lamplighters<br/>printing, wiring, power]
   MI --> R3[Rank 3 with all three]
   HA --> R3
   LW --> R3
   R3 --> A4[Act 4: Metal Printer, Charge Bench<br/>substation parts]
-  A4 --> RN[Relight Night]
-  RN --> NG[Ending → New Grid rebirth]
+  A4 --> RN[Relight Night<br/>substation powers up]
+  RN --> MR[MERIDIAN wakes<br/>shut down its core]
+  MR --> NG[Ending → New Grid rebirth]
 ```
 
 ## 10. Open decisions for Luke
-1. End goal: A–E in §1b, or the A + B combo?
-2. Three factions — yes, and names?
-3. The launch 9 in §3 — right set?
-4. Assembly Bench before the printer (see the note in §3)?
-5. Open-world drone incursions at the hub, or keep all combat behind the teleport?
-~~Companions~~ (Crew + Relay) · ~~Skill trees~~ (four, maxable) · ~~Launch size~~ (fewer than 12) — answered 2026-10-19.
+1. Faction names and focuses in §4 — keep, rename, or swap focuses?
+2. The launch 9 in §3 — right set?
+3. Raid details in §6b: the warning that waits for your machine view, the Peaceful toggle, "knocked offline, never destroyed" — OK?
+4. A final name for Relay (whenever you like).
+~~End goal~~ (A + B) · ~~Companions~~ (Crew + Relay) · ~~Skill trees~~ (four, maxable) · ~~Launch size~~ (fewer than 12) · ~~Printer vs Assembly Bench~~ (printer first) · ~~Drone attacks~~ (on your plot) — answered 2026-10-19.
 
 ## How this changes the roadmap (once locked)
 - Phase B3 (tutorial) uses Act 1's story contracts and Relay.
 - Phase D (forklift) = Act 1 steps 4–7.
-- Phase E adds the FDM Printer + Battery to the first-gun phase.
+- Phase E becomes FDM Printer + Battery → Assembly Bench → first gun.
+- Phase F (combat) starts with **plot raids** (weapon framework + drones at home), then the co-op arena reuses them.
 - Old Phase J ("Progression") is replaced by this page: character level + machine cap + Trades + factions get their own phase after wave defense.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] · [[AI & Game Workspace/Game Design/Products Catalog]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]

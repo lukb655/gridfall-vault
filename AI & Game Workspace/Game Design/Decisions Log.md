@@ -41,7 +41,10 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Companions:** hired **Crew** + **Relay**, the drone guide (2026-10-19).
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
-- Campaign has a real end goal; "Relight" is liked, alternatives being compared — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
+- **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
+- "Relay" is a working name for the drone guide (2026-10-19).
+- **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
+- **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 
 ## Materials and items
 - **All materials are bought** at the Terminal Market; no gathering (2026-10-17).
