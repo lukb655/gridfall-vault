@@ -8,10 +8,12 @@ tags: [status]
 
 What exists in the game today and how well it's been checked. Last reviewed **2026-10-18** (Claude, against the game repo).
 
-- Game code: `lukb655/ROBLOXGAME101226`, **`main` = `9909a48`** (PR #3, 2026-10-18).
-- Open branch: `feature/bench-mill-models` (task 5a: Blender build script + exported models, `a813b33`) — not merged; models not yet imported into Studio.
-- Offline logic tests: **115 / 115** on `main`.
-- Old branches (`milestone/*`, `feature/economy-core`, `feature/inventory-economy`, `fix/shutdown-save`, …) are all merged or superseded — safe to delete on GitHub.
+- Game code: `lukb655/ROBLOXGAME101226`, **`main` = `c28f025`** (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
+- Scripts now load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), not Studio Script Sync. LocalScripts end in `.client.luau`. The Rojo switch is **not Studio-tested yet**.
+- Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
+- Open branch: `fix/claude-md` (CLAUDE.md fixes, docs only).
+- Old feature branches were deleted on GitHub on 2026-10-18 after they merged (nothing was lost; `main` has all of it).
+- Offline logic tests: 115 / 115 at `9909a48`; not re-run since.
 
 Status words: **Planned** · **Implemented** (code exists) · **Offline-tested** · **Studio-tested** (by Luke unless noted) · **Player-tested** (someone new played it).
 
@@ -36,9 +38,8 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 ## In progress
 | Work | Status |
 |---|---|
-| **5a** Bench Mill, Mk1 Receiver, Metal Billet, Scrapped Part models | Built + exported to `C:\Users\mlj25\Documents\GRIDFALL\Models` — **Luke imports into Studio next** |
-| **5b** `MachiningService` + Bench Mill placeable | Planned |
-| **5c** Bench Mill 3D view, controls, HUD, finish reveal | Planned |
+| **5a–5c** Bench Mill models, `MachiningService` + placeable, 3D view, picker, pause menu, finish reveal, mill sounds v2 | Merged; Luke playtested ("pretty fun", Phase A gate passed). The table above still needs a full re-review. |
+| Rojo switch | Merged (PR #8); Luke to playtest with Rojo connected |
 
 ## Not started (designed)
 Front door screens + save slots + tutorial, HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].

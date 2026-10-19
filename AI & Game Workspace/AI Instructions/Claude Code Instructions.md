@@ -14,7 +14,7 @@ Build GRIDFALL as a maintainable, playable Roblox game — not a prototype that 
 - One task per chat. **Warn Luke first** if a request bundles too much for one chat.
 - Work from a clone of `lukb655/ROBLOXGAME101226`. Branch each task off the latest `origin/main` (or off the previous unmerged task's branch, and say so).
 - Implement → offline tests → commit on a **feature branch** → **push the branch** → give Luke the PowerShell commands to switch to it → write the Studio checklist in [[AI & Game Workspace/Game Design/Test Plans]].
-- Luke playtests in Studio (Script Sync loads the branch). When it passes he merges, or tells Claude to merge (Claude opens the PR with `gh api` and merges with a merge commit).
+- Luke playtests in Studio (**Rojo** loads the branch, since 2026-10-18). When it passes he merges, or tells Claude to merge (`gh pr create --fill`, then `gh pr merge --squash --delete-branch`). The game repo's `CLAUDE.md` holds the full rules.
 - Never push to `main` directly, force-push, or reset anyone's branch. Don't load scripts into Studio and don't playtest unless Luke asks (saves credits).
 - When Luke tells Claude to do something, do it without asking permission again.
 - Technical change notes + progress log go in the game repo's `docs/GSD.md` in the same commit. Vault updates (status, roadmap, decisions, Session Log, Current State) at milestones or when Luke asks.
