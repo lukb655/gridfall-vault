@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-19 (morning) — vault caught up, progression draft
+- **Done (Luke + Claude Code, last night):** Rojo switch, Claude Code config, Phase B1 loading + start screen (game PRs #8–#10). Luke: "the front door works."
+- **Done (Claude):** status pages updated for B1; new draft [[AI & Game Workspace/Game Design/Progression & Campaign]] (end goal, 4 acts, 17-machine order, factions, contracts, Trades, Crew, events).
+- **Resume here:** B2 save slots tonight; Luke answers the open decisions on the progression page.
+
 ## 2026-10-18 (evening, later) — forklift repair chain, room sizes
 - **Decided (Luke):** each forklift repair step uses a separate machine — E-Forge + mill (cylinder head) → Drill Press (holes) → Lathe (axle shaft) → assemble; then printers and electrical machines. Forklift parts snap in with a glowing guide (no Assembly Bench; reused for upgrades). Rooms one standard size, some special rooms bigger; hallways room-sized (a plot expansion, presented as hallways).
 - **Done (Claude):** Facility Rooms & Logistics, Game Direction, Decisions Log, Roadmap (new Phase D: forklift repair chain; later phases renumbered), Current State; merged (PR #9).

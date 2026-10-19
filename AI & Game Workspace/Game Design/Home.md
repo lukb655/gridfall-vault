@@ -18,6 +18,7 @@ The master outline. Every page in the vault is one click from here.
 
 ## Design (what the game is)
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
+- [[AI & Game Workspace/Game Design/Progression & Campaign]] — *draft:* end goal, acts, machine unlock order, factions, skill trees, events.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
 - [[AI & Game Workspace/Game Design/UI & Screens]] — loading / main screen, save slots, tutorial, HUD, Electricity screen.

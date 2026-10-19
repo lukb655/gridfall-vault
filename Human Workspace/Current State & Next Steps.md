@@ -1,11 +1,15 @@
 # Current State & Next Steps
 
-Updated 2026-10-18 (Claude, afternoon).
+Updated 2026-10-19 (Claude, morning).
 
 > [!summary] GRIDFALL in one minute
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives. Your workshop grows with premade rooms; a forklift moves crates to shipping trucks. You test what you built in **PvE wave defense** and on a **test range** — **no PvP**. Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
 
-## New today (2026-10-18)
+## New (2026-10-19)
+- **Front door works:** loading screen + start screen merged (game PR #10). Rojo is in use.
+- **Draft progression + campaign** for review → [[AI & Game Workspace/Game Design/Progression & Campaign]]: an end goal (relight the Kessler Substation), 4 acts, the exact 17-machine unlock order, factions, skill trees, crew, events. All *proposal* until you lock it.
+
+## New (2026-10-18)
 - **More products:** weapons, ammunition, armor, accessories, explosives and more → [[AI & Game Workspace/Game Design/Products Catalog]].
 - **No PvP.** **Wave defense first**, then a **test range** that reuses it → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]].
 - **Premade rooms** (storage, display, power, assembly, paint…), **crates, forklift, shipping trucks** → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]].
@@ -14,16 +18,14 @@ Updated 2026-10-18 (Claude, afternoon).
 - The vault was combed: outdated and duplicate pages removed, every remaining page updated.
 
 ## Where things stand
-- Game `main` = `9909a48`: buy-don't-gather, plot garage and `MachiningRules` are all merged. 115 offline tests pass.
-- **Task 5a:** Bench Mill, Mk1 Receiver, Metal Billet and Scrapped Part models are built and exported (branch `feature/bench-mill-models`). Not yet in Studio.
+- Phase A (Bench Mill) passed its gate. Phase B1 (loading + start screen) merged. Rojo loads scripts now.
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** check the exported files survived the crash, then import them into Studio → checklist in [[AI & Game Workspace/Game Design/Test Plans]]. Turn on runtime mesh editing in Game Settings › Security.
-2. **Claude:** check the imported models, then **5b** (server) and **5c** (3D mill view) → playtest the Bench Mill.
-3. **Phase B:** loading screen, main screen, save slots, popup tutorial.
-4. **Phase C:** HUD refresh + Electricity screen.
-5. **Phase D:** forklift repair chain (Drill Press, Lathe, snap assembly) → **Phase E:** Assembly Bench + first gun → wave defense → test range → rooms + logistics → more products.
+1. **Tonight:** B2 — save-slot / plot menu (3 slots, load / delete / save, autosave). PLAY on the start screen points at it.
+2. **You:** answer the open decisions at the bottom of [[AI & Game Workspace/Game Design/Progression & Campaign]].
+3. B3 tutorial (built from Act 1 of the campaign) → B4 menu tabs → B5 smaller plot.
+4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain.
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Answered today (2026-10-18)

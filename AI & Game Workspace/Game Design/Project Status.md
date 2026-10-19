@@ -8,7 +8,7 @@ tags: [status]
 
 What exists in the game today and how well it's been checked. Last reviewed **2026-10-18** (Claude, against the game repo).
 
-- Game code: `lukb655/ROBLOXGAME101226`, **`main` = `c28f025`** (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
+- Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #10** (start screen, 2026-10-19). PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
 - Scripts now load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), not Studio Script Sync. LocalScripts end in `.client.luau`. The Rojo switch is **not Studio-tested yet**.
 - Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
 - Open branch: `fix/claude-md` (CLAUDE.md fixes, docs only).
@@ -39,10 +39,11 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Work | Status |
 |---|---|
 | **5a–5c** Bench Mill models, `MachiningService` + placeable, 3D view, picker, pause menu, finish reveal, mill sounds v2 | Merged; Luke playtested ("pretty fun", Phase A gate passed). The table above still needs a full re-review. |
-| Rojo switch | Merged (PR #8); Luke to playtest with Rojo connected |
+| Rojo switch | Merged (PR #8); in use since — Phase B1 was built and tested through it |
+| **B1** Loading screen (`ReplicatedFirst/LoadingScreen`) + start screen (`Client/StartScreen`: PLAY / SETTINGS placeholder / UPDATES from `Data/Updates`) | Merged (PR #10, 2026-10-19); Luke playtested ("front door works"). PLAY goes straight into the game until B2. |
 
 ## Not started (designed)
-Front door screens + save slots + tutorial, HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
+Save slots (B2, next), tutorial, HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Known issues / risks
 - Server clocks can differ by seconds between servers; a timed job may finish slightly early/late after a server hop.
