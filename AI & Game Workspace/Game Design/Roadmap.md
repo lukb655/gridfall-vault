@@ -25,11 +25,11 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 
 ## Phase A — Bench Mill playable ← **now**
 - [x] **5a** Blender models (Bench Mill, Mk1 Receiver, Metal Billet, Scrapped Part) built and exported — branch `feature/bench-mill-models`
-- [ ] **5a, last step (Luke):** import the FBX files into Studio (Import 3D, scale = Stud) into a `Models` folder → Claude checks names, sizes, pivots
-- [ ] **Luke, once:** Game Settings › Security — allow scripts to build/reshape meshes at runtime (needed for the carved billet)
-- [ ] **5b** Server: `MachiningService` (remotes, sessions, power, inventory), Bench Mill placeable + blueprint
-- [ ] **5c** Client: 3D machine view, controls (gamepad / keyboard / touch), thin HUD, finish reveal, new intro contracts
-- [ ] **Playtest gate:** fun on the 10th receiver? Does skill visibly change rarity?
+- [x] **5a, last step (Luke):** import the FBX files into Studio (Import 3D, scale = Stud) into a `Models` folder → Claude checks names, sizes, pivots
+- [x] **Luke, once:** Game Settings › Security — allow scripts to build/reshape meshes at runtime (needed for the carved billet)
+- [x] **5b** Server: `MachiningService` (remotes, sessions, power, inventory), Bench Mill placeable + blueprint
+- [x] **5c** Client: 3D machine view, controls (gamepad / keyboard / touch), thin HUD, finish reveal, new intro contracts
+- [x] **Playtest gate:** fun on the 10th receiver? Does skill visibly change rarity?
 
 ## Phase B — Front door
 - [ ] Loading screen + main opening screen
