@@ -1,6 +1,6 @@
 ---
 title: Decisions Log
-date: 2026-10-18
+date: 2026-10-19
 tags: [decisions]
 ---
 
@@ -16,6 +16,20 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
+
+## Setting and art direction (2026-10-19)
+- **Identity: Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal; not a generic tycoon, survival or sci-fi look — [[AI & Game Workspace/Game Design/Art Direction & World]].
+- **Style hierarchy:** foundation Industrial Americana + Industrial Retro-Futurism; primary Cassette Futurism (technology) and Retro Technical Publishing (graphics); secondary Neo-Brutalism (UI/graphic design only), Atompunk (legacy/experimental, old brands), Solarpunk (restoration, renewables); selective Y2K (advanced tech accents); supporting VHS / analog / retro comic (story media, loading, promo — never over gameplay).
+- **Ten visual consistency rules** (function before decoration … references inspire, never copy) on the Art Direction page.
+- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler), an **old middle-class farming town** with tech that doesn't exist yet. Appalachian details only as local flavour.
+- **The Brownout is in the late 2030s** (was 2079); the game is ~20 years later. **Survivors** stays; the theme is **shops working together** (2026-10-19).
+- **Tech-tier ladder:** atompunk legacy → cassette-futurist shop gear → Y2K-accented high tier; solarpunk = restored power (2026-10-19).
+- **House style:** one GRIDFALL theme applied consistently to **all models, the map and the UI**; every prop must fit a late-2030s farm town (or be rebuilt from what did) and stay **Roblox-simple, not realistic** (2026-10-19).
+- **Safety orange `#FF7A1A` stays** in any palette (2026-10-19).
+- Old neon/sci-fi reference images and Meshy drafts **deleted**; new references will be made (2026-10-19).
+- **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
+- **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
+- **Palette:** Luke picks from options A / B / C on the Art Direction page; Field Unit UI colours stay meanwhile.
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -36,6 +50,18 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **CNC Mill** (`CncMill`, "Kestrel VM-1 CNC") keeps its Materials / Parts screen with locked entries until its rework (2026-10-15).
 - One shared **Scrapped Part** item for every failed part; a **Recycler** later returns material (2026-10-17).
 - Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; destroying refunds materials, not the blueprint; machines cost only their blueprint (2026-10-15/17).
+
+## Progression (2026-10-19)
+- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
+- **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
+- **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
+- **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
+- **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
+- **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
+- **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
+- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
+- **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
+- **Factions:** the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
 - **All materials are bought** at the Terminal Market; no gathering (2026-10-17).
@@ -100,6 +126,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = a farming-town Home District; Brownout late 2030s | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |

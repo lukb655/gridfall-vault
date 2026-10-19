@@ -1,6 +1,6 @@
 ---
 title: Roadmap
-date: 2026-10-18
+date: 2026-10-19
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
@@ -23,7 +23,7 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 - Direction v2 task 1: Bench Mill spec — [[AI & Game Workspace/Game Design/Bench Mill Spec]].
 - Task 2: buy, don't gather (PR #1) · Task 3: plot garage + Mail history (PR #2) · Task 4: `MachiningRules` + 115 offline tests (PR #3). All on `main` (`9909a48`).
 
-## Phase A — Bench Mill playable ← **now**
+## Phase A — Bench Mill playable ✅ (gate passed 2026-10-18)
 - [x] **5a** Blender models (Bench Mill, Mk1 Receiver, Metal Billet, Scrapped Part) built and exported — branch `feature/bench-mill-models`
 - [x] **5a, last step (Luke):** import the FBX files into Studio (Import 3D, scale = Stud) into a `Models` folder → Claude checks names, sizes, pivots
 - [x] **Luke, once:** Game Settings › Security — allow scripts to build/reshape meshes at runtime (needed for the carved billet)
@@ -31,14 +31,16 @@ The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates a
 - [x] **5c** Client: 3D machine view, controls (gamepad / keyboard / touch), thin HUD, finish reveal, new intro contracts
 - [x] **Playtest gate:** fun on the 10th receiver? Does skill visibly change rarity?
 
-## Phase B — Front door
-- [ ] Loading screen + main opening screen
-- [ ] Save-slot menu: **3 slots**, load / delete / save on command (Lumber Tycoon style); safety autosave every 5 min + on machine placement; migrate each player's current save into slot 1; Shop tab
+## Phase B — Front door ← **now**
+Split into B1–B5 (2026-10-18).
+- [x] **B1** Loading screen + main opening screen (PLAY / SETTINGS / UPDATES) — PR #10, merged 2026-10-19, Luke playtested
+- [ ] **B2** (next, 2026-10-19 evening) Save-slot / plot menu: **3 slots**, load / delete / save on command (Lumber Tycoon style); safety autosave every 5 min + on machine placement; migrate each player's current save into slot 1; Shop tab
 - [ ] Popup tutorial (controls + basic idea); contracts unlock only after it's done
 - [ ] Stats / information / settings tabs in the menu (later in this phase or after)
 - [ ] Smaller base plot (resize the ring and garage before rooms exist)
 
 ## Phase C — HUD refresh + power
+- Look follows [[AI & Game Workspace/Game Design/Art Direction & World]] (neo-brutalist layout, Field Unit colours until the final palette is approved).
 - [ ] Side bar down to Inventory + Build with cartoony icons (same Field Unit colours) and control tips on the left; remove the Contracts and Shop buttons
 - [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)
 - [ ] Top-center multi-bar: Electricity (supply vs demand, cartoony, opens a detail panel) + settings gear
@@ -79,6 +81,7 @@ The broken forklift teaches one machine per step — [[AI & Game Workspace/Game 
 - [ ] E-Forge heat-treat tab; CNC rework (programs from hand-made parts); Recycler; Band Saw, Media Blaster, Engraver, printers
 
 ## Phase J — Progression
+Being redesigned: [[AI & Game Workspace/Game Design/Progression & Campaign]] (draft 2026-10-19).
 - [ ] Character level + per-level machine limit + unlock table
 - [ ] Battery (charges from spare grid power); later reactor / solar / wind; panels and breakers
 - [ ] Facility tier 2 + voluntary rebirth
