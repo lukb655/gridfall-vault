@@ -12,7 +12,7 @@ aliases: [Art Direction, Visual Identity, Style Guide, Visual Style Guide, World
 > [!abstract] Identity
 > **Alternate-History American Industrial Retro-Futurism.** A recognizable American world of towns, machine shops, rail, ports and power plants — shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal. Familiar and grounded, never a generic sci-fi or survival look.
 
-ELI5: picture a normal American factory town, but its technology took a different path — chunky 1980s-style control panels, old atomic-age brand logos, some new solar gear going up — and every machine looks like a real thing someone built and services.
+ELI5: picture an old middle-class American farm town — main street, feed store, grain elevator, pole barns — that got tech we don't have yet right before the grid went down in the late 2030s. Twenty years on, people are still patching that tech with chunky, cassette-era-style parts. Every prop should look like it belongs in that town in that time, and stay simple enough for Roblox.
 
 ## 1. Style hierarchy
 The styles are **tools with jobs**, not equal layers on every asset. Pick the one that owns the job; borrow from others only as accents.
@@ -28,7 +28,7 @@ The styles are **tools with jobs**, not equal layers on every asset. Pick the on
 | Selective | **Y2K Futurism** | High-tier / advanced digital | Advanced electronics, high-tier or experimental machines, corporate tech, special digital interfaces: chrome, translucent plastic, metallic gradients, rounded forms as **accents** | Apply chrome and gloss everywhere |
 | Supporting | **VHS / analog media + retro comic art** | Story and marketing | Recovered recordings, briefings, loading screens, promo/lore art, historical documents; occasional scanline or printed-comic texture | Run distortion over normal gameplay or any manufacturing screen |
 
-**Tech-tier read (*proposal*):** worn atompunk legacy gear → working cassette-futurist shop gear → clean Y2K-accented high tier, with solarpunk marking restored power. Visual sophistication tells the player how advanced a machine is.
+**Tech-tier ladder (locked 2026-10-19):** worn atompunk legacy gear → working cassette-futurist shop gear → clean Y2K-accented high tier, with solarpunk marking restored power. Visual sophistication tells the player how advanced a machine is.
 
 ## 2. Consistency rules
 1. **Function before decoration.**
@@ -44,12 +44,39 @@ The styles are **tools with jobs**, not equal layers on every asset. Pick the on
 
 Kept from earlier rules: never show state by colour alone (add icon or text); no tiny fake text or real brand marks; products stay fictional and abstract.
 
-## 3. Palette (draft — not final)
-- **Base:** charcoal, concrete gray, muted earth tones, aged cream.
-- **Accent:** safety orange.
-- **Indicators:** restrained amber and green (orange/amber = heat, working, warning; green = powered, ready).
-- **Regional / renewal accents:** blues, teals and greens for coast and restored energy sites.
-- The locked **Field Unit** UI colours (olive, graphite, safety orange, `Client/Theme.luau`) already sit inside this range and stay in use until Luke approves final values. **Final hex values get written here only after review.**
+## 2b. The GRIDFALL house style (Luke, 2026-10-19)
+The styles above are ingredients. **GRIDFALL needs its own recognizable theme**, applied the same way to **every model, the whole map and all UI** — not a mix that changes from asset to asset.
+
+**Time and place check — every prop:**
+- **Buildings:** lots of **old middle-class farming-town** architecture — brick main streets, feed and hardware stores, grain elevators, co-ops, farmhouses, barns, metal pole barns, water towers, small factories and garages.
+- **Technology:** things that **don't exist yet** but would by the **late 2030s**, built right before the Brownout and **patched for ~20 years** since. It shows repairs, adapters and swapped parts; only high-tier gear looks factory-fresh.
+- **Ask of every prop:** *would this exist in a late-2030s American farm town, or be rebuilt from what did?* If not, change it.
+
+**Roblox-simple, not realistic:**
+- Big readable shapes first; chamfers instead of fine curves; few parts per prop.
+- Detail only where it tells the player something (a handle, a lamp, a hazard stripe); no cable spaghetti, tiny screws or fake text.
+- One shared palette texture; stylized, not photoreal — closer to a toy model of the real thing than a CAD copy.
+
+**One shared kit (*proposal* — build before the next model batch):**
+- A small set of repeated details used everywhere: panel/trim profile, bolt and rivet style, status lamp, hazard stripe, label plate, handle, vent. Built once as a shared Blender script module so every model uses the same pieces.
+- The same kit's shapes and colours drive map props and UI (frames, icons, buttons), so a lamp in the world, on a machine and on the HUD look like one object.
+- **Gate:** no new model, map piece or UI screen merges until it passes this section and §2.
+
+## 3. Palette — choose one (Luke picks; orange is fixed)
+**Locked:** our safety orange **`#FF7A1A`** (`Theme.ACCENT`, 255 122 26) stays in every option. Indicators stay amber = heat / warning, green = powered / ready, never colour alone. Rarity colours are unchanged. The current **Field Unit** colours stay in use until Luke picks.
+
+| Role | **A — Workshop Classic** | **B — Field Unit Evolved** | **C — Farm Town** |
+|---|---|---|---|
+| Feel | Neutral shop floor: concrete, charcoal, cream | Today's olive look, warmed up | Barn, brick and sky; most "small town" |
+| Dark base | Charcoal `#2B2D2F` | Graphite `#33373B` | Charcoal `#2E2A27` |
+| Mid base | Concrete gray `#8A8D8F` | Olive `#5B6142` | Barn red-brown `#7A3B2E` |
+| Light / paper | Aged cream `#E8DFC8` | Sand `#CBBF9A` | Aged cream `#EDE3CC` |
+| Earth tone | Rust brown `#6B5A45` | Olive drab `#4B5039` | Field tan `#B59A6A` |
+| Accent | Safety orange `#FF7A1A` | Safety orange `#FF7A1A` | Safety orange `#FF7A1A` |
+| Indicators | Amber `#F2A900` · Green `#5FBF4A` | Amber `#F2C230` · Green `#7FD36B` | Amber `#F2A900` · Green `#5FBF4A` |
+| Renewal / coast extra | Teal `#3E7C7F` | Teal `#3E7C7F` | Sky teal `#4F8A8B` |
+
+After the pick: write the final values here, then update `Client/Theme.luau` and the Blender palette texture (`GF_Palette.png`) together in one task.
 
 ## 4. Guidance by area
 
@@ -57,7 +84,7 @@ Kept from earlier rules: never show state by colour alone (add icon or text); no
 - Look **manufacturable and serviceable:** access panels, fasteners, cable glands, nameplates, handwheels, guards, vents.
 - Controls are **cassette-futurist:** physical switches, chunky buttons, status lamps, analog dials, small CRT-style readouts with large readable numbers.
 - Each machine has its own silhouette; shared family details (paint, trim, lamp style) tie them together.
-- Existing models (Bench Mill, E-Forge, Generator, Terminal) **stay as built**; the Bench Mill's LED rings already read as status lamps. Future passes lean toward lamps/dials over light strips — no rebuild required.
+- The Bench Mill model **stays as built** for now (its LED rings read as status lamps). Once the shared kit exists, every machine — including today's placeholder E-Forge, Generator and Terminal — is checked against §2b and rebuilt where it doesn't match.
 
 ### Environments
 - **Low- and mid-rise** American towns, not skyscraper skylines. Larger industrial and research facilities where they belong.
@@ -76,7 +103,7 @@ Kept from earlier rules: never show state by colour alone (add icon or text); no
 
 ### Concept art, loading screens, marketing
 - Atompunk ads, technical-catalog layouts, retro comic and VHS treatments fit here — the strongest place for the secondary styles.
-- Concept images are **inspiration only**; every in-game asset still goes through the Blender pipeline.
+- Concept images are **inspiration only**; every in-game asset still goes through the Blender pipeline. The old neon/sci-fi references and Meshy drafts were deleted 2026-10-19; new references get made for this direction.
 
 ## 5. The world
 
@@ -84,7 +111,7 @@ Kept from earlier rules: never show state by colour alone (add icon or text); no
 A **fictionalized United States** players will eventually travel across. A **persistent workshop is home**; missions and contracts introduce other places, problems, materials and infrastructure.
 
 ### Home District — the MVP setting
-A **middle-class American industrial town**: residential streets, a downtown with brick storefronts, garages and repair shops, an industrial park, rail, a dark substation, and your modest garage workshop. All current and near-term work (plots, garage, rooms, raids, arena, the Relight campaign) lives here.
+A **middle-class American farming town** with an industrial edge: residential streets, a brick main street, feed store and co-op, grain elevator and barns, garages and repair shops, an industrial park, rail, a dark substation, and your modest garage workshop. All current and near-term work (plots, garage, rooms, raids, arena, the Relight campaign) lives here.
 - The current name for this area is **Kessler** (Kessler Valley, Kessler Substation — see [[AI & Game Workspace/Game Design/Progression & Campaign]]). Appalachian steel-and-rail details may stay as **local flavour**, but they are not the identity of the whole game.
 
 ### Future regions — ideas, **not approved production content**
@@ -99,14 +126,15 @@ A **middle-class American industrial town**: residential streets, a downtown wit
 
 ### Story boundaries
 - The **cause of the industrial decline, the tech history and the national storyline stay open** beyond what is already locked.
-- Already locked (2026-10-19): the Relight + MERIDIAN campaign, Merv, the three factions, the dark substation. How the **Brownout** fits the new identity is an open decision below.
+- Already locked (2026-10-19): the Relight + MERIDIAN campaign, Merv, the three factions, the dark substation.
+- **The Brownout: late 2030s** (was 2079). The game takes place about 20 years after. Tech built up to the Brownout is "future" to us but old and patched to the player.
+- **Survivors stays.** The world is hard, but the theme is **shops working together**: neighbours, factions and other workshops trade, help in raids and depend on each other's parts. Survival through cooperation and repair, not ruin and despair.
 
 ## 6. Open decisions for Luke
-1. **Brownout date (2079).** A far-future date fights an *alternate-history* retro look. *Proposal:* drop the year, or move the divergence into the past so the tech froze around the cassette era.
-2. **How dark is the world?** The old text says the grid "shut down for good", a derelict valley and *survivors*. The new direction wants functioning, familiar towns with decline *and* renewal. *Proposal:* the Brownout becomes a long, severe grid failure that hollowed out industry, but towns, businesses and neighbours still exist; contract senders become locals/clients rather than survivors. (Terminal code text says "survivors" — a later code pass if this changes.)
-3. **Region names and whether rebirth sectors = regions.**
-4. **Final palette values** (section 3), and whether olive stays as the UI base.
-5. **Tech-tier visual ladder** (section 1 proposal).
-6. **Retire the old neon/sci-fi reference images** as mood boards, or keep them? (They predate this direction.)
+1. **Palette:** pick A, B or C (§3); orange is fixed.
+2. **Region names** and whether rebirth sectors = regions — later.
+3. **House-style kit** (§2b): approve building the shared kit before the next model batch.
+
+Answered 2026-10-19: Brownout moved to the **late 2030s**; **survivors** stays, with shops working together; tech-tier ladder locked; old neon references and generated models deleted (new ones will be made).
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/UI & Screens]] · [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] · [[AI & Game Workspace/References/Reference Library]] · [[AI & Game Workspace/Game Design/Progression & Campaign]]

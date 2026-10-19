@@ -5,7 +5,8 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 ## 2026-10-19 (evening) — visual identity + world
 - **Decided (Luke):** authoritative theme update — Alternate-History American Industrial Retro-Futurism, the style hierarchy, ten consistency rules, a multi-region American world with a compact Home District for the MVP; gameplay and scope unchanged.
 - **Done (Claude):** new [[AI & Game Workspace/Game Design/Art Direction & World]]; updated Game Direction (setting), Decisions Log, UI & Screens, Asset Generation Workflow, Reference Library, Home, Claude Code Instructions, Progression & Campaign (note only), Roadmap (Phase C note), Current State. Branched off `claude/progression-v1` (unmerged) to avoid conflicts. Game repo: notice at the top of `docs/GSD.md` pointing to the vault.
-- **Resume here:** merge `claude/progression-v1` then `claude/visual-identity`; answer the open questions on the Art Direction page §6.
+- **Answered (Luke, same evening):** Brownout late 2030s; survivors stays with shops working together; farming-town Home District with future tech; tech-tier ladder locked; one consistent house style across models, map and UI, period-right and Roblox-simple; keep our orange; delete old neon references (done).
+- **Resume here:** merge `claude/progression-v1` then `claude/visual-identity`; pick palette A / B / C.
 
 ## 2026-10-19 (morning) — vault caught up, progression draft
 - **Done (Luke + Claude Code, last night):** Rojo switch, Claude Code config, Phase B1 loading + start screen (game PRs #8–#10). Luke: "the front door works."

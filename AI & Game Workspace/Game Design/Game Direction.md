@@ -16,10 +16,10 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFAL
 
 ## Setting, look and tone → [[AI & Game Workspace/Game Design/Art Direction & World]]
 - **Identity (2026-10-19):** **Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world of towns, machine shops, rail, ports and power plants, shaped by manufacturing, repair culture, industrial decline and technological renewal. Industrial Americana is the foundation; Cassette Futurism shapes the tech, Retro Technical Publishing the part/assembly graphics; Neo-Brutalism (UI), Atompunk, Solarpunk, Y2K and VHS are used on purpose in their own places. The style hierarchy and rules live on the Art Direction page only.
-- **Home District (MVP):** a middle-class American industrial town — currently named **Kessler**, with its dark substation, rail and your garage workshop. Appalachian steel-and-rail details can stay as local flavour, not the whole game's identity. Other American regions are future ideas, not MVP scope.
-- **The Brownout:** an AI-run grid failure that caused the decline; it leads to the locked Relight + MERIDIAN campaign ([[AI & Game Workspace/Game Design/Progression & Campaign]]). Its **date (was 2079), severity and the wider history are open** — see Art Direction §6.
+- **Home District (MVP):** an old middle-class American **farming town** with an industrial edge — currently named **Kessler**, with its dark substation, rail and your garage workshop. Appalachian steel-and-rail details can stay as local flavour, not the whole game's identity. Other American regions are future ideas, not MVP scope.
+- **The Brownout (late 2030s):** an AI-run grid failure that caused the decline; the game is set ~20 years later, with pre-Brownout tech that is "future" to us but old and patched to the player. It leads to the locked Relight + MERIDIAN campaign ([[AI & Game Workspace/Game Design/Progression & Campaign]]).
 - **Power is scarce.** **Cells** (stored energy) are the currency.
-- **Tone:** practical, weathered but not ruined, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
+- **Tone:** practical, weathered but not ruined, industrial, occasionally dry or funny. Contracts come from **survivors**, and **shops work together** — trading, helping in raids, depending on each other's parts. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
 - **Story arrives through** emails at the Terminal, the tutorial, Merv and environment details — no cutscenes.
 
 ## Pillars

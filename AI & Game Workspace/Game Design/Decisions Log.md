@@ -21,10 +21,15 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Identity: Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal; not a generic tycoon, survival or sci-fi look — [[AI & Game Workspace/Game Design/Art Direction & World]].
 - **Style hierarchy:** foundation Industrial Americana + Industrial Retro-Futurism; primary Cassette Futurism (technology) and Retro Technical Publishing (graphics); secondary Neo-Brutalism (UI/graphic design only), Atompunk (legacy/experimental, old brands), Solarpunk (restoration, renewables); selective Y2K (advanced tech accents); supporting VHS / analog / retro comic (story media, loading, promo — never over gameplay).
 - **Ten visual consistency rules** (function before decoration … references inspire, never copy) on the Art Direction page.
-- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler). Appalachian details only as local flavour.
+- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler), an **old middle-class farming town** with tech that doesn't exist yet. Appalachian details only as local flavour.
+- **The Brownout is in the late 2030s** (was 2079); the game is ~20 years later. **Survivors** stays; the theme is **shops working together** (2026-10-19).
+- **Tech-tier ladder:** atompunk legacy → cassette-futurist shop gear → Y2K-accented high tier; solarpunk = restored power (2026-10-19).
+- **House style:** one GRIDFALL theme applied consistently to **all models, the map and the UI**; every prop must fit a late-2030s farm town (or be rebuilt from what did) and stay **Roblox-simple, not realistic** (2026-10-19).
+- **Safety orange `#FF7A1A` stays** in any palette (2026-10-19).
+- Old neon/sci-fi reference images and Meshy drafts **deleted**; new references will be made (2026-10-19).
 - **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
 - **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
-- **Palette:** a draft only (charcoal, concrete gray, earth tones, aged cream, safety orange, amber/green indicators; blues/teals/greens for coast and renewal); final values after Luke's approval. Field Unit UI colours stay meanwhile.
+- **Palette:** Luke picks from options A / B / C on the Art Direction page; Field Unit UI colours stay meanwhile.
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -121,7 +126,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
-| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = Home District; Brownout date/severity open | 2026-10-19 |
+| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = a farming-town Home District; Brownout late 2030s | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |

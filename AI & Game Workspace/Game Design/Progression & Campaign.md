@@ -22,7 +22,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > - **Plot-raid rules** as written in §6b, first raid at the end of Act 2.
 
 > [!note] Setting update (2026-10-19)
-> The look and the wider world now live on [[AI & Game Workspace/Game Design/Art Direction & World]]. **Nothing on this page changes:** Kessler is the **Home District** (a middle-class American industrial town), and future sectors after New Grid can become other American regions. Open there (§6): the Brownout's date, how dark the world is, and "survivors" vs locals as contract senders.
+> The look and the wider world now live on [[AI & Game Workspace/Game Design/Art Direction & World]]. **Nothing on this page changes:** Kessler is the **Home District** (a middle-class American industrial town), and future sectors after New Grid can become other American regions. Brownout moved to the **late 2030s** (game ~20 years later); **survivors** stays, with shops working together.
 
 This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
