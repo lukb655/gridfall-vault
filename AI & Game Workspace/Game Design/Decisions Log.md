@@ -37,6 +37,12 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - One shared **Scrapped Part** item for every failed part; a **Recycler** later returns material (2026-10-17).
 - Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; destroying refunds materials, not the blueprint; machines cost only their blueprint (2026-10-15/17).
 
+## Progression (2026-10-19)
+- **Companions:** hired **Crew** + **Relay**, the drone guide (2026-10-19).
+- **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
+- **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
+- Campaign has a real end goal; "Relight" is liked, alternatives being compared — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
+
 ## Materials and items
 - **All materials are bought** at the Terminal Market; no gathering (2026-10-17).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).

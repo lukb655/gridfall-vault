@@ -7,7 +7,13 @@ aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees,
 
 # Progression & Campaign
 
-**Draft v1 — 2026-10-19 (Claude).** Everything on this page is a *proposal* until Luke locks it. It builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
+**Draft v1 — 2026-10-19 (Claude).** Everything on this page is a *proposal* until Luke locks it, except the lines marked **Locked**.
+
+> [!success] Locked by Luke (2026-10-19)
+> - **Companions: Crew + Relay drone** (§5).
+> - **Skill trees: four Trades, and players *can* max them all** (order is the choice, not exclusion).
+> - **Launch with fewer than 12 machines** (§3 now proposes 9).
+> - **Relight is liked**, but Luke wants other fictional end-goal options to compare (§1b). It builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
 > [!abstract] In one line
 > **Relight the Valley.** You start in a dead garage, fix a forklift, build your first gun, back the survivor factions you choose, and end the campaign by powering the Kessler Substation back on. Then you can rebirth into a bigger facility and keep going.
@@ -20,6 +26,19 @@ ELI5: right now the game is "unlock things until there's nothing left." This pag
 - The final campaign chain asks for **one masterwork from each product family + grid components** (transformer core, breaker gantry, perimeter defence kits), delivered by truck.
 - **Finale: "Relight Night"** — a co-op wave defense at the substation while it powers up. Win → the valley lights come on, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
 - After the ending the game keeps going (§8), but the player *finished* something.
+
+## 1b. Other end-goal options (to compare)
+Each works with Relay as the guide and gives rebirth a story reason.
+
+| # | End goal | The story | Relay's role | What rebirth means |
+|---|---|---|---|---|
+| A | **Relight** (current draft) | Power the Kessler Substation back on | A salvaged grid drone that wants the lights on | Move to the next dark sector |
+| B | **Shut down MERIDIAN** | The AI that ran the grid is still alive under the substation, sending the drones. Build your way to its core and switch it off | A piece of MERIDIAN that broke away — and slowly remembers what it was. Twist at the end | MERIDIAN had backups in other valleys |
+| C | **The Last Train** | Rebuild and arm the old armored rail train to carry the valley's survivors out to a lit city past the mountains | Was the train's conductor drone | The train stops at the next station = a new, bigger facility |
+| D | **Restart the Foundry** | Bring Kessler Works, the giant dead steel mill, back to life | Old Foundry maintenance drone | The Foundry *becomes* your new facility |
+| E | **Signal Out** | Build a long-range transmitter tower to contact whoever is left in the world | A comms drone that heard a reply once | The answer leads to a new region |
+
+Claude's pick: **A + B combined** — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Relay's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.
 
 ## 2. The campaign in four acts
 Target play time to the ending: **~15 hours** for a normal player. Times are rough targets for tuning.
@@ -54,22 +73,28 @@ Three faction paths, each with 4 reputation ranks. **Every path is needed for th
 The story chain returns: build the substation parts, unlock the late machines, prepare for Relight Night.
 
 ## 3. The machine list — exact, in unlock order
-**17 production machines + 5 power + the Terminal.** Recommendation: **launch with the first 12** (through Act 3's core) and add the rest as updates, so launch isn't blocked by machine #17.
+**17 production machines + 5 power + the Terminal.** **Launch with 9** (Luke: fewer than 12): the six core machines + one machine per faction, so all three paths exist on day one. The rest arrive as updates — each update is a reason for players to come back.
+
+**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, Assembly Bench, FDM Printer, Wiring Bench (Lineworkers), Round Press (Militia), Finish Booth (Haulers). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
+
+**Update order (proposal):** 1) CNC rework + Crew together (automation update) · 2) Band Saw + armor · 3) Laser Engraver + Maker's Mark · 4) Media Blaster, Recycler, Injection Molder · 5) Metal Printer + Charge Bench with the next campaign chapter.
+
+At launch the Relight chain only asks for things the 9 machines can make (guns, ammo, electrical parts, finishes); armor and charges join it when their machines ship.
 
 | # | Machine | Engine | Unlocked by | Act | Makes / teaches | Launch? |
 |---|---|---|---|---|---|---|
-| 1 | **E-Forge** | Process | Starter | 1 | Billets; later heat-treat | ✅ exists |
-| 2 | **Bench Mill** | Cut | Starter | 1 | Receivers, heads, plates | ✅ exists |
-| 3 | **Drill Press** | Cut (depth) | Forklift step 2 | 1 | Holes, pins | ✅ |
-| 4 | **Lathe** | Cut (round) | Forklift step 3 | 1 | Barrels, shafts | ✅ |
-| 5 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | ✅ |
-| 6 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | ✅ |
-| 7 | **Wiring Bench** *(new)* | Bench (small) | Lineworkers rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | ✅ |
-| 8 | **Round Press** *(new name)* | Bench (station) | Militia rank 1 | 3 | Ammo crafting (abstract calibre classes) | ✅ |
-| 9 | **Finish Booth** | Surface | Haulers rank 1 | 3 | Paint → powder coat | ✅ |
-| 10 | **Band Saw** | Cut (2D) | Militia rank 2 | 3 | Armor plates | ✅ |
-| 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | ✅ exists, rework |
-| 12 | **Laser Engraver** | Surface | Haulers rank 2 | 3 | Maker's Mark, value boost (§5) | ✅ |
+| 1 | **E-Forge** | Process | Starter | 1 | Billets; later heat-treat | launch (exists) |
+| 2 | **Bench Mill** | Cut | Starter | 1 | Receivers, heads, plates | launch (exists) |
+| 3 | **Drill Press** | Cut (depth) | Forklift step 2 | 1 | Holes, pins | launch |
+| 4 | **Lathe** | Cut (round) | Forklift step 3 | 1 | Barrels, shafts | launch |
+| 5 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | launch |
+| 6 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | launch |
+| 7 | **Wiring Bench** *(new)* | Bench (small) | Lineworkers rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
+| 8 | **Round Press** *(new name)* | Bench (station) | Militia rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
+| 9 | **Finish Booth** | Surface | Haulers rank 1 | 3 | Paint → powder coat | launch |
+| 10 | **Band Saw** | Cut (2D) | Militia rank 2 | 3 | Armor plates | update 2 |
+| 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | exists; rework = update 1 |
+| 12 | **Laser Engraver** | Surface | Haulers rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
 | 13 | Media Blaster | Surface | Haulers rank 3 | 3 | Surface prep → better finish quality | update |
 | 14 | Injection Molder | Process | Level 24 | 3 | Mass polymer parts | update |
 | 15 | Recycler | Process | Level 20 | 3 | Scrapped Parts → material | update |
@@ -106,9 +131,9 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 1. **Your hands train your robots.** The CNC can only run a part you've made by hand, and its output quality is capped by **your best manual run** (it records it). Automation is earned skill, not a purchase. *Nobody else does this.*
 2. **Maker's Mark + build sheets.** Every product remembers who made it and each part's quality. The Laser Engraver stamps your mark; customers email back about it; the display room shows it off.
 3. **Spec contracts.** Late-game contracts ask for stats, so the player designs the build instead of following a recipe.
-4. **Crew (companions).** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
-5. **Relay, the drone guide.** A salvaged grid drone you repair in Act 1 becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
-6. **Skill trees ("Trades").** Four trees — Machinist, Assembler, Finisher, Engineer. 1 point per level from Lv 3 (≈38 points) vs ~48 perks, so **you can't max everything** — a real build choice. Respec costs Cells. Perks make you *better or faster*, never auto-play.
+4. **Crew (companions) — Locked.** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
+5. **Relay, the drone guide — Locked.** A salvaged grid drone you repair in Act 1 becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
+6. **Skill trees ("Trades") — Locked: maxable.** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
    - Machinist: steadier cutter, wider tolerance warning, second cutter size, extra CNC program slot.
    - Assembler: snap assist, fastener speed, better assembly quality bonus.
    - Finisher: smoother paint, cheaper powder coat, engraver patterns.
@@ -137,7 +162,7 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 - **Act 3 onward, the decisions are:**
   - Faction order and how deep to go with each.
   - Which machines to place under the level cap (duplicate your best machine, or widen?).
-  - Skill-tree build.
+  - Which skill tree to grow first.
   - Power path: generators + batteries vs. solar vs. reactor.
   - Room layout and which special rooms.
   - Manual vs. CNC + crew for each product.
@@ -174,13 +199,12 @@ flowchart TD
 ```
 
 ## 10. Open decisions for Luke
-1. Is **Relight the Kessler Substation** the end goal?
+1. End goal: A–E in §1b, or the A + B combo?
 2. Three factions — yes, and names?
-3. Launch with **12 machines** (rest as updates), or all 17?
-4. Companions: **Crew + Relay drone**, just one, or neither?
-5. Skill trees: four Trades, can't max everything — yes?
-6. Assembly Bench before the printer (see the note in §3)?
-7. Open-world drone incursions at the hub, or keep all combat behind the teleport?
+3. The launch 9 in §3 — right set?
+4. Assembly Bench before the printer (see the note in §3)?
+5. Open-world drone incursions at the hub, or keep all combat behind the teleport?
+~~Companions~~ (Crew + Relay) · ~~Skill trees~~ (four, maxable) · ~~Launch size~~ (fewer than 12) — answered 2026-10-19.
 
 ## How this changes the roadmap (once locked)
 - Phase B3 (tutorial) uses Act 1's story contracts and Relay.
