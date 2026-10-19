@@ -91,7 +91,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Machine limit per character level, once leveling exists (2026-10-14).
 
 ## UI
-- **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14), until Luke picks from the colour options in [[AI & Game Workspace/References/Reference Library]].
+- **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
 - **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
 - **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
@@ -114,6 +114,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Field Unit colours (olive + graphite + orange) | Steel Town colours (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |

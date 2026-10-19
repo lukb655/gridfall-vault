@@ -3,8 +3,8 @@
 Visual direction, colour options and the reference files in `Assets/`. Updated 2026-10-19.
 
 ## Visual direction
-- **World and machines:** stylized industrial near-future, chunky readable silhouettes, grounded (weathered steel, olive and graphite panels, safety-orange trim). Machines share a family look but never the same silhouette.
-- **UI:** the **Field Unit** scheme — olive, graphite, safety orange — made **more modern and cartoony** on the HUD and menus (rounded chunky icons, thick outlines, big numbers). The Terminal keeps its rugged green-screen look. Details: [[AI & Game Workspace/Game Design/UI & Screens]].
+- **World and machines:** stylized industrial near-future, chunky readable silhouettes, grounded (weathered steel and charcoal panels, rust and cream details, safety-orange trim). Machines share a family look but never the same silhouette.
+- **UI:** the Field Unit layout and look, now in the **Steel Town** colours (charcoal, weathered steel, rust, cream, safety orange) — made **more modern and cartoony** on the HUD and menus (rounded chunky icons, thick outlines, big numbers). The Terminal keeps its rugged green-screen look. Details: [[AI & Game Workspace/Game Design/UI & Screens]].
 - **Light as state:** orange = heat / working, green = powered / ready; rarity shows as a coloured glow. Never colour alone — add an icon or text.
 - Keep detail restrained: no pipe-and-cable clutter, no tiny fake text.
 
@@ -14,8 +14,8 @@ Visual direction, colour options and the reference files in `Assets/`. Updated 2
 - **Roblox-simple, not realistic:** big readable shapes, chamfers over fine curves, few parts, detail only where it tells the player something; stylized like a toy model of the real thing, not a CAD copy.
 - **Gate:** no new model, map piece or UI screen merges until it fits these rules.
 
-## Colours (locked 2026-10-19: orange)
-**Safety orange `#FF7A1A` is locked** (`Theme.ACCENT`, 255 122 26) and stays in every option. Indicators stay amber `#F2C230` = heat / warning and green `#7FD36B` = powered / ready (never colour alone). Rarity colours are unchanged. Field Unit stays in use until Luke picks.
+## Colours — palette B "Steel Town" (picked by Luke 2026-10-19)
+**Safety orange `#FF7A1A` is locked** (`Theme.ACCENT`, 255 122 26) and stays in every option. Indicators stay amber `#F2C230` = heat / warning and green `#7FD36B` = powered / ready (never colour alone). Rarity colours are unchanged. **Picked: B — Steel Town.** In code: `Client/Theme.luau` (UI) and the Blender palette in `assets/blender/build_bench_mill.py` (game branch `feat/palette-steel-town`). A, C and D stay listed for reference only.
 
 | Role | **A — Field Unit** (today) | **B — Steel Town** | **C — Coal & Rail** | **D — Hollow** |
 |---|---|---|---|---|
@@ -26,7 +26,7 @@ Visual direction, colour options and the reference files in `Assets/`. Updated 2
 | Light / labels | Stencil `#C9C7A8` | Cream `#E8DFC8` | Ash cream `#E2D6B8` | Birch `#ECE5D2` |
 | Accent | Orange `#FF7A1A` | Orange `#FF7A1A` | Orange `#FF7A1A` | Orange `#FF7A1A` |
 
-After the pick: update `Client/Theme.luau` and the Blender palette texture (`GF_Palette.png`) together in one task, and write the final values here.
+Final values (Steel Town): charcoal `#2B2D2F`, dark charcoal `#1E2022`, weathered steel `#5E6B73`, dark steel `#3E474D`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`; indicators amber `#F2C230`, green `#7FD36B`. Change these here and in both code files together.
 
 ## Reference files (`Assets/`)
 These are references from 2026-10-14/15, not final assets.
