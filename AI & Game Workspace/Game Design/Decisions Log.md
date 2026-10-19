@@ -45,6 +45,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - "Relay" is a working name for the drone guide (2026-10-19).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
+- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
+- **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
+- **Factions:** the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
 - **All materials are bought** at the Terminal Market; no gathering (2026-10-17).

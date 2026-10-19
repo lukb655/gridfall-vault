@@ -7,7 +7,7 @@ aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees,
 
 # Progression & Campaign
 
-**Draft v2 — 2026-10-19 (Claude).** Everything on this page is a *proposal* until Luke locks it, except the lines marked **Locked**.
+**v2 — 2026-10-19.** The structure is locked by Luke (see the box below); numbers and small details marked *proposal* get tuned in playtests.
 
 > [!success] Locked by Luke (2026-10-19)
 > - **Companions: Crew + Relay drone** (§5).
@@ -17,7 +17,9 @@ aliases: [Unlock tree, Campaign, Progression, Machine unlock order, Skill trees,
 > - **Relay** is a working name for the drone guide; it can be renamed later.
 > - **Order: FDM Printer → Assembly Bench** (printer first in Act 2).
 > - **Drone attacks hit your plot** — plot raids (§6b).
-> - Faction names and each faction's machining focus: Claude to propose (§4).
+> - **Factions: the 23rd Regiment, Brownstone Logistics, the Wire Jockeys** (§4), with the machining focuses in §4.
+> - **Launch with 9 machines** (the set in §3).
+> - **Plot-raid rules** as written in §6b, first raid at the end of Act 2.
 
 This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
@@ -85,7 +87,7 @@ The story chain returns: build the substation parts, unlock the late machines, p
 ## 3. The machine list — exact, in unlock order
 **17 production machines + 5 power + the Terminal.** **Launch with 9** (Luke: fewer than 12): the six core machines + one machine per faction, so all three paths exist on day one. The rest arrive as updates — each update is a reason for players to come back.
 
-**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Lamplighters), Round Press (Ironbacks), Finish Booth (Switchyard). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
+**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
 
 **Update order (proposal):** 1) CNC rework + Crew together (automation update) · 2) Band Saw + armor · 3) Laser Engraver + Maker's Mark · 4) Media Blaster, Recycler, Injection Molder · 5) Metal Printer + Charge Bench with the next campaign chapter.
 
@@ -99,19 +101,19 @@ At launch the Relight chain only asks for things the 9 machines can make (guns, 
 | 4 | **Lathe** | Cut (round) | Forklift step 3 | 1 | Barrels, shafts | launch |
 | 5 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | launch |
 | 6 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | launch |
-| 7 | **Wiring Bench** *(new)* | Bench (small) | Lamplighters rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
-| 8 | **Round Press** *(new name)* | Bench (station) | Ironbacks rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
-| 9 | **Finish Booth** | Surface | Switchyard rank 1 | 3 | Paint → powder coat | launch |
-| 10 | **Band Saw** | Cut (2D) | Ironbacks rank 2 | 3 | Armor plates | update 2 |
+| 7 | **Wiring Bench** *(new)* | Bench (small) | Wire Jockeys rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
+| 8 | **Round Press** *(new name)* | Bench (station) | 23rd Regiment rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
+| 9 | **Finish Booth** | Surface | Brownstone rank 1 | 3 | Paint → powder coat | launch |
+| 10 | **Band Saw** | Cut (2D) | 23rd Regiment rank 2 | 3 | Armor plates | update 2 |
 | 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | exists; rework = update 1 |
-| 12 | **Laser Engraver** | Surface | Switchyard rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
-| 13 | Media Blaster | Surface | Switchyard rank 3 | 3 | Surface prep → better finish quality | update |
+| 12 | **Laser Engraver** | Surface | Brownstone rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
+| 13 | Media Blaster | Surface | Brownstone rank 3 | 3 | Surface prep → better finish quality | update |
 | 14 | Injection Molder | Process | Level 24 | 3 | Mass polymer parts | update |
 | 15 | Recycler | Process | Level 20 | 3 | Scrapped Parts → material | update |
 | 16 | Metal Printer | Process | Act 4 story | 4 | Complex parts, transformer core | update |
 | 17 | Charge Bench | Bench | Act 4 story | 4 | Stylized charges for wave defense | update |
 
-**Power (separate track):** Generator (starter) → Battery Bank (Act 2) → Breaker Panel (Lamplighters 1, protects from flares) → Solar Array (Lamplighters 3) → Micro-Reactor (Act 4).
+**Power (separate track):** Generator (starter) → Battery Bank (Act 2) → Breaker Panel (Wire Jockeys 1, protects from flares) → Solar Array (Wire Jockeys 3) → Micro-Reactor (Act 4).
 
 > [!success] Order settled (Luke, 2026-10-19)
 > Forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench**. This replaces the Oct 17 roster order in the Decisions Log.
@@ -120,32 +122,32 @@ At launch the Relight chain only asks for things the 9 machines can make (guns, 
 Character level caps how many **production** machines you can place (power and Terminal don't count): Lv 1 = 3 · Lv 5 = 5 · Lv 10 = 7 · Lv 15 = 9 · Lv 20 = 11 · Lv 30 = 14 · Lv 40 = 18. Duplicates allowed (two Bench Mills) — that's a real choice.
 
 ## 4. Factions and contracts
-Three survivor groups email you at the Terminal. *Proposal* names, each built around one **machining focus** so backing a faction changes *how* you work, not just what you unlock.
+Three survivor groups email you at the Terminal. **Names locked (Luke, 2026-10-19)**; each is built around one **machining focus** so backing a faction changes *how* you work, not just what you unlock.
 
 ELI5: each faction is a customer who cares about a different part of the craft. One wants perfect cuts, one wants beautiful finishes delivered on time, one wants clever electrical parts.
 
-### The Ironbacks — precision metal (Cut engine)
-- **Who:** the valley's militia, holed up in an old armory. Blunt, practical, pay well for quality.
+### The 23rd Regiment — precision metal (Cut engine)
+- **Who:** a **retired military unit** that never stood down after the Brownout, holed up in the old Kessler armory. Veterans and their kids; call themselves "the Twenty-Third." Blunt, practical, pay well for quality. (The number can change; the numbered-unit style is locked.)
 - **Machining focus:** **tight cuts.** Their contracts ask for **higher-rarity** milled, drilled and turned parts — receivers, barrels, plates. Harder drawing templates (more holes, tighter outlines) unlock with rank.
 - **Ranks:** 1 Round Press (ammo) → 2 Band Saw + armor plates → 3 rifle receivers + long barrels on the Lathe → 4 perimeter defence kits for Relight.
 - **Perk of backing them:** wider overcut warning on Cut machines for their jobs; first access to armor.
 - **Raid link:** most of their contracts arm *you* too — they're the "survive the raids" path.
 
-### Switchyard — finish, volume and delivery (Surface engine + logistics)
-- **Who:** rail and truck haulers running the old switchyard and the Rail Depot. Business-minded, deadline-driven.
+### Brownstone Logistics — finish, volume and delivery (Surface engine + logistics)
+- **Who:** a pre-Brownout freight company that kept running on diesel and stubbornness. They run the old switchyard and the Rail Depot. Business-minded, deadline-driven, everything on a manifest.
 - **Machining focus:** **finish and repeatability.** Contracts want **batches** (5–20 of the same part, same finish), paint/powder-coat colours, engraving, crated and trucked. Rewards consistency over a single masterpiece.
 - **Ranks:** 1 Finish Booth → 2 Laser Engraver + storage room + bigger crates → 3 Media Blaster + forklift upgrades + second truck bay → 4 breaker gantry for Relight (heavy truck delivery).
 - **Perk of backing them:** better sell prices and Rush bonuses; trucks arrive faster.
 - **Raid link:** convoys and the Rail Depot; raids that target your crates and loading spot.
 
-### The Lamplighters — electrical and printed parts (Process engine + power)
-- **Who:** former grid line-workers who never stopped trying to get the lights back on. Idealistic, technical, Relay's favourite people.
+### The Wire Jockeys — electrical and printed parts (Process engine + power)
+- **Who:** former grid line-workers and scavenger techs who jury-rig anything that holds a charge and climb dead towers nobody else will touch. Still trying to get the lights back on. Relay's favourite people.
 - **Machining focus:** **printing + wiring.** Contracts want printed housings and grips, Wiring Bench electronics (optics, battery packs, "pulse" accessories), and power gear. Fewer metal cuts, more puzzle-like wiring and print settings.
 - **Ranks:** 1 Wiring Bench + Breaker Panel → 2 optics + pulse accessories → 3 Solar Array + battery upgrades → 4 transformer specs for Relight.
 - **Perk of backing them:** machines draw less power; flare storms hurt you less.
-- **Raid link:** later raids go for your power; the Lamplighters' gear is how you keep the lights on during one.
+- **Raid link:** later raids go for your power; the Wire Jockeys' gear is how you keep the lights on during one.
 
-All three are required for Act 4, so the choice is **order and depth**. A player who backs the Ironbacks first becomes a precision machinist early; Switchyard first becomes a trader; Lamplighters first becomes the power/tech player.
+All three are required for Act 4, so the choice is **order and depth**. A player who backs the 23rd Regiment first becomes a precision machinist early; Brownstone first becomes a trader; Wire Jockeys first becomes the power/tech player.
 
 **Contract types:**
 - **Story** — one at a time, drives the acts, always pinned.
@@ -195,7 +197,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 5. **If you win:** **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
 6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix with a short hold-to-repair (or a small part from the Wiring Bench later). A raided crate loses a little of its value. **No item is ever deleted.**
 
-**Defences (later, as products):** turrets (Ironbacks), shield/jammer pylons (Lamplighters), reinforced doors and crate cages (Switchyard), and **Crew** can man a turret.
+**Defences (later, as products):** turrets (23rd Regiment), shield/jammer pylons (Wire Jockeys), reinforced doors and crate cages (Brownstone), and **Crew** can man a turret.
 
 **Pacing:** first raid is scripted (Act 2 climax). After that, roughly one raid per 20–30 minutes of play, scaling with level and Relight progress; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
 
@@ -235,9 +237,9 @@ flowchart TD
   PR --> AB[Assembly Bench<br/>Mk1 sidearm]
   AB --> WD[First plot raid]
   WD --> CH{Pick a faction first}
-  CH --> MI[Ironbacks<br/>precision cuts, ammo, armor]
-  CH --> HA[Switchyard<br/>finishes, batches, logistics]
-  CH --> LW[Lamplighters<br/>printing, wiring, power]
+  CH --> MI[23rd Regiment<br/>precision cuts, ammo, armor]
+  CH --> HA[Brownstone<br/>finishes, batches, logistics]
+  CH --> LW[Wire Jockeys<br/>printing, wiring, power]
   MI --> R3[Rank 3 with all three]
   HA --> R3
   LW --> R3
@@ -248,11 +250,9 @@ flowchart TD
 ```
 
 ## 10. Open decisions for Luke
-1. Faction names and focuses in §4 — keep, rename, or swap focuses?
-2. The launch 9 in §3 — right set?
-3. Raid details in §6b: the warning that waits for your machine view, the Peaceful toggle, "knocked offline, never destroyed" — OK?
-4. A final name for Relay (whenever you like).
-~~End goal~~ (A + B) · ~~Companions~~ (Crew + Relay) · ~~Skill trees~~ (four, maxable) · ~~Launch size~~ (fewer than 12) · ~~Printer vs Assembly Bench~~ (printer first) · ~~Drone attacks~~ (on your plot) — answered 2026-10-19.
+1. A final name for Relay (whenever you like).
+2. Numbers still to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths.
+~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ — all answered 2026-10-19.
 
 ## How this changes the roadmap (once locked)
 - Phase B3 (tutorial) uses Act 1's story contracts and Relay.
