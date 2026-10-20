@@ -1,14 +1,14 @@
 ---
 title: Project Status
-date: 2026-10-19
+date: 2026-10-20
 tags: [status]
 ---
 
 # Project Status
 
-What exists in the game today and how well it's been checked. Last reviewed **2026-10-19** (Claude, against the game repo).
+What exists in the game today and how well it's been checked. Last reviewed **2026-10-20** (Claude, against the game repo).
 
-- Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #11** (`4b888ec`, save slots, 2026-10-19). PR #10 start screen. PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
+- Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #18** (`daaa90f`, 2026-10-20): #16 Act 1 story contracts, #17 player menu tabs, #18 smaller plot. Earlier: PR #11 (`4b888ec`, save slots, 2026-10-19). PR #10 start screen. PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
 - Scripts load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), Studio-tested through B1–B3. LocalScripts end in `.client.luau`. Rojo serves whatever branch `C:\Dev\gridfall` has checked out — switch with `git fetch` + `git switch <branch>` (a `git pull` on main never brings a feature branch).
 - Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
 - `main` now at **PR #15** (`42b0641`, 2026-10-19 night): #12 B3 popup tutorial, #13 B3.1 Merv runs the tutorial, #14 Merv Blender build script, #15 palette Steel Town. No open feature branches. Left on GitHub: `docs/art-direction-pointer` (docs only, another session; not merged).
@@ -22,7 +22,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 |---|---|---|
 | Build / placement / plots / save (session lock, migrations) | Studio-tested | |
 | **Save slots (B2):** 3 slots in DataStore `GridfallSlots_v1`; Load / New / Save / Delete (red CONFIRM for Delete); autosave every 5 min, 2 s after a placement, on leave; old single save copied into slot 1 (old store `GridfallPlayer_v1` only read, kept as backup); "Saves" side-bar button (M / D-pad ←); Shop tab placeholder | Studio-tested | PR #11. `SaveSlots` (pure), `PlayerData`, `SaveService`, `Client/SaveMenu`. Offline tests not run. |
-| Plots in a ring + **garage workshop** per plot (roof fades while inside) | Studio-tested | Task 3, PR #2. Sizes are placeholders. |
+| Plots in a ring + **garage workshop** per plot (roof fades while inside) | Studio-tested | Task 3, PR #2. **B5 (PR #18):** plot 16 × 16 cells (64 studs), ring radius 160, garage scaled; old saves' machines past the edge carried inside on load (`BuildRules.fitToPlot`). Luke playtested 2026-10-20. |
 | Inventory: individual items, 24 slots, stack 4, rarity | Studio-tested | |
 | Cells, starter grant 1000 Cells + Generator / Bench Mill / E-Forge blueprints | Studio-tested | Task 2, PR #1. The Bench Mill blueprint has nothing to place until task 5b. |
 | Blueprints for every machine, Move, Destroy (refunds materials) | Studio-tested | |
@@ -30,7 +30,8 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | E-Forge: Scrap Metal → Metal Billet (`ForgeBillet`) | Studio-tested | Simple panel; heat-treat tab later. |
 | CNC Mill ("Kestrel VM-1 CNC"): Metal Billet → Mk1 Receiver, Materials / Parts screen with locked entries | Studio-tested | Becomes the automation tier later. |
 | Rugged Terminal: Mail (contracts + finished history, empty-inbox state), Market (Materials / blueprints / Sell) | Studio-tested | UI kept as is for now. |
-| Contracts, contract tracker (≤ 3, right side), unlocks, temporary intro chain | Studio-tested | Phase C: one tracked contract, upper right. Hidden until the tutorial is done (B3, on its branch). Intro chain to be replaced by Act 1 story contracts. |
+| Contracts, contract tracker (≤ 3, right side), unlocks; **Act 1 story contracts** First Cut → Rotor Mount (drawing T-02, repairs Merv) → Mk1 Receiver, one at a time, Merv's story card | Studio-tested | B3.2, PR #16, Luke playtested 2026-10-20. Intro chain retired. Phase C: one tracked contract, upper right. |
+| **Player menu (B4):** tabs SAVES · STATS · INFO · SETTINGS · SHOP; per-workshop stats (`StatsRules`); how-to pages (`Data/HowTo`); settings (master volume, menu beeps, Merv's voice, look speed, control tips) once per player in the slots binder; start-screen SETTINGS | Studio-tested | PR #17, Luke playtested 2026-10-20. Not yet: UI scale, waves survived. |
 | Side bar (Build, Inventory, Contracts, Robux Shop placeholder, Saves) | Studio-tested | Phase C: down to Inventory + Build with new icons; Shop moves to the settings menu; power + gear go in a top-center bar. |
 | Studio-only Dev panel (kits, reset contracts) | Studio-tested | |
 | `MachiningRules` + data (`MachiningTools`, `Templates` T-01, `MachiningConfig`), Scrapped Part item | Offline-tested | Logic only; nothing in the game calls it until task 5b. |
@@ -47,7 +48,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Palette B "Steel Town"** (charcoal / weathered steel / rust / cream + orange) in `Theme.luau`, loading screen, garage, Terminal, machine placeholders, Blender palette | Merged (PR #15, 2026-10-19) on Luke's say-so; not separately playtested. Bench Mill FBX still olive until re-exported. |
 
 ## Not started (designed)
-Act 1 story contracts (B3.2), HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
+Rest of Act 1 (forklift repair chain, Phase D), HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Known issues / risks
 - Server clocks can differ by seconds between servers; a timed job may finish slightly early/late after a server hop.

@@ -81,7 +81,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Plots in a ring around a center spawn; the center is open for a future map (2026-10-13/17).
 - Each plot has a **garage workshop** with large open doors and windows (2026-10-17, built 2026-10-18).
 - **Premade building expansions:** storage, display, power, assembly, paint rooms and more, attached at **attachment points the player chooses** (Fallout Shelter style) (2026-10-18).
-- The **base plot can be a lot smaller** (2026-10-18).
+- The **base plot can be a lot smaller** (2026-10-18) → **16 × 16 cells (64 studs)**, ring radius 160; machines from older saves are carried inside, never deleted (B5, merged after Luke's playtest 2026-10-20).
+- **Act 1 story contracts:** First Cut (deliver your first Mk1 Receiver) → **Rotor Mount** (Merv's repair part, drawing T-02; delivering it fixes his rotor) → Mk1 Receiver (2 for Sable); one story contract at a time; Merv announces each (Claude's proposal, kept after Luke's playtest 2026-10-20: "it works good"; rewards still TBD).
+- **Settings are one set per player**, shared by all three workshops (B4, 2026-10-20).
 - **Machines can sit anywhere**; some rooms are **specialized**, others are **simple empty rooms** for players to build their own space (2026-10-18).
 - **Hallways** connect rooms so players can add more rooms than the plot square allows (2026-10-18).
 - **Forklift:** **1 per plot** with **upgrades**, in its own **room slot**; **every player starts with it broken in the corner** and **machines parts to fix it** (2026-10-18).

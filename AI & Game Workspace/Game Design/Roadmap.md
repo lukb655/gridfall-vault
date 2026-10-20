@@ -38,9 +38,9 @@ Split into B1–B5 (2026-10-18). The campaign (Act 1, Merv) shapes B3 — [[AI &
 - [x] **B2** Save-slot / plot menu: **3 slots**, load / new / save / delete (big red CONFIRM for Delete only); safety autosave every 5 min, on placement and on leaving; old save migrated into slot 1 (old store kept as backup); Shop tab placeholder — PR #11, merged 2026-10-19, Luke playtested
 - [x] **B3** Popup tutorial (11 steps, server-checked; Skip; contracts only after it) — PR #12, merged 2026-10-19, Luke playtested
 - [x] **B3.1** **Merv takes over the tutorial** (locked 2026-10-19): speech panel instead of the card, Merv (Luke's Blender model) flies to each target instead of the arrow, lines in Merv's voice — PR #13, merged 2026-10-19, Luke playtested ("Merv functions well"). Merv model build script PR #14. *Proposal:* he arrives damaged; the hand-off goes to Act 1's first story contract
-- [ ] **B3.2** Act 1 story contracts replace today's intro chain: "First Cut" (practice part), Merv's repair part (*proposal*), "Mk1 Receiver"; one story contract at a time
-- [ ] **B4** Stats / information / settings tabs in the menu (later in this phase or after)
-- [ ] **B5** Smaller base plot (resize the ring and garage before rooms exist)
+- [x] **B3.2** Act 1 story contracts replace today's intro chain, one at a time: **First Cut** (deliver your first Mk1 Receiver) → **Rotor Mount** (Merv's repair part, new drawing T-02; delivering it fixes him) → **Mk1 Receiver** (2 for Sable). Merv announces each and points at the Terminal — PR #16, merged 2026-10-20, Luke playtested ("it works good") ([[AI & Game Workspace/Game Design/Test Plans]])
+- [x] **B4** Player menu tabs SAVES · STATS · INFO · SETTINGS · SHOP; start screen SETTINGS works — PR #17, merged 2026-10-20, Luke playtested. Settings: master volume, menu beeps, Merv's voice, machine-view look speed, control tips (one set per player). Not yet: UI scale, waves survived
+- [x] **B5** Smaller base plot: 16 × 16 cells (64 studs), ring radius 160, garage scaled; old saves' machines carried inside on load — PR #18, merged 2026-10-20, Luke playtested. **Phase B done.**
 
 ## Phase C — HUD refresh + power
 - [x] Palette **B "Steel Town"** applied to `Theme.luau`, hard-coded colours and the Blender palette — PR #15, merged 2026-10-19 (Bench Mill FBX keeps its old olive texture until re-exported)
