@@ -19,6 +19,17 @@ Cleaned 2026-10-18: checklists for systems that were removed (Multitool, Scrap P
 
 ---
 
+## B3.1 — Merv runs the tutorial (`feat/merv-tutorial`, 2026-10-19) — not yet run
+- [ ] Load an old slot → no speech panel; a small cream drone with an orange eye floats behind your right shoulder and follows you; he lists to one side, one rotor sputters.
+- [ ] Walk, jump, turn → he keeps up smoothly, never blocks the camera or bumps you; respawn → still there.
+- [ ] Saves → NEW → panel shows MERV with a live mini-Merv portrait; "WHO'S THIS?" line types out with chirps; Merv turns to face you while talking.
+- [ ] While a line is typing, A / Enter / click shows the whole line; the next press is LET'S GO.
+- [ ] Place the Generator → "✓ DONE" + chirps → Merv flies over and hovers above the Generator for "FILL IT UP".
+- [ ] Walk far from a target (40+ studs) → Merv stays a little ahead of you toward it instead of leaving you.
+- [ ] Open a machine view / the Terminal → Merv disappears; close it → he's back.
+- [ ] Every now and then a line glitches (a few letters scramble, eye flickers blue) — rare, not on every line.
+- [ ] Finish or Skip → panel gone, Merv keeps following you. Load another slot → he comes along.
+
 ## B3 — Popup tutorial (`feat/tutorial`, 2026-10-19) — Luke: "the tutorial is working good" (overall; single items not reported, so boxes left open)
 - [ ] Load an existing slot → no tutorial card; contracts still in Mail and the tracker.
 - [ ] Saves → NEW in an empty slot → "WELCOME TO YOUR WORKSHOP", step 1 / 11; no contracts anywhere.

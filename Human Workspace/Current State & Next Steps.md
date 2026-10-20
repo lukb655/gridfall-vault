@@ -4,7 +4,7 @@ Updated 2026-10-19 (Claude, night).
 
 ## New (2026-10-19, night) — saves, tutorial, Merv
 - **Save slots merged** (game PR #11): 3 slots, Load / New / Save / Delete (red CONFIRM only on Delete), autosave; your old save is slot 1.
-- **Popup tutorial works** (branch `feat/tutorial`, you playtested it; not merged yet). Contracts appear only after it's finished or skipped.
+- **Popup tutorial works** (merged as game PR #12). Contracts appear only after it's finished or skipped.
 - **Decided:** **Merv runs the tutorial from the very start** (not a popup first and Merv later). Next task **B3.1** gives the tutorial to Merv: speech bubble, a placeholder drone that flies to each target, lines in his voice.
 - **Vault caught up:** Roadmap re-ordered to follow the four campaign acts (Act 2 = printer + battery → Assembly Bench → first gun → first plot raid; Act 3 = factions + levels + Trades; Act 4 = Relight). Stale lines fixed on Game Direction, Decisions Log, UI & Screens, Project Status, Test Plans, Data & Systems Index.
 
@@ -34,7 +34,7 @@ Updated 2026-10-19 (Claude, night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** merge B3 when ready (or tell Claude to).
+1. **You:** playtest B3.1 (`git fetch`, `git switch feat/merv-tutorial`) — checklist in [[AI & Game Workspace/Game Design/Test Plans]].
 2. **B3.1** Merv takes over the tutorial (placeholder drone first) → **B3.2** Act 1 story contracts replace the intro chain → B4 menu tabs → B5 smaller plot.
 3. **You, when you have a minute:** palette A / B / C ([[AI & Game Workspace/Game Design/Art Direction & World]] §3) and OK the shared detail kit — both needed before Merv's real model.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).

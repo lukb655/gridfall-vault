@@ -37,7 +37,7 @@ Opens from **Play** on the main screen and from the **gear icon** on the top-cen
 - Teaches **controls and the basic idea**, then hands over to contracts — **contracts appear only after the tutorial is finished** (or skipped).
 - **Merv runs it from the first second** (Luke, 2026-10-19) — see [[AI & Game Workspace/Game Design/Progression & Campaign]] §5.
 
-**Built (B3, branch `feat/tutorial`, Luke playtested OK 2026-10-19, not merged yet) — plain popup version:**
+**Built (B3, PR #12, merged 2026-10-19, Luke playtested) — plain popup version:**
 - 11 steps: Welcome → look around (walk ~12 studs) → place Generator → fuel it → place E-Forge → place Terminal → buy Scrap → make a Billet → place Bench Mill → cut a part (a Scrapped Part counts) → "Contracts are open" (FINISH).
 - A card at the top left (step x / 11, title, text, control tip for the device in use); an orange arrow bobs over the target machine; a green "✓ DONE" flash when a step ticks.
 - The **server** ticks each step from the save (Generator placed, tank filled, 2 Scrap held…); the client can only press Next on talk-only cards, report "walked", or Skip. Steps already done tick straight through.
