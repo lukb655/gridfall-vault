@@ -1,90 +1,113 @@
 ---
 title: UI & Screens
-date: 2026-10-18
+date: 2026-10-20
 tags: [design, ui]
-aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-bar, Figma UI Workflow]
+aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-bar, A+ style, Stencil Plate]
 ---
 
 # UI & Screens
 
-Every screen the player sees, in the order they meet them. Luke, 2026-10-18. Locked items are his; the rest are *proposals*. Replaces the old Figma UI Workflow page — UI is designed on the **Claude Design** canvas, then built in Roblox with the Field Unit kit (`Client/Theme.luau`).
+Every screen the player sees, and **the UI style every screen must follow**. Locked items are Luke's; the rest are *proposals*. UI is mocked up on the Claude Design canvas, then built in Roblox from `Client/Theme.luau`.
 
-## Look
-- **Colour scheme stays Field Unit:** olive, graphite, safety orange (locked 2026-10-14).
-- **Style:** more modern and **cartoony** — chunky rounded icons, thick outlines, soft shadows, big readable numbers. *Proposal:* the cartoony style applies to the HUD, menus and Electricity screen; the Terminal keeps its rugged green-screen look as an in-world computer.
-- **Controller glyphs:** control tips show the actual **button icons** (A / B / X / Y, LB / RB, LT / RT, sticks, D-pad) for gamepad, key caps for keyboard, and touch icons on mobile — swapped automatically by the last input used.
-- Rules kept from before: no item ids on screen; never show state by colour alone (icon + text too); works on PC, console and mobile.
+> [!important] The UI style is A+ "Stencil Plate" (locked 2026-10-19)
+> Not "cartoony", not rounded, not Field Unit olive. Those were earlier directions and are retired. **Look at the reference image before building any UI:** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png`.
 
-## 1. Loading screen (locked: needed)
-Shown while the game loads. *Proposal:* GRIDFALL logo, a slow pan of a workshop at dusk, a rotating tip line ("Cut slow near the line for a clean finish"), a progress bar. Skips to the main screen as soon as assets are ready.
+![[GRIDFALL_HUD_Aplus_reference.png]]
 
-## 2. Main opening screen (locked: needed)
-The first real screen. *Proposal:* big logo over a live 3D background of the garage; buttons **Play**, **Settings**, **Updates**, and later **Shop** / **Credits**. Controller-first focus order.
+## Look — A+ "Stencil Plate"
+Luke picked direction A from three options (canvas *GRIDFALL UI Directions*) and asked for some of option C's flash on top: modern and sleek in the retro-industrial look, simple, easy to read on a TV with a controller, polished coloured buttons, big numbers.
 
-## 3. Save-slot menu — "load / delete / save on command" (locked, Lumber Tycoon style)
-Opens from **Play** on the main screen and from the **gear icon** on the top-center bar in game.
-- **Load** a plot from a slot onto your plot; **Delete** a slot (big red CONFIRM box — the only confirm in the menu; Play / Load / New never ask, Luke 2026-10-19); **Save** your current plot into the slot whenever you choose.
-- Each slot card shows: slot name, Cells, play time, last saved, a small snapshot.
-- Later in the same menu: **Stats** (items made, best rarity, waves survived), **Information** (how-tos), **Settings** (audio, camera sensitivity, UI scale, control hints).
-- **3 save slots** (locked 2026-10-18).
-- **Safety autosave** on top of Save-on-command (locked): every **5 minutes** and whenever a **machine is placed**, plus on leaving. A crash never loses more than a few minutes.
-- The **Shop** (Robux) lives in this menu as a tab (locked 2026-10-18), next to Stats / Information / Settings.
-- *Proposal:* existing players' current save becomes **slot 1**.
-- ELI5: like save files in a console game. Your workshop lives in a slot; you can keep several workshops and pick which one to play.
+ELI5: the HUD looks like labelled steel plates bolted to a dark control panel in the same shop that built your machines. No cartoon bubbles.
 
-## 4. Tutorial — led by Merv (locked: replaces contracts as the starting direction)
-- Teaches **controls and the basic idea**, then hands over to contracts — **contracts appear only after the tutorial is finished** (or skipped).
-- **Merv runs it from the first second** (Luke, 2026-10-19) — see [[AI & Game Workspace/Game Design/Progression & Campaign]] §5.
+### Rules
+| Thing | Do | Don't |
+|---|---|---|
+| Panels | Charcoal, **square or cut (chamfered) corners** | `UICorner` / rounded corners, bubbles, pills |
+| Key info | **Cream plates** with dark text: power and Cells numbers, button labels, rewards | Light text floating on dark for the important numbers |
+| Type | Condensed, bold, **UPPERCASE** labels with wide letter spacing; **big numbers** | Monospace for HUD labels (keep RobotoMono for in-world screens only) |
+| Accent | Safety orange `#FF7A1A`: power bar fill, the orange edge on buttons, section headers | Orange everywhere |
+| Hazard stripes | Thin trim only: top edge of the multi-bar, beside the CONTRACT header | Big striped areas |
+| Controller glyphs | Coloured **octagons** with the letter: A green, B red, X blue, Y yellow; key caps on keyboard, touch icons on mobile; swap by last input | Plain text "[X]" |
+| Polish | Light top-to-bottom sheen, a 1 px highlight on top edges, a soft shadow under panels, faint glow on the power bar | Heavy gradients, glossy plastic, neon |
+| Side buttons | **Inventory and Build look identical** — charcoal frame, glyph, cream label plate, orange left edge | One cream, one dark |
 
-**Built (B3, PR #12, merged 2026-10-19, Luke playtested) — plain popup version:**
-- 11 steps: Welcome → look around (walk ~12 studs) → place Generator → fuel it → place E-Forge → place Terminal → buy Scrap → make a Billet → place Bench Mill → cut a part (a Scrapped Part counts) → "Contracts are open" (FINISH).
-- A card at the top left (step x / 11, title, text, control tip for the device in use); an orange arrow bobs over the target machine; a green "✓ DONE" flash when a step ticks.
-- The **server** ticks each step from the save (Generator placed, tank filled, 2 Scrap held…); the client can only press Next on talk-only cards, report "walked", or Skip. Steps already done tick straight through.
-- **Skip:** SKIP button; B / Backspace on the first card; hold View on a controller (1 s) on any card.
-- Saves from before B3 count as finished (old players keep their contracts). Dev panel: "Restart the popup tutorial".
-- Code: `Shared/Data/Tutorial` (steps), `Server/TutorialRules` (pure, offline tests), `Server/TutorialService`, `Client/TutorialController`.
+### Values (`Theme.luau`)
+| Token | Value | Use |
+|---|---|---|
+| Panel | `#1C1D1F` → `#26272A` (top) | HUD panels, button frames |
+| Panel raised | `#2C2D2F` | gear button, idle tiles |
+| Plate | `#F1EADB` → `#FAF5EA` (top) | cream plates |
+| Plate text | `#1C1D1F` | text on plates |
+| Muted on plate | `#6A655A` | units ("/ 60 kW") |
+| Accent | `#FF7A1A` (locked) | |
+| Merv | `#6FA8C9` | Merv's name plate |
+| Glyphs | A `#3FA34D` · B `#D23C34` · X `#2F7FD8` · Y `#E8B923` | octagons |
+| Track | `#34352F` | empty part of bars on dark |
+| Corner cut | 12–16 px panels, 8 px plates/glyphs | |
+| Text sizes (at 1080p) | labels 15–16 px wide-spaced · button labels 26 px · numbers 32 px · contract title 28 px | scale with screen |
 
-**Built (B3.1, PR #13, merged 2026-10-19, Luke playtested) — Merv runs it:**
-- Speech panel (top left): MERV + a live mini-Merv portrait, his line typed out with chirps (first press shows the whole line), the objective (▸ title), the control tip.
-- Merv (Luke's Blender model, 0.6 scale) floats behind your right shoulder; for steps with a target he flies over and hovers above that machine, or leads the way when it's 40+ studs off; he faces you while talking; he hides while a machine view, the Terminal or the start screen has the camera.
-- Damaged look (*proposal*, `Data/Merv.damaged`): he lists, the front-right rotor sputters, a line rarely glitches (letters scramble, eye flickers blue).
-- After the tutorial he keeps following you. Local only for now (other players don't see your Merv).
+### How to build it in Roblox
+Roblox has no CSS `clip-path`, so:
+- **Remove rounding:** set `Theme.RADIUS` and `Theme.RADIUS_PANEL` to `0` and don't add `UICorner` to HUD panels.
+- **Cut corners:** use the 9-slice sprite `ui_chamfer_9slice.png` (white, 64 × 64, 12 px cuts) as an `ImageLabel` with `ScaleType = Slice`, `SliceCenter = Rect.new(16,16,48,48)`, tinted with `ImageColor3`. One sprite gives both charcoal panels and cream plates. Until Luke uploads it, plain square corners are fine. **Never round.**
+- **Glyphs:** `ui_octagon_glyph.png` (white, 64 × 64) tinted per button, with the letter as a `TextLabel` on top.
+- **Stripes:** `ui_hazard_stripe_tile.png` (32 × 32) with `ScaleType = Tile`.
+- **Sheen:** a `UIGradient` (rotation 90, white → slightly darker) on plates and panels. **Shadow:** a black frame offset 4 px down at 60–70% transparency behind the panel. **Glow:** a `UIStroke` in orange at high transparency on the power bar.
+- **Font:** the mockup uses Barlow Condensed. In Roblox use a built-in condensed bold face, e.g. `Font.fromEnum(Enum.Font.Oswald)` with `Enum.FontWeight.Bold`. Check it on a TV-size screen.
+- Sprites live in `AI & Game Workspace/References/Assets/UI/` (vault) and `assets/ui/` (game repo). Luke uploads them once (Asset Manager); their ids go in `Theme.luau`.
 
-**Next (B3.2):** the last step hands over to Act 1's first story contract instead of today's intro chain.
+### What stays different
+- **Terminal and machine displays** are in-world screens: they keep their screen look (RobotoMono, the Terminal's green screen) for now.
+- No scanline / VHS effects on any manufacturing screen.
+- Rules kept from before: no item ids on screen; never show state by colour alone (icon or word too); works on PC, console and mobile; tap targets ≥ 44 px.
 
-## 5. HUD (always on screen) — layout locked 2026-10-18
+## 1. Loading screen — built (B1, PR #10)
+Logo, tip line, progress bar; skips to the main screen when assets are ready.
+
+## 2. Main opening screen — built (B1, PR #10)
+PLAY / SETTINGS / UPDATES over a live background. Restyle to A+ later (Phase C).
+
+## 3. Player menu — built (B2 PR #11, B4 PR #17)
+Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · SETTINGS · SHOP** (Q / E or LB / RB).
+- **3 save slots**: Load / New / Save / Delete; big red CONFIRM on Delete only; autosave every 5 min, on machine placement and on leaving; old single save became slot 1.
+- STATS: per-workshop tallies. INFO: how-to pages. SETTINGS: master volume, menu beeps, Merv's voice, look speed, control tips. SHOP: placeholder for the Robux shop.
+- Not yet: UI scale, waves survived.
+
+## 4. Tutorial — led by Merv (built: B3 PR #12, B3.1 PR #13)
+- 11 server-checked steps (Generator → fuel → E-Forge → Terminal → buy Scrap → billet → Bench Mill → first cut); contracts appear only after FINISH or Skip. Code: `Data/Tutorial`, `TutorialRules`, `TutorialService`, `Client/TutorialController`.
+- Merv (Luke's Blender model) talks in a speech panel (typed lines + chirps), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
+- Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
+- **Next:** Merv's **scanner** after the repair (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
+
+## 5. HUD — layout locked 2026-10-18, style A+
 ```
 +----------------------------------------------------------+
-|              [ ⚡ power bar | other | ⚙ ]                  |
-|                (top-center multi-bar)       [contract]    |
-| [Inv]                                        (upper right,|
-| [Build]                                       not corner) |
-|                                                           |
+|        [ POWER 42/60 kW ▬▬▬ | CELLS 1,250 | ⚙ ]            |
+|                                              [CONTRACT ]   |
+| [Y INVENTORY]                                (upper right, |
+| [X BUILD    ]                                 not corner)  |
+|                 [MERV | speech line ...]   [A SELECT][B BACK]|
 +----------------------------------------------------------+
 ```
-- **Left:** only **Inventory** and **Build** remain, each with its **control tip** (button icon) on the left. Fresh **cartoony icons, same Field Unit colours**.
-- **Removed from the side bar:** the **Contracts** tab (contracts live in the Terminal) and the **Shop** box (moved into the settings menu).
-- **Top center — the multi-bar:** the **Electricity** readout lives here, plus small slots for other things — first the **settings gear** (opens the player menu: save slots, Shop, stats, info, settings). *Proposal* for later slots: Cells, time of day, a notification bell.
-- **Upper right, not the corner:** **one tracked contract** at most (pick which in the Terminal Mail). Cells counter can sit in the multi-bar instead (*proposal*).
+- **Left:** only **Inventory** and **Build**, glyph on the left, same cream plate for both.
+- **Removed:** the Contracts tab (contracts live in the Terminal) and the Shop box (it's a menu tab).
+- **Top centre — the multi-bar:** Electricity (supply vs demand), Cells, settings gear. *Proposal* later: a Merv scan button, notification bell.
+- **Upper right, not the corner:** **one tracked contract** (pick it in Terminal Mail; story contracts always pinned): orange CONTRACT header + stripe, part name, progress, reward on a cream tag.
+- **Bottom right:** control tips for the current context.
 
-## 6. Electricity (locked 2026-10-18: lives on the HUD)
-- **Always visible in the top-center multi-bar:** a simple, cartoony **supply vs demand** bar (green = enough, amber = close, red = over) with the kW numbers.
-- Tap / select it to open a bigger cartoony panel: each generator with its gas level, each machine using power (running or idle).
-- The Terminal may show the same info later, but the HUD is home.
+## 6. Electricity (locked: lives on the HUD)
+- In the multi-bar: a **supply vs demand** bar on a cream plate with the kW numbers (orange fill; amber when close, red when over — plus the word).
+- Select it to open a bigger panel in the same style: each generator with its gas, each machine drawing power.
 
 ## 7. Terminal (keep for now)
-Luke 2026-10-18: the Terminal UI is good for now; refine later. Mail (contracts, history), Market (Buy: materials, blueprints; Sell).
+Mail (contracts, history), Market (buy materials and blueprints, sell). Refine later.
 
 ## 8. Machine views
-3D close-ups with a thin HUD, never panels — see [[AI & Game Workspace/Game Design/Bench Mill Spec]]. The E-Forge and CNC tabbed screens stay until each machine gets its 3D view.
+3D close-ups with a thin HUD, never panels — [[AI & Game Workspace/Game Design/Bench Mill Spec]]. Stats and readouts follow the A+ type and plates.
 
 ## Design workflow
-1. Mock up on the Claude Design canvas (one screen at a time, reusable components).
-2. Luke picks a version.
-3. Build with `Theme.luau`; new icons as images (Blender renders or drawn), uploaded once and referenced by id.
-4. Luke playtests on PC and controller.
-
-## Build order
-Loading screen + main screen + save-slot menu (3 slots, autosave, Shop tab) → tutorial (popup B3, then Merv B3.1) → HUD refresh (left Inventory + Build with control tips, top-center multi-bar with power + gear, one tracked contract upper right). See [[AI & Game Workspace/Game Design/Roadmap]].
+1. Mock up on the Claude Design canvas; Luke picks.
+2. **Export a PNG of the picked board into `References/Assets/UI/`** — agents can't open the canvas, only files.
+3. Build from `Theme.luau`; Luke playtests on PC and controller.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/References/Reference Library]] · [[AI & Game Workspace/Game Design/Roadmap]]

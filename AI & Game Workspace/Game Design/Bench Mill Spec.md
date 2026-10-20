@@ -107,7 +107,7 @@ Haptics: light rumble while cutting, stronger when rough, one sharp pulse on an 
 - **5 kW only while the spindle runs** (TBD). No power: spindle won't start, lamp red.
 - Generator runs dry mid-cut: spindle stops, cut is kept, timer pauses, refuel and carry on.
 
-### Preview: Assembly Bench controls (designed properly in Phase E)
+### Preview: Assembly Bench controls (designed properly in Phase F)
 Same camera rules (limited, R3 reset). The difference: on the bench the **right stick rotates the held part or the assembly around 3 axes** — stick left/right = yaw, up/down = pitch, **hold LT + stick left/right = roll**; it softly snaps to 15° steps when you let go so parts line up. Left stick moves a hand cursor, A grabs/places, LB / RB stay free (e.g. cycle the parts tray).
 
 ---
@@ -228,7 +228,7 @@ Global tuning (feed speeds, score weights, bands) goes in one `MachiningConfig` 
 
 ## 5. Mockup
 
-On the canvas, two artboards (1280 × 720, Field Unit colours and fonts), drawn as the in-game camera would see them:
+On the canvas, two artboards (1280 × 720, Field Unit colours and fonts — **retired look**; HUD text and plates now follow the A+ style in [[AI & Game Workspace/Game Design/UI & Screens]]), drawn as the in-game camera would see them:
 - **3D machining view:** billet on the magnetic chuck, blue dye, white scribed outline, cleared areas with bright walls, a rough strip, two red overcuts on the rail corner, the cutter throwing chips in the window pocket; thin HUD (overcut pips, cleared %, feed bar, On pace: RARE, timer, power) and one prompt line.
 - **Finish reveal:** the receiver lifting off the chuck with a blue (Rare) glow under it and a compact score card.
 
@@ -242,7 +242,7 @@ General rules:
 - Roblox scale: 1 Blender unit = 1 stud (check the size in Roblox's 3D Importer).
 - **Every moving part is its own object**, origin (pivot) on its axis of motion, at rest, scale/rotation applied.
 - Names exactly as below (code finds parts by name). FBX per model.
-- Look: **a regular benchtop mill silhouette, styled near-future** — chamfered armour panels, enclosed motor housing with vents, sealed bellows way covers, LED light strips and glowing index rings in safety orange, graphite + olive panels (Field Unit). Grounded, not sci-fi chrome.
+- Look: **a regular benchtop mill silhouette, styled near-future** — chamfered armour panels, enclosed motor housing with vents, sealed bellows way covers, LED light strips and glowing index rings in safety orange, graphite + olive panels (Field Unit, as built; re-export in Steel Town colours pending). Grounded, not sci-fi chrome.
 - Low-poly, flat-shaded; each mesh under ~4k tris, the whole mill under ~12k.
 
 ### Bench Mill (saved id `ManualMill`, display name "Bench Mill" — working name TBD)

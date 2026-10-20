@@ -1,46 +1,64 @@
-# Claude Code Instructions
+---
+title: Claude Code Instructions
+date: 2026-10-20
+tags: [agents, workflow]
+aliases: [Agent brief, AI instructions]
+---
 
-## Mission
-Build GRIDFALL as a maintainable, playable Roblox game — not a prototype that only looks complete. Luke is new to Roblox and Luau: explain changes in plain terms, with an ELI5 next to the technical steps.
+# Claude Code Instructions — the agent brief
 
-## Read before a task
-1. [[AI & Game Workspace/Game Design/Home]] → [[AI & Game Workspace/Game Design/Game Direction]]
-2. [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Roadmap]] (the current task is marked)
-3. [[AI & Game Workspace/Game Design/Decisions Log]]
-4. The topic page for the task (e.g. [[AI & Game Workspace/Game Design/Bench Mill Spec]], [[AI & Game Workspace/Game Design/UI & Screens]])
-5. The game repo's `CLAUDE.md`, `docs/GSD.md`, the code, the branch and `git status`.
+Short on purpose. Every agent session reads **this page**, then only what its task needs. Luke is new to Roblox and Luau: explain changes in plain terms with a short ELI5 next to the technical steps.
 
-## Workflow (current since 2026-10-15; Luke)
-- One task per chat. **Warn Luke first** if a request bundles too much for one chat.
-- Work from a clone of `lukb655/ROBLOXGAME101226`. Branch each task off the latest `origin/main` (or off the previous unmerged task's branch, and say so).
-- Implement → offline tests → commit on a **feature branch** → **push the branch** → give Luke the PowerShell commands to switch to it → write the Studio checklist in [[AI & Game Workspace/Game Design/Test Plans]].
-- Luke playtests in Studio (**Rojo** loads the branch, since 2026-10-18). When it passes he merges, or tells Claude to merge (`gh pr create --fill`, then `gh pr merge --squash --delete-branch`). The game repo's `CLAUDE.md` holds the full rules.
-- Never push to `main` directly, force-push, or reset anyone's branch. Don't load scripts into Studio and don't playtest unless Luke asks (saves credits).
-- When Luke tells Claude to do something, do it without asking permission again.
-- Technical change notes + progress log go in the game repo's `docs/GSD.md` in the same commit. Vault updates (status, roadmap, decisions, Session Log, Current State) at milestones or when Luke asks.
-- **Models:** Claude builds them in Blender from a script via the Blender connection and exports FBX; Luke imports them into Studio (no import tool Claude can drive); then Claude checks them through the Studio connection. See [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].
+## Read order (keep it small — every page read costs Luke usage)
+1. The game repo's `CLAUDE.md` (loads by itself) and `STATUS.md`.
+2. This page.
+3. **Only the topic page(s) for the task:**
 
-## Source-of-truth order
-1. The game repo's code and tests.
-2. Locked decisions in [[AI & Game Workspace/Game Design/Decisions Log]].
-3. [[AI & Game Workspace/Game Design/Game Direction]] and the topic pages.
-4. Reference images (visual guidance only).
-5. New suggestions — label them *proposal* until Luke accepts.
+| Task touches… | Read |
+|---|---|
+| Any UI, HUD, menu, icon | [[AI & Game Workspace/Game Design/UI & Screens]] (Look section) **and open the image** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
+| Merv, story contracts, factions, crates, raids | [[AI & Game Workspace/Game Design/Progression & Campaign]] (the § you need, e.g. §5b Merv) |
+| Bench Mill / machining | [[AI & Game Workspace/Game Design/Bench Mill Spec]] |
+| Models, Blender | [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] + [[AI & Game Workspace/References/Reference Library]] |
+| Rooms, forklift, trucks | [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] |
+| Combat | [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] |
+| Products | [[AI & Game Workspace/Game Design/Products Catalog]] |
+| Which task is next | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only) |
+
+4. Need a past decision? **Search** [[AI & Game Workspace/Game Design/Decisions Log]] for the keyword instead of reading all of it.
+
+**Don't read:** `docs/archive/` in the game repo (the old v0.3 design document — wrong about most things now), the vault's `.obsidian/` folder, `Human Workspace/` (Luke's pages), or whole pages "for context".
+
+## If sources disagree
+1. The game repo's code and tests (what exists).
+2. The vault topic page + [[AI & Game Workspace/Game Design/Decisions Log]] (what Luke decided).
+3. `STATUS.md` (what's next) — if its plan disagrees with the vault Roadmap, **the Roadmap wins**; fix `STATUS.md`.
+4. Anything else, including older chat prompts — **if a prompt asks for something the vault has replaced (e.g. "cartoony icons", Field Unit olive, rounded panels), stop and ask Luke.**
+5. New ideas are *proposals* until Luke accepts them.
+
+## Workflow
+- One task per chat; **warn Luke first** if a request is too big for one chat.
+- Branch `feat/<name>` off the latest `origin/main` → implement → commit → push the branch → give Luke the PowerShell commands (`git fetch`, `git switch <branch>`) → end with the test outline from `CLAUDE.md`.
+- Luke playtests in Studio (Rojo). Merge only when he says so. Never push to `main`, never force-push. Don't playtest yourself.
+- Do what Luke asks without re-asking permission.
+- At the end of a task: 1–3 lines in `STATUS.md`; technical notes in `docs/CHANGES.md` (short, newest first). Vault pages only at milestones or when Luke asks.
+- Models: Claude builds them in Blender from a script, exports FBX; Luke imports into Studio.
+
+## Keep it cheap (Luke's usage)
+- Read the files the task names; use Grep to find code instead of opening many files.
+- Don't re-read a file you just edited; don't paste whole logs — ask for the exact console lines.
+- **Small changes** (a colour, a label, a number): just make the edit, no exploration, no tests, short reply.
+- Don't use the Studio or Blender connections unless the task needs them (see `CLAUDE.md`).
 
 ## Working rules
 - Server authority for items, Cells, placement, machining scores, hits and rewards; validate every remote.
-- Controller-first: every action works on gamepad, keyboard/mouse and touch.
-- Data-driven definitions in `Shared/Data`; stable saved ids, never renamed or reused.
-- Keep every product fictional and abstract (no real dimensions, recipes, compositions or build/operating steps — especially ammo and explosives).
+- Controller-first: gamepad, keyboard/mouse and touch.
+- Data-driven definitions in `Shared/Data`; saved ids are permanent.
+- Products stay fictional and abstract (no real dimensions, recipes, compositions or build steps — especially ammo and explosives).
 - Preserve working systems; no broad rewrites without approval.
-- State exactly which tests ran; never claim Studio, multiplayer or performance checks that didn't happen.
-- Avoid duplicated systems, dead code and speculative abstractions.
+- Say exactly which tests ran; never claim Studio or multiplayer checks that didn't happen.
 
-## Response format
-1. What changed (with an ELI5)
-2. Files changed
-3. Tests run and results
-4. Risks / unverified behaviour
-5. Commands for Luke and the best next task
+## Reply format
+What changed (with ELI5) · files changed · tests run · risks · Luke's commands + the next task. Keep it short.
 
 Related: [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]
