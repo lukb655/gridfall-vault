@@ -1,6 +1,6 @@
 ---
 title: Decisions Log
-date: 2026-10-19
+date: 2026-10-18
 tags: [decisions]
 ---
 
@@ -16,20 +16,6 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
-
-## Setting and art direction (2026-10-19)
-- **Identity: Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal; not a generic tycoon, survival or sci-fi look — [[AI & Game Workspace/Game Design/Art Direction & World]].
-- **Style hierarchy:** foundation Industrial Americana + Industrial Retro-Futurism; primary Cassette Futurism (technology) and Retro Technical Publishing (graphics); secondary Neo-Brutalism (UI/graphic design only), Atompunk (legacy/experimental, old brands), Solarpunk (restoration, renewables); selective Y2K (advanced tech accents); supporting VHS / analog / retro comic (story media, loading, promo — never over gameplay).
-- **Ten visual consistency rules** (function before decoration … references inspire, never copy) on the Art Direction page.
-- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler), an **old middle-class farming town** with tech that doesn't exist yet. Appalachian details only as local flavour.
-- **The Brownout is in the late 2030s** (was 2079); the game is ~20 years later. **Survivors** stays; the theme is **shops working together** (2026-10-19).
-- **Tech-tier ladder:** atompunk legacy → cassette-futurist shop gear → Y2K-accented high tier; solarpunk = restored power (2026-10-19).
-- **House style:** one GRIDFALL theme applied consistently to **all models, the map and the UI**; every prop must fit a late-2030s farm town (or be rebuilt from what did) and stay **Roblox-simple, not realistic** (2026-10-19).
-- **Safety orange `#FF7A1A` stays** in any palette (2026-10-19).
-- Old neon/sci-fi reference images and Meshy drafts **deleted**; new references will be made (2026-10-19).
-- **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
-- **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
-- **Palette B "Steel Town"** — charcoal `#2B2D2F`, weathered steel `#5E6B73`, rust `#7A4A30`, cream `#E8DFC8` + safety orange — in `Client/Theme.luau` and the Blender palette; Field Unit layout stays (2026-10-19, game PR #15).
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -107,7 +93,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Machine limit per character level, once leveling exists (2026-10-14).
 
 ## UI
-- **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14).
+- **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
+- **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
+- **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
 - **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips use **controller button icons** (2026-10-18).
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
@@ -129,7 +117,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
-| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = a farming-town Home District; Brownout late 2030s | 2026-10-19 |
+| Field Unit colours (olive + graphite + orange) | Steel Town colours (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
+| Art Direction & World: American industrial retro-futurism, farming-town Home District, Brownout late 2030s | Reverted — back to the Appalachian Kessler Valley look (campaign decisions kept) | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |
@@ -139,7 +128,6 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Popup tutorial; Merv introduced later | Merv leads the tutorial from the start (popup steps kept underneath) | 2026-10-19 |
 | Roster: … → Assembly Bench → printers later | Forklift chain → FDM Printer → Assembly Bench; launch with 9 machines | 2026-10-19 |
 | Save menu: press twice / hold to delete | Big red CONFIRM box for Delete only | 2026-10-19 |
-| Field Unit colours (olive + graphite + orange) | Steel Town (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
 | Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
 | Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |
