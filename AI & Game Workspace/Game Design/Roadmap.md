@@ -37,12 +37,13 @@ Split into B1–B5 (2026-10-18). The campaign (Act 1, Merv) shapes B3 — [[AI &
 - [x] **B1** Loading screen + main opening screen (PLAY / SETTINGS / UPDATES) — PR #10, merged 2026-10-19, Luke playtested
 - [x] **B2** Save-slot / plot menu: **3 slots**, load / new / save / delete (big red CONFIRM for Delete only); safety autosave every 5 min, on placement and on leaving; old save migrated into slot 1 (old store kept as backup); Shop tab placeholder — PR #11, merged 2026-10-19, Luke playtested
 - [x] **B3** Popup tutorial (11 steps, server-checked; Skip; contracts only after it) — PR #12, merged 2026-10-19, Luke playtested
-- [ ] **B3.1** (built on `feat/merv-tutorial`, awaiting playtest) **Merv takes over the tutorial** (locked 2026-10-19): speech bubble instead of the card, a placeholder drone that flies to each target instead of the arrow, lines in Merv's voice. *Proposal:* he arrives damaged; the hand-off goes to Act 1's first story contract
+- [x] **B3.1** **Merv takes over the tutorial** (locked 2026-10-19): speech panel instead of the card, Merv (Luke's Blender model) flies to each target instead of the arrow, lines in Merv's voice — PR #13, merged 2026-10-19, Luke playtested ("Merv functions well"). Merv model build script PR #14. *Proposal:* he arrives damaged; the hand-off goes to Act 1's first story contract
 - [ ] **B3.2** Act 1 story contracts replace today's intro chain: "First Cut" (practice part), Merv's repair part (*proposal*), "Mk1 Receiver"; one story contract at a time
 - [ ] **B4** Stats / information / settings tabs in the menu (later in this phase or after)
 - [ ] **B5** Smaller base plot (resize the ring and garage before rooms exist)
 
 ## Phase C — HUD refresh + power
+- [x] Palette **B "Steel Town"** applied to `Theme.luau`, hard-coded colours and the Blender palette — PR #15, merged 2026-10-19 (Bench Mill FBX keeps its old olive texture until re-exported)
 - Look follows [[AI & Game Workspace/Game Design/Art Direction & World]] (neo-brutalist layout, Field Unit colours until the final palette is approved).
 - [ ] Side bar down to Inventory + Build with cartoony icons (same Field Unit colours) and control tips on the left; remove the Contracts and Shop buttons (the Saves button moves to the gear)
 - [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)

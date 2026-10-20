@@ -1,6 +1,6 @@
 # Roblox Data & Systems Index
 
-Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `4b888ec` PR #11, 2026-10-19; tutorial files on `feat/tutorial`). Folders map through Rojo's `default.project.json`. Status per system: [[AI & Game Workspace/Game Design/Project Status]].
+Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `42b0641` PR #15, 2026-10-19). Folders map through Rojo's `default.project.json`. Status per system: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Data (`src/Shared/Shared/Data/`)
 | File | Holds |
@@ -15,16 +15,17 @@ Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `4b888e
 | `MachiningConfig.luau` | Feeds, score weights, rarity bands, overcut limits |
 | `Sounds.luau` | Sound clips + beep tones per button |
 | `Updates.luau` | Start screen UPDATES list |
-| `Tutorial.luau` | Tutorial steps (saved step ids, text, control tips per device, goals, arrow targets) — `feat/tutorial` |
+| `Tutorial.luau` | Tutorial steps (saved step ids, objective, Merv's line, control tips per device, goals, where Merv hovers) |
+| `Merv.luau` | Merv settings: scale, follow / guide distances, colours, voice (typing speed, chirps, glitch), `damaged` |
 
 ## Server (`src/Server/Server/`)
-`Main.server` (wiring, join / slot-load / leave) · `PlayerData` (sessions, lock, slot read/write, autosave) + `SaveSchema` (one workshop's shape, migrations) + `SaveSlots` (the 3-slot file, pure) + `SaveService` (slot remotes) · `Inventory` / `InventoryCore` · `BuildService` / `BuildRules` · `PlotService` (plot ring, garage) · `PowerService` · `MachineService` / `MachineJobs` (process machines) · `EconomyRules` / `TerminalService` (contracts, Market) · `MachiningRules` (shared, pure) + `MachiningService` + `BenchMillRules` (Bench Mill) · `MachineVisuals` · `DevTools` · `TutorialRules` (pure) + `TutorialService` (on `feat/tutorial`).
+`Main.server` (wiring, join / slot-load / leave) · `PlayerData` (sessions, lock, slot read/write, autosave) + `SaveSchema` (one workshop's shape, migrations) + `SaveSlots` (the 3-slot file, pure) + `SaveService` (slot remotes) · `Inventory` / `InventoryCore` · `BuildService` / `BuildRules` · `PlotService` (plot ring, garage) · `PowerService` · `MachineService` / `MachineJobs` (process machines) · `EconomyRules` / `TerminalService` (contracts, Market) · `MachiningRules` (shared, pure) + `MachiningService` + `BenchMillRules` (Bench Mill) · `MachineVisuals` · `DevTools` · `TutorialRules` (pure) + `TutorialService`. `Main` also copies `ServerStorage.Models.Merv` to `ReplicatedStorage.ClientModels` (client-drawn models).
 
 ## Client (`src/Client/Client/`)
-`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (Field Unit UI kit) · `ItemIcon` · `TutorialController` (on `feat/tutorial`). Loading screen: `ReplicatedFirst/LoadingScreen`.
+`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (Field Unit UI kit) · `ItemIcon` · `TutorialController` (Merv's speech panel) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
 
 ## Coming next (planned modules)
-- Merv: a drone model + follower/speech controller driving the tutorial steps (B3.1); Act 1 story contracts.
+- Act 1 story contracts (B3.2); Merv visible to other players (server-side) later.
 - `PowerScreen` (Electricity screen), HUD refresh.
 - `AssemblyRules` + Assembly Bench controller; weapon framework + wave-defense services.
 

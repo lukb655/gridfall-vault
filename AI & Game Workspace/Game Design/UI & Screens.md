@@ -45,7 +45,13 @@ Opens from **Play** on the main screen and from the **gear icon** on the top-cen
 - Saves from before B3 count as finished (old players keep their contracts). Dev panel: "Restart the popup tutorial".
 - Code: `Shared/Data/Tutorial` (steps), `Server/TutorialRules` (pure, offline tests), `Server/TutorialService`, `Client/TutorialController`.
 
-**Next (B3.1, *proposal*):** Merv's speech bubble replaces the card; Merv (placeholder drone first) flies to each target instead of the arrow; lines rewritten in his voice; he arrives damaged and the last step hands over to Act 1's first story contract.
+**Built (B3.1, PR #13, merged 2026-10-19, Luke playtested) — Merv runs it:**
+- Speech panel (top left): MERV + a live mini-Merv portrait, his line typed out with chirps (first press shows the whole line), the objective (▸ title), the control tip.
+- Merv (Luke's Blender model, 0.6 scale) floats behind your right shoulder; for steps with a target he flies over and hovers above that machine, or leads the way when it's 40+ studs off; he faces you while talking; he hides while a machine view, the Terminal or the start screen has the camera.
+- Damaged look (*proposal*, `Data/Merv.damaged`): he lists, the front-right rotor sputters, a line rarely glitches (letters scramble, eye flickers blue).
+- After the tutorial he keeps following you. Local only for now (other players don't see your Merv).
+
+**Next (B3.2):** the last step hands over to Act 1's first story contract instead of today's intro chain.
 
 ## 5. HUD (always on screen) — layout locked 2026-10-18
 ```
