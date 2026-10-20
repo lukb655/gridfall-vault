@@ -8,7 +8,8 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 - **Luke (from his phone):** "seems good", likes how friendly Merv is. Asked for B4 next on its own branch, and a summary of the day.
 - **Done (Claude Code):** B4 player menu tabs on `feat/menu-tabs` (Stats, Info, Settings; start-screen Settings). Quick Studio check passed; fixed a settings bug found there (fast presses lost the last value).
 - **Summary page:** [[AI & Game Workspace/Game Design/Today 2026-10-20]] — playtest list + every commit.
-- **Resume here:** Luke playtests B3.2 then B4 → merge both → B5 or Phase D.
+- **Later:** B5 smaller plot on `feat/smaller-plot`; all three combined on `test/all-three` (172/172 tests, Studio check passed). Merge is safe: only `STATUS.md` and the test-file tail conflicted (both sides kept).
+- **Resume here:** Luke playtests (one at a time or `test/all-three`) → merge all three → Phase C or D.
 
 ## 2026-10-19 (late night) — Merv merged, palette merged
 - **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.

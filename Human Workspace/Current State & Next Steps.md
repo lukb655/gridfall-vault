@@ -39,7 +39,7 @@ Updated 2026-10-19 (Claude, late night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** playtest **B3.2** (`feat/act1-contracts`), then **B4** (`feat/menu-tabs`) → merge both → B5 smaller plot.
+1. **You:** playtest **B3.2**, **B4**, **B5** (or all at once on `test/all-three`) → merge all three → Phase B done.
 3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
