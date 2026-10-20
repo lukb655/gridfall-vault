@@ -2,6 +2,9 @@
 
 Updated 2026-10-19 (Claude, late night).
 
+## New (2026-10-20, later) — menu tabs, ready to test
+- **B4 built** on `feat/menu-tabs` (not merged): the in-game menu has STATS, INFO and SETTINGS tabs; the start screen SETTINGS works. Today's full list: [[AI & Game Workspace/Game Design/Today 2026-10-20]].
+
 ## New (2026-10-20) — Act 1 story contracts, ready to test
 - **B3.2 built** on `feat/act1-contracts` (not merged): after the tutorial Merv hands you **First Cut** (send Deacon your first receiver), then asks you to mill his **Rotor Mount** (new drawing T-02) — delivering it fixes his sputtering rotor — then **Mk1 Receiver** for Sable. One story contract at a time. Checklist: [[AI & Game Workspace/Game Design/Test Plans]].
 
@@ -36,7 +39,7 @@ Updated 2026-10-19 (Claude, late night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** playtest **B3.2** (`feat/act1-contracts`) → merge → B4 menu tabs → B5 smaller plot.
+1. **You:** playtest **B3.2** (`feat/act1-contracts`), then **B4** (`feat/menu-tabs`) → merge both → B5 smaller plot.
 3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
