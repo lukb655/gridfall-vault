@@ -1,6 +1,6 @@
 ---
 title: Test Plans
-date: 2026-10-18
+date: 2026-10-19
 tags: [testing]
 ---
 
@@ -11,15 +11,28 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 Cleaned 2026-10-18: checklists for systems that were removed (Multitool, Scrap Piles, hotbar, Forge v2, Refined Metal build costs) or already passed are gone; they're in git history if ever needed.
 
 ## How to test a branch
-1. PowerShell: `cd C:\Dev\gridfall` → `git fetch` → `git switch <branch>`.
-2. Open Studio (Script Sync loads the files) → **Play**.
+1. PowerShell: `cd C:\Dev\gridfall` → `git fetch` → `git switch <branch>`. (`git pull` only updates the branch you're on — it never brings a feature branch.)
+2. Open Studio, connect **Rojo** (it loads whatever branch the folder is on) → **Play**.
 3. Use the Dev panel (Studio only) for Cells, kits and contract resets.
 4. Broken? `git switch main` puts everything back.
 5. Passed? Tell Claude to merge, or merge the PR yourself.
 
 ---
 
-## 5a — Bench Mill models in Studio (2026-10-18) — not yet run
+## B3 — Popup tutorial (`feat/tutorial`, 2026-10-19) — Luke: "the tutorial is working good" (overall; single items not reported, so boxes left open)
+- [ ] Load an existing slot → no tutorial card; contracts still in Mail and the tracker.
+- [ ] Saves → NEW in an empty slot → "WELCOME TO YOUR WORKSHOP", step 1 / 11; no contracts anywhere.
+- [ ] LET'S GO (click / Enter / A) → "LOOK AROUND"; walk ~12 studs → moves on by itself.
+- [ ] Place the Generator → "✓ DONE" flash → "FILL IT UP" with an arrow over the Generator.
+- [ ] Refuel → E-Forge → Terminal → buy 2 Scrap → forge + collect a Billet → place the Bench Mill → finish a cut (a ruined one counts).
+- [ ] "CONTRACTS ARE OPEN" → FINISH → card gone, first contract in Mail and the tracker.
+- [ ] Rejoin mid-tutorial (after Save) → same step. Skip (button / hold View) → contracts open.
+- [ ] Control tips swap between keyboard and controller. Dev panel "Restart the popup tutorial" works.
+
+## B2 — Save slots (PR #11, 2026-10-19) — passed
+Load / New / Save / Delete, red CONFIRM on Delete only, old save in slot 1, autosave — Luke playtested before the merge.
+
+## 5a — Bench Mill models in Studio (2026-10-18) — done (Phase A passed its gate; boxes not ticked at the time)
 Files: `C:\Users\mlj25\Documents\GRIDFALL\Models` (`BenchMill.fbx`, `Mk1Receiver.fbx`, `MetalBillet.fbx`, `ScrappedPart.fbx`, `GF_Palette.png`). First check they all survived the crash (size > 0).
 
 - [ ] Home › **Import 3D** → `BenchMill.fbx`; scale unit **Stud**; "import only as a model" on; one model → the mill is about **8 × 4 studs, ~7.3 tall**.
@@ -32,6 +45,6 @@ Files: `C:\Users\mlj25\Documents\GRIDFALL\Models` (`BenchMill.fbx`, `Mk1Receiver
 
 ## Next to be written
 - 5b + 5c Bench Mill playable slice (written with the code).
-- Phase B: loading screen, main screen, save slots (load / delete / save, old save shows up as slot 1), tutorial.
+- B3.1 Merv-led tutorial (written with the code).
 
 Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]

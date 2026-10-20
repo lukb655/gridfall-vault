@@ -2,6 +2,12 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-19 (night) — save slots merged, tutorial built, Merv decision
+- **Done (Claude Code):** B2 save slots merged (game PR #11) after Luke's playtest; B3 popup tutorial on `feat/tutorial` (Luke: "working good", not merged). Vault pulled up to GitHub (it was only behind, nothing lost), read end to end, and stale pages fixed; Roadmap phases re-ordered to the campaign acts.
+- **Decided (Luke):** Merv leads the tutorial from the very start. Delete is the only save-menu action with a confirm (big red box).
+- **Proposed (Claude):** Merv arrives damaged and an early Act 1 contract has you mill his replacement part (keeps "repaired in Act 1"); placeholder drone before the Blender model.
+- **Resume here:** merge B3 → B3.1 Merv takes over the tutorial.
+
 ## 2026-10-19 (evening) — visual identity + world
 - **Decided (Luke):** authoritative theme update — Alternate-History American Industrial Retro-Futurism, the style hierarchy, ten consistency rules, a multi-region American world with a compact Home District for the MVP; gameplay and scope unchanged.
 - **Done (Claude):** new [[AI & Game Workspace/Game Design/Art Direction & World]]; updated Game Direction (setting), Decisions Log, UI & Screens, Asset Generation Workflow, Reference Library, Home, Claude Code Instructions, Progression & Campaign (note only), Roadmap (Phase C note), Current State. Branched off `claude/progression-v1` (unmerged) to avoid conflicts. Game repo: notice at the top of `docs/GSD.md` pointing to the vault.

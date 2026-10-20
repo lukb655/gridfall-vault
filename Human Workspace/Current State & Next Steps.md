@@ -1,6 +1,12 @@
 # Current State & Next Steps
 
-Updated 2026-10-19 (Claude, evening).
+Updated 2026-10-19 (Claude, night).
+
+## New (2026-10-19, night) — saves, tutorial, Merv
+- **Save slots merged** (game PR #11): 3 slots, Load / New / Save / Delete (red CONFIRM only on Delete), autosave; your old save is slot 1.
+- **Popup tutorial works** (branch `feat/tutorial`, you playtested it; not merged yet). Contracts appear only after it's finished or skipped.
+- **Decided:** **Merv runs the tutorial from the very start** (not a popup first and Merv later). Next task **B3.1** gives the tutorial to Merv: speech bubble, a placeholder drone that flies to each target, lines in his voice.
+- **Vault caught up:** Roadmap re-ordered to follow the four campaign acts (Act 2 = printer + battery → Assembly Bench → first gun → first plot raid; Act 3 = factions + levels + Trades; Act 4 = Relight). Stale lines fixed on Game Direction, Decisions Log, UI & Screens, Project Status, Test Plans, Data & Systems Index.
 
 > [!summary] GRIDFALL in one minute
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives. Your workshop grows with premade rooms; a forklift moves crates to shipping trucks. You test what you built in **PvE wave defense** and on a **test range** — **no PvP**. Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
@@ -24,14 +30,14 @@ Updated 2026-10-19 (Claude, evening).
 - The vault was combed: outdated and duplicate pages removed, every remaining page updated.
 
 ## Where things stand
-- Phase A (Bench Mill) passed its gate. Phase B1 (loading + start screen) merged. Rojo loads scripts now.
+- Phase A (Bench Mill) passed its gate. B1 (loading + start screen) and B2 (save slots) merged. B3 (popup tutorial) playtested, waiting to merge. Rojo loads scripts.
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **Tonight:** B2 — save-slot / plot menu (3 slots, load / delete / save, autosave). PLAY on the start screen points at it.
-2. **You:** answer the open decisions at the bottom of [[AI & Game Workspace/Game Design/Progression & Campaign]].
-3. B3 tutorial (built from Act 1 of the campaign) → B4 menu tabs → B5 smaller plot.
-4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain.
+1. **You:** merge B3 when ready (or tell Claude to).
+2. **B3.1** Merv takes over the tutorial (placeholder drone first) → **B3.2** Act 1 story contracts replace the intro chain → B4 menu tabs → B5 smaller plot.
+3. **You, when you have a minute:** palette A / B / C ([[AI & Game Workspace/Game Design/Art Direction & World]] §3) and OK the shared detail kit — both needed before Merv's real model.
+4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Answered today (2026-10-18)

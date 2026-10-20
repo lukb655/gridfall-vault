@@ -67,7 +67,7 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 
 ### Act 1 — Lights On (guided)
 All locked decisions; only the contract wording is new.
-1. Loading screen → start screen → save slot → **popup tutorial** (move, Build, Terminal, refuel the generator).
+1. Loading screen → start screen → save slot → **Merv's tutorial** (locked 2026-10-19: Merv runs it from the first second — move, Build, Generator + gas, E-Forge, Terminal, buy Scrap, billet, Bench Mill, first cut). The step list is built and playtested as the plain popup version (B3); Merv takes it over in B3.1.
 2. **"First Cut"** — forge a billet on the E-Forge, mill a practice part on the Bench Mill.
 3. **"Mk1 Receiver"** — first real contract and first pay (exists today).
 4. **Forklift step 1** — mill the cylinder head.
@@ -166,7 +166,10 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 2. **Maker's Mark + build sheets.** Every product remembers who made it and each part's quality. The Laser Engraver stamps your mark; customers email back about it; the display room shows it off.
 3. **Spec contracts.** Late-game contracts ask for stats, so the player designs the build instead of following a recipe.
 4. **Crew (companions) — Locked.** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
-5. **Merv, the drone guide — Locked.** A salvaged grid drone you repair in Act 1 becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
+5. **Merv, the drone guide — Locked.** A salvaged grid drone that becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
+   - **Merv runs the tutorial from the very start** (Luke, 2026-10-19) — no separate popup tutorial with Merv arriving afterwards. Reasons: one voice the whole game (controls → story → raid warnings), the MERIDIAN twist needs the player's first minutes with Merv, and no "now the real story starts" seam.
+   - *Proposal (keeps "repaired in Act 1"):* Merv **arrives damaged** — one sputtering rotor, crooked flight, glitchy text — and can only talk and point. An early Act 1 story contract has you **mill him a replacement part** on the Bench Mill, so the first real cut has a personal reason. Fixed, he flies smoothly and becomes the follower. His glitches start as damage and later turn out to be MERIDIAN bleeding through.
+   - *Proposal (presentation):* Merv's speech bubble (name + a chirp per line) replaces the popup card; Merv flies to the target instead of the floating arrow; Skip stays for returning players. A simple placeholder drone first, the Blender model after the feel is approved.
 6. **Skill trees ("Trades") — Locked: maxable.** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
    - Machinist: steadier cutter, wider tolerance warning, second cutter size, extra CNC program slot.
    - Assembler: snap assist, fastener speed, better assembly quality bonus.
@@ -256,8 +259,8 @@ flowchart TD
 1. Numbers to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths.
 ~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ · ~~Drone name (Merv)~~ — all answered 2026-10-19.
 
-## How this changes the roadmap (once locked)
-- Phase B3 (tutorial) uses Act 1's story contracts and Merv.
+## How this changes the roadmap (applied to the Roadmap 2026-10-19)
+- Phase B3 (tutorial): the step list is built as a plain popup (B3, playtested OK 2026-10-19); **B3.1** puts Merv in charge of it; Act 1's story contracts ("First Cut", Merv's repair part, "Mk1 Receiver") replace today's intro contracts.
 - Phase D (forklift) = Act 1 steps 4–7.
 - Phase E becomes FDM Printer + Battery → Assembly Bench → first gun.
 - Phase F (combat) starts with **plot raids** (weapon framework + drones at home), then the co-op arena reuses them.
