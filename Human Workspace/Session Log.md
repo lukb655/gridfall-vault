@@ -9,7 +9,8 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 - **Done (Claude Code):** B4 player menu tabs on `feat/menu-tabs` (Stats, Info, Settings; start-screen Settings). Quick Studio check passed; fixed a settings bug found there (fast presses lost the last value).
 - **Summary page:** [[AI & Game Workspace/Game Design/Today 2026-10-20]] — playtest list + every commit.
 - **Later:** B5 smaller plot on `feat/smaller-plot`; all three combined on `test/all-three` (172/172 tests, Studio check passed). Merge is safe: only `STATUS.md` and the test-file tail conflicted (both sides kept).
-- **Resume here:** Luke playtests (one at a time or `test/all-three`) → merge all three → Phase C or D.
+- **Luke (evening):** "merge all three into main, it works good." Merged: B3.2 #16, B4 #17, B5 #18 (`main` = `daaa90f`, identical to the tested combined build). Branches deleted; `C:\Dev\gridfall` on `main`. **Phase B done.**
+- **Resume here:** Phase C (HUD refresh + Electricity bar) or Phase D (forklift repair chain, rest of Act 1).
 
 ## 2026-10-19 (late night) — Merv merged, palette merged
 - **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.

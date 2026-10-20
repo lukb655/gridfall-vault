@@ -19,12 +19,12 @@ Cleaned 2026-10-18: checklists for systems that were removed (Multitool, Scrap P
 
 ---
 
-## B5 — Smaller base plot (`feat/smaller-plot`, 2026-10-20) — waiting for Luke's playtest
+## B5 — Smaller base plot (PR #18, 2026-10-20) — passed (Luke: "it works good", overall; boxes not reported one by one)
 - [ ] Workshop 3 → floor 64 × 64 studs, garage fits, spawn at the front.
 - [ ] Build grid 16 × 16; nothing can hang past the edge.
 - [ ] Workshop 1 / 2 (changes their layout): machines from past the old edge stand inside; none missing.
 
-## B4 — Player menu tabs (`feat/menu-tabs`, 2026-10-20) — waiting for Luke's playtest
+## B4 — Player menu tabs (PR #17, 2026-10-20) — passed (Luke: "it works good", overall)
 Claude's quick Studio check: start-screen SETTINGS and all in-game tabs open and draw; settings save on the server and come back; quick key presses keep the last value; no script errors. 166/166 offline tests pass.
 - [ ] Start screen → SETTINGS → 5 rows; W / S pick, A / D or − / + change; lower Menu beeps → beeps get quieter.
 - [ ] In game M → tabs SAVES · STATS · INFO · SETTINGS · SHOP; Q / E or LB / RB, or click.
@@ -34,7 +34,7 @@ Claude's quick Studio check: start-screen SETTINGS and all in-game tabs open and
 - [ ] Rejoin / load another slot → settings kept (one set for all slots).
 - [ ] Gamepad: every row and tab reachable without a mouse.
 
-## B3.2 — Act 1 story contracts (`feat/act1-contracts`, 2026-10-20) — waiting for Luke's playtest
+## B3.2 — Act 1 story contracts (PR #16, 2026-10-20) — passed (Luke: "it works good", overall)
 Claude's quick Studio check (slot 3, dev kit): story card per contract, chain advances, `MervRepaired` flips, T-02 unlocks, GOT IT closes, no script errors. 160/160 offline tests pass. Not a full playtest.
 - [ ] Load slot 3 (tutorial done, contracts reset) → after a moment Merv's card: "STORY CONTRACT · FROM DEACON RHEE", **First Cut**, Merv flies to your Terminal. Tracker: First Cut, Mk1 Receiver 0 / 1.
 - [ ] GOT IT (click / Enter / A) closes the card; no SKIP button on story cards.

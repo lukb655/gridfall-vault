@@ -2,7 +2,10 @@
 
 Updated 2026-10-19 (Claude, late night).
 
-## New (2026-10-20, later) — menu tabs, ready to test
+## New (2026-10-20, evening) — Phase B done
+- You playtested and merged all three: **Act 1 story contracts** (#16), **player menu tabs** (#17), **smaller plot** (#18). `main` = `daaa90f`. Details: [[AI & Game Workspace/Game Design/Today 2026-10-20]].
+
+## New (2026-10-20, later) — menu tabs
 - **B4 built** on `feat/menu-tabs` (not merged): the in-game menu has STATS, INFO and SETTINGS tabs; the start screen SETTINGS works. Today's full list: [[AI & Game Workspace/Game Design/Today 2026-10-20]].
 
 ## New (2026-10-20) — Act 1 story contracts, ready to test
@@ -39,7 +42,7 @@ Updated 2026-10-19 (Claude, late night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** playtest **B3.2**, **B4**, **B5** (or all at once on `test/all-three`) → merge all three → Phase B done.
+1. **Next phase:** Phase C (HUD refresh + Electricity bar) or Phase D (forklift repair chain = rest of Act 1) — your pick.
 3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
