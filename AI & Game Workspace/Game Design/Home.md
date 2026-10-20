@@ -19,7 +19,7 @@ The master outline. Every page in the vault is one click from here.
 ## Design (what the game is)
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
 - [[AI & Game Workspace/Game Design/Art Direction & World]] — **the look and the world**: style hierarchy, visual rules, palette draft, Home District + future regions.
-- [[AI & Game Workspace/Game Design/Progression & Campaign]] — *draft:* end goal, acts, machine unlock order, factions, skill trees, events.
+- [[AI & Game Workspace/Game Design/Progression & Campaign]] — **locked v2:** end goal (Relight + MERIDIAN), 4 acts, machine unlock order, factions, Merv, skill trees, plot raids.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
 - [[AI & Game Workspace/Game Design/UI & Screens]] — loading / main screen, save slots, tutorial, HUD, Electricity screen.

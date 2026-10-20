@@ -24,7 +24,7 @@ The first real screen. *Proposal:* big logo over a live 3D background of the gar
 
 ## 3. Save-slot menu — "load / delete / save on command" (locked, Lumber Tycoon style)
 Opens from **Play** on the main screen and from the **gear icon** on the top-center bar in game.
-- **Load** a plot from a slot onto your plot; **Delete** a slot (press twice / hold to confirm); **Save** your current plot into the slot whenever you choose.
+- **Load** a plot from a slot onto your plot; **Delete** a slot (big red CONFIRM box — the only confirm in the menu; Play / Load / New never ask, Luke 2026-10-19); **Save** your current plot into the slot whenever you choose.
 - Each slot card shows: slot name, Cells, play time, last saved, a small snapshot.
 - Later in the same menu: **Stats** (items made, best rarity, waves survived), **Information** (how-tos), **Settings** (audio, camera sensitivity, UI scale, control hints).
 - **3 save slots** (locked 2026-10-18).
@@ -33,9 +33,19 @@ Opens from **Play** on the main screen and from the **gear icon** on the top-cen
 - *Proposal:* existing players' current save becomes **slot 1**.
 - ELI5: like save files in a console game. Your workshop lives in a slot; you can keep several workshops and pick which one to play.
 
-## 4. Popup tutorial (locked: replaces contracts as the starting direction)
-- Popups that teach **controls and the basic idea**, then hand over to contracts — **contracts appear only after the tutorial is finished**.
-- *Proposal, steps:* move / camera → open the side bar → place the Generator and refuel it → place the E-Forge → buy Scrap at the Terminal → make a Billet → place the Bench Mill and cut your first receiver → read Mail → first contract unlocks. Each step: short popup with the button icon, an arrow at the target, a Skip option for returning players.
+## 4. Tutorial — led by Merv (locked: replaces contracts as the starting direction)
+- Teaches **controls and the basic idea**, then hands over to contracts — **contracts appear only after the tutorial is finished** (or skipped).
+- **Merv runs it from the first second** (Luke, 2026-10-19) — see [[AI & Game Workspace/Game Design/Progression & Campaign]] §5.
+
+**Built (B3, branch `feat/tutorial`, Luke playtested OK 2026-10-19, not merged yet) — plain popup version:**
+- 11 steps: Welcome → look around (walk ~12 studs) → place Generator → fuel it → place E-Forge → place Terminal → buy Scrap → make a Billet → place Bench Mill → cut a part (a Scrapped Part counts) → "Contracts are open" (FINISH).
+- A card at the top left (step x / 11, title, text, control tip for the device in use); an orange arrow bobs over the target machine; a green "✓ DONE" flash when a step ticks.
+- The **server** ticks each step from the save (Generator placed, tank filled, 2 Scrap held…); the client can only press Next on talk-only cards, report "walked", or Skip. Steps already done tick straight through.
+- **Skip:** SKIP button; B / Backspace on the first card; hold View on a controller (1 s) on any card.
+- Saves from before B3 count as finished (old players keep their contracts). Dev panel: "Restart the popup tutorial".
+- Code: `Shared/Data/Tutorial` (steps), `Server/TutorialRules` (pure, offline tests), `Server/TutorialService`, `Client/TutorialController`.
+
+**Next (B3.1, *proposal*):** Merv's speech bubble replaces the card; Merv (placeholder drone first) flies to each target instead of the arrow; lines rewritten in his voice; he arrives damaged and the last step hands over to Act 1's first story contract.
 
 ## 5. HUD (always on screen) — layout locked 2026-10-18
 ```
@@ -70,6 +80,6 @@ Luke 2026-10-18: the Terminal UI is good for now; refine later. Mail (contracts,
 4. Luke playtests on PC and controller.
 
 ## Build order
-Loading screen + main screen + save-slot menu (3 slots, autosave, Shop tab) → popup tutorial → HUD refresh (left Inventory + Build with control tips, top-center multi-bar with power + gear, one tracked contract upper right). See [[AI & Game Workspace/Game Design/Roadmap]].
+Loading screen + main screen + save-slot menu (3 slots, autosave, Shop tab) → tutorial (popup B3, then Merv B3.1) → HUD refresh (left Inventory + Build with control tips, top-center multi-bar with power + gear, one tracked contract upper right). See [[AI & Game Workspace/Game Design/Roadmap]].
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/References/Reference Library]] · [[AI & Game Workspace/Game Design/Roadmap]]

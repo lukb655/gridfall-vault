@@ -40,7 +40,7 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 5. **Deliver** contracts (Terminal Mail) by **shipping truck**, sell at the Market, or **test** them at the range / in wave defense.
 6. **Reinvest** Cells in machines, rooms, power and automation (the CNC).
 
-**Starting a new save:** 1000 Cells, Generator + Bench Mill + E-Forge blueprints and the free Rugged Terminal. A **popup tutorial** teaches controls and the basic idea first; **contracts start once the tutorial is finished**.
+**Starting a new save:** 1000 Cells, Generator + Bench Mill + E-Forge blueprints and the free Rugged Terminal. A **tutorial led by Merv**, the drone guide, teaches controls and the basic idea first; **contracts start once the tutorial is finished** (or skipped).
 
 ## The blended machine model (locked 2026-10-17)
 - **Manual machines are hands-on:** you drive the cutter, following a drawing template. Early game, where skill shows.
@@ -58,7 +58,7 @@ Machines share four engines so the list stays buildable:
 | **Surface** | work on a part's skin | Media Blaster, Finish Booth (paint → powder coat), Laser Engraver, maybe Welding Table |
 | **Process** | settings + timing | E-Forge (refine, heat treat, powder-coat cure), FDM Printer → Injection Molder, Metal Printer, Recycler |
 
-Build order (updated 2026-10-18 for the forklift repair chain): **Bench Mill → Drill Press → Lathe** (one per forklift repair step) → **Assembly Bench + hand tools** → Finish Booth → printers and electrical-component machines, Band Saw, Media Blaster, Laser Engraver, Injection Molder, CNC, Recycler. Ammo, armor, accessory and explosive lines add their own machines when those product families arrive (see [[AI & Game Workspace/Game Design/Products Catalog]]).
+Build order (updated 2026-10-19, locked — full table in [[AI & Game Workspace/Game Design/Progression & Campaign]] §3): **E-Forge + Bench Mill** (starter) → **Drill Press → Lathe** (one per forklift repair step) → **FDM Printer** (+ Battery) → **Assembly Bench + hand tools** → faction machines **Wiring Bench, Round Press, Finish Booth** (launch = these 9) → updates: CNC rework, Band Saw, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench.
 
 Bench Mill detail: [[AI & Game Workspace/Game Design/Bench Mill Spec]].
 
@@ -90,7 +90,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a cartoony supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Screens → [[AI & Game Workspace/Game Design/UI & Screens]]
-Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → popup tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.
+Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → Merv's tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.
 
 ## Safe abstraction (non-negotiable)
 Every product is fictional and game-defined. Parts have snap points and abstract stats (handling, stability, reliability, damage, capacity, protection…). Never encode real dimensions, tolerances, formulas, compositions, assembly or operating instructions — this applies doubly to ammunition and explosives.

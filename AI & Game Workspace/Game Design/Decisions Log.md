@@ -42,7 +42,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Machines
 - **Blended model:** manual machines hands-on; CNC = setup + run, the automation upgrade; assembly hands-on all game (2026-10-17).
 - **Machines are 3D interactive views** (RoPair-style), nothing like the Terminal; limited camera angles, very simple controls; right stick = rotation; LB / RB free (2026-10-17).
-- **Roster order:** Bench Mill → Assembly Bench + hand tools → Drill Press → Finish Booth (paint → powder coat, one booth) → Lathe → Band Saw, Media Blaster, Laser Engraver, FDM Printer → Injection Molder, Metal Printer, CNC, Recycler; Welding Table maybe (2026-10-17).
+- **Roster order:** E-Forge + Bench Mill (starter) → forklift chain **Drill Press → Lathe** → **FDM Printer → Assembly Bench** → faction machines (Wiring Bench, Round Press, Finish Booth) → updates (Band Saw, CNC rework, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench). Full table: [[AI & Game Workspace/Game Design/Progression & Campaign]] §3 (2026-10-19; replaces the 2026-10-17 order).
 - **Bench Mill:** benchtop mill shaped like a real one, styled futuristic; saved id `ManualMill`; clears the whole block (everything that isn't the part); 1 Metal Billet per receiver; magnetic chuck; overcut limit ruins the part immediately (warning first); one pass now, code ready for 3 depths; parts follow drawing templates (2026-10-17).
 - **Cutter mesh size = tool table** diameter (`EndMill3` = 0.3 studs) (2026-10-18).
 - **Skill → quality → rarity**; **machine tier decides which items** a machine can make (2026-10-17).
@@ -57,6 +57,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
 - **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
+- **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
@@ -111,7 +112,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
 - **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings, and the **Shop** as a tab (2026-10-18).
 - **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
-- **Popup tutorial** for controls and the basic idea, replacing contracts as the starting direction (2026-10-18).
+- **Tutorial** for controls and the basic idea, replacing contracts as the starting direction (2026-10-18); **led by Merv** from the first second (2026-10-19).
+- **Confirm boxes only for destructive actions:** Play, Load and New never ask; Delete (and saving over another filled slot) shows a big red CONFIRM (2026-10-19).
 - Terminal UI is good for now; refine later (2026-10-18).
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 
@@ -133,6 +135,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Machine = load a deck and wait on a timer | Hands-on 3D machines; timers only for process machines | 2026-10-17 |
 | PvE and PvP as future pillars; then PvP "dropped as a focus" | No PvP; PvE wave defense + range | 2026-10-17 → 10-18 |
 | Contracts as the first direction for new players | Popup tutorial first, contracts after | 2026-10-18 |
+| Popup tutorial; Merv introduced later | Merv leads the tutorial from the start (popup steps kept underneath) | 2026-10-19 |
+| Roster: … → Assembly Bench → printers later | Forklift chain → FDM Printer → Assembly Bench; launch with 9 machines | 2026-10-19 |
+| Save menu: press twice / hold to delete | Big red CONFIRM box for Delete only | 2026-10-19 |
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
 | Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
 | Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |
