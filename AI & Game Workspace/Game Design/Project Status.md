@@ -9,11 +9,11 @@ tags: [status]
 What exists in the game today and how well it's been checked. Last reviewed **2026-10-20** (Claude, against the game repo).
 
 - Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #18** (`daaa90f`, 2026-10-20): #16 Act 1 story contracts, #17 player menu tabs, #18 smaller plot. Earlier: PR #11 (`4b888ec`, save slots, 2026-10-19). PR #10 start screen. PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
-- Scripts load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), Studio-tested through B1–B3. LocalScripts end in `.client.luau`. Rojo serves whatever branch `C:\Dev\gridfall` has checked out — switch with `git fetch` + `git switch <branch>` (a `git pull` on main never brings a feature branch).
+- Scripts load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), Studio-tested through B1–B5. LocalScripts end in `.client.luau`. Rojo serves whatever branch `C:\Dev\gridfall` has checked out — switch with `git fetch` + `git switch <branch>` (a `git pull` on main never brings a feature branch).
 - Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
-- `main` now at **PR #15** (`42b0641`, 2026-10-19 night): #12 B3 popup tutorial, #13 B3.1 Merv runs the tutorial, #14 Merv Blender build script, #15 palette Steel Town. No open feature branches. Left on GitHub: `docs/art-direction-pointer` (docs only, another session; not merged).
+- **Open branches (game):** `feat/hud-refresh` — C1 HUD layout (2026-10-20), built in the old rounded look; restyle to A+ (C2) before merging. `docs/art-direction-pointer` — obsolete (pointed to the reverted art pass); safe to delete.
 - Old feature branches were deleted on GitHub on 2026-10-18 after they merged (nothing was lost; `main` has all of it).
-- Offline logic tests: 115 / 115 at `9909a48`. Slot and tutorial tests were added since but **not run** (no Luau CLI on this PC).
+- Offline logic tests: 172 / 172 on the combined B3.2–B5 build (run inside Studio, 2026-10-20).
 
 Status words: **Planned** · **Implemented** (code exists) · **Offline-tested** · **Studio-tested** (by Luke unless noted) · **Player-tested** (someone new played it).
 

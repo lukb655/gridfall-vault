@@ -19,10 +19,11 @@ Meshy / generated meshes and concept images are optional starting points only: a
 - **Generator:** vents, green power/status lights, its own silhouette.
 - **Terminal:** readable screen, restrained glow, no fake text.
 - **Bench Mill:** a regular benchtop-mill silhouette, styled near-future (chamfered panels, safety-orange LED rings), grounded, not chrome sci-fi.
+- **Merv:** `assets/blender/build_merv.py` (PR #14); part names `Merv_*` are fixed (code finds them). Faction re-flash = recolour + decal, never a new mesh (*proposal*).
 - **Products** (receivers, guns, ammo, armor, explosives): fictional details only, nothing real-world; rarity shows as light / UI colour, not a different mesh.
 
 ## Icons
-Item and side-bar icons: renders of the models on a flat background, or drawn on the Claude Design canvas in the **cartoony Field Unit style** (thick outlines, chunky shapes, olive / graphite / safety orange). See [[AI & Game Workspace/Game Design/UI & Screens]].
+Item and side-bar icons: renders of the models on a flat background, or drawn on the Claude Design canvas in the **A+ "Stencil Plate" style** (flat shapes on a cream plate or charcoal tile, orange accent, no rounded bubbles), Steel Town colours. See [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Checklist
 - [ ] Matches the shared style, fits the time and place, Roblox-simple.

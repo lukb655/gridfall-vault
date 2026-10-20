@@ -1,10 +1,11 @@
 # Reference Library
 
-Visual direction, colour options and the reference files in `Assets/`. Updated 2026-10-19.
+Visual direction, colour options, design canvases and the reference files in `Assets/`. Updated 2026-10-20.
 
 ## Visual direction
 - **World and machines:** stylized industrial near-future, chunky readable silhouettes, grounded (weathered steel and charcoal panels, rust and cream details, safety-orange trim). Machines share a family look but never the same silhouette.
-- **UI:** the Field Unit layout and look, now in the **Steel Town** colours (charcoal, weathered steel, rust, cream, safety orange) — made **more modern and cartoony** on the HUD and menus (rounded chunky icons, thick outlines, big numbers). The Terminal keeps its rugged green-screen look. Details: [[AI & Game Workspace/Game Design/UI & Screens]].
+- **UI:** style **A+ "Stencil Plate"** (2026-10-19) in Steel Town colours — charcoal square/cut-corner panels, cream plates, big condensed numbers, coloured octagon controller glyphs; no rounded bubbles. The Terminal keeps its green-screen look. Rules, values and the reference image: [[AI & Game Workspace/Game Design/UI & Screens]].
+- **Merv:** charcoal body, orange duct rims, one round eye, patched battery pack, blank MER-1 plate. Faction re-flash (*proposal*) = recolour the rims + a decal on the plate, never a new shape.
 - **Light as state:** orange = heat / working, green = powered / ready; rarity shows as a coloured glow. Never colour alone — add an icon or text.
 - Keep detail restrained: no pipe-and-cable clutter, no tiny fake text.
 
@@ -15,9 +16,9 @@ Visual direction, colour options and the reference files in `Assets/`. Updated 2
 - **Gate:** no new model, map piece or UI screen merges until it fits these rules.
 
 ## Colours — palette B "Steel Town" (picked by Luke 2026-10-19)
-**Safety orange `#FF7A1A` is locked** (`Theme.ACCENT`, 255 122 26) and stays in every option. Indicators stay amber `#F2C230` = heat / warning and green `#7FD36B` = powered / ready (never colour alone). Rarity colours are unchanged. **Picked: B — Steel Town.** In code: `Client/Theme.luau` (UI) and the Blender palette in `assets/blender/build_bench_mill.py` (game branch `feat/palette-steel-town`). A, C and D stay listed for reference only.
+**Safety orange `#FF7A1A` is locked** (`Theme.ACCENT`, 255 122 26) and stays in every option. Indicators stay amber `#F2C230` = heat / warning and green `#7FD36B` = powered / ready (never colour alone). Rarity colours are unchanged. **Picked: B — Steel Town.** In code: `Client/Theme.luau` (UI) and the Blender palette `GF_Palette.png` (merged, game PR #15). A, C and D stay listed for reference only.
 
-| Role | **A — Field Unit** (today) | **B — Steel Town** | **C — Coal & Rail** | **D — Hollow** |
+| Role | **A — Field Unit** (retired) | **B — Steel Town** | **C — Coal & Rail** | **D — Hollow** |
 |---|---|---|---|---|
 | Feel | Rugged military gear | Mill town: charcoal steel, rust, cream | Coal, red-oxide primer, rail brown | Mountain forest, slate, birch |
 | Dark base | Graphite `#2C2F22` | Charcoal `#2B2D2F` | Coal `#1F1F1E` | Deep pine `#2F3D33` |
@@ -28,8 +29,18 @@ Visual direction, colour options and the reference files in `Assets/`. Updated 2
 
 Final values (Steel Town): charcoal `#2B2D2F`, dark charcoal `#1E2022`, weathered steel `#5E6B73`, dark steel `#3E474D`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`; indicators amber `#F2C230`, green `#7FD36B`. Change these here and in both code files together.
 
+## Design canvases (Claude Design) and their exports
+Agents can't open a canvas — they read the **PNG exports** in `Assets/UI/`.
+
+| Canvas | Board | Export |
+|---|---|---|
+| **GRIDFALL UI Directions** (2026-10-19) | **A+** = the picked HUD style (A "Stencil Plate" + some of C's flash). A, B "Control Room", C "Hazard Signage" kept for comparison | `Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
+| *GRIDFALL Terminal Mockups* (2026-10-14) | Older Field Unit-era Terminal + Bench Mill HUD | — (Terminal layout only; its colours and rounded style are retired) |
+
+UI sprites for Roblox (white, tint with `ImageColor3`): `Assets/UI/ui_chamfer_9slice.png` (9-slice, 64 px, 12 px cuts, `SliceCenter` 16,16,48,48), `ui_octagon_glyph.png` (controller button), `ui_hazard_stripe_tile.png` (tile). Copies in the game repo's `assets/ui/`.
+
 ## Reference files (`Assets/`)
-These are references from 2026-10-14/15, not final assets.
+Mood references from 2026-10-14/15, not final assets. They are **neon / sci-fi** — use them for shapes only; Kessler's look is weathered and grounded.
 
 | File | Use |
 |---|---|
@@ -41,4 +52,4 @@ These are references from 2026-10-14/15, not final assets.
 | `Meshy_AI_Neon_Forge_Station_20261014_texture.stl` | Generated E-Forge draft (needs Blender clean-up) |
 | `Meshy_AI_Neon_Power_Core_20261014_texture.stl` | Generated Generator draft (needs Blender clean-up) |
 
-Game models now come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]]. The UI mockups live on the Claude Design canvas (*GRIDFALL Terminal Mockups*).
+Game models come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].

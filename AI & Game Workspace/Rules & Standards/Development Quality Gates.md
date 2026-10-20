@@ -21,7 +21,7 @@ Never collapse these labels into a generic “done.”
 - [ ] Test save/load and reconnect behavior where persistence is involved.
 - [ ] Run relevant automated checks.
 - [ ] Verify in Roblox Studio for engine-dependent behavior.
-- [ ] Log the change in the game repo's `docs/GSD.md`; update the vault at milestones (Project Status, Session Log, Current State).
+- [ ] Log the change in the game repo's `docs/CHANGES.md` and `STATUS.md`; update the vault at milestones (Project Status, Session Log, Current State).
 - [ ] Summarize exactly what remains unverified.
 
 ## Asset checklist
@@ -30,5 +30,6 @@ Never collapse these labels into a generic “done.”
 - [ ] Sensible scale, pivot, collision, and hierarchy.
 - [ ] Idle/active feedback is consistent and accessible.
 - [ ] No fake text or accidental brand marks.
+- [ ] UI matches the A+ reference image and rules ([[AI & Game Workspace/Game Design/UI & Screens]]): no rounded corners, cream plates, octagon glyphs.
 
 Related: [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] · [[AI & Game Workspace/Game Design/Test Plans]]

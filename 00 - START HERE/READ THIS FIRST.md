@@ -10,3 +10,5 @@
 - **AI & Game Workspace/** — everything the AIs and the game need: design, plan, status, tests, agent rules, references and 3D files.
 
 Cleaned up 2026-10-18: retired pages (old design document v0.4, Phase 1 pack, gathering, Figma, legacy instructions) were removed; their still-true parts live in [[AI & Game Workspace/Game Design/Game Direction]] and [[AI & Game Workspace/Game Design/Decisions Log]], and everything is still in git history.
+
+**For AI agents:** start at [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — it says which single page to read for each task. Don't read the whole vault.

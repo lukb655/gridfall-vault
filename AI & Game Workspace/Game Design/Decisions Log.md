@@ -1,6 +1,6 @@
 ---
 title: Decisions Log
-date: 2026-10-18
+date: 2026-10-20
 tags: [decisions]
 ---
 
@@ -16,6 +16,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
+- **Setting:** Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout** (solar storm + MERIDIAN's grid failure); survivors, shops working together (2026-10-19; the same-day retro-futurism pass was reverted).
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -42,17 +43,23 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
-- **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
+- **Drone guide is named Merv**, from the "MER-1" label on its chassis (2026-10-19).
+- **Merv is a main part of the game** (2026-10-19, night) — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b:
+  - **Lore:** the **very first drone MERIDIAN built**, made to manage the grid; after the takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
+  - **Players start with the Wire Jockeys.** Changing faction **re-flashes Merv** (paint, voice, faction module) instead of a new drone; his upgrades stay.
+  - **Central spawn:** Merv flies up and guides new players to their plot (details after the map).
+  - His repair (the **Rotor Mount**, built) brings back his **scanner** → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
+  - **Merv's upgrades include weapons.**
 - **Merv's model** is Luke's Blender build (`assets/blender/build_merv.py`, imported to `ServerStorage.Models.Merv`): quad-rotor drone, glowing eye, bent front-right bracket; part names `Merv_*` are fixed because code finds them (2026-10-19).
 - **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
-- **Factions:** the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
+- **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
-- **All materials are bought** at the Terminal Market; no gathering (2026-10-17).
+- **All materials are bought** at the Terminal Market; no gathering, no resource nodes (2026-10-17, reaffirmed 2026-10-19). Supply crates hold extras, not bulk materials (*proposal* for contents).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).
 - First component **Mk1 Receiver** (`Mk1Receiver`) (2026-10-15).
@@ -75,10 +82,10 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Generators run on gas**; hold RT / mouse to refuel (glug + start sounds, timer, bar); gas is the only fuelled power — a deliberate small chore that nudges upgrades (2026-10-14/15).
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
-- **Electricity lives on the HUD** in the **top-center multi-bar**: simple, cartoony, easy supply-vs-demand comparison (2026-10-18).
+- **Electricity lives on the HUD** in the **top-center multi-bar**: a simple supply-vs-demand comparison (2026-10-18), drawn in the A+ style (2026-10-19).
 
 ## Facility and world
-- Plots in a ring around a center spawn; the center is open for a future map (2026-10-13/17).
+- Plots in a ring around a **central spawn**; the centre is open for the Kessler hub map (substation, Rail Depot) (2026-10-13/17/19).
 - Each plot has a **garage workshop** with large open doors and windows (2026-10-17, built 2026-10-18).
 - **Premade building expansions:** storage, display, power, assembly, paint rooms and more, attached at **attachment points the player chooses** (Fallout Shelter style) (2026-10-18).
 - The **base plot can be a lot smaller** (2026-10-18) → **16 × 16 cells (64 studs)**, ring radius 160; machines from older saves are carried inside, never deleted (B5, merged after Luke's playtest 2026-10-20).
@@ -99,7 +106,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
 - **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
-- **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips use **controller button icons** (2026-10-18).
+- **UI style A+ "Stencil Plate"** (2026-10-19, night): modern and sleek in the retro-industrial look — charcoal **square / cut-corner** panels, **cream plates** for key numbers and labels, condensed bold uppercase type, hazard-stripe trim, polished coloured **octagon** controller glyphs, big numbers; **no bubbles or rounded corners**; Inventory and Build the **same cream**; light polish (sheen, edge highlight, shadow). Reference image + build rules: [[AI & Game Workspace/Game Design/UI & Screens]]. Replaces "more cartoony" (2026-10-18).
+- Control tips use **controller button icons** (2026-10-18).
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
 - **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings, and the **Shop** as a tab (2026-10-18).
 - **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
@@ -109,17 +117,21 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 
 ## Workflow
-- The vault (`lukb655/gridfall-vault`) is the single source of truth; the game repo's `docs/GSD.md` keeps technical change notes (2026-10-13).
+- The vault (`lukb655/gridfall-vault`) is the single source of truth for design; the game repo keeps `STATUS.md` (short) and `docs/CHANGES.md` (technical notes). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
 - Claude pushes each task to its **own feature branch** (never `main`); Luke playtests in Studio via Rojo (Script Sync before 2026-10-18), then merges or tells Claude to merge (2026-10-15/18).
 - Claude doesn't playtest (saves credits) unless asked; Luke runs the test plans (2026-10-13).
 - Warn before a request that bundles too much for one chat (2026-10-13).
 - Update the vault at milestones or when Luke asks (2026-10-15).
 - Models are built by Claude in Blender from code and exported as FBX; Luke imports them into Studio (2026-10-17/18).
+- **Keep Claude Code cheap** (2026-10-20): read only the short brief + the task's topic page, small tasks on a smaller model, `/clear` between tasks — [[AI & Game Workspace/AI Instructions/Claude Code Instructions]].
 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
 | Field Unit colours (olive + graphite + orange) | Steel Town colours (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
+| "Modern and cartoony" HUD (chunky rounded icons, soft bubbles) | A+ "Stencil Plate" (square/cut corners, cream plates, octagon glyphs) | 2026-10-19 |
+| Merv = a salvaged drone / a broken-off piece of MERIDIAN | MERIDIAN's very first drone, reclaimed by the Wire Jockeys | 2026-10-19 |
+| Player picks which faction to back first | Start with the Wire Jockeys; stay or switch at the end of Act 2; switching re-flashes Merv | 2026-10-19 |
 | Art Direction & World: American industrial retro-futurism, farming-town Home District, Brownout late 2030s | Reverted — back to the Appalachian Kessler Valley look (campaign decisions kept) | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |

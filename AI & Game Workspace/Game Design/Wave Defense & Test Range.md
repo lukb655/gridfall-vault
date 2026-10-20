@@ -23,8 +23,9 @@ ELI5: wave defense needs everything — guns that fire, enemies that move and ta
 
 ## Wave defense (proposal)
 - **Where (locked):** players teleport to an arena — first a walled-off area of the same map (simplest; inventory and saves just work); move it to a **separate place** with `TeleportService` if performance or enemy counts need it. Either way nobody's workshop can be damaged. ELI5: like stepping through a door to the shooting arena; if the arena gets too busy for one server, it becomes its own server you're sent to.
-- **Enemies:** rogue grid drones and scavenger bots — machines, not people. Fits the Brownout setting, keeps it non-gory and 16+ friendly. They break into parts and sparks.
+- **Enemies:** MERIDIAN's grid drones and scavenger bots — machines, not people (the same drones raid plots). Fits the Brownout setting, keeps it non-gory and 16+ friendly. They break into parts and sparks.
 - **Format:** waves get harder; every few waves a short break to reload and swap gear. **Multiplayer co-op** (locked): *proposal* — party of up to 4 from the same server joins the arena together, enemy count and health scale with party size, solo still allowed.
+- **Merv comes along** (locked 2026-10-19: his upgrades include weapons). *Proposal:* he supports (stun zap, light gun, shield pulse); your guns do the main damage. Knocked down, never destroyed.
 - **Loadout:** pick from guns in your inventory (and later armor, explosives). Stats come from parts + rarity. Ammo: **buy it with Cells** from the start, or make your own once the ammo line exists (soon after the first gun); *proposal:* crafted ammo is better.
 - **Rewards:** Cells, rare materials or blueprints by wave reached; an end-of-run card showing how each gun performed (damage dealt, accuracy) so players see what their build quality did.
 - **Tech:** server-authoritative hits (client shows the shot, server checks line of sight + fire rate + ammo). Enemies use Roblox pathfinding, a small number of NPC types with data-driven stats, capped counts for console performance.

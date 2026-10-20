@@ -1,13 +1,13 @@
 ---
 title: Game Direction
-date: 2026-10-18
+date: 2026-10-20
 tags: [design, direction]
 aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 ---
 
 # Game Direction
 
-**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3). It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3); Merv and the UI style updated 2026-10-20. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
 
 > [!abstract] The pitch
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you take what you built to the wave-defense arena or the test range and see how it performs. How well you machined and assembled it decides how good it is.
@@ -19,7 +19,9 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFAL
 - **Kessler Valley, ~20 years later:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.
 - **Power is scarce.** **Cells** (stored energy) are the currency.
 - **Tone:** practical, weathered, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
-- **Story arrives through** emails at the Terminal, the tutorial, and environment details — no cutscenes.
+- **Story arrives through** emails at the Terminal, **Merv**, raids and environment details — no cutscenes. Campaign: relight the Kessler Substation, then shut down MERIDIAN ([[AI & Game Workspace/Game Design/Progression & Campaign]]).
+- **Merv** (2026-10-19): MERIDIAN's very first drone, reclaimed by the **Wire Jockeys** — your starting faction. He guides you, finds supply crates with his scanner, fights beside you with weapon upgrades, and is re-flashed when you change faction.
+- **Look:** stylized industrial near-future, grounded and weathered; one house style for models, map and UI; palette Steel Town; UI style **A+ "Stencil Plate"** ([[AI & Game Workspace/Game Design/UI & Screens]]).
 
 ## Pillars
 1. **Hands-on machines.** Every machine is a 3D, player-operated view (RoPair-style workbench feel): you cut, drill, turn, paint and assemble yourself. This is the main difference from other games.
@@ -86,7 +88,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 - Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).
 
 ## Power
-Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a cartoony supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
+Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Screens → [[AI & Game Workspace/Game Design/UI & Screens]]
 Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → Merv's tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.

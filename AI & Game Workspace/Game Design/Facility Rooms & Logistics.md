@@ -42,6 +42,9 @@ Rules: each room has its own build grid; **any machine can go in any room**. Spe
 A hallway is a **room-sized** connector tile with attachment points on its other sides. ELI5: when the garage's sockets are full, a hallway is an extension cord — it gives you new sockets further out, so the workshop keeps growing past the edge of the original square. Under the hood it's a plot expansion; players just see a hallway. Because rooms and hallways share one size (special rooms take 2+ slots), the layout is a simple grid of slots, like *Fallout Shelter*. *Proposal:* straight, corner and T-junction hallways; a per-tier slot limit.
 
 ## Crates, forklift, trucks (proposal)
+> [!note] Two kinds of crate (2026-10-19)
+> **Shipping crates** (here) carry your goods to trucks. **Supply crates** are found in the world with Merv's scanner and hold extras like blueprints and Merv parts — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b. The Drill Press and Lathe blueprints arrive in story supply crates.
+
 - **Crates** hold many items of one product (e.g. 10 receivers) or a contract's full order.
 - **Forklift (locked: 1 per plot, starts broken, upgradeable):** a drivable Roblox vehicle with lift/lower; controller-first (left stick drive, RT/LT lift). Crates are physical, server-owned objects.
   - **Starts broken in the corner.** Repairing it is the early **machine-progression chain**: **each repair step focuses on a separate machine** (locked 2026-10-18):
@@ -49,8 +52,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
     | Step | Machine | Part (fictional) |
     |---|---|---|
     | 1 | **E-Forge + Bench Mill** | make a billet, then mill a new **cylinder head** |
-    | 2 | **Drill Press** | **drill the holes** in the head |
-    | 3 | **Lathe** | **turn a new axle shaft** |
+    | 2 | **Drill Press** (blueprint in a story crate) | **drill the holes** in the head |
+    | 3 | **Lathe** (blueprint in a story crate) | **turn a new axle shaft** |
     | 4 | **Snap assembly** | fit the parts on the forklift |
 
     After the forklift runs, the game introduces the **printer and other technical machines that use electrical components**.

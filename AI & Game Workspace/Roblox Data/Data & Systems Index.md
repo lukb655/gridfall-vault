@@ -24,11 +24,14 @@ Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `daaa90
 `Main.server` (wiring, join / slot-load / leave) · `PlayerData` (sessions, lock, slot read/write, autosave) + `SaveSchema` (one workshop's shape, migrations) + `SaveSlots` (the 3-slot file, pure) + `SaveService` (slot remotes) · `Inventory` / `InventoryCore` · `BuildService` / `BuildRules` · `PlotService` (plot ring, garage) · `PowerService` · `MachineService` / `MachineJobs` (process machines) · `EconomyRules` / `TerminalService` (contracts, Market) · `MachiningRules` (shared, pure) + `MachiningService` + `BenchMillRules` (Bench Mill) · `MachineVisuals` · `DevTools` · `TutorialRules` (pure) + `TutorialService` (also pushes the open story contract + `MervRepaired`) · `StatsRules` (pure, STATS tab). `SaveService` also serves `GetPlayerStats` / `GetSettings` / `SetSetting`. `Main` also copies `ServerStorage.Models.Merv` to `ReplicatedStorage.ClientModels` (client-drawn models).
 
 ## Client (`src/Client/Client/`)
-`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (Field Unit UI kit) · `ItemIcon` · `TutorialController` (Merv's speech panel + story card) · `Settings` (applies settings) + `SettingsPage` / `StatsPage` / `InfoPage` (player menu pages) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
+`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (UI kit: Steel Town colours; still rounded — the A+ restyle in Phase C2 sets radius 0 and adds plate / glyph tokens) · `ItemIcon` · `TutorialController` (Merv's speech panel + story card) · `Settings` (applies settings) + `SettingsPage` / `StatsPage` / `InfoPage` (player menu pages) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
 
 ## Coming next (planned modules)
-- Forklift repair chain (Phase D, rest of Act 1); Merv visible to other players (server-side) later.
-- `PowerScreen` (Electricity screen), HUD refresh.
+- HUD refresh on `feat/hud-refresh` (not merged): `HudBar`, `HudIcons`, `ControlTip`, reworked `SideBar` + `ContractTracker`; A+ restyle next (C2).
+- Merv's scanner + supply crates (D1, then random drops with the map): *proposal* `Data/SupplyCrates`, `Server/CrateService` (server owns crates and contents).
+- Forklift repair chain (Phase D, rest of Act 1).
+- Faction affiliation + Merv re-flash (Phase I): *proposal* an `activeFaction` save field (default `WireJockeys`).
+- Merv visible to other players (server-side) later.
 - `AssemblyRules` + Assembly Bench controller; weapon framework + wave-defense services.
 
 ## Data rules
