@@ -1,6 +1,6 @@
 ---
 title: Roadmap
-date: 2026-10-19
+date: 2026-10-18
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
@@ -44,8 +44,7 @@ Split into B1–B5 (2026-10-18). The campaign (Act 1, Merv) shapes B3 — [[AI &
 
 ## Phase C — HUD refresh + power
 - [x] Palette **B "Steel Town"** applied to `Theme.luau`, hard-coded colours and the Blender palette — PR #15, merged 2026-10-19 (Bench Mill FBX keeps its old olive texture until re-exported)
-- Look follows [[AI & Game Workspace/Game Design/Art Direction & World]] (neo-brutalist layout, Field Unit colours until the final palette is approved).
-- [ ] Side bar down to Inventory + Build with cartoony icons (same Field Unit colours) and control tips on the left; remove the Contracts and Shop buttons (the Saves button moves to the gear)
+- [ ] Side bar down to Inventory + Build with cartoony icons (Steel Town colours) and control tips on the left; remove the Contracts and Shop buttons (the Saves button moves to the gear)
 - [ ] Controller button icons for control tips (auto-swap gamepad / keyboard / touch)
 - [ ] Top-center multi-bar: Electricity (supply vs demand, cartoony, opens a detail panel) + settings gear
 - [ ] One tracked contract, upper right (not the corner); pick it in Terminal Mail — story contracts always pinned

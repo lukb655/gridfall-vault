@@ -4,8 +4,9 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 
 ## 2026-10-19 (late night) — Merv merged, palette merged
 - **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.
-- **Not merged:** vault branch `claude/revert-art-direction` (reverts the Art Direction & World pages to the Appalachian look) and game branch `docs/art-direction-pointer` — waiting for Luke.
-- **Resume here:** decide on the revert branch → B3.2 Act 1 story contracts.
+- **Decided (Luke):** merge `claude/revert-art-direction` — the art direction goes back to the Appalachian Kessler Valley look (Art Direction & World page removed; Steel Town colours kept). Merged and reconciled with tonight's pages.
+- **Not merged:** game branch `docs/art-direction-pointer` (points GSD to the now-removed Art Direction page; drop it).
+- **Resume here:** B3.2 Act 1 story contracts.
 
 ## 2026-10-19 (night) — save slots merged, tutorial built, Merv decision
 - **Done (Claude Code):** B2 save slots merged (game PR #11) after Luke's playtest; B3 popup tutorial on `feat/tutorial` (Luke: "working good", not merged). Vault pulled up to GitHub (it was only behind, nothing lost), read end to end, and stale pages fixed; Roadmap phases re-ordered to the campaign acts.
@@ -13,7 +14,7 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 - **Proposed (Claude):** Merv arrives damaged and an early Act 1 contract has you mill his replacement part (keeps "repaired in Act 1"); placeholder drone before the Blender model.
 - **Resume here:** merge B3 → B3.1 Merv takes over the tutorial.
 
-## 2026-10-19 (evening) — visual identity + world
+## 2026-10-19 (evening) — visual identity + world *(reverted later the same day — see above)*
 - **Decided (Luke):** authoritative theme update — Alternate-History American Industrial Retro-Futurism, the style hierarchy, ten consistency rules, a multi-region American world with a compact Home District for the MVP; gameplay and scope unchanged.
 - **Done (Claude):** new [[AI & Game Workspace/Game Design/Art Direction & World]]; updated Game Direction (setting), Decisions Log, UI & Screens, Asset Generation Workflow, Reference Library, Home, Claude Code Instructions, Progression & Campaign (note only), Roadmap (Phase C note), Current State. Branched off `claude/progression-v1` (unmerged) to avoid conflicts. Game repo: notice at the top of `docs/GSD.md` pointing to the vault.
 - **Answered (Luke, same evening):** Brownout late 2030s; survivors stays with shops working together; farming-town Home District with future tech; tech-tier ladder locked; one consistent house style across models, map and UI, period-right and Roblox-simple; keep our orange; delete old neon references (done).

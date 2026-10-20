@@ -5,6 +5,7 @@ Updated 2026-10-19 (Claude, late night).
 ## Done tonight (2026-10-19, late)
 - **Merv runs the tutorial** with your Blender model — merged (game PR #13), you playtested it: "Merv functions well".
 - Merv's Blender build script (PR #14) and **palette Steel Town** (PR #15) merged too. `main` = PR #15.
+- **Art direction reverted** (your call): the American retro-futurism / farming-town pages are gone; the look is back to the **Appalachian Kessler Valley** direction, with Steel Town colours. Campaign, Merv and status pages kept.
 
 ## New (2026-10-19, night) — saves, tutorial, Merv
 - **Save slots merged** (game PR #11): 3 slots, Load / New / Save / Delete (red CONFIRM only on Delete), autosave; your old save is slot 1.
@@ -14,12 +15,6 @@ Updated 2026-10-19 (Claude, late night).
 
 > [!summary] GRIDFALL in one minute
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives. Your workshop grows with premade rooms; a forklift moves crates to shipping trucks. You test what you built in **PvE wave defense** and on a **test range** — **no PvP**. Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
-
-## New (2026-10-19, evening) — look and world
-- **New identity:** *Alternate-History American Industrial Retro-Futurism* — a familiar American factory-town world with cassette-era tech, technical-manual graphics, and atompunk / solarpunk / Y2K used only where they fit → [[AI & Game Workspace/Game Design/Art Direction & World]].
-- Gameplay, roadmap and MVP scope **unchanged**; Kessler is the Home District; other American regions are future ideas.
-- **Answered:** Brownout late 2030s; survivors stays, shops work together; Home District = old middle-class farming town with not-yet-existing tech; tech-tier ladder locked; one house style for all models, map and UI (period-right, Roblox-simple); orange `#FF7A1A` stays; old neon references deleted.
-- **Your call:** pick palette **A, B or C** (Art Direction §3); OK building the shared detail kit before the next models; region names later.
 
 ## New (2026-10-19)
 - **Front door works:** loading screen + start screen merged (game PR #10). Rojo is in use.
@@ -38,8 +33,7 @@ Updated 2026-10-19 (Claude, late night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** decide on the unmerged vault branch `claude/revert-art-direction` (another session: back to the Appalachian Kessler Valley look) — merge it or drop it.
-2. **B3.2** Act 1 story contracts replace the intro chain (Merv hands over to the first one) → B4 menu tabs → B5 smaller plot.
+1. **B3.2** Act 1 story contracts replace the intro chain (Merv hands over to the first one) → B4 menu tabs → B5 smaller plot.
 3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
