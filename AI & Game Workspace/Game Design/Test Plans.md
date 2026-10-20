@@ -19,6 +19,17 @@ Cleaned 2026-10-18: checklists for systems that were removed (Multitool, Scrap P
 
 ---
 
+## B3.2 — Act 1 story contracts (`feat/act1-contracts`, 2026-10-20) — waiting for Luke's playtest
+Claude's quick Studio check (slot 3, dev kit): story card per contract, chain advances, `MervRepaired` flips, T-02 unlocks, GOT IT closes, no script errors. 160/160 offline tests pass. Not a full playtest.
+- [ ] Load slot 3 (tutorial done, contracts reset) → after a moment Merv's card: "STORY CONTRACT · FROM DEACON RHEE", **First Cut**, Merv flies to your Terminal. Tracker: First Cut, Mk1 Receiver 0 / 1.
+- [ ] GOT IT (click / Enter / A) closes the card; no SKIP button on story cards.
+- [ ] New slot / Dev "Restart the popup tutorial" → finish the tutorial → "CONTRACTS OPEN" flash, then the First Cut card (Merv's last tutorial line now ends "...someone's already written").
+- [ ] Deliver your receiver in Terminal Mail → +100 Cells → Merv's **Rotor Mount** card ("FROM MER-1"). Only ONE story contract shows in Mail.
+- [ ] Bench Mill picker: **T-02 Rotor Mount** now unlocked (padlock before First Cut). Cut it (or Dev "robot: clean cut T-02") → a Rotor Mount item with its outline icon.
+- [ ] Deliver it → Merv's rotor stops sputtering, he flies level, no more text glitches → **Mk1 Receiver** card (Sable, 2 receivers, 300 Cells).
+- [ ] Rejoin mid-chain → the current story card shows once; a fixed Merv stays fixed.
+- [ ] Old saves that finished "Bar Stock" / "First Mk1": those letters are gone from Mail history; they start at First Cut. CNC Mk1 recipe stays locked until Act 1 "Mk1 Receiver".
+
 ## B3.1 — Merv runs the tutorial (PR #13, 2026-10-19) — passed (Luke: "everything looks good and Merv functions well"; overall, with his Blender model)
 - [ ] Load an old slot → no speech panel; a small cream drone with an orange eye floats behind your right shoulder and follows you; he lists to one side, one rotor sputters.
 - [ ] Walk, jump, turn → he keeps up smoothly, never blocks the camera or bumps you; respawn → still there.
@@ -56,7 +67,6 @@ Files: `C:\Users\mlj25\Documents\GRIDFALL\Models` (`BenchMill.fbx`, `Mk1Receiver
 
 ## Next to be written
 - 5b + 5c Bench Mill playable slice (written with the code).
-- B3.2 Act 1 story contracts (written with the code).
 - Palette Steel Town look-over (merged without its own checklist).
 
 Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]

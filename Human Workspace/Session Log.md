@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-20 — B3.2 Act 1 story contracts (Luke away)
+- **Done (Claude Code):** `feat/act1-contracts` — First Cut → Rotor Mount (Merv's repair, new drawing T-02) → Mk1 Receiver; one story contract at a time; Merv's story card points at the Terminal; delivering the Rotor Mount repairs him. Intro ids retired. 160/160 offline tests pass (run inside Studio). Quick Studio check with the dev kit on slot 3 (screenshots sent); Rojo plugin wasn't connected, so the changed scripts were copied into Studio from the branch files.
+- **Decided (Claude, proposal):** "First Cut" = deliver the receiver you cut in the tutorial (no extra practice drawing); Merv's repair part = the Rotor Mount. Rewards 100 / 50 / 300 Cells (TBD).
+- **Resume here:** Luke playtests B3.2 → merge → B4 menu tabs or Phase D forklift.
+
 ## 2026-10-19 (late night) — Merv merged, palette merged
 - **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.
 - **Decided (Luke):** merge `claude/revert-art-direction` — the art direction goes back to the Appalachian Kessler Valley look (Art Direction & World page removed; Steel Town colours kept). Merged and reconciled with tonight's pages.

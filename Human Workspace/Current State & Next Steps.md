@@ -2,6 +2,9 @@
 
 Updated 2026-10-19 (Claude, late night).
 
+## New (2026-10-20) — Act 1 story contracts, ready to test
+- **B3.2 built** on `feat/act1-contracts` (not merged): after the tutorial Merv hands you **First Cut** (send Deacon your first receiver), then asks you to mill his **Rotor Mount** (new drawing T-02) — delivering it fixes his sputtering rotor — then **Mk1 Receiver** for Sable. One story contract at a time. Checklist: [[AI & Game Workspace/Game Design/Test Plans]].
+
 ## Done tonight (2026-10-19, late)
 - **Merv runs the tutorial** with your Blender model — merged (game PR #13), you playtested it: "Merv functions well".
 - Merv's Blender build script (PR #14) and **palette Steel Town** (PR #15) merged too. `main` = PR #15.
@@ -33,7 +36,7 @@ Updated 2026-10-19 (Claude, late night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **B3.2** Act 1 story contracts replace the intro chain (Merv hands over to the first one) → B4 menu tabs → B5 smaller plot.
+1. **You:** playtest **B3.2** (`feat/act1-contracts`) → merge → B4 menu tabs → B5 smaller plot.
 3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
