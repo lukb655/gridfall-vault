@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-19 (latest) — Merv's big role, UI style A+, setting back to Appalachian
+- **Decided (Luke):** Merv is MERIDIAN's very first drone, reclaimed by the Wire Jockeys; players start with the Wire Jockeys and switching faction re-flashes Merv; "Merv's Bracket" (B3.2) brings back his scanner for supply crates (random + specific), no resource nodes; central spawn with Merv guiding you to your plot (after the map); Merv's upgrades include weapons. UI style **A+ "Stencil Plate"** (cream side buttons, light polish), from the Claude Design canvas *GRIDFALL UI Directions*.
+- **Done (Claude):** vault pass over every folder — Roadmap Phase B onward re-planned (B3.3 scanner, new Phase E hub map, phases F–K), Progression & Campaign (§5b Merv, factions start/switching), Art Direction & World rewritten for the Appalachian setting (the retro-futurism pass reversed everywhere, kept: one house style, Roblox-simple, orange), UI & Screens (A+ look), Decisions Log, Game Direction, Home, Products, Wave Defense, Facility, Bench Mill Spec, Test Plans, Project Status, Data & Systems Index, Quality Gates, Asset Workflow, Reference Library, Claude Code Instructions, Current State.
+- **Resume here:** B3.2 Act 1 story contracts ("Merv's Bracket") → B3.3 scanner. Old branches `claude/revert-art-direction` (vault) and `docs/art-direction-pointer` (game) can be deleted.
+
 ## 2026-10-19 (late night) — Merv merged, palette merged
 - **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.
 - **Not merged:** vault branch `claude/revert-art-direction` (reverts the Art Direction & World pages to the Appalachian look) and game branch `docs/art-direction-pointer` — waiting for Luke.

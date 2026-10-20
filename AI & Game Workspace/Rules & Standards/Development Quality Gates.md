@@ -30,5 +30,6 @@ Never collapse these labels into a generic “done.”
 - [ ] Sensible scale, pivot, collision, and hierarchy.
 - [ ] Idle/active feedback is consistent and accessible.
 - [ ] No fake text or accidental brand marks.
+- [ ] Fits the house style ([[AI & Game Workspace/Game Design/Art Direction & World]] §2); UI follows the A+ style ([[AI & Game Workspace/Game Design/UI & Screens]]).
 
 Related: [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] · [[AI & Game Workspace/Game Design/Test Plans]]

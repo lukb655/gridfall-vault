@@ -22,10 +22,13 @@ Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `42b064
 `Main.server` (wiring, join / slot-load / leave) · `PlayerData` (sessions, lock, slot read/write, autosave) + `SaveSchema` (one workshop's shape, migrations) + `SaveSlots` (the 3-slot file, pure) + `SaveService` (slot remotes) · `Inventory` / `InventoryCore` · `BuildService` / `BuildRules` · `PlotService` (plot ring, garage) · `PowerService` · `MachineService` / `MachineJobs` (process machines) · `EconomyRules` / `TerminalService` (contracts, Market) · `MachiningRules` (shared, pure) + `MachiningService` + `BenchMillRules` (Bench Mill) · `MachineVisuals` · `DevTools` · `TutorialRules` (pure) + `TutorialService`. `Main` also copies `ServerStorage.Models.Merv` to `ReplicatedStorage.ClientModels` (client-drawn models).
 
 ## Client (`src/Client/Client/`)
-`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (Field Unit UI kit) · `ItemIcon` · `TutorialController` (Merv's speech panel) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
+`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (UI kit: Steel Town colours, Field Unit layout; A+ "Stencil Plate" kit planned for Phase C) · `ItemIcon` · `TutorialController` (Merv's speech panel) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
 
 ## Coming next (planned modules)
-- Act 1 story contracts (B3.2); Merv visible to other players (server-side) later.
+- Act 1 story contracts (B3.2) incl. "Merv's Bracket" (shows `Merv_Bracket_FR`, clears `Merv.damaged`).
+- Merv's scanner + supply crates (B3.3, then random drops with the map): *proposal* `Data/SupplyCrates`, `Server/CrateService` (server owns crates and contents), scan ping on the client.
+- Faction affiliation + Merv re-flash (Phase I): *proposal* an `activeFaction` field in the save (stable id, default `WireJockeys`).
+- Merv visible to other players (server-side) later.
 - `PowerScreen` (Electricity screen), HUD refresh.
 - `AssemblyRules` + Assembly Bench controller; weapon framework + wave-defense services.
 

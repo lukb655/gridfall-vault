@@ -56,7 +56,7 @@ Files: `C:\Users\mlj25\Documents\GRIDFALL\Models` (`BenchMill.fbx`, `Mk1Receiver
 
 ## Next to be written
 - 5b + 5c Bench Mill playable slice (written with the code).
-- B3.2 Act 1 story contracts (written with the code).
+- B3.2 Act 1 story contracts incl. "Merv's Bracket", and B3.3 Merv's scanner + first story crate (written with the code).
 - Palette Steel Town look-over (merged without its own checklist).
 
 Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]

@@ -7,7 +7,7 @@ Build GRIDFALL as a maintainable, playable Roblox game — not a prototype that 
 1. [[AI & Game Workspace/Game Design/Home]] → [[AI & Game Workspace/Game Design/Game Direction]]
 2. [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Roadmap]] (the current task is marked)
 3. [[AI & Game Workspace/Game Design/Decisions Log]]
-4. The topic page for the task (e.g. [[AI & Game Workspace/Game Design/Bench Mill Spec]], [[AI & Game Workspace/Game Design/UI & Screens]]); for **anything visual** (models, UI, icons, environments, concept art, story media) also [[AI & Game Workspace/Game Design/Art Direction & World]]
+4. The topic page for the task (e.g. [[AI & Game Workspace/Game Design/Bench Mill Spec]], [[AI & Game Workspace/Game Design/UI & Screens]]); for **anything visual** (models, UI, icons, environments, concept art, story media) also [[AI & Game Workspace/Game Design/Art Direction & World]], and for UI the A+ style in [[AI & Game Workspace/Game Design/UI & Screens]]; for anything with **Merv**, [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b
 5. The game repo's `CLAUDE.md`, `docs/GSD.md`, the code, the branch and `git status`.
 
 ## Workflow (current since 2026-10-15; Luke)

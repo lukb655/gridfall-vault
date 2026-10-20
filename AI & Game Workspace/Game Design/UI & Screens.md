@@ -7,14 +7,24 @@ aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-ba
 
 # UI & Screens
 
-Every screen the player sees, in the order they meet them. Luke, 2026-10-18. Locked items are his; the rest are *proposals*. Replaces the old Figma UI Workflow page — UI is designed on the **Claude Design** canvas, then built in Roblox with the Field Unit kit (`Client/Theme.luau`).
+Every screen the player sees, in the order they meet them. Luke, 2026-10-18. Locked items are his; the rest are *proposals*. Replaces the old Figma UI Workflow page — UI is designed on the **Claude Design** canvas, then built in Roblox with the kit in `Client/Theme.luau`.
 
-## Look
-- **Art direction (2026-10-19):** [[AI & Game Workspace/Game Design/Art Direction & World]] §4 UI — **neo-brutalist layout** (thick borders, blocky panels, strong hierarchy, high contrast) for inventory, pickers, contract/mission dashboards, catalogs and menus; **cassette-futurist CRT look** for in-world screens (Terminal, machine displays); **retro technical-publishing** callouts, templates and exploded views in machine and assembly views. Effects (scanlines, VHS) never on manufacturing screens.
-- **Colour scheme stays Field Unit:** olive, graphite, safety orange (locked 2026-10-14) — until Luke picks palette A, B or C on the Art Direction page; **safety orange `#FF7A1A` stays** in all of them. UI must match the shared house style (§2b) used by models and the map.
-- **Style:** more modern and **cartoony** — chunky rounded icons, thick outlines, soft shadows, big readable numbers. *Proposal:* the cartoony style applies to the HUD, menus and Electricity screen; the Terminal keeps its rugged green-screen look as an in-world computer.
-- **Controller glyphs:** control tips show the actual **button icons** (A / B / X / Y, LB / RB, LT / RT, sticks, D-pad) for gamepad, key caps for keyboard, and touch icons on mobile — swapped automatically by the last input used.
-- Rules kept from before: no item ids on screen; never show state by colour alone (icon + text too); works on PC, console and mobile.
+## Look — style A+ "Stencil Plate" (locked 2026-10-19)
+Luke picked option **A** from three directions on the Claude Design canvas (**GRIDFALL UI Directions**) and asked for some of option C's flash on top: that is board **A+**. It replaces the earlier "modern and cartoony" style (chunky rounded icons, soft bubbles), which didn't fit the industrial theme. The board is a **reference for later**, not a pixel spec.
+
+ELI5: the HUD should look like labelled steel plates bolted to a dark control panel in the same shop that built your machines — clean and modern, easy to read from the couch, no cartoon bubbles.
+
+- **Panels:** charcoal (`#1C1D1F`–`#2B2D2F`) with **cut (chamfered) corners**, never rounded corners or bubbles.
+- **Cream plates** (`#E8DFC8`) for the things that matter: power and Cells numbers, button labels, rewards. Dark text on cream.
+- **Type:** tall, condensed, bold, uppercase labels with wide letter spacing; **big numbers**. (Mockup font: Barlow Condensed. *Proposal for Roblox:* the closest built-in condensed bold face, e.g. Oswald — test on a TV.)
+- **Accent:** safety orange `#FF7A1A` for the power bar, the selected-button edge and section headers; **hazard stripes** as trim only (top edge of the multi-bar, beside a panel header).
+- **Controller glyphs:** polished coloured **octagon** buttons with a letter — A green, B red, X blue, Y yellow — next to a cream label plate. Key caps on keyboard, touch icons on mobile; swapped by the last input used.
+- **Side buttons (Inventory, Build):** the **same** look — charcoal frame, glyph, cream label plate, orange edge (Luke: both cream).
+- **Merv's speech panel:** charcoal panel with a blue **MERV** name plate; his line in cream text.
+- **Polish, not matte (*proposal*, reference on the A+ board):** a light top-to-bottom sheen on plates, a 1-pixel highlight along top edges, a small bevel on the glyphs, a soft drop shadow under panels, a faint glow on the orange power bar. Subtle — readability first.
+- **Terminal and machine screens** keep an in-world screen look (the Terminal's green screen stays for now); scanline-type effects never go on manufacturing screens.
+- **Colours:** palette Steel Town — [[AI & Game Workspace/Game Design/Art Direction & World]] §4.
+- Rules kept from before: no item ids on screen; never show state by colour alone (icon + text too); works on PC, console and mobile; touch targets big enough for thumbs.
 
 ## 1. Loading screen (locked: needed)
 Shown while the game loads. *Proposal:* GRIDFALL logo, a slow pan of a workshop at dusk, a rotating tip line ("Cut slow near the line for a clean finish"), a progress bar. Skips to the main screen as soon as assets are ready.
@@ -51,7 +61,7 @@ Opens from **Play** on the main screen and from the **gear icon** on the top-cen
 - Damaged look (*proposal*, `Data/Merv.damaged`): he lists, the front-right rotor sputters, a line rarely glitches (letters scramble, eye flickers blue).
 - After the tutorial he keeps following you. Local only for now (other players don't see your Merv).
 
-**Next (B3.2):** the last step hands over to Act 1's first story contract instead of today's intro chain.
+**Next (B3.2 / B3.3, locked 2026-10-19):** the last step hands over to Act 1's first story contract instead of today's intro chain; **"Merv's Bracket"** repairs him and turns on his **scanner** (scan button, a ping in the world and on screen, Merv flies to the find). Later, with the map (Phase E): players spawn in the centre and **Merv flies up and guides them to their plot** before the tutorial starts. Full Merv plan: [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
 ## 5. HUD (always on screen) — layout locked 2026-10-18
 ```
@@ -63,14 +73,14 @@ Opens from **Play** on the main screen and from the **gear icon** on the top-cen
 |                                                           |
 +----------------------------------------------------------+
 ```
-- **Left:** only **Inventory** and **Build** remain, each with its **control tip** (button icon) on the left. Fresh **cartoony icons, same Field Unit colours**.
+- **Left:** only **Inventory** and **Build** remain, each with its **control tip** (button icon) on the left. Both in the **A+ plate style** (same colour, cream label plates).
 - **Removed from the side bar:** the **Contracts** tab (contracts live in the Terminal) and the **Shop** box (moved into the settings menu).
-- **Top center — the multi-bar:** the **Electricity** readout lives here, plus small slots for other things — first the **settings gear** (opens the player menu: save slots, Shop, stats, info, settings). *Proposal* for later slots: Cells, time of day, a notification bell.
-- **Upper right, not the corner:** **one tracked contract** at most (pick which in the Terminal Mail). Cells counter can sit in the multi-bar instead (*proposal*).
+- **Top center — the multi-bar:** the **Electricity** readout lives here, plus small slots for other things — first the **settings gear** (opens the player menu: save slots, Shop, stats, info, settings). Cells sits next to it on its own cream plate (shown on the A+ board). *Proposal* for later slots: time of day, a notification bell, a Merv scan button.
+- **Upper right, not the corner:** **one tracked contract** at most (pick which in the Terminal Mail): an orange CONTRACT header with a hazard stripe, the part name, progress and the reward on a cream tag.
 
 ## 6. Electricity (locked 2026-10-18: lives on the HUD)
-- **Always visible in the top-center multi-bar:** a simple, cartoony **supply vs demand** bar (green = enough, amber = close, red = over) with the kW numbers.
-- Tap / select it to open a bigger cartoony panel: each generator with its gas level, each machine using power (running or idle).
+- **Always visible in the top-center multi-bar:** a simple **supply vs demand** bar on a cream plate (green = enough, amber = close, red = over) with the kW numbers.
+- Tap / select it to open a bigger panel in the same plate style: each generator with its gas level, each machine using power (running or idle).
 - The Terminal may show the same info later, but the HUD is home.
 
 ## 7. Terminal (keep for now)

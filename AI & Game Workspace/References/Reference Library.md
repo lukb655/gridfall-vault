@@ -1,11 +1,14 @@
 # Reference Library
 
-Reference files in `Assets/`. Updated 2026-10-19.
+Reference files and design canvases. Updated 2026-10-19 (night). This page only indexes references; the style rules live on [[AI & Game Workspace/Game Design/Art Direction & World]] (setting, house style, palette) and [[AI & Game Workspace/Game Design/UI & Screens]] (UI style).
 
-## Visual direction
-The authoritative look is [[AI & Game Workspace/Game Design/Art Direction & World]] (2026-10-19): **Alternate-History American Industrial Retro-Futurism** — Industrial Americana foundation, Cassette Futurism for tech, Retro Technical Publishing for part and assembly graphics, with Neo-Brutalism, Atompunk, Solarpunk, Y2K and VHS used only in their assigned places. This page only indexes reference files; it holds no style rules of its own.
+## Design canvases (Claude Design)
+| Canvas | What it's for |
+|---|---|
+| **GRIDFALL UI Directions** (2026-10-19) | Three HUD directions on the same screen — A "Stencil Plate", B "Control Room", C "Hazard Signage" — and **A+**, the picked style (A with some of C's flash, cream side buttons, light polish). A+ is the **reference for the HUD refresh** (Roadmap Phase C); A–C stay for comparison. |
+| *GRIDFALL Terminal Mockups* (2026-10-14) | Older Field Unit-era Terminal and HUD mockups; superseded by A+ for the HUD, still useful for the Terminal layout. |
 
-## Reference files
-**None right now.** The old neon / sci-fi images and Meshy STL drafts (2026-10-14/15) were deleted on 2026-10-19 because they don't match the new direction; they remain in git history. New references for the house style will be added to `Assets/` and listed in a table here (file → what it's a reference for).
+## Reference files (`Assets/`)
+**None right now.** The old neon / sci-fi images and Meshy STL drafts (2026-10-14/15) were deleted on 2026-10-19; they remain in git history if wanted for the Appalachian look. New references go in `Assets/` and get a row here (file → what it's a reference for).
 
-Game models come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]]. The UI mockups live on the Claude Design canvas (*GRIDFALL Terminal Mockups*).
+Game models come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].

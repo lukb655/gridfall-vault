@@ -26,6 +26,7 @@ Parts are machined (Cut engine) → finished (Surface engine) → assembled (Ben
 | **Armor** | Plate carriers, helmets, plates with a protection stat | Band Saw / mill for plates, Finish Booth, Assembly Bench | Wave defense survival; contracts | After wave defense exists |
 | **Accessories** | Optics, grips, rails, lights, suppressor-style "muzzle devices" as stat mods, slings | Printers / Injection Molder (polymer), Bench Mill, Engraver | Snap onto guns to change stats; cosmetics | With the Assembly Bench v2 |
 | **Explosives** | Stylized "breach charges", "pulse grenades", mines for wave defense | *Proposal:* a dedicated Charge Bench (Bench engine), components bought from the Market | Wave defense; high-value contracts | Late |
+| **Merv modules** *(2026-10-19)* | Scanner range, stun zap, light gun, shield pulse, faction modules | Wiring Bench electronics + milled parts (*proposal*) | Upgrading Merv (§5b of Progression & Campaign) | Act 2 onward |
 | **And more** | Display stands, tool upgrades, shop furniture, vehicle parts | Welding Table, printers | Rooms, display rooms, contracts | Later |
 
 ## Open

@@ -21,8 +21,15 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > - **Launch with 9 machines** (the set in §3).
 > - **Plot-raid rules** as written in §6b, first raid at the end of Act 2.
 
-> [!note] Setting update (2026-10-19)
-> The look and the wider world now live on [[AI & Game Workspace/Game Design/Art Direction & World]]. **Nothing on this page changes:** Kessler is the **Home District** (a middle-class American industrial town), and future sectors after New Grid can become other American regions. Brownout moved to the **late 2030s** (game ~20 years later); **survivors** stays, with shops working together.
+> [!success] Locked by Luke (2026-10-19, night) — Merv becomes a main part of the game (§5b)
+> - **Lore:** Merv is the **very first drone MERIDIAN built**, made to manage the power grid. After MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
+> - **You start with the Wire Jockeys.** When you change factions, **Merv is re-flashed** (new paint, voice, faction module) — never replaced; his upgrades stay.
+> - **Merv's repair (B3.2) brings back his scanner:** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
+> - **Arrival:** players spawn at a **central spawn**; Merv flies up and guides them to their plot (refined once the map exists).
+> - **Merv's upgrades include weapons** to help fight enemies.
+
+> [!note] Setting (2026-10-19)
+> Kessler Valley stays an **Appalachian steel-and-rail valley**, ~20 years after the **2079 Brownout** (the brief "American retro-futurism / late 2030s" pass was reversed the same day). Look and house style: [[AI & Game Workspace/Game Design/Art Direction & World]]. Survivors, and shops working together.
 
 This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
@@ -35,7 +42,7 @@ ELI5: right now the game is "unlock things until there's nothing left." This pag
 - The **Kessler Substation** sits dark in the map centre (the centre was left open for a new map — this is its landmark).
 - The **AI-run grid** that caused the Brownout still sends **grid drones** — these are the wave-defense enemies, so combat has a reason to exist.
 - The final campaign chain asks for **one masterwork from each product family + grid components** (transformer core, breaker gantry, perimeter defence kits), delivered by truck.
-- **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Merv turns out to be a broken-off piece of MERIDIAN — it's been helping you because it remembers what the grid was *for*.
+- **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Merv turns out to be **MERIDIAN's very first drone** (MER-1 means unit one), built to manage the grid before MERIDIAN turned on people. The Wire Jockeys reclaimed him and rewired him to guide survivors, but a sleeping link to MERIDIAN was never fully cut — his glitches. He's been helping you because he remembers what the grid was *for*.
 - **Finale: "Relight Night"** — two parts: (1) hold your plot and the substation while it powers up; (2) push into MERIDIAN's core under the substation and shut it down (co-op). Win → the valley lights come on, Merv chooses to stay with you, an ending email, the **Relighter** title, and **New Grid** (rebirth) unlocks.
 - **Rebirth reason:** MERIDIAN had backups in other valleys — the next sector is one of them.
 
@@ -67,19 +74,20 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 
 ### Act 1 — Lights On (guided)
 All locked decisions; only the contract wording is new.
-1. Loading screen → start screen → save slot → **Merv's tutorial** (locked 2026-10-19: Merv runs it from the first second — move, Build, Generator + gas, E-Forge, Terminal, buy Scrap, billet, Bench Mill, first cut). The step list is built and playtested as the plain popup version (B3); Merv takes it over in B3.1.
+1. Loading screen → start screen → save slot → **central spawn** → **Merv flies up, damaged, and guides you to your plot** (locked; route refined with the map, Phase E) → **Merv's tutorial** (locked 2026-10-19: Merv runs it from the first second — move, Build, Generator + gas, E-Forge, Terminal, buy Scrap, billet, Bench Mill, first cut). Built and playtested (B3 + B3.1); today players still start on their plot until the map exists.
 2. **"First Cut"** — forge a billet on the E-Forge, mill a practice part on the Bench Mill.
-3. **"Mk1 Receiver"** — first real contract and first pay (exists today).
-4. **Forklift step 1** — mill the cylinder head.
-5. **Forklift step 2** — contract reward = **Drill Press** blueprint; drill the head.
-6. **Forklift step 3** — reward = **Lathe** blueprint; turn the axle shaft.
-7. **Forklift step 4** — snap the parts in; drive the first crate to the first **shipping truck**.
+3. **"Merv's Bracket"** (locked) — mill Merv a replacement motor bracket on the Bench Mill. He stops listing and sputtering, and his **scanner** comes back online: he pings the first **story supply crate** near your plot. Your first real cut has a personal reason.
+4. **"Mk1 Receiver"** — first real contract and first pay (exists today); sent by the Wire Jockeys.
+5. **Forklift step 1** — mill the cylinder head.
+6. **Forklift step 2** — the **Drill Press** blueprint is in a story crate Merv finds; drill the head.
+7. **Forklift step 3** — the **Lathe** blueprint, same way; turn the axle shaft.
+8. **Forklift step 4** — snap the parts in; drive the first crate to the first **shipping truck**.
 
 ### Act 2 — First Iron (light guidance)
 1. **FDM Printer** unlocks → print a grip; printer power draw is the moment the **Battery** gets introduced (power lesson). *(Locked: printer before Assembly Bench.)*
 2. **Assembly Bench** unlocks → build the **Mk1 sidearm** (receiver + Lathe barrel + printed grip + Market hardware kit).
 3. Ammo bought with Cells (locked) → **first plot raid**: a small, scripted drone attack on your garage, beaten with the gun you just built. This is the Act 2 climax. The co-op arena unlocks right after.
-4. Side contracts start arriving from three factions → the player **picks who to back first** (§4). This is the first real decision.
+4. Side contracts start arriving from all three factions → the player **stays with the Wire Jockeys or switches** (§4). This is the first real decision.
 
 ### Act 3 — Open Valley (the player decides)
 Three faction paths, each with 4 reputation ranks. **Every path is needed for the ending, so the choice is order and depth, never "lose content."** Cross-faction unlocks come from level, not rep.
@@ -144,11 +152,17 @@ ELI5: each faction is a customer who cares about a different part of the craft. 
 - **Raid link:** convoys and the Rail Depot; raids that target your crates and loading spot.
 
 ### The Wire Jockeys — electrical and printed parts (Process engine + power)
-- **Who:** former grid line-workers and scavenger techs who jury-rig anything that holds a charge and climb dead towers nobody else will touch. Still trying to get the lights back on. Merv's favourite people.
+- **Who:** former grid line-workers and scavenger techs who jury-rig anything that holds a charge and climb dead towers nobody else will touch. Still trying to get the lights back on. **They reclaimed Merv** from MERIDIAN and are your starting faction.
 - **Machining focus:** **printing + wiring.** Contracts want printed housings and grips, Wiring Bench electronics (optics, battery packs, "pulse" accessories), and power gear. Fewer metal cuts, more puzzle-like wiring and print settings.
 - **Ranks:** 1 Wiring Bench + Breaker Panel → 2 optics + pulse accessories → 3 Solar Array + battery upgrades → 4 transformer specs for Relight.
 - **Perk of backing them:** machines draw less power; flare storms hurt you less.
 - **Raid link:** later raids go for your power; the Wire Jockeys' gear is how you keep the lights on during one.
+
+### Starting faction and switching (locked 2026-10-19)
+- **Everyone starts with the Wire Jockeys** — they own Merv and send the Act 1 story contracts.
+- At the end of Act 2 you choose to **stay or switch**; after that you can switch at the Terminal any time (*proposal:* a small Cells fee and a cool-down so it isn't spammed).
+- **Switching re-flashes Merv:** the new faction's paint and decals, new voice lines, and their **faction module** in his module slot (*proposal:* 23rd = turret mount, Brownstone = cargo winch / crate tag, Wire Jockeys = power tap). Merv and every upgrade stay.
+- *Proposal:* your **active faction** gives its perk (below) and the most contracts; the other two still send some contracts, so rep with all three keeps growing.
 
 All three are required for Act 4, so the choice is **order and depth**. A player who backs the 23rd Regiment first becomes a precision machinist early; Brownstone first becomes a trader; Wire Jockeys first becomes the power/tech player.
 
@@ -166,16 +180,45 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 2. **Maker's Mark + build sheets.** Every product remembers who made it and each part's quality. The Laser Engraver stamps your mark; customers email back about it; the display room shows it off.
 3. **Spec contracts.** Late-game contracts ask for stats, so the player designs the build instead of following a recipe.
 4. **Crew (companions) — Locked.** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
-5. **Merv, the drone guide — Locked.** A salvaged grid drone that becomes your tutorial voice and a small follower (tips, points at objectives, chirps on events). Ties the tutorial to the story; can get cosmetic skins later.
-   - **Merv runs the tutorial from the very start** (Luke, 2026-10-19) — no separate popup tutorial with Merv arriving afterwards. Reasons: one voice the whole game (controls → story → raid warnings), the MERIDIAN twist needs the player's first minutes with Merv, and no "now the real story starts" seam.
-   - *Proposal (keeps "repaired in Act 1"):* Merv **arrives damaged** — one sputtering rotor, crooked flight, glitchy text — and can only talk and point. An early Act 1 story contract has you **mill him a replacement part** on the Bench Mill, so the first real cut has a personal reason. Fixed, he flies smoothly and becomes the follower. His glitches start as damage and later turn out to be MERIDIAN bleeding through.
-   - *Proposal (presentation):* Merv's speech bubble (name + a chirp per line) replaces the popup card; Merv flies to the target instead of the floating arrow; Skip stays for returning players. A simple placeholder drone first, the Blender model after the feel is approved.
+5. **Merv, the drone guide — Locked, and now a main part of the game.** Full section: §5b.
 6. **Skill trees ("Trades") — Locked: maxable.** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
    - Machinist: steadier cutter, wider tolerance warning, second cutter size, extra CNC program slot.
    - Assembler: snap assist, fastener speed, better assembly quality bonus.
    - Finisher: smoother paint, cheaper powder coat, engraver patterns.
    - Engineer: generator runs longer, battery capacity, machines draw less power, crew efficiency.
 7. **Living valley (reactive events).** See §6.
+
+## 5b. Merv (locked 2026-10-19 unless marked *proposal*)
+ELI5: Merv is your little drone sidekick. He was the first robot the evil grid computer ever built. The Wire Jockeys stole him back and taught him to help people. He shows you around, finds hidden crates, fights beside you, and wears the colours of whoever you work for.
+
+**Who he is.** **MERIDIAN's very first drone**, built to manage the power grid. After MERIDIAN's takeover (the Brownout), the **Wire Jockeys reclaimed him** and repurposed him to guide survivors "on their path, until they decide to change factions." His chassis plate still reads **MER-1** — players think it's a nickname; Act 4 shows it's his unit number. A sleeping link to MERIDIAN causes his glitches, which grow as you near the substation.
+
+**What he does, in the order players meet it:**
+| When | Ability | Status |
+|---|---|---|
+| First seconds | Flies up to you at the **central spawn** and **guides you to your plot** | Locked; route refined after the map (Phase E) |
+| Tutorial | Runs it: talks, points, flies to each target | Built (B3.1, PR #13) |
+| Act 1 | Arrives **damaged** (lists, one rotor sputters, glitchy text); **"Merv's Bracket"** contract fixes him | Damaged look built; contract = B3.2 |
+| After the bracket | **Scanner:** pings **supply crates** (random + story), drone wrecks and points of interest | Locked; B3.3 + Phase E |
+| Act 2 | Warns before **plot raids**; first **weapon module** after the first raid | Weapons locked; *proposal:* stun zap first |
+| Act 3 | **Re-flashed** when you switch faction; faction module slot | Locked |
+| Act 4 | The reveal; Relight Night; he **chooses to stay** with you | Locked |
+
+**Scanner and supply crates (locked: random and specific; no resource nodes).**
+- **Story crates (specific):** placed at authored spots for the campaign — the first sits near your plot after the bracket; Act 1 forklift blueprints arrive the same way.
+- **Random crates:** drop around the Kessler map on a timer; Merv's scanner pings ones in range and flies toward them (needs the map, Phase E).
+- *Proposal:* opening one is a short hands-on job (cut the lock, pry the lid) — no idle waiting.
+- *Proposal:* crates hold things the Market doesn't sell — **blueprints, rare parts, Merv upgrade parts, lore logs, contract leads**, a few Cells — never bulk materials, so "buy, don't gather" (2026-10-17) still holds.
+- *Proposal:* one crate per player per drop (no sniping); a crate tier shown as a cream plate + word, never colour alone.
+- Points of interest (*proposal*): drone wrecks, dead transformers, abandoned trucks — lore and leads, sometimes a crate.
+
+**Upgrades (weapons locked; the tree is a *proposal*).** Built from parts you make on your own machines (Wiring Bench electronics, milled brackets), so upgrading Merv feeds the manufacturing loop.
+- **Sensors:** scan range, crate quality, see wrecks through walls; later a **grid diagnostic** of your own plot (finds overloads — his original job).
+- **Utility:** brighter lamp, carries one small part to you, faster guide flight.
+- **Combat:** stun zap → light gun → shield pulse for a teammate. *Proposal:* Merv **supports**; the guns you built stay the main damage, so your craft is still the star.
+- **Faction module** (one slot, set by the re-flash).
+
+**Rules.** Merv never does hands-on machining for you. He can be knocked down in a raid, never destroyed — he reboots. Cosmetic skins later (§8). Other players seeing your Merv needs server-side work (later).
 
 **What we deliberately skip:** idle "wait for it" timers on machines, paying Robux to skip machining, random loot boxes.
 
@@ -185,6 +228,7 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 | Event | What happens | Why it matters |
 |---|---|---|
 | **Flare storm** | Sky flickers; power surges trip unprotected machines | Teaches the Breaker Panel; solar output boosted after |
+| **Supply crate drop** | Crates land around the map; Merv pings the ones in range (§5b) | Reason to explore; blueprints and Merv parts |
 | **Supply convoy** | Train at the Rail Depot sells rare stock / discounts for a few minutes | Reason to visit the hub |
 | **Plot raid** | Drones attack your workshop (§6b) | The main combat in your own space |
 | **Walk-in survivor** | An NPC shows up at your garage with a personal request | Story flavour, rep |
@@ -214,9 +258,10 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ## 7. When the player gets to decide
 - **0–45 min (Act 1): no choices.** One goal at a time; learn the mill, drill, lathe, snap.
 - **~1 h:** first small choices — sell or keep, refine scrap or buy billets (exists).
-- **~2 h (end of Act 2): first big choice** — which faction to back first.
+- **~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch faction (Merv gets re-flashed).
 - **Act 3 onward, the decisions are:**
-  - Faction order and how deep to go with each.
+  - Faction order and how deep to go with each; when to switch.
+  - Which Merv upgrades to build first.
   - Which machines to place under the level cap (duplicate your best machine, or widen?).
   - Which skill tree to grow first.
   - Power path: generators + batteries vs. solar vs. reactor.
@@ -234,7 +279,9 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ## 9. Diagram
 ```mermaid
 flowchart TD
-  T[Tutorial] --> A1[E-Forge + Bench Mill<br/>Mk1 Receiver]
+  SP[Central spawn<br/>Merv guides you to your plot] --> T[Merv's tutorial]
+  T --> MB[Merv's Bracket<br/>scanner online]
+  MB --> A1[E-Forge + Bench Mill<br/>Mk1 Receiver]
   A1 --> F1[Forklift: cylinder head]
   F1 --> DP[Drill Press]
   DP --> LA[Lathe]
@@ -242,7 +289,7 @@ flowchart TD
   FK --> PR[FDM Printer + Battery]
   PR --> AB[Assembly Bench<br/>Mk1 sidearm]
   AB --> WD[First plot raid]
-  WD --> CH{Pick a faction first}
+  WD --> CH{Stay with the Wire Jockeys<br/>or switch? Merv re-flashed}
   CH --> MI[23rd Regiment<br/>precision cuts, ammo, armor]
   CH --> HA[Brownstone<br/>finishes, batches, logistics]
   CH --> LW[Wire Jockeys<br/>printing, wiring, power]
@@ -256,14 +303,15 @@ flowchart TD
 ```
 
 ## 10. Open decisions for Luke
-1. Numbers to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths.
+1. Numbers to tune in playtests: level caps (§3), raid frequency (§6b), rep needed per rank, act lengths, crate drop rate.
+2. Merv (§5b): which faction modules; the switch fee/cool-down; what crates hold; whether the stun zap is the first weapon.
 ~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ · ~~Drone name (Merv)~~ — all answered 2026-10-19.
 
-## How this changes the roadmap (applied to the Roadmap 2026-10-19)
-- Phase B3 (tutorial): the step list is built as a plain popup (B3, playtested OK 2026-10-19); **B3.1** puts Merv in charge of it; Act 1's story contracts ("First Cut", Merv's repair part, "Mk1 Receiver") replace today's intro contracts.
-- Phase D (forklift) = Act 1 steps 4–7.
-- Phase E becomes FDM Printer + Battery → Assembly Bench → first gun.
-- Phase F (combat) starts with **plot raids** (weapon framework + drones at home), then the co-op arena reuses them.
-- Old Phase J ("Progression") is replaced by this page: character level + machine cap + Trades + factions get their own phase after wave defense.
+## How this changes the roadmap (applied 2026-10-19, night)
+- **B3.2:** Act 1 story contracts — "First Cut" → **"Merv's Bracket"** → "Mk1 Receiver". **B3.3:** Merv's scanner + the first story crate.
+- **Phase C:** HUD in the new A+ plate style.
+- **Phase D:** forklift chain; step blueprints arrive in story crates.
+- **New Phase E:** Kessler hub map — central spawn, Merv's arrival flight, random crates, points of interest.
+- **F** Act 2 → **G** combat (plot raids, Merv's first weapon module, arena) → **H** range → **I** factions (start Wire Jockeys, switching, re-flash, Merv upgrade tree, levels, Trades) → **J** rooms → **K** Relight.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] · [[AI & Game Workspace/Game Design/Products Catalog]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]

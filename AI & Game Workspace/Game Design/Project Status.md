@@ -11,7 +11,7 @@ What exists in the game today and how well it's been checked. Last reviewed **20
 - Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #11** (`4b888ec`, save slots, 2026-10-19). PR #10 start screen. PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
 - Scripts load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), Studio-tested through B1–B3. LocalScripts end in `.client.luau`. Rojo serves whatever branch `C:\Dev\gridfall` has checked out — switch with `git fetch` + `git switch <branch>` (a `git pull` on main never brings a feature branch).
 - Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
-- `main` now at **PR #15** (`42b0641`, 2026-10-19 night): #12 B3 popup tutorial, #13 B3.1 Merv runs the tutorial, #14 Merv Blender build script, #15 palette Steel Town. No open feature branches. Left on GitHub: `docs/art-direction-pointer` (docs only, another session; not merged).
+- `main` now at **PR #15** (`42b0641`, 2026-10-19 night): #12 B3 popup tutorial, #13 B3.1 Merv runs the tutorial, #14 Merv Blender build script, #15 palette Steel Town. No open feature branches. Left on GitHub: `docs/art-direction-pointer` (docs only, another session; not merged — it pointed to the retro-futurism pass, which was reversed, so it can be closed).
 - Old feature branches were deleted on GitHub on 2026-10-18 after they merged (nothing was lost; `main` has all of it).
 - Offline logic tests: 115 / 115 at `9909a48`. Slot and tutorial tests were added since but **not run** (no Luau CLI on this PC).
 
@@ -30,8 +30,8 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | E-Forge: Scrap Metal → Metal Billet (`ForgeBillet`) | Studio-tested | Simple panel; heat-treat tab later. |
 | CNC Mill ("Kestrel VM-1 CNC"): Metal Billet → Mk1 Receiver, Materials / Parts screen with locked entries | Studio-tested | Becomes the automation tier later. |
 | Rugged Terminal: Mail (contracts + finished history, empty-inbox state), Market (Materials / blueprints / Sell) | Studio-tested | UI kept as is for now. |
-| Contracts, contract tracker (≤ 3, right side), unlocks, temporary intro chain | Studio-tested | Phase C: one tracked contract, upper right. Hidden until the tutorial is done (B3, on its branch). Intro chain to be replaced by Act 1 story contracts. |
-| Side bar (Build, Inventory, Contracts, Robux Shop placeholder, Saves) | Studio-tested | Phase C: down to Inventory + Build with new icons; Shop moves to the settings menu; power + gear go in a top-center bar. |
+| Contracts, contract tracker (≤ 3, right side), unlocks, temporary intro chain | Studio-tested | Phase C: one tracked contract, upper right. Hidden until the tutorial is done (B3). Intro chain to be replaced by Act 1 story contracts incl. "Merv's Bracket" (B3.2). |
+| Side bar (Build, Inventory, Contracts, Robux Shop placeholder, Saves) | Studio-tested | Phase C: down to Inventory + Build in the A+ style; Shop moves to the settings menu; power + gear go in a top-center bar. |
 | Studio-only Dev panel (kits, reset contracts) | Studio-tested | |
 | `MachiningRules` + data (`MachiningTools`, `Templates` T-01, `MachiningConfig`), Scrapped Part item | Offline-tested | Logic only; nothing in the game calls it until task 5b. |
 | Placeholder placeables: Workbench, FDM Printer, Material Bin, Parts Shelf | Implemented | Older placeholders; will be replaced by real machines and rooms. |
@@ -47,7 +47,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Palette B "Steel Town"** (charcoal / weathered steel / rust / cream + orange) in `Theme.luau`, loading screen, garage, Terminal, machine placeholders, Blender palette | Merged (PR #15, 2026-10-19) on Luke's say-so; not separately playtested. Bench Mill FBX still olive until re-exported. |
 
 ## Not started (designed)
-Act 1 story contracts (B3.2), HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
+Act 1 story contracts (B3.2), Merv's scanner + supply crates (B3.3), HUD refresh in the A+ style, Electricity bar, Kessler hub map + central spawn (Phase E), Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Known issues / risks
 - Server clocks can differ by seconds between servers; a timed job may finish slightly early/late after a server hop.

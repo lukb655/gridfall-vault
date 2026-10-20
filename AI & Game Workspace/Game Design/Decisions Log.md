@@ -18,18 +18,12 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Keep working systems; no rewrite from scratch (since v0.1).
 
 ## Setting and art direction (2026-10-19)
-- **Identity: Alternate-History American Industrial Retro-Futurism** — a familiar, grounded American world shaped by manufacturing, electrical infrastructure, repair culture, industrial decline and technological renewal; not a generic tycoon, survival or sci-fi look — [[AI & Game Workspace/Game Design/Art Direction & World]].
-- **Style hierarchy:** foundation Industrial Americana + Industrial Retro-Futurism; primary Cassette Futurism (technology) and Retro Technical Publishing (graphics); secondary Neo-Brutalism (UI/graphic design only), Atompunk (legacy/experimental, old brands), Solarpunk (restoration, renewables); selective Y2K (advanced tech accents); supporting VHS / analog / retro comic (story media, loading, promo — never over gameplay).
-- **Ten visual consistency rules** (function before decoration … references inspire, never copy) on the Art Direction page.
-- **World:** a fictionalized United States, low/mid-rise towns not metropolis skylines; a persistent workshop is home; missions bring other places. **MVP = one compact Home District** (Kessler), an **old middle-class farming town** with tech that doesn't exist yet. Appalachian details only as local flavour.
-- **The Brownout is in the late 2030s** (was 2079); the game is ~20 years later. **Survivors** stays; the theme is **shops working together** (2026-10-19).
-- **Tech-tier ladder:** atompunk legacy → cassette-futurist shop gear → Y2K-accented high tier; solarpunk = restored power (2026-10-19).
-- **House style:** one GRIDFALL theme applied consistently to **all models, the map and the UI**; every prop must fit a late-2030s farm town (or be rebuilt from what did) and stay **Roblox-simple, not realistic** (2026-10-19).
-- **Safety orange `#FF7A1A` stays** in any palette (2026-10-19).
-- Old neon/sci-fi reference images and Meshy drafts **deleted**; new references will be made (2026-10-19).
-- **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
-- **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
-- **Palette B "Steel Town"** — charcoal `#2B2D2F`, weathered steel `#5E6B73`, rust `#7A4A30`, cream `#E8DFC8` + safety orange — in `Client/Theme.luau` and the Blender palette; Field Unit layout stays (2026-10-19, game PR #15).
+- **Setting: Kessler Valley**, an old **Appalachian steel-and-rail** valley, ~20 years after the **2079 Brownout** (a solar storm + MERIDIAN's grid failure) — [[AI & Game Workspace/Game Design/Art Direction & World]]. The same-day "American retro-futurism / farming town / late 2030s" pass was **reversed** (2026-10-19).
+- **One house style** for every model, the map and all UI; props and machines fit Kessler's time and place (near-future tech patched for 20 years) and stay **Roblox-simple, not realistic** (2026-10-19).
+- **Survivors** stays; the theme is **shops working together** (2026-10-19).
+- **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
+- **Palette B "Steel Town"** — charcoal `#2B2D2F`, weathered steel `#5E6B73`, rust `#7A4A30`, cream `#E8DFC8` + safety orange — in `Client/Theme.luau` and the Blender palette (2026-10-19, game PR #15).
+- Hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -56,17 +50,24 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
-- **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
+- **Drone guide is named Merv**, from the "MER-1" label on its chassis (2026-10-19).
+- **Merv becomes a major part of the game** (2026-10-19, night) — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b:
+  - **Lore:** the **very first drone MERIDIAN built**, made to manage the power grid; after MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
+  - **Players start with the Wire Jockeys.** Changing faction **re-flashes Merv** (new paint, voice, faction module) instead of swapping in another drone; his upgrades stay.
+  - **Arrival:** players spawn at a **central spawn**; Merv flies up and guides them to their plot (details after the map).
+  - **"Merv's Bracket"** (B3.2): an Act 1 story contract to mill his replacement motor bracket; it brings back his **scanner**.
+  - **Scanner → supply crates**, both **random** drops and **specific** story crates, plus wrecks / points of interest. **No resource nodes.**
+  - **Merv's upgrades include weapons** to help fight enemies.
 - **Merv's model** is Luke's Blender build (`assets/blender/build_merv.py`, imported to `ServerStorage.Models.Merv`): quad-rotor drone, glowing eye, bent front-right bracket; part names `Merv_*` are fixed because code finds them (2026-10-19).
 - **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
-- **Factions:** the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
+- **Factions:** players **start with the Wire Jockeys** and can switch later (2026-10-19, night); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
-- **All materials are bought** at the Terminal Market; no gathering (2026-10-17).
+- **All materials are bought** at the Terminal Market; no gathering and no resource nodes (2026-10-17, reaffirmed 2026-10-19). **Supply crates** found with Merv's scanner hold extras (blueprints, rare / Merv parts), not bulk materials (*proposal* for the contents).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).
 - First component **Mk1 Receiver** (`Mk1Receiver`) (2026-10-15).
@@ -89,10 +90,10 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Generators run on gas**; hold RT / mouse to refuel (glug + start sounds, timer, bar); gas is the only fuelled power — a deliberate small chore that nudges upgrades (2026-10-14/15).
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
-- **Electricity lives on the HUD** in the **top-center multi-bar**: simple, cartoony, easy supply-vs-demand comparison (2026-10-18).
+- **Electricity lives on the HUD** in the **top-center multi-bar**: a simple, easy supply-vs-demand comparison (2026-10-18), drawn in the A+ style (2026-10-19).
 
 ## Facility and world
-- Plots in a ring around a center spawn; the center is open for a future map (2026-10-13/17).
+- Plots in a ring around a **central spawn**; the center is open for the Kessler hub map (substation, Rail Depot) (2026-10-13/17/19).
 - Each plot has a **garage workshop** with large open doors and windows (2026-10-17, built 2026-10-18).
 - **Premade building expansions:** storage, display, power, assembly, paint rooms and more, attached at **attachment points the player chooses** (Fallout Shelter style) (2026-10-18).
 - The **base plot can be a lot smaller** (2026-10-18).
@@ -107,9 +108,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Machine limit per character level, once leveling exists (2026-10-14).
 
 ## UI
-- **Field Unit** colour scheme (olive + safety orange), `Client/Theme.luau` (2026-10-14).
+- **UI style A+ "Stencil Plate"** (2026-10-19, night): modern and sleek in the retro-industrial look — charcoal cut-corner panels, **cream plates** for key numbers and labels, condensed bold type, hazard-stripe trim, polished coloured **octagon** controller glyphs, big numbers; **no bubbles or rounded squares**; Inventory and Build buttons the **same cream**; light polish (sheen, edge highlight, shadow) so it isn't flat. Reference board on the Claude Design canvas *GRIDFALL UI Directions* — [[AI & Game Workspace/Game Design/UI & Screens]].
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
-- **HUD refresh:** fresher, more **cartoony side-bar icons, same colours**; control tips use **controller button icons** (2026-10-18).
+- **HUD refresh:** fresh side-bar icons in the A+ style (was "cartoony", 2026-10-18); control tips use **controller button icons** (2026-10-18).
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
 - **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings, and the **Shop** as a tab (2026-10-18).
 - **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
@@ -129,7 +130,11 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
-| "Stylized industrial near-future" look; setting = an Appalachian valley (Kessler) after a permanent grid collapse | American industrial retro-futurism with a style hierarchy; Kessler = a farming-town Home District; Brownout late 2030s | 2026-10-19 |
+| American retro-futurism pass (farming-town Home District, late-2030s Brownout, style hierarchy, future US regions) | Back to Appalachian Kessler Valley, 2079 Brownout; kept: one house style, Roblox-simple period props, locked orange | 2026-10-19 (same day) |
+| "Modern and cartoony" HUD (chunky rounded icons, soft bubbles), Field Unit colours | A+ "Stencil Plate" style in Steel Town colours | 2026-10-19 |
+| Merv = a salvaged grid drone / a broken-off piece of MERIDIAN | MERIDIAN's very first drone, reclaimed by the Wire Jockeys | 2026-10-19 |
+| Player picks which faction to back first at the end of Act 2 | Start with the Wire Jockeys; stay or switch at the end of Act 2; switching re-flashes Merv | 2026-10-19 |
+| Merv's repair part (proposal) | "Merv's Bracket" story contract; repair turns on his scanner (supply crates, not resource nodes) | 2026-10-19 |
 | Gather with the Multitool at Scrap Piles; Lithium / Alumiscrap gathering | Buy everything at the Market | 2026-10-17 |
 | Scrap → Refined Metal → CNC Machined Metal | Scrap → E-Forge → Metal Billet; Refined Metal parked | 2026-10-17 |
 | Machines cost Scrap / Refined Metal + blueprint; starter = 2 blueprints or 8 Refined Metal | Blueprint only; starter 1000 Cells + 3 blueprints | 2026-10-15 → 10-17 |
@@ -139,7 +144,6 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Popup tutorial; Merv introduced later | Merv leads the tutorial from the start (popup steps kept underneath) | 2026-10-19 |
 | Roster: … → Assembly Bench → printers later | Forklift chain → FDM Printer → Assembly Bench; launch with 9 machines | 2026-10-19 |
 | Save menu: press twice / hold to delete | Big red CONFIRM box for Delete only | 2026-10-19 |
-| Field Unit colours (olive + graphite + orange) | Steel Town (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
 | Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
 | Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |

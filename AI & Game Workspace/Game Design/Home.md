@@ -18,11 +18,11 @@ The master outline. Every page in the vault is one click from here.
 
 ## Design (what the game is)
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
-- [[AI & Game Workspace/Game Design/Art Direction & World]] — **the look and the world**: style hierarchy, visual rules, palette draft, Home District + future regions.
-- [[AI & Game Workspace/Game Design/Progression & Campaign]] — **locked v2:** end goal (Relight + MERIDIAN), 4 acts, machine unlock order, factions, Merv, skill trees, plot raids.
+- [[AI & Game Workspace/Game Design/Art Direction & World]] — **the look and the world**: Appalachian Kessler Valley (2079 Brownout), one house style, palette Steel Town, Merv's look.
+- [[AI & Game Workspace/Game Design/Progression & Campaign]] — **locked v2:** end goal (Relight + MERIDIAN), 4 acts, machine unlock order, factions (start with the Wire Jockeys), **Merv** (§5b: scanner, supply crates, weapons, faction re-flash), skill trees, plot raids.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
-- [[AI & Game Workspace/Game Design/UI & Screens]] — loading / main screen, save slots, tutorial, HUD, Electricity screen.
+- [[AI & Game Workspace/Game Design/UI & Screens]] — the **A+ "Stencil Plate"** UI style, loading / main screen, save slots, Merv's tutorial, HUD, Electricity bar.
 - [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] — PvE combat.
 - [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] — premade rooms, crates, forklift, trucks, rebirth.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — every current decision + what changed.
@@ -37,7 +37,7 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — agent rules, git + Studio workflow.
 - [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — status labels and checklists.
 - [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — Blender model pipeline.
-- [[AI & Game Workspace/References/Reference Library]] — reference images (style rules are on Art Direction & World).
+- [[AI & Game Workspace/References/Reference Library]] — reference files and design canvases (style rules are on Art Direction & World).
 
 ## Repos
 - Game code: `lukb655/ROBLOXGAME101226` (local `C:\Dev\gridfall`); technical change notes in its `docs/GSD.md`.
