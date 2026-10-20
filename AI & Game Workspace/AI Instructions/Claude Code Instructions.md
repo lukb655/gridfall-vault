@@ -2,7 +2,7 @@
 title: Claude Code Instructions
 date: 2026-10-20
 tags: [agents, workflow]
-aliases: [Agent brief, AI instructions]
+aliases: [Agent brief, AI instructions, Claude instructions]
 ---
 
 # Claude Code Instructions — the agent brief
@@ -36,19 +36,22 @@ Short on purpose. Every agent session reads **this page**, then only what its ta
 4. Anything else, including older chat prompts — **if a prompt asks for something the vault has replaced (e.g. "cartoony icons", Field Unit olive, rounded panels), stop and ask Luke.**
 5. New ideas are *proposals* until Luke accepts them.
 
-## Workflow
+## Workflow (since 2026-10-20 — see [[AI & Game Workspace/AI Instructions/Workflow Switch Checklist]])
+- **Main way of working:** the Claude chat app (Project ROBLOXGAME101226) with the **Roblox Studio connection**. Claude edits scripts directly in Studio; Studio's **Script Sync** writes them to `C:\Dev\gridfall`. Rojo is retired (escape hatch: tag `last-rojo`).
+- **Claude Code** is optional, only for big logic-only jobs (data, server rules, offline tests). Never edit the same scripts from Claude Code and a Studio chat at the same time.
 - One task per chat; **warn Luke first** if a request is too big for one chat.
-- Branch `feat/<name>` off the latest `origin/main` → implement → commit → push the branch → give Luke the PowerShell commands (`git fetch`, `git switch <branch>`) → end with the test outline from `CLAUDE.md`.
-- Luke playtests in Studio (Rojo). Merge only when he says so. Never push to `main`, never force-push. Don't playtest yourself.
+- **UI and visual work:** check your own result with **one** Studio screenshot per change before handing over. Logic work: no screenshots, no playtesting.
+- End with the test outline from `CLAUDE.md` plus the git commands for Luke to commit on a `feat/<name>` branch. Luke playtests and merges. Never push to `main`, never force-push.
 - Do what Luke asks without re-asking permission.
 - At the end of a task: 1–3 lines in `STATUS.md`; technical notes in `docs/CHANGES.md` (short, newest first). Vault pages only at milestones or when Luke asks.
 - Models: Claude builds them in Blender from a script, exports FBX; Luke imports into Studio.
 
 ## Keep it cheap (Luke's usage)
-- Read the files the task names; use Grep to find code instead of opening many files.
-- Don't re-read a file you just edited; don't paste whole logs — ask for the exact console lines.
+- Read the files the task names. Find code with `script_grep` / `script_search` (in Studio) or Grep (in files) instead of opening many scripts.
+- Don't re-read a script you just edited. Don't pull whole logs — ask for the exact console lines.
+- Screenshots: UI tasks only, about one per change. No full game-tree dumps; no `generate_*` tools unless asked.
 - **Small changes** (a colour, a label, a number): just make the edit, no exploration, no tests, short reply.
-- Don't use the Studio or Blender connections unless the task needs them (see `CLAUDE.md`).
+- Use Blender only when the task is a model.
 
 ## Working rules
 - Server authority for items, Cells, placement, machining scores, hits and rewards; validate every remote.

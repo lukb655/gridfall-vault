@@ -118,7 +118,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 
 ## Workflow
 - The vault (`lukb655/gridfall-vault`) is the single source of truth for design; the game repo keeps `STATUS.md` (short) and `docs/CHANGES.md` (technical notes). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
-- Claude pushes each task to its **own feature branch** (never `main`); Luke playtests in Studio via Rojo (Script Sync before 2026-10-18), then merges or tells Claude to merge (2026-10-15/18).
+- **Back to Claude chat + Studio connection + Script Sync** (2026-10-20): Claude edits scripts in Studio, Script Sync writes them to the repo, Luke playtests, commits on a feature branch (never `main`) and merges. Rojo retired (tag `last-rojo`). Claude Code only for big logic-only jobs. UI work gets one self-check screenshot per change. Steps: [[AI & Game Workspace/AI Instructions/Workflow Switch Checklist]].
 - Claude doesn't playtest (saves credits) unless asked; Luke runs the test plans (2026-10-13).
 - Warn before a request that bundles too much for one chat (2026-10-13).
 - Update the vault at milestones or when Luke asks (2026-10-15).
@@ -150,6 +150,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Forklift fixed with Bench Mill parts on the Assembly Bench (proposal) | One machine per repair step; glowing snap assembly | 2026-10-18 |
 | Machine order: Bench Mill → Assembly Bench → Drill Press → Finish Booth → Lathe | Forklift chain brings Drill Press and Lathe in early (before the Assembly Bench) | 2026-10-18 |
 | Studio Script Sync loads scripts; merge commits | Rojo 7.7.1 loads scripts (escape hatch: tag `pre-rojo`); squash merges | 2026-10-18 |
+| Claude Code + Rojo; no screenshots or playtesting by Claude | Claude chat + Studio connection + Script Sync; one screenshot per UI change; Claude Code optional | 2026-10-20 |
 | Luke never runs git → Luke commits/pushes himself | Claude pushes feature branches; Luke tests and merges | 2026-10-13 → 10-15 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
 | Order board | Terminal Mail | 2026-10-14 |

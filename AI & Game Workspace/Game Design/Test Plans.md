@@ -11,11 +11,11 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 Passed checklists are folded to one line at the bottom (full text in git history), so this page stays short.
 
 ## How to test a branch
-1. PowerShell: `cd C:\Dev\gridfall` → `git fetch` → `git switch <branch>`. (`git pull` only updates the branch you're on — it never brings a feature branch.)
-2. Open Studio, connect **Rojo** (it loads whatever branch the folder is on) → **Play**.
+1. Claude's changes are already in Studio (it edits there; Script Sync saved them to `C:\Dev\gridfall`). Save a `.rbxl` backup at the **start** of each task, before Claude edits.
+2. In Studio → **Play**.
 3. Use the Dev panel (Studio only) for Cells, kits and contract resets.
-4. Broken? `git switch main` puts everything back.
-5. Passed? Tell Claude to merge, or merge the PR yourself.
+4. Broken? Tell Claude what you saw (exact console lines). To undo: reopen the `.rbxl` backup, then `git restore .` in `C:\Dev\gridfall` so the folder matches.
+5. Passed? Commit on a branch (`git switch -c feat/<name>` → `git add -A` → `git commit` → `git push -u origin feat/<name>`) and merge the PR.
 
 ---
 
