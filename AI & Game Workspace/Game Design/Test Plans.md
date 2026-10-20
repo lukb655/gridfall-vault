@@ -19,7 +19,7 @@ Cleaned 2026-10-18: checklists for systems that were removed (Multitool, Scrap P
 
 ---
 
-## B3.1 — Merv runs the tutorial (`feat/merv-tutorial`, 2026-10-19) — not yet run
+## B3.1 — Merv runs the tutorial (PR #13, 2026-10-19) — passed (Luke: "everything looks good and Merv functions well"; overall, with his Blender model)
 - [ ] Load an old slot → no speech panel; a small cream drone with an orange eye floats behind your right shoulder and follows you; he lists to one side, one rotor sputters.
 - [ ] Walk, jump, turn → he keeps up smoothly, never blocks the camera or bumps you; respawn → still there.
 - [ ] Saves → NEW → panel shows MERV with a live mini-Merv portrait; "WHO'S THIS?" line types out with chirps; Merv turns to face you while talking.
@@ -56,6 +56,7 @@ Files: `C:\Users\mlj25\Documents\GRIDFALL\Models` (`BenchMill.fbx`, `Mk1Receiver
 
 ## Next to be written
 - 5b + 5c Bench Mill playable slice (written with the code).
-- B3.1 Merv-led tutorial (written with the code).
+- B3.2 Act 1 story contracts (written with the code).
+- Palette Steel Town look-over (merged without its own checklist).
 
 Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]

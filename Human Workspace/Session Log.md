@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-19 (late night) — Merv merged, palette merged
+- **Done (Claude Code):** B3.1 Merv runs the tutorial, first as a parts placeholder, then switched to Luke's Blender model (ServerStorage > Models > Merv); Luke playtested: "everything looks good and Merv functions well". Merged game PRs #13 (Merv tutorial), #14 (Merv build script, another session), #15 (palette Steel Town, another session). Vault status pages, checklists and decisions updated.
+- **Not merged:** vault branch `claude/revert-art-direction` (reverts the Art Direction & World pages to the Appalachian look) and game branch `docs/art-direction-pointer` — waiting for Luke.
+- **Resume here:** decide on the revert branch → B3.2 Act 1 story contracts.
+
 ## 2026-10-19 (night) — save slots merged, tutorial built, Merv decision
 - **Done (Claude Code):** B2 save slots merged (game PR #11) after Luke's playtest; B3 popup tutorial on `feat/tutorial` (Luke: "working good", not merged). Vault pulled up to GitHub (it was only behind, nothing lost), read end to end, and stale pages fixed; Roadmap phases re-ordered to the campaign acts.
 - **Decided (Luke):** Merv leads the tutorial from the very start. Delete is the only save-menu action with a confirm (big red box).

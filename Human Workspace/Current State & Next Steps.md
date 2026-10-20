@@ -1,6 +1,10 @@
 # Current State & Next Steps
 
-Updated 2026-10-19 (Claude, night).
+Updated 2026-10-19 (Claude, late night).
+
+## Done tonight (2026-10-19, late)
+- **Merv runs the tutorial** with your Blender model — merged (game PR #13), you playtested it: "Merv functions well".
+- Merv's Blender build script (PR #14) and **palette Steel Town** (PR #15) merged too. `main` = PR #15.
 
 ## New (2026-10-19, night) — saves, tutorial, Merv
 - **Save slots merged** (game PR #11): 3 slots, Load / New / Save / Delete (red CONFIRM only on Delete), autosave; your old save is slot 1.
@@ -34,9 +38,9 @@ Updated 2026-10-19 (Claude, night).
 - Details: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Next steps — in order
-1. **You:** playtest B3.1 (`git fetch`, `git switch feat/merv-tutorial`) — checklist in [[AI & Game Workspace/Game Design/Test Plans]].
-2. **B3.1** Merv takes over the tutorial (placeholder drone first) → **B3.2** Act 1 story contracts replace the intro chain → B4 menu tabs → B5 smaller plot.
-3. **You, when you have a minute:** palette A / B / C ([[AI & Game Workspace/Game Design/Art Direction & World]] §3) and OK the shared detail kit — both needed before Merv's real model.
+1. **You:** decide on the unmerged vault branch `claude/revert-art-direction` (another session: back to the Appalachian Kessler Valley look) — merge it or drop it.
+2. **B3.2** Act 1 story contracts replace the intro chain (Merv hands over to the first one) → B4 menu tabs → B5 smaller plot.
+3. Re-export the Bench Mill FBX with the Steel Town palette.
 4. Phase C: HUD refresh + Electricity bar. Phase D: forklift repair chain (rest of Act 1).
 Full plan: [[AI & Game Workspace/Game Design/Roadmap]].
 

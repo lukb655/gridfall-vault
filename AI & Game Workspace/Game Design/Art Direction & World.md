@@ -63,6 +63,8 @@ The styles above are ingredients. **GRIDFALL needs its own recognizable theme**,
 - **Gate:** no new model, map piece or UI screen merges until it passes this section and §2.
 
 ## 3. Palette — choose one (Luke picks; orange is fixed)
+> [!success] Picked 2026-10-19: **B "Steel Town"** — charcoal `#2B2D2F`, weathered steel `#5E6B73`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`. Built into `Client/Theme.luau` and the Blender palette (game PR #15). The table below is the earlier option set, kept for reference.
+
 **Locked:** our safety orange **`#FF7A1A`** (`Theme.ACCENT`, 255 122 26) stays in every option. Indicators stay amber = heat / warning, green = powered / ready, never colour alone. Rarity colours are unchanged. The current **Field Unit** colours stay in use until Luke picks.
 
 | Role | **A — Workshop Classic** | **B — Field Unit Evolved** | **C — Farm Town** |
@@ -131,7 +133,7 @@ A **middle-class American farming town** with an industrial edge: residential st
 - **Survivors stays.** The world is hard, but the theme is **shops working together**: neighbours, factions and other workshops trade, help in raids and depend on each other's parts. Survival through cooperation and repair, not ruin and despair.
 
 ## 6. Open decisions for Luke
-1. **Palette:** pick A, B or C (§3); orange is fixed.
+1. ~~**Palette**~~ — picked: Steel Town (2026-10-19).
 2. **Region names** and whether rebirth sectors = regions — later.
 3. **House-style kit** (§2b): approve building the shared kit before the next model batch.
 

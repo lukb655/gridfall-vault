@@ -29,7 +29,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Old neon/sci-fi reference images and Meshy drafts **deleted**; new references will be made (2026-10-19).
 - **Future regions** (Manufacturing Belt, Coastal Network, Energy Frontier, Advanced Industrial Corridor) are **ideas, not approved content**; no open world for the MVP.
 - **Gameplay unchanged:** hands-on machining and assembly stay the identity; the look must serve readability of machines and parts.
-- **Palette:** Luke picks from options A / B / C on the Art Direction page; Field Unit UI colours stay meanwhile.
+- **Palette B "Steel Town"** — charcoal `#2B2D2F`, weathered steel `#5E6B73`, rust `#7A4A30`, cream `#E8DFC8` + safety orange — in `Client/Theme.luau` and the Blender palette; Field Unit layout stays (2026-10-19, game PR #15).
 
 ## Combat
 - **No PvP** (2026-10-18).
@@ -57,6 +57,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
 - **Drone guide is named Merv**, from the "MER-1" label on its chassis — a hidden hint that it is a piece of MERIDIAN (2026-10-19).
+- **Merv's model** is Luke's Blender build (`assets/blender/build_merv.py`, imported to `ServerStorage.Models.Merv`): quad-rotor drone, glowing eye, bent front-right bracket; part names `Merv_*` are fixed because code finds them (2026-10-19).
 - **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
 - **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
@@ -138,6 +139,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Popup tutorial; Merv introduced later | Merv leads the tutorial from the start (popup steps kept underneath) | 2026-10-19 |
 | Roster: … → Assembly Bench → printers later | Forklift chain → FDM Printer → Assembly Bench; launch with 9 machines | 2026-10-19 |
 | Save menu: press twice / hold to delete | Big red CONFIRM box for Delete only | 2026-10-19 |
+| Field Unit colours (olive + graphite + orange) | Steel Town (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | UI designed in Figma | Claude Design canvas | 2026-10-14 |
 | Contract tracker card on the right side, up to 3; Contracts + Shop side-bar buttons | One tracked contract upper right; contracts in the Terminal; Shop in the settings menu | 2026-10-18 |
 | Electricity screen location open | HUD, top-center multi-bar | 2026-10-18 |
