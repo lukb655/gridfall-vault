@@ -48,7 +48,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Palette B "Steel Town"** (charcoal / weathered steel / rust / cream + orange) in `Theme.luau`, loading screen, garage, Terminal, machine placeholders, Blender palette | Merged (PR #15, 2026-10-19) on Luke's say-so; not separately playtested. Bench Mill FBX still olive until re-exported. |
 
 ## Not started (designed)
-Rest of Act 1 (forklift repair chain, Phase D), HUD refresh, Electricity screen, Assembly Bench, wave defense, test range, rooms, forklift + trucks, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
+Phase D First Gun (Drill Press, Lathe, FDM Printer, Assembly Bench → Mk1 rifle), then the weapon line, forklift + trucks, hub map + raids, automation, rooms, more products — see [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Known issues / risks
 - Server clocks can differ by seconds between servers; a timed job may finish slightly early/late after a server hop.

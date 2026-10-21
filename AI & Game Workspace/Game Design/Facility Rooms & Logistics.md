@@ -43,22 +43,22 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 ## Crates, forklift, trucks (proposal)
 > [!note] Two kinds of crate (2026-10-19)
-> **Shipping crates** (here) carry your goods to trucks. **Supply crates** are found in the world with Merv's scanner and hold extras like blueprints and Merv parts — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b. The Drill Press and Lathe blueprints arrive in story supply crates.
+> **Shipping crates** (here) carry your goods to trucks. **Supply crates** are found in the world with Merv's scanner and hold extras like blueprints and Merv parts — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b. (The Drill Press and Lathe blueprints now come from Act 1 contracts, 2026-10-20.)
 
 - **Crates** hold many items of one product (e.g. 10 receivers) or a contract's full order.
 - **Forklift (locked: 1 per plot, starts broken, upgradeable):** a drivable Roblox vehicle with lift/lower; controller-first (left stick drive, RT/LT lift). Crates are physical, server-owned objects.
-  - **Starts broken in the corner.** Repairing it is the early **machine-progression chain**: **each repair step focuses on a separate machine** (locked 2026-10-18):
+  - **Starts broken in the corner** and stays there through Act 1 (Merv mentions it once). **Repaired in Act 2, after the first gun** (Roadmap Phase F, 2026-10-20), when there's volume to haul. Each repair step still uses a separate machine (2026-10-18) — but the player already knows them all, so it's a quick, satisfying job, not a lesson:
 
     | Step | Machine | Part (fictional) |
     |---|---|---|
     | 1 | **E-Forge + Bench Mill** | make a billet, then mill a new **cylinder head** |
-    | 2 | **Drill Press** (blueprint in a story crate) | **drill the holes** in the head |
-    | 3 | **Lathe** (blueprint in a story crate) | **turn a new axle shaft** |
+    | 2 | **Drill Press** | **drill the holes** in the head |
+    | 3 | **Lathe** | **turn a new axle shaft** |
     | 4 | **Snap assembly** | fit the parts on the forklift |
 
-    After the forklift runs, the game introduces the **printer and other technical machines that use electrical components**.
+    After the forklift runs: first shipping truck and **batch contracts**.
   - **Assembly is a glowing snap-into-place:** hold a part near the forklift, a glowing ghost shows where it goes, it clicks in. **No Assembly Bench needed**; the same snap is only used again for **upgrades** (locked 2026-10-18).
-  - ELI5: the broken forklift is a step-by-step lesson. Each fix teaches you one new machine, and the reward for finishing is a working forklift.
+  - ELI5: the forklift is like a project car in the corner. You learn your machines making your first gun; once you're making enough to need a truck, you use those same machines to get it running.
   - **Upgrades** (*proposal*): lift height, speed, battery, forks that carry two crates.
 - **Shipping trucks** arrive at the plot's loading spot for contract deliveries and bulk sales; load the crate, the truck drives off, payment arrives.
 - Small orders can still be delivered at the Terminal so the forklift is a step up, not a chore.

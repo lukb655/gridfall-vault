@@ -7,7 +7,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 
 # Progression & Campaign
 
-**v2 — 2026-10-19.** The structure is locked by Luke (see the box below); numbers and small details marked *proposal* get tuned in playtests.
+**v2 — 2026-10-19; Acts 1–2 re-ordered 2026-10-20 (weapons first).** The structure is locked by Luke (see the box below); numbers and small details marked *proposal* get tuned in playtests.
 
 > [!success] Locked by Luke (2026-10-19)
 > - **Companions: Crew + Merv drone** (§5).
@@ -24,9 +24,15 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > [!success] Locked by Luke (2026-10-19, night) — Merv becomes a main part of the game (§5b)
 > - **Lore:** Merv is the **very first drone MERIDIAN built**, made to manage the power grid. After MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
 > - **You start with the Wire Jockeys.** When you change factions, **Merv is re-flashed** (new paint, voice, faction module) — never replaced; his upgrades stay.
-> - **Merv's repair (the Rotor Mount, built in B3.2) brings back his scanner:** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
+> - **Merv's repair (the Rotor Mount, built in B3.2) fixes his rotor; his scanner comes back in Act 2 (re-ordered 2026-10-20):** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
 > - **Arrival:** players spawn at a **central spawn**; Merv flies up and guides them to their plot (refined once the map exists).
 > - **Merv's upgrades include weapons** to help fight enemies.
+
+> [!success] Re-ordered by Luke (2026-10-20) — weapons first
+> - After the Bench Mill, **Act 1 sets up the rest of the shop to make the first gun**: Drill Press → Lathe → FDM Printer → Assembly Bench → **Mk1 rifle**.
+> - **Every new machine makes a part you can sell right away, and every part goes into that rifle.** The printer also makes a **Merv part**, so not everything is a weapon.
+> - **Story lives in the manufacturing** (contract emails, Merv's lines, faction requests); no separate story missions yet.
+> - **The forklift moves to Act 2** (logistics, after players make guns in quantity); it still sits broken in the corner from day one. Raids, drops, bulk deliveries and automation come after.
 
 > [!note] Setting
 > Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout**. Look rules: [[AI & Game Workspace/References/Reference Library]]; UI: [[AI & Game Workspace/Game Design/UI & Screens]].
@@ -34,7 +40,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 
 > [!abstract] In one line
-> **Relight the Valley.** You start in a dead garage, fix a forklift, build your first gun, back the survivor factions you choose, and end the campaign by powering the Kessler Substation back on. Then you can rebirth into a bigger facility and keep going.
+> **Relight the Valley.** You start in a dead garage, set up your shop and build your first gun, get a forklift running, back the survivor factions you choose, and end the campaign by powering the Kessler Substation back on. Then you can rebirth into a bigger facility and keep going.
 
 ELI5: right now the game is "unlock things until there's nothing left." This page gives it a story with a finish line. Every machine you unlock is a step toward turning the lights back on in the valley.
 
@@ -67,27 +73,31 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 
 | Act | Name | Levels | Time | How guided | Ends with |
 |---|---|---|---|---|---|
-| 1 | **Lights On** | 1–5 | ~45 min | Fully guided, one story contract at a time | Forklift runs, first truck delivery |
-| 2 | **First Iron** | 5–12 | ~2 h | Light guidance; side contracts appear | First gun built + first plot raid survived |
+| 1 | **Lights On** | 1–5 | ~1 h | Fully guided, one story contract at a time | **First gun (Mk1 rifle) built and delivered** |
+| 2 | **First Iron** | 5–12 | ~2–3 h | Light guidance; side contracts appear | Forklift runs + first truck + first plot raid survived |
 | 3 | **Open Valley** | 12–30 | ~6–10 h | **Player's choice** — three faction paths in any order | Rank 3 with all three factions |
 | 4 | **Relight** | 30–40 | ~3–5 h | Story chain again, big goals | Relight Night → ending → New Grid |
 
-### Act 1 — Lights On (guided)
-All locked decisions; only the contract wording is new.
+### Act 1 — Lights On (guided) — "First Gun" (re-ordered 2026-10-20)
+Each machine unlocks through a Wire Jockeys story contract, makes one part you can sell, and that part goes into the first gun. Blueprints arrive as contract rewards in Terminal Mail (*proposal*).
 1. Loading screen → start screen → save slot → (once the hub map exists) **central spawn**, **Merv flies up and guides you to your plot** → **Merv's tutorial** (built: B3 + B3.1).
 2. **"First Cut"** — deliver your first Mk1 Receiver (built, B3.2).
-3. **"Rotor Mount"** — mill Merv's repair part (drawing T-02) and deliver it; he stops sputtering (built, B3.2). **Next:** the repair also brings his **scanner** back, and he pings the first **story supply crate** near your plot (Roadmap D1).
+3. **"Rotor Mount"** — mill Merv's repair part (drawing T-02) and deliver it; he stops sputtering (built, B3.2). His scanner stays offline until Phase G.
 4. **"Mk1 Receiver"** — 2 for Sable, first real pay (built, B3.2).
-5. **Forklift step 1** — mill the cylinder head.
-6. **Forklift step 2** — the **Drill Press** blueprint is in a story crate Merv finds; drill the head.
-7. **Forklift step 3** — the **Lathe** blueprint, same way; turn the axle shaft.
-8. **Forklift step 4** — snap the parts in; drive the first crate to the first **shipping truck**.
+5. **Drill Press** — the Wire Jockeys want receivers *drilled* (pin and screw holes); a drilled receiver sells for more than a blank.
+6. **Lathe** — a survivor contract for **Mk1 Barrels**.
+7. **FDM Printer** — Merv needs a part only a printer can make; then print the **Mk1 Grip / Stock**. Printer power draw introduces the **Battery** (power lesson).
+8. **Assembly Bench** + hand tools — drilled receiver + barrel + grip/stock + Market hardware kit = the **Mk1 rifle**. The Wire Jockeys need it to hold off the drones. **Act 1 ends.**
+
+The broken forklift sits in its bay the whole time; Merv mentions it once ("We'll get that running when you're moving real volume").
 
 ### Act 2 — First Iron (light guidance)
-1. **FDM Printer** unlocks → print a grip; printer power draw is the moment the **Battery** gets introduced (power lesson). *(Locked: printer before Assembly Bench.)*
-2. **Assembly Bench** unlocks → build the **Mk1 sidearm** (receiver + Lathe barrel + printed grip + Market hardware kit).
-3. Ammo bought with Cells (locked) → **first plot raid**: a small, scripted drone attack on your garage, beaten with the gun you just built. This is the Act 2 climax. The co-op arena unlocks right after.
-4. Side contracts start arriving from all three factions → the player **stays with the Wire Jockeys or switches** (§4). This is the first real decision.
+1. **Weapon line:** shoot your rifle on a simple test lane, buy ammo with Cells (locked), guns wear out (durability), new parts and variants.
+2. Side contracts start arriving from all three factions; their first ranks bring the **Finish Booth** (paint) and **Round Press** (ammo crafting) (*proposal*).
+3. **Forklift:** the repair is now a quick "use what you know" job — cylinder head (Bench Mill), holes (Drill Press), axle shaft (Lathe), glowing snap-in → first crate to the first **shipping truck**; batch contracts begin.
+4. **Hub map + Merv's scanner:** central spawn, supply crates (story + random).
+5. **First plot raid:** a small, scripted drone attack on your garage, beaten with the guns you built. This is the Act 2 climax. The co-op arena unlocks right after.
+6. The player **stays with the Wire Jockeys or switches** (§4). This is the first big decision.
 
 ### Act 3 — Open Valley (the player decides)
 Three faction paths, each with 4 reputation ranks. **Every path is needed for the ending, so the choice is order and depth, never "lose content."** Cross-faction unlocks come from level, not rep.
@@ -100,7 +110,7 @@ The story chain returns: build the substation parts, unlock the late machines, p
 
 **Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
 
-**Update order (proposal):** 1) CNC rework + Crew together (automation update) · 2) Band Saw + armor · 3) Laser Engraver + Maker's Mark · 4) Media Blaster, Recycler, Injection Molder · 5) Metal Printer + Charge Bench with the next campaign chapter.
+**Update order (proposal):** 1) Band Saw + armor · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (CNC rework + Crew moved before launch, Roadmap Phase H, 2026-10-20.)
 
 At launch the Relight chain only asks for things the 9 machines can make (guns, ammo, electrical parts, finishes); armor and charges join it when their machines ship.
 
@@ -108,15 +118,15 @@ At launch the Relight chain only asks for things the 9 machines can make (guns, 
 |---|---|---|---|---|---|---|
 | 1 | **E-Forge** | Process | Starter | 1 | Billets; later heat-treat | launch (exists) |
 | 2 | **Bench Mill** | Cut | Starter | 1 | Receivers, heads, plates | launch (exists) |
-| 3 | **Drill Press** | Cut (depth) | Forklift step 2 | 1 | Holes, pins | launch |
-| 4 | **Lathe** | Cut (round) | Forklift step 3 | 1 | Barrels, shafts | launch |
-| 5 | **FDM Printer** | Process | Act 2 story | 2 | Polymer grips, stocks, housings | launch |
-| 6 | **Assembly Bench** + hand tools | Bench | Act 2 story | 2 | Finished guns | launch |
+| 3 | **Drill Press** | Cut (depth) | Act 1 story (drilled receiver) | 1 | Holes, pins | launch |
+| 4 | **Lathe** | Cut (round) | Act 1 story (Mk1 Barrel) | 1 | Barrels, shafts | launch |
+| 5 | **FDM Printer** | Process | Act 1 story (Merv's part) | 1 | Polymer grips, stocks, housings, Merv parts | launch |
+| 6 | **Assembly Bench** + hand tools | Bench | Act 1 story (Mk1 rifle) | 1 | Finished guns | launch |
 | 7 | **Wiring Bench** *(new)* | Bench (small) | Wire Jockeys rank 1 | 3 | Electrical components: optics, battery packs, forklift upgrades | launch |
-| 8 | **Round Press** *(new name)* | Bench (station) | 23rd Regiment rank 1 | 3 | Ammo crafting (abstract calibre classes) | launch |
-| 9 | **Finish Booth** | Surface | Brownstone rank 1 | 3 | Paint → powder coat | launch |
+| 8 | **Round Press** *(new name)* | Bench (station) | 23rd Regiment rank 1 | 2 | Ammo crafting (abstract calibre classes) | launch |
+| 9 | **Finish Booth** | Surface | Brownstone rank 1 | 2 | Paint → powder coat | launch |
 | 10 | **Band Saw** | Cut (2D) | 23rd Regiment rank 2 | 3 | Armor plates | update 2 |
-| 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | exists; rework = update 1 |
+| 11 | **CNC Mill** (rework) | Cut (auto) | Level 18 | 3 | Runs your recorded programs (§5) | exists; rework before launch (Roadmap H) |
 | 12 | **Laser Engraver** | Surface | Brownstone rank 2 | 3 | Maker's Mark, value boost (§5) | update 3 |
 | 13 | Media Blaster | Surface | Brownstone rank 3 | 3 | Surface prep → better finish quality | update |
 | 14 | Injection Molder | Process | Level 24 | 3 | Mass polymer parts | update |
@@ -124,10 +134,10 @@ At launch the Relight chain only asks for things the 9 machines can make (guns, 
 | 16 | Metal Printer | Process | Act 4 story | 4 | Complex parts, transformer core | update |
 | 17 | Charge Bench | Bench | Act 4 story | 4 | Stylized charges for wave defense | update |
 
-**Power (separate track):** Generator (starter) → Battery Bank (Act 2) → Breaker Panel (Wire Jockeys 1, protects from flares) → Solar Array (Wire Jockeys 3) → Micro-Reactor (Act 4).
+**Power (separate track):** Generator (starter) → Battery Bank (Act 1, with the printer) → Breaker Panel (Wire Jockeys 1, protects from flares) → Solar Array (Wire Jockeys 3) → Micro-Reactor (Act 4).
 
-> [!success] Order settled (Luke, 2026-10-19)
-> Forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench**. This replaces the Oct 17 roster order in the Decisions Log.
+> [!success] Order settled (Luke, 2026-10-19; re-framed 2026-10-20)
+> Bench Mill → Drill Press → Lathe → **FDM Printer → Assembly Bench** → first gun. Since 2026-10-20 these unlock through the **first-gun contracts**, not the forklift repair.
 
 ### Machine limits by level (locked idea, numbers proposed)
 Character level caps how many **production** machines you can place (power and Terminal don't count): Lv 1 = 3 · Lv 5 = 5 · Lv 10 = 7 · Lv 15 = 9 · Lv 20 = 11 · Lv 30 = 14 · Lv 40 = 18. Duplicates allowed (two Bench Mills) — that's a real choice.
@@ -198,13 +208,13 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 | First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Phase E) |
 | Tutorial | Talks, points, flies to each target | Built (B3.1) |
 | Act 1 | Arrives damaged; the **Rotor Mount** contract fixes him | Built (B3.2) |
-| After the repair | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; D1 + Phase E |
+| Act 2 | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; Roadmap Phase G (moved from right after the repair, 2026-10-20) |
 | Act 2 | Warns before plot raids; first **weapon module** after the first raid | Locked; *proposal:* stun zap first |
 | Act 3 | **Re-flashed** when you switch faction; faction module slot | Locked |
 | Act 4 | The reveal; Relight Night; he **chooses to stay** | Locked |
 
 **Supply crates (random + specific; no resource nodes).**
-- **Story crates:** at authored spots — the first near your plot after the repair; the Drill Press and Lathe blueprints arrive the same way.
+- **Story crates:** at authored spots once the scanner is online (Phase G). (The Drill Press and Lathe blueprints now come from Act 1 contracts instead, 2026-10-20.)
 - **Random crates:** drop around the map on a timer; the scanner pings ones in range (needs the map).
 - *Proposal:* opening one is a short hands-on job (cut the lock, pry the lid). Contents are things the Market doesn't sell — **blueprints, rare parts, Merv upgrade parts, lore logs, contract leads**, a few Cells — never bulk materials, so "buy, don't gather" holds. One crate per player per drop.
 
@@ -252,7 +262,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 ELI5: every so often robots try to break into your shop. You get a warning, you grab the gun you made, and you defend it. If they win, your machines just need a quick fix — you never lose your stuff.
 
 ## 7. When the player gets to decide
-- **0–45 min (Act 1): no choices.** One goal at a time; learn the mill, drill, lathe, snap.
+- **0–1 h (Act 1): no choices.** One goal at a time; learn the mill, drill press, lathe, printer and Assembly Bench, and build the first gun.
 - **~1 h:** first small choices — sell or keep, refine scrap or buy billets (exists).
 - **~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch (Merv gets re-flashed).
 - **Act 3 onward, the decisions are:**
@@ -276,15 +286,16 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ```mermaid
 flowchart TD
   SP[Central spawn<br/>Merv guides you] --> T[Merv's tutorial]
-  T --> RM[Rotor Mount<br/>Merv repaired, scanner]
-  RM --> A1[E-Forge + Bench Mill<br/>Mk1 Receiver]
-  A1 --> F1[Forklift: cylinder head]
-  F1 --> DP[Drill Press]
-  DP --> LA[Lathe]
-  LA --> FK[Forklift runs<br/>first truck]
-  FK --> PR[FDM Printer + Battery]
-  PR --> AB[Assembly Bench<br/>Mk1 sidearm]
-  AB --> WD[First plot raid]
+  T --> A1[E-Forge + Bench Mill<br/>First Cut: Mk1 Receiver]
+  A1 --> RM[Rotor Mount<br/>Merv repaired]
+  RM --> DP[Drill Press<br/>drilled receiver: sell]
+  DP --> LA[Lathe<br/>Mk1 Barrel: sell]
+  LA --> PR[FDM Printer + Battery<br/>Merv part, grip/stock]
+  PR --> AB[Assembly Bench<br/>Mk1 rifle: end of Act 1]
+  AB --> WL[Weapon line<br/>test lane, ammo, durability,<br/>Finish Booth, Round Press]
+  WL --> FK[Forklift repair<br/>first truck, batch contracts]
+  FK --> HM[Hub map + Merv's scanner<br/>supply crates]
+  HM --> WD[First plot raid<br/>end of Act 2]
   WD --> CH{Stay with the Wire Jockeys<br/>or switch? Merv re-flashed}
   CH --> MI[23rd Regiment<br/>precision cuts, ammo, armor]
   CH --> HA[Brownstone<br/>finishes, batches, logistics]
@@ -304,6 +315,6 @@ flowchart TD
 ~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ · ~~Drone name (Merv)~~ — all answered 2026-10-19.
 
 ## Roadmap
-The phases that build this page are on [[AI & Game Workspace/Game Design/Roadmap]] (C HUD → D scanner + forklift → E hub map → F Act 2 → G combat → H range → I factions → J rooms → K Relight).
+The phases that build this page are on [[AI & Game Workspace/Game Design/Roadmap]] (D First Gun → E weapon line → F forklift + logistics → G hub map, scanner, raids → H automation → I factions → J rooms → K Relight).
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] · [[AI & Game Workspace/Game Design/Products Catalog]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
