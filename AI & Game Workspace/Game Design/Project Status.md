@@ -9,8 +9,7 @@ tags: [status]
 What exists in the game today and how well it's been checked. Last reviewed **2026-10-20** (Claude, against the game repo).
 
 - Game code: `lukb655/ROBLOXGAME101226`, **`main` at PR #18** (`daaa90f`, 2026-10-20): #16 Act 1 story contracts, #17 player menu tabs, #18 smaller plot. Earlier: PR #11 (`4b888ec`, save slots, 2026-10-19). PR #10 start screen. PR #9 fixed CLAUDE.md. Before that `c28f025` (PR #8, 2026-10-18). Tasks 5a, 5b, 5c, mill sounds v2 and the **Rojo switch** are all merged.
-- Scripts load into Studio with **Rojo 7.7.1** (`default.project.json`, pinned in `rokit.toml`), Studio-tested through B1–B5. LocalScripts end in `.client.luau`. Rojo serves whatever branch `C:\Dev\gridfall` has checked out — switch with `git fetch` + `git switch <branch>` (a `git pull` on main never brings a feature branch).
-- Escape hatch: tag `pre-rojo` = `1d4361a`, the last `main` on Script Sync.
+- Scripts load into Studio with **Script Sync** (since 2026-10-20; Rojo files removed 2026-10-21, tag `last-rojo` keeps the last Rojo `main`). LocalScripts end in `.local.luau`, the server entry is `Main.legacy.luau`. Everything is on `main`; `git pull` in `C:\Dev\gridfall` brings Claude's changes into Studio.
 - **Open branches (game):** `feat/hud-refresh` — C1 HUD layout (2026-10-20), built in the old rounded look; restyle to A+ (C2) before merging. `docs/art-direction-pointer` — obsolete (pointed to the reverted art pass); safe to delete.
 - Old feature branches were deleted on GitHub on 2026-10-18 after they merged (nothing was lost; `main` has all of it).
 - Offline logic tests: 172 / 172 on the combined B3.2–B5 build (run inside Studio, 2026-10-20).
@@ -41,7 +40,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Work | Status |
 |---|---|
 | **5a–5c** Bench Mill models, `MachiningService` + placeable, 3D view, picker, pause menu, finish reveal, mill sounds v2 | Merged; Luke playtested ("pretty fun", Phase A gate passed). The table above still needs a full re-review. |
-| Rojo switch | Merged (PR #8); in use since — Phase B1 was built and tested through it |
+| Rojo switch | Retired 2026-10-20 (back to Script Sync); Rojo files removed 2026-10-21 |
 | **B1** Loading screen (`ReplicatedFirst/LoadingScreen`) + start screen (`Client/StartScreen`: PLAY / SETTINGS placeholder / UPDATES from `Data/Updates`) | Merged (PR #10, 2026-10-19); Luke playtested ("front door works"). PLAY now opens the save-slot menu (B2). |
 | **B3** Popup tutorial: 11 steps (`Data/Tutorial`), server-checked (`TutorialRules`, `TutorialService`), card + arrow (`Client/TutorialController`); contracts hidden until FINISH / Skip; pre-B3 saves count as finished | Merged (PR #12, 2026-10-19); Luke playtested OK. Offline tests written, not run. |
 | **B3.1 Merv** runs the tutorial: Luke's Blender model (`ServerStorage.Models.Merv`, copied to `ReplicatedStorage.ClientModels` by Main; parts placeholder as fallback), scale 0.6; follows you, flies to each step's machine, hides in machine views (`Client/Merv`, `Client/MervRig`, `Data/Merv`); speech panel with live portrait, typed lines + chirps, rare glitch | Merged (PR #13, 2026-10-19); Studio-tested by Luke ("everything looks good and Merv functions well"). Only you see your own Merv (local). |

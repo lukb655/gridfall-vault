@@ -118,7 +118,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 
 ## Workflow
-- The vault (`lukb655/gridfall-vault`) is the single source of truth for design; the game repo keeps `STATUS.md` (short) and `docs/CHANGES.md` (technical notes). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
+- The vault (`lukb655/gridfall-vault`) is the single source of truth for design; every game commit is logged automatically in [[AI & Game Workspace/Changelog]] (2026-10-21: `STATUS.md` and `docs/CHANGES.md` retired; the Roadmap's ticked boxes show what's next). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
 - **No branches:** every change, code and docs, is committed straight to `main`; if something breaks, roll back with git (`git revert`). Claude edits scripts in Studio (Script Sync saves them to the repo) and gives Luke the commit commands; Luke playtests (2026-10-20).
 - Claude doesn't playtest (saves credits) unless asked; Luke runs the test plans (2026-10-13).
 - Warn before a request that bundles too much for one chat (2026-10-13).
@@ -157,6 +157,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Studio Script Sync loads scripts; merge commits | Rojo 7.7.1 loads scripts (escape hatch: tag `pre-rojo`); squash merges | 2026-10-18 |
 | Luke never runs git → Luke commits/pushes himself | Claude pushes feature branches; Luke tests and merges | 2026-10-13 → 10-15 |
 | Feature branch per task, never `main` | No branches; commit to `main`, roll back with git if needed | 2026-10-20 |
+| Claude chat + Studio connection; vault only at milestones; Rojo files kept | Claude Code (desktop + phone) edits the repo; Script Sync loads it; every commit logs to the vault Changelog; one `CLAUDE.md`; Rojo files removed | 2026-10-21 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
 | Order board | Terminal Mail | 2026-10-14 |
 

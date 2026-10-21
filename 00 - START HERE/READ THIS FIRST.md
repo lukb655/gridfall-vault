@@ -3,6 +3,7 @@
 ## When you come back
 1. [[Human Workspace/Current State & Next Steps]] — where things stand, what to do next.
 2. [[Human Workspace/Session Log]] — the latest handoff.
+   - [[AI & Game Workspace/Changelog]] — every game change, logged automatically.
 3. [[AI & Game Workspace/Game Design/Home]] — the master outline (every page is linked from there).
 
 ## The split

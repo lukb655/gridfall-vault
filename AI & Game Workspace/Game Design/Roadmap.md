@@ -7,7 +7,7 @@ aliases: [Long-Term Roadmap, Task order]
 
 # Roadmap
 
-The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. **Re-planned 2026-10-20 (Luke): weapons come first.** After the Bench Mill, the next job is setting up the rest of the shop to make the first gun; then raids, drops, the forklift, bulk deliveries and automation follow. Each task is about **one chat**; each gets its own feature branch; Luke playtests before it merges. No dates yet.
+The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. **Re-planned 2026-10-20 (Luke): weapons come first.** After the Bench Mill, the next job is setting up the rest of the shop to make the first gun; then raids, drops, the forklift, bulk deliveries and automation follow. Each task is about **one session**; commits go straight to `main` (no branches); Luke playtests. The next task is the first unticked box in the phase marked ← **now**. No dates yet.
 
 > [!success] Re-plan (Luke, 2026-10-20)
 > **D First Gun → E Weapon line → F Logistics (forklift) → G Hub map + threat → H Automation**, then factions, rooms and Relight. The old Phase D (Merv's scanner + forklift repair chain) and the old Phase E (hub map) moved later. The broken forklift still sits in the corner from day one; fixing it waits until there's volume to haul.
