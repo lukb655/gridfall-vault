@@ -19,6 +19,7 @@ Short on purpose. Every agent session reads **this page**, then only what its ta
 | Any UI, HUD, menu, icon | [[AI & Game Workspace/Game Design/UI & Screens]] (Look section) **and open the image** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
 | Merv, story contracts, factions, crates, raids | [[AI & Game Workspace/Game Design/Progression & Campaign]] (the § you need, e.g. §5b Merv) |
 | Bench Mill / machining | [[AI & Game Workspace/Game Design/Bench Mill Spec]] |
+| Drill Press / drilling | [[AI & Game Workspace/Game Design/Drill Press Spec]] (+ Bench Mill Spec for what it reuses) |
 | Models, Blender | [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] + [[AI & Game Workspace/References/Reference Library]] |
 | Rooms, forklift, trucks | [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] |
 | Combat | [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] |

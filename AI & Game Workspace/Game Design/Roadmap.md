@@ -42,7 +42,9 @@ Each step unlocks one machine, makes one sellable part, and that part goes into 
 | D3 | **FDM Printer** | Mk1 Grip / Stock **+ a Merv part** | yes | Merv needs a part only a printer can make — the printer arrives through Merv |
 | D4–D5 | **Assembly Bench** + hand tools | **Mk1 rifle** = drilled receiver + barrel + grip/stock + Market hardware kit | big payout | the Wire Jockeys need it to hold off drones — ends Act 1 |
 
-- [ ] **D1 Drill Press** — Cut engine with depth (reuses `MachiningRules`); 3D view like the Bench Mill; drawing for the receiver's holes; blueprint + contract
+- [ ] **D1 Drill Press** — Cut engine with depth (reuses `MachiningRules`); 3D view like the Bench Mill; drawing for the receiver's holes; blueprint + contract. Spec: [[AI & Game Workspace/Game Design/Drill Press Spec]] (proposal). Split: **D1a** spec + rules + server ✅ 2026-10-21 · **D1b** 3D view + controls · **D1c** model + playtest
+- [ ] **Item stat cards + rarity points** (Luke 2026-10-21; *proposal: right after D1, before the Assembly Bench needs part rarities*) — every component remembers each process (mill, drill, lathe…) with its score and the rarity points it added; viewable from the backpack like the mill's finish card. Replaces the drill's rarity cap.
+- [ ] **Machine placement limits** (Luke 2026-10-21: by level "or something like it, maybe not XP") — design task; *proposal:* before Phase E so new machines can't be spammed. Today the only gate is the blueprint.
 - [ ] **D2 Lathe** — Cut engine round a spinning bar; Mk1 Barrel drawing; blueprint + contract
 - [ ] **D3 FDM Printer** — Process engine (settings + timing, a short hands-on part such as choosing infill/orientation — *proposal*); prints the grip/stock and Merv's part; its power draw introduces the **Battery** (charges only from spare grid power; can split into its own task)
 - [ ] **D4 Assembly Bench spec** — drag, rotate, snap, fasten; hand tools; product rarity from part rarities + assembly quality

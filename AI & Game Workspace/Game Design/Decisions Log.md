@@ -66,6 +66,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - First component **Mk1 Receiver** (`Mk1Receiver`) (2026-10-15).
 - Refined Metal removed for now; id `RefinedMetal` kept. Iron Ore removed (2026-10-14/17).
 - Materials have one fixed rarity per type; only components and products have their own rarity (2026-10-14).
+- **Every process can raise a part's rarity** (drilling isn't capped by the blank). Items will carry a **stat card** (like the mill's finish card) showing each process's score and how many rarity points it added (2026-10-21; design TBD).
+- **Machine placement gets limited by a level system or something like it, maybe not XP** (2026-10-21; design TBD).
 - Backpack: hard **24 slots**; materials stack 4 per slot; components 1 (2026-10-14).
 - No item ids anywhere in the UI (2026-10-13).
 
@@ -77,6 +79,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **New player:** 1000 Cells + Generator, Bench Mill and E-Forge blueprints + the free Terminal (2026-10-17).
 - The Robux Shop is a tab in the settings menu (2026-10-18; was a side-bar button).
 - A resource / material / component catalog is a "later, maybe" (2026-10-15).
+- **Machine blueprints arrive attached to story emails:** claim once in Mail, then place; they are **not sold in the Market** (2026-10-21).
+- **Contract senders get names players half-recognise** (e.g. Rosie Hale, Wire Jockeys) (2026-10-21).
 
 ## Power
 - All machines need electricity; facility-level supply vs demand first, wiring/panels/breakers later (since v0.1).
@@ -101,6 +105,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).
 - No wall drawing; authored facility tiers with **voluntary rebirth** to a larger building (v0.3, Oct 2026).
 - Machine limit per character level, once leveling exists (2026-10-14).
+
+- **Drill Press:** the table locks while the bit is down (2026-10-21) — [[AI & Game Workspace/Game Design/Drill Press Spec]].
 
 ## UI
 - **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
