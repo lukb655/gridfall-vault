@@ -2,6 +2,11 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-20 (night) — re-plan: weapons first
+- **Decided (Luke):** Phase C is done. Skip the forklift for now; after the Bench Mill, set up the rest of the shop to make the first gun. Each new machine makes a sellable part that also goes into the gun; the printer also makes a Merv part. Story stays inside the manufacturing. Forklift stays broken in the corner until Act 2.
+- **Done (Claude):** Roadmap re-planned (D First Gun → E weapon line → F logistics → G hub map + scanner + raids → H automation → I–K unchanged); Progression & Campaign Acts 1–2, machine table and the §9 map redrawn; Decisions Log, Facility Rooms, Game Direction, Products Catalog, Wave Defense updated; first gun is now the **Mk1 rifle**; a simple test lane moves ahead of wave defense; CNC rework + Crew move before launch.
+- **Resume here:** D1 Drill Press.
+
 ## 2026-10-20 (evening) — vault audit: A+ UI written down, Merv, cheaper agent reads
 - **Found (Claude):** the 2026-10-19 vault update (Merv, A+ UI, new roadmap; vault PR #15) was never merged, so `main` still said "cartoony" HUD — Claude Code built `feat/hud-refresh` from that (rounded `Theme.RADIUS`). The game repo's `STATUS.md` "Next up" listed finished work, and `docs/GSD.md` (114 KB old v0.3 design) was on every agent's read list — both wrong guidance and a big part of the usage cost.
 - **Done (Claude):** rebuilt the update on today's `main` (Rotor Mount name kept); UI & Screens now has the A+ rules in Roblox terms + a **reference image and UI sprites** in `References/Assets/UI/`; Roadmap C2 restyle, D1 scanner, E hub map, F–K; Merv §5b; Decisions Log; slimmer agent brief (read only the task's page); passed test checklists folded to one line; "Today 2026-10-20" folded into this log. Game repo: `STATUS.md` rewritten, `GSD.md` → `docs/archive/`, new short `docs/CHANGES.md`, `CLAUDE.md` read-order + cost rules, sprites in `assets/ui/`. Vault PR #15 closed (superseded).

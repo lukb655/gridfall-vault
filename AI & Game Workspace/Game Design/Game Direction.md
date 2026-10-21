@@ -59,7 +59,7 @@ Machines share four engines so the list stays buildable:
 | **Surface** | work on a part's skin | Media Blaster, Finish Booth (paint → powder coat), Laser Engraver, maybe Welding Table |
 | **Process** | settings + timing | E-Forge (refine, heat treat, powder-coat cure), FDM Printer → Injection Molder, Metal Printer, Recycler |
 
-Build order (updated 2026-10-19, locked — full table in [[AI & Game Workspace/Game Design/Progression & Campaign]] §3): **E-Forge + Bench Mill** (starter) → **Drill Press → Lathe** (one per forklift repair step) → **FDM Printer** (+ Battery) → **Assembly Bench + hand tools** → faction machines **Wiring Bench, Round Press, Finish Booth** (launch = these 9) → updates: CNC rework, Band Saw, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench.
+Build order (updated 2026-10-19, locked — full table in [[AI & Game Workspace/Game Design/Progression & Campaign]] §3): **E-Forge + Bench Mill** (starter) → **Drill Press → Lathe → FDM Printer** (+ Battery) **→ Assembly Bench + hand tools** — the first-gun chain, each machine making a sellable part of the **Mk1 rifle** (2026-10-20) → faction machines **Wiring Bench, Round Press, Finish Booth** (launch = these 9) → updates: CNC rework, Band Saw, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench.
 
 Bench Mill detail: [[AI & Game Workspace/Game Design/Bench Mill Spec]].
 
@@ -71,12 +71,12 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 ## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
 - Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
 - **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: specialized rooms (storage, display, power, assembly, paint…) and **simple empty rooms** to design yourself. **Machines can go anywhere.** **Hallways** add more attachment points so the workshop can grow past the plot square. Rooms are all one size (some special rooms bigger); hallways are room-sized too.
-- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner**. Fixing it is the **machine-progression chain**: E-Forge + Bench Mill (cylinder head) → Drill Press (holes in the head) → Lathe (axle shaft) → glowing snap-into-place assembly. Then printers and electrical machines. Upgrades later use the same snap.
+- **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner**. Fixing it comes **after the first gun** (Act 2): E-Forge + Bench Mill (cylinder head) → Drill Press (holes in the head) → Lathe (axle shaft) → glowing snap-into-place assembly, using machines the player already knows. Upgrades later use the same snap.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
 
 ## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **No PvP**, ever as a focus.
-- **Wave defense first** (the harder system) in an arena players **teleport** to (another area of the map, or a separate server if needed); then the **test range** reuses its shooting code.
+- A **simple test lane** comes with the weapon line right after the first gun (2026-10-20); then **wave defense** in an arena players **teleport** to (another area of the map, or a separate server if needed); the full **test range** shares the same shooting code.
 - **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
 - **Multiplayer co-op** wave defense.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.

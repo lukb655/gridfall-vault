@@ -21,7 +21,7 @@ Parts are machined (Cut engine) → finished (Surface engine) → assembled (Ben
 
 | Family | Examples (fictional) | Made on | Used for | When |
 |---|---|---|---|---|
-| **Firearms / weapons** | Mk1 sidearm (receiver + hardware kit), later rifles, shotguns, energy-style "pulse" weapons | Bench Mill, Drill Press, Lathe (barrels), Assembly Bench, Finish Booth | Contracts, display, wave defense, range | **First** — Mk1 Receiver exists; Mk1 sidearm with the Assembly Bench |
+| **Firearms / weapons** | **Mk1 rifle** (drilled receiver + Lathe barrel + printed grip/stock + hardware kit; each part sells on its own too, 2026-10-20), later sidearms, rifles, shotguns, energy-style "pulse" weapons | Bench Mill, Drill Press, Lathe (barrels), FDM Printer (grips/stocks), Assembly Bench, Finish Booth | Contracts, display, wave defense, range | **First** — Mk1 Receiver exists; Mk1 sidearm with the Assembly Bench |
 | **Ammunition** | Generic calibre classes ("Light", "Heavy", "Shell", "Cell"), crated in boxes | **Buy with Cells** from the start (locked); later craft at a press/loader station (Bench engine, *proposal*) | Feeding guns in wave defense and the range; bulk contracts | Buyable with the first gun; crafting **soon after** (locked) |
 | **Armor** | Plate carriers, helmets, plates with a protection stat | Band Saw / mill for plates, Finish Booth, Assembly Bench | Wave defense survival; contracts | After wave defense exists |
 | **Accessories** | Optics, grips, rails, lights, suppressor-style "muzzle devices" as stat mods, slings | Printers / Injection Molder (polymer), Bench Mill, Engraver | Snap onto guns to change stats; cosmetics | With the Assembly Bench v2 |

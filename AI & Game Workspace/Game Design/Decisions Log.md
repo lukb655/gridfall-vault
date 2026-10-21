@@ -20,7 +20,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 
 ## Combat
 - **No PvP** (2026-10-18).
-- **PvE wave-defense mini game first**, then a **test range** built from it; players shoot what they built (2026-10-18).
+- Players shoot what they built: a **simple test lane** comes with the weapon line (Phase E), before the **PvE wave-defense** arena; the full test range grows from it (2026-10-20; was wave defense first, 2026-10-18).
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
@@ -29,7 +29,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Machines
 - **Blended model:** manual machines hands-on; CNC = setup + run, the automation upgrade; assembly hands-on all game (2026-10-17).
 - **Machines are 3D interactive views** (RoPair-style), nothing like the Terminal; limited camera angles, very simple controls; right stick = rotation; LB / RB free (2026-10-17).
-- **Roster order:** E-Forge + Bench Mill (starter) → forklift chain **Drill Press → Lathe** → **FDM Printer → Assembly Bench** → faction machines (Wiring Bench, Round Press, Finish Booth) → updates (Band Saw, CNC rework, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench). Full table: [[AI & Game Workspace/Game Design/Progression & Campaign]] §3 (2026-10-19; replaces the 2026-10-17 order).
+- **Roster order:** E-Forge + Bench Mill (starter) → **Drill Press → Lathe → FDM Printer → Assembly Bench** (the first-gun chain, 2026-10-20) → faction machines (Wiring Bench, Round Press, Finish Booth) → updates (Band Saw, CNC rework, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench). Full table: [[AI & Game Workspace/Game Design/Progression & Campaign]] §3 (2026-10-19; replaces the 2026-10-17 order).
 - **Bench Mill:** benchtop mill shaped like a real one, styled futuristic; saved id `ManualMill`; clears the whole block (everything that isn't the part); 1 Metal Billet per receiver; magnetic chuck; overcut limit ruins the part immediately (warning first); one pass now, code ready for 3 depths; parts follow drawing templates (2026-10-17).
 - **Cutter mesh size = tool table** diameter (`EndMill3` = 0.3 studs) (2026-10-18).
 - **Skill → quality → rarity**; **machine tier decides which items** a machine can make (2026-10-17).
@@ -48,13 +48,14 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
   - **Lore:** the **very first drone MERIDIAN built**, made to manage the grid; after the takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
   - **Players start with the Wire Jockeys.** Changing faction **re-flashes Merv** (paint, voice, faction module) instead of a new drone; his upgrades stay.
   - **Central spawn:** Merv flies up and guides new players to their plot (details after the map).
-  - His repair (the **Rotor Mount**, built) brings back his **scanner** → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
+  - His **scanner** (back in Act 2 / Roadmap Phase G; the Rotor Mount only fixes his rotor, 2026-10-20) → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
   - **Merv's upgrades include weapons.**
 - **Merv's model** is Luke's Blender build (`assets/blender/build_merv.py`, imported to `ServerStorage.Models.Merv`): quad-rotor drone, glowing eye, bent front-right bracket; part names `Merv_*` are fixed because code finds them (2026-10-19).
 - **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
-- **Machine order:** forklift chain (Bench Mill → Drill Press → Lathe) → **FDM Printer → Assembly Bench** (2026-10-19; replaces the Oct 17 roster order).
+- **Machine order:** Bench Mill → Drill Press → Lathe → **FDM Printer → Assembly Bench** (2026-10-19).
+- **Weapons first (2026-10-20):** after learning the mill, Act 1 sets up the rest of the shop to make the **first gun (Mk1 rifle)**. Each new machine makes a part that sells right away and goes into that rifle; the printer also makes a Merv part. Story lives inside the manufacturing (emails, Merv's lines, faction requests). Phase order: **D First Gun → E weapon line → F logistics (forklift) → G hub map + Merv's scanner + raids → H automation** → factions, rooms, Relight — [[AI & Game Workspace/Game Design/Roadmap]].
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
-- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19).
+- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19; still true after the 2026-10-20 re-order).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
 - **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
@@ -94,7 +95,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - **Machines can sit anywhere**; some rooms are **specialized**, others are **simple empty rooms** for players to build their own space (2026-10-18).
 - **Hallways** connect rooms so players can add more rooms than the plot square allows (2026-10-18).
 - **Forklift:** **1 per plot** with **upgrades**, in its own **room slot**; **every player starts with it broken in the corner** and **machines parts to fix it** (2026-10-18).
-- **Forklift repair = machine progression:** each step uses a separate machine — **E-Forge + Bench Mill** (cylinder head) → **Drill Press** (drill holes in the head) → **Lathe** (turn a new axle shaft) → **assemble**. Then the printer and other technical machines with electrical components (2026-10-18).
+- **Forklift repair** uses a separate machine per step — **E-Forge + Bench Mill** (cylinder head) → **Drill Press** (holes) → **Lathe** (axle shaft) → **snap in** (2026-10-18). Since 2026-10-20 it comes **after the first gun** (Roadmap Phase F) as a use-what-you-know job, not the machine tutorial; the forklift still sits broken in the corner from day one.
 - **Forklift assembly is a glowing snap-into-place**, no Assembly Bench; used again only for upgrades (2026-10-18).
 - **Rooms are all identical in size**; some special rooms are bigger. **Hallways are room-sized**; they work as plot expansion but are presented as hallways (2026-10-18).
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).
@@ -118,7 +119,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 
 ## Workflow
 - The vault (`lukb655/gridfall-vault`) is the single source of truth for design; the game repo keeps `STATUS.md` (short) and `docs/CHANGES.md` (technical notes). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
-- Claude pushes each task to its **own feature branch** (never `main`); Luke playtests in Studio via Rojo (Script Sync before 2026-10-18), then merges or tells Claude to merge (2026-10-15/18).
+- **No branches:** every change, code and docs, is committed straight to `main`; if something breaks, roll back with git (`git revert`). Claude edits scripts in Studio (Script Sync saves them to the repo) and gives Luke the commit commands; Luke playtests (2026-10-20).
 - Claude doesn't playtest (saves credits) unless asked; Luke runs the test plans (2026-10-13).
 - Warn before a request that bundles too much for one chat (2026-10-13).
 - Update the vault at milestones or when Luke asks (2026-10-15).
@@ -128,6 +129,10 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Forklift repair chain teaches the Drill Press + Lathe (Act 1), then printer → Assembly Bench (Act 2); Merv's scanner + story crates right after the Rotor Mount | **First-gun chain** teaches Drill Press → Lathe → Printer → Assembly Bench in Act 1; forklift, scanner, crates and raids follow in Act 2 | 2026-10-20 |
+| Wave defense first, then the test range | Simple test lane with the weapon line, then wave defense | 2026-10-20 |
+| CNC rework = first post-launch update | CNC rework + Crew before launch (Roadmap Phase H) | 2026-10-20 |
+| Mk1 sidearm as the first gun | Mk1 rifle | 2026-10-20 |
 | Field Unit colours (olive + graphite + orange) | Steel Town colours (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | "Modern and cartoony" HUD (chunky rounded icons, soft bubbles) | A+ "Stencil Plate" (square/cut corners, cream plates, octagon glyphs) | 2026-10-19 |
 | Merv = a salvaged drone / a broken-off piece of MERIDIAN | MERIDIAN's very first drone, reclaimed by the Wire Jockeys | 2026-10-19 |
@@ -151,6 +156,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Machine order: Bench Mill → Assembly Bench → Drill Press → Finish Booth → Lathe | Forklift chain brings Drill Press and Lathe in early (before the Assembly Bench) | 2026-10-18 |
 | Studio Script Sync loads scripts; merge commits | Rojo 7.7.1 loads scripts (escape hatch: tag `pre-rojo`); squash merges | 2026-10-18 |
 | Luke never runs git → Luke commits/pushes himself | Claude pushes feature branches; Luke tests and merges | 2026-10-13 → 10-15 |
+| Feature branch per task, never `main` | No branches; commit to `main`, roll back with git if needed | 2026-10-20 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
 | Order board | Terminal Mail | 2026-10-14 |
 

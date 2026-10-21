@@ -38,8 +38,8 @@ Short on purpose. Every agent session reads **this page**, then only what its ta
 
 ## Workflow
 - One task per chat; **warn Luke first** if a request is too big for one chat.
-- Branch `feat/<name>` off the latest `origin/main` → implement → commit → push the branch → give Luke the PowerShell commands (`git fetch`, `git switch <branch>`) → end with the test outline from `CLAUDE.md`.
-- Luke playtests in Studio (Rojo). Merge only when he says so. Never push to `main`, never force-push. Don't playtest yourself.
+- **No branches (Luke, 2026-10-20):** everything goes straight to `main`. Implement in Studio (Script Sync saves to `C:\Dev\gridfall`) → give Luke the commit commands for `main` → end with the test outline from `CLAUDE.md`. If something breaks, roll back with git (`git revert <commit>`). Never force-push.
+- Luke playtests in Studio. Don't playtest yourself.
 - Do what Luke asks without re-asking permission.
 - At the end of a task: 1–3 lines in `STATUS.md`; technical notes in `docs/CHANGES.md` (short, newest first). Vault pages only at milestones or when Luke asks.
 - Models: Claude builds them in Blender from a script, exports FBX; Luke imports into Studio.

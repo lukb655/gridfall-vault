@@ -48,7 +48,10 @@ ELI5: wave defense needs everything — guns that fire, enemies that move and ta
 - Later, a **display room** item can link a mounted gun to "test it" on the range.
 
 ## Prerequisites
-1. Assembly Bench and a first complete fictional gun (Mk1 sidearm) — you need something to shoot.
+1. Assembly Bench and a first complete fictional gun (**Mk1 rifle**, end of Act 1) — you need something to shoot.
+
+> [!note] Order changed (Luke, 2026-10-20)
+> A **simple test lane** now comes first, with the weapon line (Roadmap Phase E), so players can shoot their first rifle right away; wave defense follows in Phase G and the full range grows from the lane.
 2. A weapon framework: equip, fire, reload, recoil, hit check, stats from the item's parts.
 
 ## Open questions
