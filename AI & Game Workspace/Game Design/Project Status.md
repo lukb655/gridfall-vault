@@ -40,6 +40,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Work | Status |
 |---|---|
 | **5a–5c** Bench Mill models, `MachiningService` + placeable, 3D view, picker, pause menu, finish reveal, mill sounds v2 | Merged; Luke playtested ("pretty fun", Phase A gate passed). The table above still needs a full re-review. |
+| **D1a** Drill Press 3D view, preview only (`DrillPressModel`, `DrillRig`, `DrillPressController`, `OpenDrillPress`; dev-panel blueprint) | Branch `d1-drill-press-3d-view`, not merged; Luke to playtest. Next: depth cut engine, receiver hole drawing, blueprint + contract. |
 | Rojo switch | Retired 2026-10-20 (back to Script Sync); Rojo files removed 2026-10-21 |
 | **B1** Loading screen (`ReplicatedFirst/LoadingScreen`) + start screen (`Client/StartScreen`: PLAY / SETTINGS placeholder / UPDATES from `Data/Updates`) | Merged (PR #10, 2026-10-19); Luke playtested ("front door works"). PLAY now opens the save-slot menu (B2). |
 | **B3** Popup tutorial: 11 steps (`Data/Tutorial`), server-checked (`TutorialRules`, `TutorialService`), card + arrow (`Client/TutorialController`); contracts hidden until FINISH / Skip; pre-B3 saves count as finished | Merged (PR #12, 2026-10-19); Luke playtested OK. Offline tests written, not run. |

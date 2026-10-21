@@ -43,6 +43,7 @@ Each step unlocks one machine, makes one sellable part, and that part goes into 
 | D4–D5 | **Assembly Bench** + hand tools | **Mk1 rifle** = drilled receiver + barrel + grip/stock + Market hardware kit | big payout | the Wire Jockeys need it to hold off drones — ends Act 1 |
 
 - [ ] **D1 Drill Press** — Cut engine with depth (reuses `MachiningRules`); 3D view like the Bench Mill; drawing for the receiver's holes; blueprint + contract
+  - [ ] **D1a 3D view (preview)** — branch `d1-drill-press-3d-view`, waiting on Luke's playtest. Code-built model (saved id `DrillPress`, 1 × 1 cell), Operate → camera on the vise; stick slides the vise, **A** spindle on/off, **RT** feed (how far you squeeze = how deep), vise locks while the bit is down; holes, chips, laser cross, depth gauge in thirds. Client-only: nothing scored or saved, no billet used. Blueprint from the dev panel only. *Controls are proposals.*
 - [ ] **D2 Lathe** — Cut engine round a spinning bar; Mk1 Barrel drawing; blueprint + contract
 - [ ] **D3 FDM Printer** — Process engine (settings + timing, a short hands-on part such as choosing infill/orientation — *proposal*); prints the grip/stock and Merv's part; its power draw introduces the **Battery** (charges only from spare grid power; can split into its own task)
 - [ ] **D4 Assembly Bench spec** — drag, rotate, snap, fasten; hand tools; product rarity from part rarities + assembly quality

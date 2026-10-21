@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-10-21 `8b72d3b` Drill Press 3D view preview: code-built model, vise, quill feed and holes
 - 2026-10-21 `d516054` CLAUDE.md: design-only sessions commit the vault directly
 - 2026-10-21 `5fa2b03` Lean Claude Code setup: one short CLAUDE.md, Script Sync only, auto vault log
 
