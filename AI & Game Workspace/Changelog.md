@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-10-21 `5fa2b03` Lean Claude Code setup: one short CLAUDE.md, Script Sync only, auto vault log
 
 ## Before 2026-10-21 (moved from the game repo's `docs/CHANGES.md`)
 ### 2026-10-20
