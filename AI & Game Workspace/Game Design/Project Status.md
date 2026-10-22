@@ -8,7 +8,7 @@ tags: [status]
 
 What exists in the game today and how well it's been checked. **Rewritten 2026-10-21** (Claude, full audit against the game repo). Every commit since then: [[AI & Game Workspace/Changelog]]. What's next: [[AI & Game Workspace/Game Design/Roadmap]].
 
-- Game code: `lukb655/ROBLOXGAME101226`, everything on **`main`**. No open work branches (old ones are kept as `archive/…` tags).
+- Game code: `lukb655/ROBLOXGAME101226`, everything on **`main`**. The old branches still on GitHub (8 in the game repo, 24 in the vault) hold nothing `main` needs — they're safe to delete.
 - Scripts reach Studio with **Script Sync**: Claude commits to `main` → `git pull` in `C:\Dev\gridfall` → Studio loads them. Rojo is retired.
 - **Offline logic tests: 173 / 173 pass** (`bash tools/test.sh`, 2026-10-21). They cover the pure modules only — they are not a Studio test.
 
