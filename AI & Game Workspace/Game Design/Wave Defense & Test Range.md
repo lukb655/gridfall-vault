@@ -7,11 +7,11 @@ aliases: [Wave defense, Test range, PvE]
 
 # Wave Defense & Test Range
 
-Players want to shoot what they build. Luke, 2026-10-18: **no PvP**. Build a **wave-defense mini game first** (the hard part), then work backwards to a simpler **test range** that reuses its code. Everything below the "Locked" list is a *proposal*.
+Players want to shoot what they build. Luke, 2026-10-18: **no PvP**. Re-ordered 2026-10-20: a **simple test lane** comes first with the weapon line (Roadmap Phase E), then **wave defense** (Phase G); the full test range grows from the lane and shares its code. Everything below the "Locked" list is a *proposal*.
 
 ## Locked (Luke)
 - PvE only; no PvP.
-- Wave defense first, test range second.
+- **Test lane first** (with the weapon line), wave defense after (2026-10-20; was wave defense first, 2026-10-18).
 - Players use the guns (and later ammo, armor, explosives) they manufactured.
 - **Wave defense is a "teleport"** to a different area of the game, or to a **separate server / place** if needed (2026-10-18).
 - **Multiplayer:** players can run wave defense together (co-op) (2026-10-18).
@@ -19,7 +19,7 @@ Players want to shoot what they build. Luke, 2026-10-18: **no PvP**. Build a **w
 - **Ammo can be bought with Cells** at first so players can test right away, or they can wait and make their own; ammo crafting comes soon after the first gun (2026-10-18).
 
 ## Why this order works
-ELI5: wave defense needs everything — guns that fire, enemies that move and take damage, health, ammo, rounds. A test range is the same guns shooting at targets that don't fight back. Build the big one and the small one is mostly free.
+ELI5: a test lane is the same gun code shooting targets that don't fight back. Build it first and players can shoot their first rifle the day they make it; wave defense then adds enemies, health and rounds on top of code that already works.
 
 ## Wave defense (proposal)
 - **Where (locked):** players teleport to an arena — first a walled-off area of the same map (simplest; inventory and saves just work); move it to a **separate place** with `TeleportService` if performance or enemy counts need it. Either way nobody's workshop can be damaged. ELI5: like stepping through a door to the shooting arena; if the arena gets too busy for one server, it becomes its own server you're sent to.
@@ -49,9 +49,6 @@ ELI5: wave defense needs everything — guns that fire, enemies that move and ta
 
 ## Prerequisites
 1. Assembly Bench and a first complete fictional gun (**Mk1 rifle**, end of Act 1) — you need something to shoot.
-
-> [!note] Order changed (Luke, 2026-10-20)
-> A **simple test lane** now comes first, with the weapon line (Roadmap Phase E), so players can shoot their first rifle right away; wave defense follows in Phase G and the full range grows from the lane.
 2. A weapon framework: equip, fire, reload, recoil, hit check, stats from the item's parts.
 
 ## Open questions

@@ -86,8 +86,8 @@ Each machine unlocks through a Wire Jockeys story contract, makes one part you c
 4. **"Mk1 Receiver"** — 2 for Sable, first real pay (built, B3.2).
 5. **Drill Press** — the Wire Jockeys want receivers *drilled* (pin and screw holes); a drilled receiver sells for more than a blank.
 6. **Lathe** — a survivor contract for **Mk1 Barrels**.
-7. **FDM Printer** — Merv needs a part only a printer can make; then print the **Mk1 Grip / Stock**. Printer power draw introduces the **Battery** (power lesson).
-8. **Assembly Bench** + hand tools — drilled receiver + barrel + grip/stock + Market hardware kit = the **Mk1 rifle**. The Wire Jockeys need it to hold off the drones. **Act 1 ends.**
+7. **FDM Printer** — Merv needs a part only a printer can make (his **Sensor Housing**, which his scanner uses later); then print the **Mk1 Stock**. Printer power draw introduces the **Battery** (power lesson).
+8. **Assembly Bench** + hand tools — drilled receiver + barrel + stock + Market hardware kit = the **Mk1 rifle**. Contract names and rewards: [[AI & Game Workspace/Game Design/First Gun Spec]]. The Wire Jockeys need it to hold off the drones. **Act 1 ends.**
 
 The broken forklift sits in its bay the whole time; Merv mentions it once ("We'll get that running when you're moving real volume").
 
@@ -108,7 +108,7 @@ The story chain returns: build the substation parts, unlock the late machines, p
 ## 3. The machine list — exact, in unlock order
 **17 production machines + 5 power + the Terminal.** **Launch with 9** (Luke: fewer than 12): the six core machines + one machine per faction, so all three paths exist on day one. The rest arrive as updates — each update is a reason for players to come back.
 
-**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as-is at launch; its rework (§5 #1) is the first big update.
+**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as it is until its rework (§5 #1), which now comes before launch (Roadmap Phase H).
 
 **Update order (proposal):** 1) Band Saw + armor · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (CNC rework + Crew moved before launch, Roadmap Phase H, 2026-10-20.)
 
@@ -205,7 +205,7 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 
 | When | Ability | Status |
 |---|---|---|
-| First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Phase E) |
+| First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Roadmap Phase G) |
 | Tutorial | Talks, points, flies to each target | Built (B3.1) |
 | Act 1 | Arrives damaged; the **Rotor Mount** contract fixes him | Built (B3.2) |
 | Act 2 | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; Roadmap Phase G (moved from right after the repair, 2026-10-20) |

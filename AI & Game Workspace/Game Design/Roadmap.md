@@ -1,118 +1,113 @@
 ---
 title: Roadmap
-date: 2026-10-20
+date: 2026-10-21
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
 
 # Roadmap
 
-The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. **Re-planned 2026-10-20 (Luke): weapons come first.** After the Bench Mill, the next job is setting up the rest of the shop to make the first gun; then raids, drops, the forklift, bulk deliveries and automation follow. Each task is about **one session**; commits go straight to `main` (no branches); Luke playtests. The next task is the first unticked box in the phase marked ← **now**. No dates yet.
+The whole plan on one page. **Rebuilt 2026-10-21** (audit): Phases D and E are broken into **chunks** — one chunk = one Claude session = one commit or a few. The next task is the first unticked `- [ ]` box under the phase marked ← **now** (`tools/sync.sh` prints it). Boxes starting with **Luke:** are yours (playtests, uploads, answers); Claude skips them. Design for Phase D: [[AI & Game Workspace/Game Design/First Gun Spec]].
 
-> [!success] Re-plan (Luke, 2026-10-20)
-> **D First Gun → E Weapon line → F Logistics (forklift) → G Hub map + threat → H Automation**, then factions, rooms and Relight. The old Phase D (Merv's scanner + forklift repair chain) and the old Phase E (hub map) moved later. The broken forklift still sits in the corner from day one; fixing it waits until there's volume to haul.
+## How a chunk works (the Bench Mill recipe)
+The Bench Mill was cheap and worked first time because it went **spec → pure rules + offline tests → server → 3D view → playtest → tune**. Every machine from here follows the same five steps. What made sessions expensive was UI iteration, workflow switches and rewrites, so the rules below stop those.
 
-## Ordering rules
-1. **Prove the core is fun first** (the Bench Mill) before adding breadth.
-2. **Front door before strangers:** a new player needs a start screen, saves and a tutorial before any outside playtest.
-3. **Weapons early (2026-10-20):** every new machine makes something you can **sell right away**, and every one of those things is **also a part of the first gun**. No machine arrives with nothing to make.
-4. **Story lives inside the work:** contract emails, Merv's lines when a machine unlocks, faction requests. No separate story missions yet.
-5. **Systems before content:** build an engine once; new products are rows of data.
-6. **Playtest at the end of every phase.**
-7. **Something to haul before the forklift:** logistics comes after players make guns in quantity.
-8. **The map before the fights:** central spawn, random crates and raid drones all need the Kessler hub.
-9. Optional modules (arena, range, market) never become dependencies of the core loop.
+| Kind | What it is | Where | Model | Done when |
+|---|---|---|---|---|
+| **S** spec | Design answers written into one topic page | This app (chat), Luke present | Opus | Luke's answers are on the page; no code |
+| **R** rules | Pure Luau module + tests in `tests/logic.spec.luau` | Claude Code | Opus for a new engine, Sonnet for extending one | `bash tools/test.sh` passes |
+| **V** view / server | Remotes, service, 3D view, models built in code | Claude Code | Opus | Luke's test outline written |
+| **C** content | Rows in `Shared/Data` (items, drawings, contracts, prices, Merv lines) | Claude Code | Sonnet | tests pass |
+| **P** playtest + tune | Luke plays, reports numbers/feel; Claude edits config only | Luke, then Claude Code | Sonnet | Luke says it passes |
+
+Rules that keep it cheap:
+1. **One chunk per session**, then `/clear`. If a chunk grows past one session, stop, split it in this Roadmap, and finish only the first half.
+2. **No UI restyles inside machine chunks.** Machine views reuse `MillUiKit` / `HudKit` as they are. UI polish is its own chunk (track U) with a reference image, **max two revision rounds**, Luke sends one screenshot per round.
+3. **Proposals stay proposals.** A chunk builds what the spec says; anything new goes to the spec page as *proposal* for Luke, not into code.
+4. **Never rewrite a working system** to make a new one fit. Extend it (a new `view =` type, a new recipe kind, a new template field).
+5. **Work ends on `main`.** Cloud sessions sometimes start on a branch — push to `main` before ending (`git push origin HEAD:main`). Two pieces of work were stranded on branches before this rule (fixed 2026-10-21).
 
 ## Done
-- Phase 1 loop (Terminal, Mail + Market, contracts, CNC screen, blueprints) — on `main` 2026-10-15.
-- Direction v2 task 1: Bench Mill spec — [[AI & Game Workspace/Game Design/Bench Mill Spec]].
-- Task 2: buy, don't gather (PR #1) · Task 3: plot garage + Mail history (PR #2) · Task 4: `MachiningRules` + 115 offline tests (PR #3). All on `main` (`9909a48`).
-- **Phase A — Bench Mill playable** ✅ (gate passed 2026-10-18): models, `MachiningService`, 3D view, controls, finish reveal.
-- **Phase B — Front door** ✅ (2026-10-20): B1 loading + start screen (PR #10) · B2 3 save slots + autosave (PR #11) · B3 tutorial (PR #12) · B3.1 Merv runs it (PR #13/#14) · B3.2 Act 1 story contracts First Cut → Rotor Mount → Mk1 Receiver (PR #16) · B4 player menu tabs (PR #17) · B5 smaller plot 16 × 16 (PR #18).
-- **Phase C — HUD refresh + power** ✅ (Luke, 2026-10-20): palette Steel Town (PR #15) · C1 HUD layout (PR #20): Inventory + Build side bar, top-centre power meter + detail panel + gear, one tracked contract · C2 A+ "Stencil Plate" restyle. *Carried to polish:* main screen and player menu restyled to A+; the 3 UI sprite ids in `Theme.SPRITES`.
+- **Phase 1 loop** (Terminal, Mail + Market, contracts, CNC screen, blueprints) · Direction v2 tasks 1–4 (Bench Mill spec, buy-don't-gather, plot garage, `MachiningRules` + tests).
+- **Phase A — Bench Mill playable** ✅ (gate 2026-10-18).
+- **Phase B — Front door** ✅ (2026-10-20): loading + start screen, 3 save slots + autosave, Merv's tutorial, Act 1 story contracts (First Cut → Rotor Mount → Mk1 Receiver), player menu tabs, smaller plot.
+- **Phase C — HUD + power** ✅ (2026-10-20): Steel Town palette, Inventory + Build side bar, top-centre multi-bar (compact power gauge, Cells, gear), one tracked contract (top-right, can be hidden in Settings), A+ "Stencil Plate" style. Luke's last HUD pass was restored to `main` on 2026-10-21.
 
 ## Phase D — Act 1 "First Gun" ← **now**
-Each step unlocks one machine, makes one sellable part, and that part goes into the **Mk1 rifle**. Blueprints arrive as **contract rewards in Terminal Mail** (*proposal*; story crates wait for Merv's scanner in Phase G). Each step is a Wire Jockeys story contract with a Merv line. Full story: [[AI & Game Workspace/Game Design/Progression & Campaign]] §2.
+Goal: four new machines, each making a part that **sells on its own** and **goes into the Mk1 rifle**. Design, item ids and the contract chain: [[AI & Game Workspace/Game Design/First Gun Spec]].
 
-| Step | Machine | Makes | Sells? | Story hook |
-|---|---|---|---|---|
-| — | Bench Mill (done) | Mk1 Receiver | yes | already built (B3.2) |
-| D1 | **Drill Press** | Drilled Mk1 Receiver (pin + screw holes) | yes, worth more than a blank | Wire Jockeys: "blanks are no good to us — we need them drilled" |
-| D2 | **Lathe** | Mk1 Barrel | yes | a survivor contract for barrels |
-| D3 | **FDM Printer** | Mk1 Grip / Stock **+ a Merv part** | yes | Merv needs a part only a printer can make — the printer arrives through Merv |
-| D4–D5 | **Assembly Bench** + hand tools | **Mk1 rifle** = drilled receiver + barrel + grip/stock + Market hardware kit | big payout | the Wire Jockeys need it to hold off drones — ends Act 1 |
+### D1 Drill Press → Drilled Mk1 Receiver
+- [x] **D1a** V — 3D view preview: code-built model, vise, spindle, quill feed, holes (client only, nothing scored). On `main` 2026-10-21.
+- [ ] **Luke:** playtest D1a ([[AI & Game Workspace/Game Design/Test Plans]] → D1a) and answer the control questions there.
+- [ ] **D1b** R — hole engine in `MachiningRules`: a hole drawing (positions + target depth), drill a hole at a cell to a depth level, score position + depth, rarity = worse-of(receiver rarity, drill score). Template **T-03** (Mk1 Receiver holes) as data. Offline tests.
+- [ ] **D1c** V — server session for the Drill Press in `MachiningService` (input: one Mk1 Receiver; validate spindle on, feed speed, bounds, ownership), wire the D1a view to it, finish reveal → **Drilled Mk1 Receiver** (or Scrapped Part).
+- [ ] **D1d** C — item, sell price, Market listing rules, contract **"Drilled Blanks"**, Drill Press blueprint as the reward of "Mk1 Receiver" (+ grant it to saves that already finished it), Merv lines.
+- [ ] **Luke:** D1 playtest + tune (feel, depth, scoring).
 
-- [ ] **D1 Drill Press** — Cut engine with depth (reuses `MachiningRules`); 3D view like the Bench Mill; drawing for the receiver's holes; blueprint + contract
-  - [ ] **D1a 3D view (preview)** — branch `d1-drill-press-3d-view`, waiting on Luke's playtest. Code-built model (saved id `DrillPress`, 1 × 1 cell), Operate → camera on the vise; stick slides the vise, **A** spindle on/off, **RT** feed (how far you squeeze = how deep), vise locks while the bit is down; holes, chips, laser cross, depth gauge in thirds. Client-only: nothing scored or saved, no billet used. Blueprint from the dev panel only. *Controls are proposals.*
-- [ ] **D2 Lathe** — Cut engine round a spinning bar; Mk1 Barrel drawing; blueprint + contract
-- [ ] **D3 FDM Printer** — Process engine (settings + timing, a short hands-on part such as choosing infill/orientation — *proposal*); prints the grip/stock and Merv's part; its power draw introduces the **Battery** (charges only from spare grid power; can split into its own task)
-- [ ] **D4 Assembly Bench spec** — drag, rotate, snap, fasten; hand tools; product rarity from part rarities + assembly quality
-- [ ] **D5 Assembly Bench playable** — hardware kit in the Market; Mk1 rifle built and delivered; Act 1 ending contract
-- [ ] **Playtest gate:** does each machine feel worth unlocking on its own? Is building the first rifle the "this is GRIDFALL" moment?
+### D2 Lathe → Mk1 Barrel
+- [ ] **D2a** S — Lathe spec section (camera, controls, the profile drawing, what "clean" means). Short, Luke present.
+- [ ] **D2b** R — turn engine: the bar is a row of radius cells along its length; the drawing is a target profile; same accuracy / overcut / scrap rules as the mill. Template **T-04** (Mk1 Barrel). Tests.
+- [ ] **D2c** V — code-built Lathe model + 3D view (spinning stock, carriage on two axes) + server session + finish reveal.
+- [ ] **D2d** C — `Mk1Barrel`, Lathe blueprint (reward of "Drilled Blanks"), contract **"Barrel Run"**, prices, Merv lines.
+- [ ] **Luke:** D2 playtest + tune.
 
-## Phase E — Act 2 "First Iron": the weapon line
-- [ ] Weapon framework: equip, fire, reload, server hit check, stats from parts — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
-- [ ] **Simple test lane** at the workshop so players can shoot what they built (moved ahead of wave defense, 2026-10-20); grows into the full range later
-- [ ] Ammo for sale in the Market (Cells)
-- [ ] Gun durability: Pristine / Worn / Damaged / Broken + repair
-- [ ] More parts and variants as data rows (new drawings, Mk2 parts) — [[AI & Game Workspace/Game Design/Products Catalog]]
-- [ ] Side contracts from all three factions start arriving; first ranks unlock **Finish Booth** (paint, Brownstone) and **Round Press** (ammo crafting, 23rd Regiment) — *proposal:* rank 1 is reachable in Act 2
+### D3 FDM Printer + Battery → Mk1 Stock + Merv's Sensor Housing
+- [ ] **D3a** S — Printer spec section: the short hands-on part (pick orientation + infill, then watch a timed print), what decides quality. Luke present.
+- [ ] **D3b** R — print recipes on the existing process-machine code (`MachineJobs`): settings → time + quality → rarity. Tests.
+- [ ] **D3c** V — Printer machine (reuses saved id `Printer`), its panel in the existing machine-panel style, print bed visual.
+- [ ] **D3d** C — `Mk1Stock`, `MervSensorHousing` (Merv part; sets up his scanner in Phase G), Polymer in the Market, Printer blueprint (reward of "Barrel Run"), contracts **"Merv's Housing"** and **"Printed Furniture"**.
+- [ ] **D3e** R+V — **Battery**: stores spare grid power, discharges when demand is over supply (`PowerService` + tests), placeable + blueprint, HUD gauge shows it. Taught by the printer's power draw.
+- [ ] **Luke:** D3 playtest.
 
-## Phase F — Logistics: forklift + bulk deliveries
-The forklift has sat broken in its bay since day one (Merv mentions it once: "We'll get that running when you're moving real volume"). Now there's volume to move.
-- [ ] Glowing snap-into-place system (reused for upgrades) — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- [ ] Forklift repair quest using machines the player already knows: cylinder head (E-Forge + Bench Mill) → holes (Drill Press) → axle shaft (Lathe) → snap in
-- [ ] Driveable forklift (lift/lower), shipping crates, **shipping truck** at the loading spot
-- [ ] **Batch / bulk contracts** (5–20 of one part) delivered by truck; small orders still go through the Terminal
+### D4 Assembly Bench → Mk1 rifle (ends Act 1)
+- [ ] **D4a** S — Assembly Bench spec section (the biggest new interaction: drag, rotate, snap, fasten; hand tools; how quality is scored). Luke present; mock up on Claude Design first, export a PNG.
+- [ ] **D4b** R — `AssemblyRules`: slots, order, snap tolerance, fastener timing → assembly quality; product rarity from parts + assembly. Tests.
+- [ ] **D4c** V — bench view part 1: camera, pick up / drag / rotate, glowing snap.
+- [ ] **D4d** V — bench view part 2: fasteners + hand tools, finish reveal, server session.
+- [ ] **D4e** C — `HardwareKit` (Market), `Mk1Rifle` (product), Assembly Bench blueprint (reward of "Printed Furniture"), Act 1 finale contract **"Hold the Line"**, Merv's end-of-Act-1 lines.
+- [ ] **Luke:** **Phase D gate** — does each machine feel worth unlocking on its own? Is the first rifle the "this is GRIDFALL" moment? Note anything that felt slow or confusing.
 
-## Phase G — Hub map + threat: Merv's scanner, drops, raids, arena
-Plot raids — [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b; arena — [[AI & Game Workspace/Game Design/Wave Defense & Test Range]].
-- [ ] **Kessler hub map** in the open centre: the dark Kessler Substation, Rail Depot shell, the plot ring, map edges for raid drones (*proposal:* layout drawn on the canvas first)
-- [ ] **Central spawn:** Merv flies up and guides new players to their plot; the tutorial starts when they arrive
-- [ ] **Merv's scanner** comes online (an upgrade, since the Rotor Mount only fixed his rotor): scan action, ping on screen and in the world, Merv flies to the find
-- [ ] **Supply crates:** story crates at set spots + random drops on a timer (*proposal:* one per player per drop); points of interest (wrecks, dead transformers, trucks)
-- [ ] **Plot raids:** first raid is scripted and **ends Act 2**; Merv warns first, waits while you're in a machine view, power → machines → crates, knocked offline never deleted, neighbours can help, Peaceful toggle
-- [ ] **Merv's first weapon module** (*proposal:* stun zap)
-- [ ] Multiplayer co-op wave-defense arena (teleport; separate place if needed), unlocks after the first raid
-- [ ] Merv sensor upgrades (scan range, crate quality)
+## Phase E — Act 2 opens: "First Iron" (the weapon line)
+Goal: shoot what you built, and make guns worth making again. Design page to write in E1: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]].
+- [ ] **E1** S — weapon framework spec: equip, fire, reload, what stats come from which part, durability effects, test-lane layout. Safe-abstraction rules apply.
+- [ ] **E2** R — `WeaponRules`: stats from parts + rarity, fire rate, magazine, ammo use, wear per shot, the 4 durability states. Tests.
+- [ ] **E3** V — equip the Mk1 rifle as a Roblox Tool; client shows the shot, **server checks** it (rate, ammo, line of sight); hit effects on simple targets.
+- [ ] **E4** V — **test lane** at the workshop: targets at set distances, a readout (hits, damage, spread), compare with your last gun.
+- [ ] **E5** C — ammo item + Market price (Cells, locked); durability repair at the Assembly Bench (replace the worn part).
+- [ ] **Luke:** **Phase E gate** — is shooting your own rifle fun and does build quality feel like it matters?
+- [ ] **E6** C — more parts as data: a second receiver drawing, a Mk2 barrel, a printed stock variant → a second rifle variant ([[AI & Game Workspace/Game Design/Products Catalog]]).
+- [ ] **E7** R+C — faction side contracts: a `faction` field on contracts, reputation per faction, rank 1 thresholds; all three factions start emailing.
+- [ ] **E8** S then R/V/C — **Round Press** (23rd Regiment rank 1): ammo crafting. Same five steps as a machine.
+- [ ] **E9** S then R/V/C — **Finish Booth** (Brownstone rank 1): paint, then powder coat. Same five steps.
 
-## Phase H — Automation + technical machines
-- [ ] **CNC rework:** runs programs recorded from your best hand-made part (quality capped by your manual run) — moved up from the first post-launch update (2026-10-20)
-- [ ] **Crew** (Level 15): run CNC programs, haul crates, refuel generators, tend the E-Forge — never the hands-on work
-- [ ] **Wiring Bench** (Wire Jockeys rank 1): electrical components — optics, battery packs, forklift upgrades
-- [ ] Power track: Breaker Panel → Solar Array
+## Track U — UI polish (any time between chunks, never inside one)
+- [ ] **Luke:** upload the 3 UI sprites from `assets/ui/` (Asset Manager) and send the ids.
+- [ ] **U1** paste the sprite ids into `Theme.SPRITES` (cut corners appear everywhere at once).
+- [ ] **U2** main screen + player menu restyled to A+ (carried from Phase C). One reference PNG, two rounds max.
+- [ ] **Luke:** re-export the Bench Mill FBX in Steel Town colours.
 
-## Phase I — Act 3 ("Open Valley"): factions + progression systems
-- [ ] Factions (23rd Regiment, Brownstone Logistics, Wire Jockeys): contracts, reputation, 4 ranks each. Everyone **starts with the Wire Jockeys**; at the end of Act 2 you stay or **switch** (then any time at the Terminal)
-- [ ] **Re-flash** (locked): switching faction re-flashes Merv — paint, voice lines, faction module slot; Merv and his upgrades stay
-- [ ] Merv upgrade tree: sensor, utility and combat modules built from parts you make
-- [ ] Character level + per-level machine cap + Trades skill trees (4 trees, maxable)
+## Later phases (order kept from the 2026-10-20 re-plan; chunk them when they're next)
+- **F — Logistics:** glowing snap system → forklift repair (E-Forge + Bench Mill head, Drill Press holes, Lathe axle) → driveable forklift, shipping crates, truck → batch contracts — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]].
+- **G — Hub map + threat:** Kessler hub map (substation, Rail Depot), central spawn with Merv, **Merv's scanner** (uses the Sensor Housing from D3), supply crates, plot raids (first one ends Act 2), Merv's first weapon module, co-op wave-defense arena — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b, §6b.
+- **H — Automation:** CNC rework (runs programs recorded from your best hand-made part), Crew, Wiring Bench, Breaker Panel → Solar.
+- **I — Act 3 factions:** reputation ranks 1–4, stay-or-switch, Merv re-flash, Merv upgrade tree, character level + machine cap, Trades skill trees.
+- **J — Rooms:** premade rooms at attachment points, hallways, forklift upgrades, more truck bays.
+- **K — Act 4 "Relight" + launch content:** Relight chain, Relight Night, MERIDIAN, New Grid rebirth, full test range, armor / accessories / explosives as their machines arrive, E-Forge heat-treat tab.
+- **After launch:** Band Saw + armor · Laser Engraver + Maker's Mark · Media Blaster, Recycler, Injection Molder · Metal Printer + Charge Bench.
+- **Polish → alpha → launch:** bug bash, performance with many placed objects, balance pass, experience page + **Maturity & Compliance questionnaire** (weapons → Moderate label expected), console settings, private alpha (5–10 players), soft launch, Robux shop.
 
-## Phase J — Rooms
-- [ ] Premade rooms at player-chosen attachment points (Fallout Shelter style): one standard size (special rooms bigger); specialized + empty rooms; machines anywhere
-- [ ] Room-sized hallways for more attachment points — [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- [ ] Forklift upgrades, more truck bays
-
-## Phase K — Act 4 ("Relight") + launch content
-- [ ] Relight chain (one masterwork per product family + grid parts), Relight Night finale, MERIDIAN, Merv's reveal (MERIDIAN's first drone) and his choice to stay, ending → **New Grid** rebirth (facility tier 2)
-- [ ] Full test range (target lanes + stat readouts, comparison with the previous gun)
-- [ ] Ammunition, armor, accessories, explosives as their machines arrive — [[AI & Game Workspace/Game Design/Products Catalog]]
-- [ ] E-Forge heat-treat tab
-
-## After launch — updates (Progression & Campaign §3)
-1) Band Saw + armor · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (The CNC rework moved into Phase H.)
-
-## Polish → alpha → launch
-- [ ] Main screen and player menu restyled to A+ (carried from Phase C); Bench Mill FBX re-exported in Steel Town colours
-- [ ] Bug bash, performance with many placed objects, balance pass
-- [ ] Experience setup: icon, thumbnails, description, **Maturity & Compliance questionnaire** (weapons + explosives content → Moderate label expected), console settings
-- [ ] Private alpha (5–10 players), then soft launch; Robux shop / passes
+## Ordering rules (why this order)
+1. **Prove fun before breadth** — every machine gets its own playtest before the next starts.
+2. **Every machine makes something you can sell right away**, and in Phase D every one of those things is part of the first gun.
+3. **Systems before content:** build an engine once (Cut, Bench, Surface, Process); new products are data rows.
+4. **Something to shoot before something to fight:** the test lane (E) before raids and the arena (G).
+5. **Something to haul before the forklift** (F after E); **the map before the fights** (G needs the hub).
+6. Optional modules (arena, range, market) never become dependencies of the core loop.
 
 ## Risks
-- **Four new machines in one phase** — Phase D is the biggest build so far. Each machine is its own task and its own playtest; the Drill Press and Lathe reuse the Cut engine, so they should be quicker than the Bench Mill.
-- **Merv carries a lot** (guide, scanner, weapons, faction re-flash): one ability per task, each playtested.
-- **Act 4 needs machines that ship as updates** (Metal Printer, Charge Bench): at launch the Relight chain only asks for what the 9 launch machines make.
-- Menus, art and combat are slower per item than systems.
-- Save slots touch every player's data: back up and migrate carefully.
+- **Phase D is the biggest build so far** (four machines). Mitigation: the Drill Press and Lathe reuse the Cut engine; the Printer reuses process-machine code; only the Assembly Bench is truly new — it gets a spec chunk and two view chunks.
+- **The Assembly Bench and weapons are new kinds of code** (drag/snap, Tools, hit checks). Expect D4c/D4d and E3 to need a second session; split rather than push.
+- **Save data:** every new item and machine is a new saved id. Never rename; never reuse a retired id; grant missed rewards to existing saves in the same chunk.
+- **Published-game settings:** the carved billet needs runtime mesh editing allowed (Game Settings › Security) — check before any public test.
 
-Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Project Status]] · [[Human Workspace/Current State & Next Steps]]
+Related: [[AI & Game Workspace/Game Design/First Gun Spec]] · [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Game Design/Progression & Campaign]] · [[Human Workspace/Current State & Next Steps]]

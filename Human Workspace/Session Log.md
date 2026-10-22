@@ -2,6 +2,12 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-10-21 (night) — full audit + chunked roadmap
+- **Asked (Luke):** clean up both repos to match every change; find anything broken, redundant, old or mismatching; a clear framework for the rest of Phase D into E; pick Claude Code vs the chat app.
+- **Found + fixed (Claude):** Luke's last HUD commit (`e882276`) was pushed to `feat/back-to-script-sync` after it merged → restored to `main`. D1a Drill Press preview was only on branch `d1-drill-press-3d-view` → on `main`. Build menu listed 4 free placeholder boxes → removed from the menu (saves still load). CNC preview cards teased old-direction parts → first-gun parts. Removed `InventoryDebug`, `assets/Untitled.blend`, the vault's 23 MB of unused Meshy STLs, duplicate UI sprites and `desktop.ini`. Status, Data Index, Test Plans rewritten; stale lines fixed in Game Direction, Decisions Log, Wave Defense, Products, Progression, UI & Screens, Bench Mill Spec. Old branches in both repos saved as `archive/…` tags and deleted. New `tools/test.sh`; 173/173 offline tests.
+- **Decided (Claude, at Luke's request):** build in Claude Code, design in the chat app; Roadmap chunks typed S / R / V / C / P; UI polish as its own track. New page [[AI & Game Workspace/Game Design/First Gun Spec]] (proposals for Luke).
+- **Resume here:** Luke playtests the restore check + D1a → "Do Roadmap D1b."
+
 ## 2026-10-20 (night) — re-plan: weapons first
 - **Decided (Luke):** Phase C is done. Skip the forklift for now; after the Bench Mill, set up the rest of the shop to make the first gun. Each new machine makes a sellable part that also goes into the gun; the printer also makes a Merv part. Story stays inside the manufacturing. Forklift stays broken in the corner until Act 2.
 - **Done (Claude):** Roadmap re-planned (D First Gun → E weapon line → F logistics → G hub map + scanner + raids → H automation → I–K unchanged); Progression & Campaign Acts 1–2, machine table and the §9 map redrawn; Decisions Log, Facility Rooms, Game Direction, Products Catalog, Wave Defense updated; first gun is now the **Mk1 rifle**; a simple test lane moves ahead of wave defense; CNC rework + Crew move before launch.

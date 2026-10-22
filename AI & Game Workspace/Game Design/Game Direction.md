@@ -7,7 +7,7 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 # Game Direction
 
-**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3); Merv and the UI style updated 2026-10-20. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3); Merv and the UI style updated 2026-10-20; checked in the 2026-10-21 audit. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
 
 > [!abstract] The pitch
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you take what you built to the wave-defense arena or the test range and see how it performs. How well you machined and assembled it decides how good it is.
@@ -64,7 +64,7 @@ Build order (updated 2026-10-19, locked — full table in [[AI & Game Workspace/
 Bench Mill detail: [[AI & Game Workspace/Game Design/Bench Mill Spec]].
 
 ### How hands-on machining works (technical summary)
-The workpiece is a **grid of cells**; each cell stores a depth (one pass now, data allows 3). A **drawing template** marks which cells to clear. The client sends short cutter moves a few times a second; the **server** checks each (powered, owns the session, not too fast, no teleporting), applies it to its own grid and does the scoring. Accuracy, overcuts, finish and time → a quality score → rarity, or a **Scrapped Part**. Code: `Shared/Data/{Templates,MachiningTools,MachiningConfig}`, `Server/MachiningRules` (pure, offline-tested), then `Server/MachiningService` + `Client/ManualMillController` (task 5).
+The workpiece is a **grid of cells**; each cell stores a depth (one pass now, data allows 3). A **drawing template** marks which cells to clear. The client sends short cutter moves a few times a second; the **server** checks each (powered, owns the session, not too fast, no teleporting), applies it to its own grid and does the scoring. Accuracy, overcuts, finish and time → a quality score → rarity, or a **Scrapped Part**. Code: `Shared/Data/{Templates,MachiningTools,MachiningConfig}`, `Shared/MachiningRules` (pure, offline-tested), `Server/MachiningService` + `Client/BenchMillController`. The Drill Press and Lathe reuse the same engine ([[AI & Game Workspace/Game Design/First Gun Spec]]).
 
 ELI5: you steer, the server watches over your shoulder and keeps the real score. A hacked client can only send moves, and moves that are too fast get thrown out.
 
@@ -91,7 +91,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 Facility-level supply vs demand. **Generators** run on gas and must be refuelled by hand (a deliberate small chore that pushes upgrades). Machines draw power while running/cutting. Later: **Battery** (charges only from spare grid power), then fuel-free **reactor, solar, wind**, then panels/breakers. **Electricity lives on the HUD**: a supply-vs-demand bar in the top-center multi-bar — see [[AI & Game Workspace/Game Design/UI & Screens]].
 
 ## Screens → [[AI & Game Workspace/Game Design/UI & Screens]]
-Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → Merv's tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with power and the settings gear; **one tracked contract** upper right. Machines are 3D views; the Terminal keeps its current look for now.
+Loading screen → **main opening screen** → **save-slot menu** (3 slots; load / delete / save on command, Lumber Tycoon style; safety autosave every 5 min and on machine placement; Shop tab) → Merv's tutorial → game. HUD: **Inventory + Build** on the left with button-icon control tips; a **top-center multi-bar** with a compact power gauge, Cells and the settings gear; **one tracked contract** in the top-right corner (can be hidden in Settings). Machines are 3D views; the Terminal keeps its current look for now.
 
 ## Safe abstraction (non-negotiable)
 Every product is fictional and game-defined. Parts have snap points and abstract stats (handling, stability, reliability, damage, capacity, protection…). Never encode real dimensions, tolerances, formulas, compositions, assembly or operating instructions — this applies doubly to ammunition and explosives.

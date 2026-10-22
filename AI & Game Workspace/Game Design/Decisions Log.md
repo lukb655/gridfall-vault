@@ -8,7 +8,7 @@ tags: [decisions]
 
 Every decision that is **current**, grouped by topic, with the date Luke made it. Cleaned up 2026-10-18: retired decisions are no longer mixed in; the short **Superseded** list at the bottom says what changed and why, and the full old wording is in git history. Proposals live on the topic pages, not here.
 
-**Change rule:** when a decision changes, edit it here (and the topic page), and add one line to *Superseded*. Never silently drop a locked decision.
+Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit it here (and the topic page), and add one line to *Superseded*. Never silently drop a locked decision.
 
 ## Identity
 - GRIDFALL is a Roblox **hands-on manufacturing** game: the player operates every machine and assembles the products; that is its identity (2026-10-17).
@@ -109,7 +109,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
 - **UI style A+ "Stencil Plate"** (2026-10-19, night): modern and sleek in the retro-industrial look — charcoal **square / cut-corner** panels, **cream plates** for key numbers and labels, condensed bold uppercase type, hazard-stripe trim, polished coloured **octagon** controller glyphs, big numbers; **no bubbles or rounded corners**; Inventory and Build the **same cream**; light polish (sheen, edge highlight, shadow). Reference image + build rules: [[AI & Game Workspace/Game Design/UI & Screens]]. Replaces "more cartoony" (2026-10-18).
 - Control tips use **controller button icons** (2026-10-18).
-- **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most, **upper right but not the corner** (2026-10-18).
+- **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most (2026-10-18).
+- **HUD pass (Luke, 2026-10-20):** power is a compact vertical gauge with the free kW; the multi-bar sits flush with the top of the screen; D-pad tips are drawn icons; the contract card sits **in the top-right corner** and can be hidden in Settings.
 - **Needed screens:** loading screen, **main opening screen**, **player menu with save slots** — load and delete plots and **save on command** (Lumber Tycoon style), later stats / information / settings, and the **Shop** as a tab (2026-10-18).
 - **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
 - **Tutorial** for controls and the basic idea, replacing contracts as the starting direction (2026-10-18); **led by Merv** from the first second (2026-10-19).
@@ -119,12 +120,14 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 
 ## Workflow
 - The vault (`lukb655/gridfall-vault`) is the single source of truth for design; every game commit is logged automatically in [[AI & Game Workspace/Changelog]] (2026-10-21: `STATUS.md` and `docs/CHANGES.md` retired; the Roadmap's ticked boxes show what's next). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
-- **No branches:** every change, code and docs, is committed straight to `main`; if something breaks, roll back with git (`git revert`). Claude edits scripts in Studio (Script Sync saves them to the repo) and gives Luke the commit commands; Luke playtests (2026-10-20).
+- **No branches:** every change, code and docs, is committed straight to `main`; if something breaks, roll back with `git revert` (2026-10-20). Work must end on `main` even when a cloud session starts on a branch (2026-10-21, after two stranded branches were found).
+- **Claude Code** (desktop or phone) edits the game repo and commits; Studio's Script Sync loads it after Luke pulls; Luke playtests (2026-10-21; replaces Claude editing in Studio and handing Luke commit commands).
 - Claude doesn't playtest (saves credits) unless asked; Luke runs the test plans (2026-10-13).
 - Warn before a request that bundles too much for one chat (2026-10-13).
-- Update the vault at milestones or when Luke asks (2026-10-15).
+- **Update the vault with every change** (2026-10-21; was milestones only): commits log to the Changelog automatically; finished tasks tick the Roadmap.
 - Models are built by Claude in Blender from code and exported as FBX; Luke imports them into Studio (2026-10-17/18).
 - **Keep Claude Code cheap** (2026-10-20): read only the short brief + the task's topic page, small tasks on a smaller model, `/clear` between tasks — [[AI & Game Workspace/AI Instructions/Claude Code Instructions]].
+- **Work in Roadmap chunks** (Claude's call at Luke's request, 2026-10-21): one chunk per session, typed S / R / V / C / P with a tool and model each (the Bench Mill recipe); build chunks in Claude Code, spec chunks and audits in the chat app; UI polish is its own track with two revision rounds max — [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Superseded (what changed)
 | Was | Now | When |
@@ -159,6 +162,8 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 | Feature branch per task, never `main` | No branches; commit to `main`, roll back with git if needed | 2026-10-20 |
 | Claude chat + Studio connection; vault only at milestones; Rojo files kept | Claude Code (desktop + phone) edits the repo; Script Sync loads it; every commit logs to the vault Changelog; one `CLAUDE.md`; Rojo files removed | 2026-10-21 |
 | 3+ Machined Metal tiers; resources stack 10 | One Metal Billet; stack 4 | 2026-10-14/15 |
+| Contract card upper right, not the corner; wide "8 / 15 kW" power meter | Contract card in the corner (hideable); compact vertical gauge with free kW | 2026-10-20 |
+| Vault updated at milestones only | Vault updated with every change | 2026-10-21 |
 | Order board | Terminal Mail | 2026-10-14 |
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]]
