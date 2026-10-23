@@ -59,7 +59,7 @@ Phases 4 and 5 can overlap (polish and map art don't depend on each other).
 **Machines and systems:**
 - Already built: Generator, Bench Mill (receiver), Terminal.
 - **E-Forge rework:** you smelt scrap into different raw materials. At launch: **billet** from the start, and **round stock** after the first upgrade chip. Wire and sheet come later with more chips (for electrical parts, bullets, other gun parts).
-- **Upgrade chips:** machine upgrades are floppy-disk-style chips with a rarity. The first one is **Uncommon** and unlocks round stock at the E-Forge.
+- **Upgrade chips:** machine upgrades are floppy-disk-style chips with a rarity. The first one is **Uncommon** and unlocks round stock at the E-Forge. Chips are **never used up**: each machine gets its own small inventory where you put chips in and take them out.
 - New machines: **Drill Press** (pin holes), **Lathe** (barrel from round stock), **FDM Printer** (magazine, stock, grip from **Nylon Filament** bought in the Market), **Assembly Bench** (puts the parts together).
 - **Item types** that look different from each other: machine blueprints, part drawings, print files, upgrade chips (see "Telling item types apart" below).
 - **Terminal Market categories** (see "Terminal layout proposal" below).
@@ -90,19 +90,21 @@ Phases 4 and 5 can overlap (polish and map art don't depend on each other).
 - You can equip, aim, fire and reload your own rifle anywhere in the map.
 - Shootable props react when hit (bottles break, signs and targets register hits).
 - **Score:** every hit on a target scores, with a **multiplier for consecutive hits and for criticals**. A better-built gun scores better.
-- **XP and personal level:** score turns into XP, which raises your level. The level is used for only a few things.
-- **Drones:** they buzz around the map. When you get close they **scan you first**. If you're armed they attack; if you're unarmed they leave you alone.
-- **Other players:** bullets pass through other players, unless PvP is turned on in Settings.
+- **Criticals** come from hitting **weak points** (on targets and drones). The rifle's rarity sets how accurate its rounds are, especially under sustained fire. A Common rifle can still land criticals; it's just harder.
+- **XP and personal level:** score turns into XP, which raises your level. In the first loop the level is **just a number**.
+- **Drones:** they buzz around the map. When you get close they **scan you first**. If a gun is in your **hotbar**, you count as armed and they attack. Put the gun away in your inventory and they leave you alone.
+- **Dying:** you respawn at your garage with all your stuff. Armor takes damage when you die; weapons don't (they only wear when you fire them).
+- **Other players:** bullets pass through other players. **PvP only happens when both players turn it on** in Settings, and a PvP marker with their level shows above their head.
 - Guns wear down through clear stages (like new → worn → failing) and can be repaired by swapping the worn part at the Assembly Bench.
 - Ammo is bought in the Market with Cells and runs out.
 - Shooting feels fun, and build quality clearly matters.
 
-**Machines and systems:** the rifle as something you hold, shootable props, drones (scan, then attack), player health (drones can hurt you), score with multipliers, XP and personal level, a PvP setting, durability, ammo in the Market, repair at the Assembly Bench.
+**Machines and systems:** the rifle as something you hold, a **hotbar** (new: the game has no item bar today), shootable props with weak points, drones (scan, then attack), player health and respawn at the garage, score with multipliers, XP and personal level, the PvP setting and above-head marker, durability, ammo in the Market, repair at the Assembly Bench.
 
 **Size:** Large. Shooting, drones that fight back and player health are all new kinds of system; this needs its own design session first and will likely be split in two.
 
 > [!warning] PvP is a direction change
-> The game direction and Claude's rules currently say **No PvP**. An opt-in PvP setting changes that. Once you confirm the details (open question 1), the Game Direction page, the Decisions Log and Claude's rules need updating too.
+> The game direction and Claude's rules currently say **No PvP**. Opt-in PvP (both players must turn it on) changes that. When this roadmap is approved, the Game Direction page, the Decisions Log and Claude's rules need updating to "PvP only when both players opt in".
 
 ## Phase 4 — Core loop polish (the tutorial is Act 1)
 **Delivers:** the loop feels finished and self-explaining, and it *is* the tutorial and the Act 1 campaign.
@@ -195,27 +197,25 @@ Built from your answers; the exact contract names and rewards get settled in the
 5. Printed parts contract (magazine, grip, stock) → reward: Assembly Bench blueprint.
 6. Build your first Mk1 rifle → Act 1 finale, then shoot it and start selling guns.
 
-## Telling item types apart (proposal)
-"Blueprint" currently means two different things. Proposed split, each with its own icon and colour band so players can tell them apart at a glance:
+## Telling item types apart (names approved 2026-10-22)
+"Blueprint" currently means two different things. The split, each with its own icon and colour band so players can tell them apart at a glance:
 
 | Item type | What it does | Icon idea |
 |---|---|---|
 | **Machine Blueprint** | Places a machine in your shop | rolled blue sheet |
 | **Part Drawing** | Lets a machine make a part (mill, drill, lathe templates) | folded technical drawing |
 | **Print File** | Lets the FDM Printer make a part | memory card |
-| **Upgrade Chip** | Permanently upgrades a machine; has a rarity | floppy disk |
+| **Upgrade Chip** | Upgrades a machine while it sits in that machine's inventory; can be taken out and moved; has a rarity | floppy disk |
 
-The names are proposals; change them to anything you like.
-
-## Terminal layout proposal
+## Terminal layout (direction approved 2026-10-22)
 **The problem:** the Market is one long list today. Raw materials, machine blueprints, part drawings, print files, upgrade chips, weapon parts, ammo and anything added later would turn it into a mess.
 
 **The idea:** every item already has a type, so the Market sorts itself by type. A new type later (wire, armor, explosives) simply becomes a new category. No redesign needed.
 
 **Layout:**
 - A **category list down the left side** of the Market: Raw Materials · Weapon Parts · Ammo · Machine Blueprints · Part Drawings · Print Files · Upgrade Chips. A side list works better than tabs across the top: it has room for more categories later, and it's easy to move through on a controller.
-- **Items in a grid** on the right, showing the type icon, rarity colour, price, and a 🔒 with "Unlocks from: <contract>" when you can't buy it yet.
-- **A details panel** when you select an item: what it does, which machine uses it, and its stat card for parts.
+- **An item list with icons** on the right (one row per item), showing the type icon, name, rarity colour, price, and a 🔒 with "Unlocks from: <contract>" when you can't buy it yet.
+- **A details panel** when you select an item: what it does, which machine uses it, and its stat card for parts. **Raw materials and components get a slowly spinning 3D view** of the item. Print files, blueprints, drawings and chips just show their icon.
 - **Buy and Sell at the top,** using the same categories, so selling a gun or a stack of drilled receivers works the same way as buying.
 - **A "For my machines" filter:** only shows things your placed machines can use, so new players aren't overwhelmed.
 
@@ -255,7 +255,7 @@ Old page: [[AI & Game Workspace/Game Design/Roadmap]]. Anything marked **outdate
 | Current garage size | **Outdated** → same length, one door wide if everything fits (Phase 2) |
 | Decision 2026-10-20: phase order D → E → F → G → H | **Superseded** once approved |
 | Decision 2026-10-20: simple test lane with the weapon line | **Superseded** once approved |
-| Game direction: **No PvP** | **Changing** → opt-in PvP setting (see open question 1) |
+| Game direction: **No PvP** | **Changing** → PvP only when both players opt in |
 
 ## Answered (2026-10-22)
 - Release name: **GRIDFALL: WEAPONSMITH**.
@@ -275,16 +275,19 @@ Old page: [[AI & Game Workspace/Game Design/Roadmap]]. Anything marked **outdate
 - Story at launch: Act 1 only; the loop is the tutorial.
 - Robux shop: later.
 - After launch: raids first, then rooms, then decide.
+- PvP: both players must turn it on; a marker with their level shows above their head.
+- Dying: respawn at your garage with your stuff; armor takes damage, weapons don't (they only wear from firing).
+- Armed: a gun in your hotbar makes drones attack; put it in your inventory and they leave you alone.
+- Criticals: from weak points. Rarity sets round accuracy, especially under sustained fire; a Common rifle can still crit.
+- Personal level: just a number in the first loop.
+- Upgrade chips: never used up; each machine has an inventory to put them in and take them out.
+- Item type names: Machine Blueprint, Part Drawing, Print File, Upgrade Chip.
+- Terminal: category list + item list with icons; spinning 3D view in the details for raw materials and components, not for prints.
 
 ## Open questions for Luke
 Not guessed.
-1. **PvP setting:** do *both* players need PvP on to hurt each other, or just the shooter? Can you flip it anytime, or is there a cooldown so people can't switch it on mid-fight?
-2. **Getting hurt by drones:** what happens when your health runs out — respawn at your plot, lose ammo, gun takes extra wear, or nothing else?
-3. **Armed vs unarmed:** does "unarmed" mean no gun in your hands, or no gun in your inventory at all?
-4. **Criticals:** what makes a hit critical — a weak spot on targets and drones (like a drone's eye), a lucky roll, or a better-built gun?
-5. **Personal level:** does it unlock anything at launch, or is it just a number to show off for now?
-6. **Upgrade chips:** is a chip used up when you install it in a machine, or can you pull it out and move it?
-7. **Item type names:** are Machine Blueprint, Part Drawing, Print File and Upgrade Chip the names you want?
-8. **Terminal layout:** is the left-side category list, item grid and "For my machines" filter the direction you want? Anything to add?
+1. **Armor at launch:** dying damages armor, but armor was planned after launch (with the Band Saw). Is there a basic armor piece in the launch game, or does that rule just wait until armor arrives?
+2. **PvP switching:** can you turn PvP on and off anytime, or is there a short delay so nobody flips it off mid-fight?
+3. **Hotbar size:** how many slots, and can it hold anything besides guns (tools, ammo)?
 
 Related: [[Human Workspace/Current State & Next Steps]] · [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Game Design/First Gun Spec]]
