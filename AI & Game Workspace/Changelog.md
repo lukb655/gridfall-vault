@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-10-22 `061a8b2` No build menu: place machines from their blueprints in the Inventory; Reorganize Shop moves or removes them and gives the blueprint back; the Terminal gets its own blueprint; CNC locked until automation
 - 2026-10-22 `1e5b255` Build menu shows only Terminal, E-Forge, Generator and Bench Mill; CNC blueprint off the Market until automation
 - 2026-10-21 `886a7aa` Audit: chunked Roadmap workflow in CLAUDE.md, tools/test.sh for offline tests, sync skips Luke-only boxes
 - 2026-10-21 `95ec8e2` Cleanup: build menu shows only real machines, CNC preview teases first-gun parts, remove InventoryDebug + stray Untitled.blend, fix stale file names in comments

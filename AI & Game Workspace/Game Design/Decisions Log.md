@@ -36,7 +36,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **E-Forge:** kept; turns Scrap Metal straight into Metal Billet; later also a heat-treat oven with a tabbed screen; keeps a simple panel until then; oven/furnace look with **no conveyor** (2026-10-14/15/17).
 - **CNC Mill** (`CncMill`, "Kestrel VM-1 CNC") keeps its Materials / Parts screen with locked entries until its rework (2026-10-15).
 - One shared **Scrapped Part** item for every failed part; a **Recycler** later returns material (2026-10-17).
-- Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; destroying refunds materials, not the blueprint; machines cost only their blueprint (2026-10-15/17).
+- Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; removing gives the blueprint back (2026-10-22, was: lost); machines cost only their blueprint (2026-10-15/17). Blueprints are the build menu (Inventory → Place); Reorganize Shop moves / removes (2026-10-22).
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
@@ -138,6 +138,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Build menu (side bar Build button, item bar of every machine); destroying a machine loses its blueprint; Terminal free from the build bar | **No build menu: blueprints are the menu** — Inventory → pick a blueprint → Place; **Reorganize Shop** (Inventory) moves or removes machines; **removing gives the blueprint back**; the Terminal has its own blueprint that can't be destroyed and is re-given on join if missing; **CNC locked** (off the Market too) until automation | 2026-10-22 |
 | Forklift repair chain teaches the Drill Press + Lathe (Act 1), then printer → Assembly Bench (Act 2); Merv's scanner + story crates right after the Rotor Mount | **First-gun chain** teaches Drill Press → Lathe → Printer → Assembly Bench in Act 1; forklift, scanner, crates and raids follow in Act 2 | 2026-10-20 |
 | Wave defense first, then the test range | Simple test lane with the weapon line, then wave defense | 2026-10-20 |
 | CNC rework = first post-launch update | CNC rework + Crew before launch (Roadmap Phase H) | 2026-10-20 |

@@ -10,7 +10,7 @@ What exists in the game today and how well it's been checked. **Rewritten 2026-1
 
 - Game code: `lukb655/ROBLOXGAME101226`, everything on **`main`**. The old branches still on GitHub (8 in the game repo, 24 in the vault) hold nothing `main` needs — they're safe to delete.
 - Scripts reach Studio with **Script Sync**: Claude commits to `main` → `git pull` in `C:\Dev\gridfall` → Studio loads them. Rojo is retired.
-- **Offline logic tests: 173 / 173 pass** (`bash tools/test.sh`, 2026-10-21). They cover the pure modules only — they are not a Studio test.
+- **Offline logic tests: 190 / 190 pass** (`bash tools/test.sh`, 2026-10-22). They cover the pure modules only — they are not a Studio test.
 
 Status words: **Planned** · **Implemented** (code exists) · **Offline-tested** · **Studio-tested** (by Luke unless noted) · **Player-tested** (someone new played it).
 
@@ -25,6 +25,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 ## On `main`
 | System | Status | Notes |
 |---|---|---|
+| **Blueprints are the build menu** (2026-10-22): Inventory → blueprint → **Place**; **Reorganize Shop** moves / removes (blueprint comes back); Terminal Blueprint (can't be destroyed, re-given on join if missing); CNC locked | Offline-tested | No Build side button or item bar any more. Studio checklist: [[AI & Game Workspace/Game Design/Test Plans]] → Blueprint build menu. |
 | Plots in a ring, garage workshop, 16 × 16 cells; build / move / destroy with blueprints; session-locked saves with migrations | Studio-tested | Old saves' out-of-bounds machines are carried inside on load. |
 | 3 save slots + autosave (5 min, after placing, on leave) | Studio-tested | DataStore `GridfallSlots_v1`; old `GridfallPlayer_v1` kept read-only. |
 | Inventory (24 slots, stack 4, rarity), Cells, starter kit (1000 Cells + Generator / Bench Mill / E-Forge blueprints + Terminal) | Studio-tested | |
