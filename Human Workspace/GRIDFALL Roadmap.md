@@ -93,13 +93,14 @@ Phases 4 and 5 can overlap (polish and map art don't depend on each other).
 - **Criticals** come from hitting **weak points** (on targets and drones). The rifle's rarity sets how accurate its rounds are, especially under sustained fire. A Common rifle can still land criticals; it's just harder.
 - **XP and personal level:** score turns into XP, which raises your level. In the first loop the level is **just a number**.
 - **Drones:** they buzz around the map. When you get close they **scan you first**. If a gun is in your **hotbar**, you count as armed and they attack. Put the gun away in your inventory and they leave you alone.
-- **Dying:** you respawn at your garage with all your stuff. Armor takes damage when you die; weapons don't (they only wear when you fire them).
-- **Other players:** bullets pass through other players. **PvP only happens when both players turn it on** in Settings, and a PvP marker with their level shows above their head.
+- **Dying:** you respawn at your garage with all your stuff. Weapons don't take damage from dying (they only wear when you fire them). There's no armor in the first loop; when armor arrives, it takes damage when you die.
+- **Other players:** bullets pass through other players. **PvP only happens when both players turn it on** in Settings, and a PvP marker with their level shows above their head. A **combat timer** stops you switching PvP off right after you deal or take damage.
+- **Hotbar:** 4 slots that can hold anything. Every item you can hold needs its own model.
 - Guns wear down through clear stages (like new → worn → failing) and can be repaired by swapping the worn part at the Assembly Bench.
 - Ammo is bought in the Market with Cells and runs out.
 - Shooting feels fun, and build quality clearly matters.
 
-**Machines and systems:** the rifle as something you hold, a **hotbar** (new: the game has no item bar today), shootable props with weak points, drones (scan, then attack), player health and respawn at the garage, score with multipliers, XP and personal level, the PvP setting and above-head marker, durability, ammo in the Market, repair at the Assembly Bench.
+**Machines and systems:** the rifle as something you hold, a **4-slot hotbar** that holds anything (new: the game has no item bar today), held-item models for everything you can carry, shootable props with weak points, drones (scan, then attack), player health and respawn at the garage, score with multipliers, XP and personal level, the PvP setting and above-head marker, durability, ammo in the Market, repair at the Assembly Bench.
 
 **Size:** Large. Shooting, drones that fight back and player health are all new kinds of system; this needs its own design session first and will likely be split in two.
 
@@ -276,7 +277,7 @@ Old page: [[AI & Game Workspace/Game Design/Roadmap]]. Anything marked **outdate
 - Robux shop: later.
 - After launch: raids first, then rooms, then decide.
 - PvP: both players must turn it on; a marker with their level shows above their head.
-- Dying: respawn at your garage with your stuff; armor takes damage, weapons don't (they only wear from firing).
+- Dying: respawn at your garage with your stuff; weapons don't take damage (they only wear from firing).
 - Armed: a gun in your hotbar makes drones attack; put it in your inventory and they leave you alone.
 - Criticals: from weak points. Rarity sets round accuracy, especially under sustained fire; a Common rifle can still crit.
 - Personal level: just a number in the first loop.
@@ -284,10 +285,11 @@ Old page: [[AI & Game Workspace/Game Design/Roadmap]]. Anything marked **outdate
 - Item type names: Machine Blueprint, Part Drawing, Print File, Upgrade Chip.
 - Terminal: category list + item list with icons; spinning 3D view in the details for raw materials and components, not for prints.
 
+- Armor: none in the first loop; the "armor takes damage when you die" rule starts when armor arrives.
+- PvP switching: a combat timer stops you turning PvP off right after dealing or taking damage.
+- Hotbar: 4 slots, holds anything; every holdable item needs its own model.
+
 ## Open questions for Luke
-Not guessed.
-1. **Armor at launch:** dying damages armor, but armor was planned after launch (with the Band Saw). Is there a basic armor piece in the launch game, or does that rule just wait until armor arrives?
-2. **PvP switching:** can you turn PvP on and off anytime, or is there a short delay so nobody flips it off mid-fight?
-3. **Hotbar size:** how many slots, and can it hold anything besides guns (tools, ammo)?
+None right now. New ones get added here as the design sessions raise them.
 
 Related: [[Human Workspace/Current State & Next Steps]] · [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Game Design/First Gun Spec]]
