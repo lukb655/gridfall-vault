@@ -9,6 +9,9 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-10-21 `886a7aa` Audit: chunked Roadmap workflow in CLAUDE.md, tools/test.sh for offline tests, sync skips Luke-only boxes
+- 2026-10-21 `95ec8e2` Cleanup: build menu shows only real machines, CNC preview teases first-gun parts, remove InventoryDebug + stray Untitled.blend, fix stale file names in comments
+- 2026-10-21 `f3d7027` Restore Luke's last HUD pass that missed main: compact power gauge, drawn D-pad tips, contract card top-right + setting, HudKit layout fix
 - 2026-10-21 `8b72d3b` Drill Press 3D view preview: code-built model, vise, quill feed and holes
 - 2026-10-21 `d516054` CLAUDE.md: design-only sessions commit the vault directly
 - 2026-10-21 `5fa2b03` Lean Claude Code setup: one short CLAUDE.md, Script Sync only, auto vault log

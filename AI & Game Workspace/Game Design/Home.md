@@ -1,6 +1,6 @@
 ---
 title: GRIDFALL — Project Home
-date: 2026-10-20
+date: 2026-10-21
 tags: [index]
 aliases: [home, Master outline]
 ---
@@ -19,6 +19,7 @@ The master outline. Every page in the vault is one click from here.
 ## Design (what the game is)
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
 - [[AI & Game Workspace/Game Design/Progression & Campaign]] — **locked v2:** end goal (Relight + MERIDIAN), 4 acts, machine unlock order, factions (start with the Wire Jockeys), **Merv** (§5b: scanner, supply crates, weapons, re-flash), skill trees, plot raids.
+- [[AI & Game Workspace/Game Design/First Gun Spec]] — **Phase D:** the Mk1 rifle's parts, the four new machines, saved ids, the Act 1 contract chain.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
 - [[AI & Game Workspace/Game Design/UI & Screens]] — **the UI style (A+ "Stencil Plate") with reference image**, menus, Merv's tutorial, HUD, Electricity bar.
@@ -27,14 +28,14 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — every current decision + what changed.
 
 ## Plan and status
-- [[AI & Game Workspace/Game Design/Roadmap]] — phases and tasks, current task marked.
+- [[AI & Game Workspace/Game Design/Roadmap]] — phases broken into **chunks** (one per session, with the tool and model to use); the next one is the first unticked box.
 - [[AI & Game Workspace/Changelog]] — every game commit, added automatically.
 - [[AI & Game Workspace/Game Design/Project Status]] — what's on `main` and how it was tested.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Luke's Studio checklists.
 - [[AI & Game Workspace/Roblox Data/Data & Systems Index]] — code modules, data files, saved ids.
 
 ## How we work
-- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — **the agent brief**: what to read for each task, keeping usage low, git + Studio workflow.
+- [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — how a change flows, which tool for which job, where things live (the rules themselves are the game repo's `CLAUDE.md`).
 - [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — status labels and checklists.
 - [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — Blender model pipeline.
 - [[AI & Game Workspace/References/Reference Library]] — visual direction, palette, design canvases and their PNG exports.

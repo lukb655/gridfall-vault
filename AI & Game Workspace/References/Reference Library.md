@@ -37,7 +37,7 @@ Agents can't open a canvas — they read the **PNG exports** in `Assets/UI/`.
 | **GRIDFALL UI Directions** (2026-10-19) | **A+** = the picked HUD style (A "Stencil Plate" + some of C's flash). A, B "Control Room", C "Hazard Signage" kept for comparison | `Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
 | *GRIDFALL Terminal Mockups* (2026-10-14) | Older Field Unit-era Terminal + Bench Mill HUD | — (Terminal layout only; its colours and rounded style are retired) |
 
-UI sprites for Roblox (white, tint with `ImageColor3`): `Assets/UI/ui_chamfer_9slice.png` (9-slice, 64 px, 12 px cuts, `SliceCenter` 16,16,48,48), `ui_octagon_glyph.png` (controller button), `ui_hazard_stripe_tile.png` (tile). Copies in the game repo's `assets/ui/`.
+UI sprites for Roblox (white, tint with `ImageColor3`) live in the game repo's `assets/ui/`: `ui_chamfer_9slice.png` (9-slice, 64 px, 12 px cuts, `SliceCenter` 16,16,48,48), `ui_octagon_glyph.png` (controller button), `ui_hazard_stripe_tile.png` (tile).
 
 ## Reference files (`Assets/`)
 Mood references from 2026-10-14/15, not final assets. They are **neon / sci-fi** — use them for shapes only; Kessler's look is weathered and grounded.
@@ -49,7 +49,5 @@ Mood references from 2026-10-14/15, not final assets. They are **neon / sci-fi**
 | `Industrial Factory Asset Sheet.png` | Machine states and shared palette |
 | `Futuristic Game Asset Concept Sheet.png` | Machine / item / UI family cohesion |
 | `Industrial Sci-Fi Asset Showcase.png` | Mood; reduce detail for Roblox |
-| `Meshy_AI_Neon_Forge_Station_20261014_texture.stl` | Generated E-Forge draft (needs Blender clean-up) |
-| `Meshy_AI_Neon_Power_Core_20261014_texture.stl` | Generated Generator draft (needs Blender clean-up) |
 
-Game models come from scripted Blender builds — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].
+The two Meshy STL drafts (23 MB, never used) were removed 2026-10-21; they're in git history. Game models come from scripted Blender builds or code-built parts — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].

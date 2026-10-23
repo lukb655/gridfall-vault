@@ -10,19 +10,31 @@ aliases: [Agent brief, AI instructions]
 **Claude's rules live in one place: the game repo's `CLAUDE.md`** (`lukb655/ROBLOXGAME101226`). This page explains the setup for Luke and any other AI; it is not a second rule list, so it can't contradict it.
 
 ## How a change flows (since 2026-10-21)
-1. Claude Code (desktop or phone) edits scripts in the game repo and commits straight to `main`.
+1. Claude Code (desktop or phone) does one **Roadmap chunk**, runs `bash tools/test.sh` when it touched logic or data, and commits straight to `main`.
 2. That commit automatically adds a line to [[AI & Game Workspace/Changelog]] and pushes this vault.
-3. On the PC, `git pull` in `C:\Dev\gridfall` → Studio's **Script Sync** loads the new scripts. If Studio was closed and asks, choose **Keep Disk**.
-4. Luke playtests in Studio.
+3. On the PC, `git pull` in `C:\Dev\gridfall` → Studio's **Script Sync** loads the new scripts. If Studio asks, choose **Keep Disk**.
+4. Luke playtests with the outline from the reply ([[AI & Game Workspace/Game Design/Test Plans]]).
 
 ELI5: the repo is the recipe book, GitHub is the shared shelf, Script Sync is the cook who copies recipes from the book into Studio. Rojo was a second cook doing the same job, so they bumped into each other — it's gone.
+
+## Which tool for which job
+| Job | Use | Why |
+|---|---|---|
+| Building a Roadmap chunk (R, V, C, P) | **Claude Code** — "Do Roadmap D1b." | Reads only `CLAUDE.md` + one page, runs the offline tests, commits itself. Cheapest per line of code. |
+| Design answers (S chunks), audits, re-plans, mockups | **The Claude app (chat)** with both repos attached, or Claude Design for visuals | Needs back-and-forth with Luke; no code. Keep these rare — they read many pages. |
+| Live Studio debugging | Studio connection, only when Luke asks | Every Studio tool call is expensive. |
+| Models | Blender connection, its own chunk | Gameplay chunks use code-built models. |
+
+Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, tuning numbers and small fixes. `/clear` between chunks.
 
 ## Where things live (one home each)
 | What | Where |
 |---|---|
 | Rules for Claude | game repo `CLAUDE.md` |
 | What changed, every commit | [[AI & Game Workspace/Changelog]] (automatic) |
-| What's tested | [[AI & Game Workspace/Game Design/Project Status]] |
+| The plan + next chunk (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only) |
+| What's built and tested | [[AI & Game Workspace/Game Design/Project Status]] |
+| Phase D design | [[AI & Game Workspace/Game Design/First Gun Spec]] |
 | Decisions | [[AI & Game Workspace/Game Design/Decisions Log]] + the topic page |
 | Any UI, HUD, menu, icon | [[AI & Game Workspace/Game Design/UI & Screens]] (Look section) **and open the image** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
 | Merv, story contracts, factions, crates, raids | [[AI & Game Workspace/Game Design/Progression & Campaign]] (the § you need, e.g. §5b Merv) |
@@ -32,11 +44,10 @@ ELI5: the repo is the recipe book, GitHub is the shared shelf, Script Sync is th
 | Rooms, forklift, trucks | [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] |
 | Combat | [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] |
 | Products | [[AI & Game Workspace/Game Design/Products Catalog]] |
-| The plan + next task (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only) |
 
 ## Any AI editing this vault
-- Write only in `AI & Game Workspace/`. `Human Workspace/` is Luke's.
+- Write only in `AI & Game Workspace/`. `Human Workspace/` is Luke's (Claude updates it only when Luke asks).
 - Read one topic page for the task, never the whole vault.
-- Design change → topic page + one Decisions Log line. Finished task → tick it in the Roadmap.
+- Design change → topic page + one Decisions Log line. Finished chunk → tick it in the Roadmap, update its Project Status row.
 
 Related: [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]

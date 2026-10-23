@@ -1,40 +1,53 @@
 # Roblox Data & Systems Index
 
-Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `daaa90f` PR #18, 2026-10-20). Folders map into Studio through Script Sync (table in the game repo's `CLAUDE.md`). Status per system: [[AI & Game Workspace/Game Design/Project Status]].
+Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main`). Rewritten 2026-10-21 from the repo. Folder → Studio mapping is in the repo's `CLAUDE.md`. Status per system: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Data (`src/Shared/Shared/Data/`)
 | File | Holds |
 |---|---|
-| `Items.luau` | Every item: materials (Scrap Metal = `SalvagedMetal`, Metal Billet = `MachinedMetal`, Polymer, Electronics), components (`Mk1Receiver`; `FrameHousing`, `GripAssembly`, `SightingModule`, `ControlModule` for later), blueprints (E-Forge, Generator, Manual Mill, CNC), `ScrappedPart`; parked `RefinedMetal`; retired ids listed in `retired` |
-| `Placeables.luau` | Machines and objects: Rugged Terminal, E-Forge (`Furnace`), Generator, CNC Mill (`CncMill`), placeholder Workbench / FDM Printer / Material Bin / Parts Shelf |
+| `Items.luau` | Every item and its saved id: materials (Scrap Metal = `SalvagedMetal`, Metal Billet = `MachinedMetal`, `ScrappedPart`), components (`Mk1Receiver`, `RotorMount`), blueprints (`EForgeBlueprint`, `GeneratorBlueprint`, `ManualMillBlueprint`, `DrillPressBlueprint`, `CncBlueprint`); parked ids (`RefinedMetal`, `PolymerComposite`, `ElectronicComponents`, `FrameHousing`, `GripAssembly`, `SightingModule`, `ControlModule`); `retired` ids are purged from saves |
+| `Placeables.luau` | Machines and objects + the build-menu `order`: Rugged Terminal, E-Forge (`Furnace`), Generator, Bench Mill (`ManualMill`), Drill Press (`DrillPress`, `handsOn.view = "drill"`), CNC (`CncMill`); parked placeholders `Workbench`, `Printer` (→ FDM Printer in D3), `MaterialBin`, `Shelf` |
 | `Recipes.luau` | Process recipes (E-Forge `ForgeBillet`, CNC `MillMk1Receiver`) |
-| `Contracts.luau` | Act 1 story contracts (`story`, Merv's `merv` line), rewards, unlocks; retired intro ids listed |
-| `Market.luau` | Market stock and prices (materials, blueprints, sell values) |
-| `MachiningTools.luau` | Cutters (`EndMill3` = 3 cells) |
-| `Templates.luau` | Drawing templates (T-01 Mk1 Receiver, T-02 Rotor Mount, 32 × 20) |
-| `MachiningConfig.luau` | Feeds, score weights, rarity bands, overcut limits |
-| `Sounds.luau` | Sound clips + beep tones per button |
-| `Updates.luau` | Start screen UPDATES list |
-| `Tutorial.luau` | Tutorial steps (saved step ids, objective, Merv's line, control tips per device, goals, where Merv hovers) |
-| `Merv.luau` | Merv settings: scale, follow / guide distances, colours, voice (typing speed, chirps, glitch), `damaged`, `repairedBy` (Act 1 Rotor Mount contract) |
-| `Settings.luau` | Player settings (saved ids, ranges, defaults); checks in `Shared/SettingsRules` |
-| `HowTo.luau` | INFO tab how-to pages |
+| `Contracts.luau` | Act 1 story contracts `ActOneFirstCut` → `ActOneRotorMount` → `ActOneMk1` (Merv lines, rewards, unlocks) |
+| `Market.luau` | Market stock, prices, sell values |
+| `Templates.luau` | Drawings: T-01 Mk1 Receiver, T-02 Rotor Mount (32 × 20 cells) |
+| `MachiningTools.luau` | Cutters (`EndMill3`) |
+| `MachiningConfig.luau` | Feeds, score weights, rarity bands, overcut limits; `drill` block for the Drill Press view |
+| `Tutorial.luau` | Tutorial steps (saved step ids, objective, Merv's line, tips per device) |
+| `Merv.luau` | Merv: scale, follow / guide distances, colours, voice, `damaged`, `repairedBy` |
+| `Settings.luau` | Player settings (master, beeps, merv, lookSpeed, hints, contractCard); checks in `Shared/SettingsRules` |
+| `HowTo.luau` · `Updates.luau` · `Sounds.luau` | INFO pages · start-screen UPDATES · sound ids + beep tones |
+
+## Shared (`src/Shared/Shared/`)
+`MachiningRules` (pure: grid, cuts, scoring — the server's copy counts; the client uses it to draw) · `BenchMillUi` (pure text/number logic for mill screens) · `Grid` (cell size, plot size, object limit) · `SettingsRules`.
 
 ## Server (`src/Server/Server/`)
-`Main.server` (wiring, join / slot-load / leave) · `PlayerData` (sessions, lock, slot read/write, autosave) + `SaveSchema` (one workshop's shape, migrations) + `SaveSlots` (the 3-slot file, pure) + `SaveService` (slot remotes) · `Inventory` / `InventoryCore` · `BuildService` / `BuildRules` · `PlotService` (plot ring, garage) · `PowerService` · `MachineService` / `MachineJobs` (process machines) · `EconomyRules` / `TerminalService` (contracts, Market) · `MachiningRules` (shared, pure) + `MachiningService` + `BenchMillRules` (Bench Mill) · `MachineVisuals` · `DevTools` · `TutorialRules` (pure) + `TutorialService` (also pushes the open story contract + `MervRepaired`) · `StatsRules` (pure, STATS tab). `SaveService` also serves `GetPlayerStats` / `GetSettings` / `SetSetting`. `Main` also copies `ServerStorage.Models.Merv` to `ReplicatedStorage.ClientModels` (client-drawn models).
+- **Entry:** `Main.legacy` — wires everything; join / slot-load / leave; copies `ServerStorage.Models.Merv` to `ReplicatedStorage.ClientModels`.
+- **Saves:** `PlayerData` (sessions, lock, autosave) · `SaveSchema` (one workshop's shape, migrations) · `SaveSlots` (3-slot file, pure) · `SaveService` (slot remotes, stats, settings).
+- **Inventory / economy:** `Inventory` + `InventoryCore` (pure) · `EconomyRules` (pure) + `TerminalService` (Mail, Market, contracts).
+- **Building:** `BuildRules` (pure) + `BuildService` · `PlotService` (plot ring, garage).
+- **Machines:** `PowerService` · `MachineJobs` (pure, process machines) + `MachineService` · `MachineVisuals` (greybox detail) · `MachiningService` (hands-on machines: Bench Mill sessions; opens the Drill Press view) + `BenchMillRules` (pure) · `MachiningRules` (shim → Shared) · `DrillPressModel` (code-built model).
+- **Tutorial / stats:** `TutorialRules` (pure) + `TutorialService` · `StatsRules` (pure).
+- **Studio only:** `DevTools`.
 
 ## Client (`src/Client/Client/`)
-`StartScreen` · `SaveMenu` + `SaveMenuController` · `SideBar` · `BuildController` · `InventoryController` · `TerminalController` · `ContractTracker` · `CncController` · `MachineController` · `GeneratorController` · `GarageController` · `BenchMillController` (+ `MillRig`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`, `BilletMesh`) · `Sfx` · `DevPanel` · `Theme` (UI kit: Steel Town colours; still rounded — the A+ restyle in Phase C2 sets radius 0 and adds plate / glyph tokens) · `ItemIcon` · `TutorialController` (Merv's speech panel + story card) · `Settings` (applies settings) + `SettingsPage` / `StatsPage` / `InfoPage` (player menu pages) · `Merv` (flight, follow, chirps) + `MervRig` (model / placeholder, rotor spin). Loading screen: `ReplicatedFirst/LoadingScreen`.
+- **Front door:** `ReplicatedFirst/LoadingScreen` · `StartScreen` · `SaveMenu` (player menu) + `SettingsPage` / `StatsPage` / `InfoPage` · `Settings` (applies settings).
+- **HUD (A+):** `Theme` (colours, fonts, `SPRITES` ids TBD) · `HudKit` (panel / plate / stripes / glyph) · `SideBar` + `HudIcons` · `HudBar` (multi-bar) · `ContractTracker` · `ControlTip`.
+- **Play:** `BuildController` · `InventoryController` + `ItemIcon` · `TerminalController` · `MachineController` (E-Forge panel) · `CncController` · `GeneratorController` · `GarageController` (roof fade).
+- **Bench Mill:** `BenchMillController` + `MillRig`, `BilletMesh`, `MillUiKit`, `DrawingPicker`, `MillPauseMenu`, `MillReveal`.
+- **Drill Press:** `DrillPressController` + `DrillRig` (preview, D1a).
+- **Merv / tutorial:** `Merv` + `MervRig` · `TutorialController`.
+- **Other:** `Sfx` · `DevPanel` (Studio only).
 
-## Coming next (planned modules)
-- HUD refresh on `feat/hud-refresh` (not merged): `HudBar`, `HudIcons`, `ControlTip`, reworked `SideBar` + `ContractTracker`; A+ restyle next (C2).
-- Merv's scanner + supply crates (D1, then random drops with the map): *proposal* `Data/SupplyCrates`, `Server/CrateService` (server owns crates and contents).
-- Forklift repair chain (Phase D, rest of Act 1).
-- Faction affiliation + Merv re-flash (Phase I): *proposal* an `activeFaction` save field (default `WireJockeys`).
-- Merv visible to other players (server-side) later.
-- `AssemblyRules` + Assembly Bench controller; weapon framework + wave-defense services.
+## Tests and tools
+- `tests/logic.spec.luau` (huge — grep it, don't read it) + `tests/bundle.py`; run with `bash tools/test.sh`.
+- `tools/sync.sh` (start of session) · `.githooks/post-commit` (logs every commit to the vault Changelog and pushes the vault).
+- `assets/`: `blender/` build scripts (Bench Mill, Merv), `gridfall_parts.blend`, `icons/`, `sounds/` (+ build scripts), `ui/` (A+ reference + 3 sprites to upload).
+
+## Coming next (Phase D) — [[AI & Game Workspace/Game Design/First Gun Spec]]
+Hole engine in `MachiningRules` + T-03 (D1b) · Drill Press server session (D1c) · turn engine + `Lathe` (D2) · `Printer` recipes + `Battery` in `PowerService` (D3) · `AssemblyRules` + Assembly Bench view (D4).
 
 ## Data rules
-- Stable saved ids; change `displayName`, never the key; never reuse a retired id.
+- Stable saved ids: change `displayName`, never the key; never reuse a parked or retired id for something new.
 - Data-driven definitions; the server validates every inventory / economy / machining change.
-- Test migrations and rejoin whenever a saved schema changes (save slots are a big one).
+- New saved field or reward → migrate existing saves in the same chunk, and test rejoin.
