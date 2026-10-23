@@ -1,77 +1,122 @@
 ---
 title: First Gun Spec
-date: 2026-10-21
-tags: [design, phase-d, machines]
-aliases: [Phase D spec, Mk1 rifle, Drill Press spec, Lathe spec, Printer spec, Assembly Bench spec]
+date: 2026-10-22
+tags: [design, phase-1, machines]
+aliases: [Phase D spec, Phase 1 spec, Mk1 rifle, Drill Press spec, Lathe spec, Printer spec, Assembly Bench spec, Upgrade chips, Item types]
 ---
 
-# First Gun Spec (Phase D)
+# First Gun Spec (Roadmap Phase 1)
 
-The design source for Roadmap Phase D: which parts make the **Mk1 rifle**, which machine makes each one, the saved ids, and the Act 1 contract chain. Locked by Luke (2026-10-20): weapons first, every machine makes a sellable part, every part goes into the rifle, the printer also makes a Merv part, story lives in the contracts. **Everything marked *proposal* waits for Luke**; ids are proposals until the chunk that adds them (then they're permanent).
+The design source for Roadmap Phase 1 (chunks D1–D7): which parts make the **Mk1 rifle**, which machine makes each one, the saved ids, the item types, upgrade chips and the Act 1 contract chain. **Rewritten 2026-10-22** from Luke's approved plan ([[Human Workspace/GRIDFALL Roadmap]]). Still locked from 2026-10-20: every machine makes a sellable part, every part goes into the rifle, story lives in the contracts. **Everything marked *proposal* waits for Luke**; ids are proposals until the chunk that adds them (then they're permanent).
 
-ELI5: the first gun is a kit of four parts. Each new machine teaches you one part. When you have all four, the Assembly Bench puts them together.
+ELI5: the first gun is a kit of big parts. Each new machine teaches you one or more parts. When you have them all, the Assembly Bench puts them together. The better you made each part, the better the rifle.
 
 > [!important] Safe abstraction
-> The rifle and its parts are fictional game objects with abstract stats and snap points. No real dimensions, tolerances, mechanisms or build steps. Drawings are simple cell grids.
+> The rifle and its parts are fictional game objects with abstract stats and snap points. No real dimensions, tolerances, mechanisms or build steps. No true internals. Drawings are simple cell grids.
+
+## Goal at launch (Luke, 2026-10-22)
+Make a **Mk1 rifle with the highest stats possible**, all from how well you machined its parts. The Mk1 is the only gun at launch. This build chain is the tutorial and Act 1.
 
 ## The Mk1 rifle
 | Part | Saved id (*proposal*) | Machine | Made from | Sells? |
 |---|---|---|---|---|
-| Drilled Mk1 Receiver | `DrilledMk1Receiver` | Drill Press | a Mk1 Receiver (Bench Mill) | yes, more than a blank |
-| Mk1 Barrel | `Mk1Barrel` | Lathe | 1 Metal Billet | yes |
-| Mk1 Stock (grip + stock in one printed part) | `Mk1Stock` | FDM Printer | Polymer | yes |
-| Hardware Kit (pins, screws, spring — bought, not made) | `HardwareKit` | Market | Cells | — |
-| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | the four above | big payout |
-| Merv's Sensor Housing (not a gun part) | `MervSensorHousing` | FDM Printer | Polymer | no — it goes into Merv; his scanner comes online in Phase G |
+| Mk1 Receiver | `Mk1Receiver` (exists) | Bench Mill | Metal Billet | yes |
+| Drilled Mk1 Receiver (pin holes) | `DrilledMk1Receiver` | Drill Press | a Mk1 Receiver | yes, more than a blank |
+| Mk1 Barrel | `Mk1Barrel` | Lathe | **Round Stock** | yes |
+| Mk1 Magazine | `Mk1Magazine` | FDM Printer | **Nylon Filament** | yes |
+| Mk1 Grip | `Mk1Grip` | FDM Printer | Nylon Filament | yes |
+| Mk1 Stock | `Mk1Stock` | FDM Printer | Nylon Filament | yes |
+| Fire-Control Module (sealed, bought; most likely never made in-game) | `FireControlModule` | Market | Cells | — |
+| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | all of the above (drilled receiver, barrel, magazine, grip, stock, module) | big payout |
 
-*Proposal:* grip and stock are **one** printed part so the first rifle has three made parts + one bought kit. More parts (separate grip, optic, sling) arrive as data rows in Phase E.
+Later (after launch): mill **Part Drawings** for metal magazines, grips and stocks.
 
-**Rarity:** each part has its own rarity from how well it was made. The rifle's rarity = parts + assembly quality (D4b). Drilling can only keep or lower a receiver's rarity: worse-of(receiver, drill score) (*proposal*).
+**Rarity and stats:** each part has its own rarity from how well it was made (stat cards, chunk D2a). The rifle's rarity and stats = parts + assembly quality (D7b). Drilling can only keep or lower a receiver's rarity. **The rifle's rarity sets how accurate its rounds are, especially under sustained fire** (F1); which part drives which other stat is decided in F1.
 
 **Prices (*proposal*, tune in playtests):** a drilled receiver sells for at least 1.5× a blank; each made part sells for more than its materials; the rifle sells for more than its parts added up.
+
+## Raw materials (E-Forge rework, D4)
+The E-Forge smelts **Scrap Metal** into different raw materials. One machine, pick an output.
+
+| Output | Saved id | Unlocked by | Used for |
+|---|---|---|---|
+| Metal Billet | `MetalBillet` (exists) | from the start | receivers, Bench Mill parts |
+| **Round Stock** | `RoundStock` | Uncommon E-Forge upgrade chip | barrels (Lathe) |
+| Wire | — | a later chip (after launch) | electrical components, more |
+| Sheet | — | a later chip (after launch) | gun parts, more |
+
+Luke used the name **Round Stock** (not bar stock). Printer material **Nylon Filament** (`NylonFilament`) is bought in the Market, not smelted.
+
+## Item types (names locked 2026-10-22)
+Every item gets a type so players can tell them apart at a glance and the Market can sort by it. Icons are *proposals*.
+
+| Type | What it does | Icon (*proposal*) |
+|---|---|---|
+| **Machine Blueprint** | Places a machine in your shop (today's blueprints) | rolled blue sheet |
+| **Part Drawing** | Lets a machine (mill, drill, lathe) make a part (today's templates T-01…) | folded technical drawing |
+| **Print File** | Lets the FDM Printer make a part | memory card |
+| **Upgrade Chip** | Upgrades a machine while installed; has a rarity | floppy disk |
+
+Other types the Market sorts by: Raw Materials, Weapon Parts, Ammo (and later Armor, Explosives, …).
+
+## Upgrade chips + machine inventory (locked 2026-10-22)
+- Machine upgrades are **floppy-disk-style chips with a rarity**. The first is **Uncommon** and unlocks Round Stock at the E-Forge.
+- Chips are **never used up.** Each machine has its own **small inventory**: put a chip in to upgrade it, take it out to move it. *Proposal:* number of slots per machine decided in D3a.
+
+## Terminal Market (direction locked 2026-10-22; detail in D3a → [[AI & Game Workspace/Game Design/UI & Screens]])
+- **Category list on the left:** Raw Materials · Weapon Parts · Ammo · Machine Blueprints · Part Drawings · Print Files · Upgrade Chips. A new item type later = a new category, no redesign.
+- **Item list with icons** on the right: icon, name, rarity colour, price, 🔒 "Unlocks from: <contract>" when locked.
+- **Details panel:** what it does, which machine uses it, stat card for parts. **Raw materials and components get a slowly spinning 3D view** (a ViewportFrame); prints, blueprints, drawings and chips show their icon.
+- **Buy and Sell** use the same categories. **"For my machines"** filter shows only what your placed machines can use.
+- Terminal apps: Mail, Market; a **Library** (owned drawings, files, chips) later if needed.
 
 ## Machines
 | Machine | Saved id | Engine | Footprint | Power (TBD) | Built on |
 |---|---|---|---|---|---|
 | Drill Press | `DrillPress` (exists) | Cut — depth | 1 × 1 | 3 kW | `MachiningRules` + `MachiningService` (`handsOn.view = "drill"`) |
+| E-Forge (rework) | `Furnace` (exists; key kept for old saves) | Process | 2 × 2 | 10 kW (as now) | existing `ForgeBillet` recipe + new recipes, an output picker gated by chips |
 | Lathe | `Lathe` | Cut — round | 2 × 1 | 6 kW | same, `view = "lathe"` |
 | FDM Printer | `Printer` (placeholder id, reused) | Process | 1 × 1 | 4 kW while printing | `MachineJobs` recipes + settings |
-| Battery | `Battery` | Power storage | 1 × 1 | stores spare kW | `PowerService` |
 | Assembly Bench | `AssemblyBench` | Bench | 2 × 1 | none | new `AssemblyRules` |
 
-Every machine is code-built first (like the Drill Press), so nothing waits on Blender. A Blender model named the same as `handsOn.model` in `ServerStorage.Models` replaces it later.
+- **No Battery in the launch game** (after launch unless Luke decides it's needed). The Printer's power draw must work with Generators alone.
+- **CNC Mill hidden** until automation (after launch).
+- Every machine is code-built first (like the Drill Press), so nothing waits on Blender. A Blender model named the same as `handsOn.model` in `ServerStorage.Models` replaces it later.
+- The garage holds exactly one of each launch machine (Roadmap M1/M2).
 
 ### Drill Press (D1)
-- Built (D1a, preview): camera on the vise; **left stick** slides the vise, **A** spindle on/off, **RT** feed — how far you squeeze is how deep; vise locks while the bit is down; laser cross; depth gauge in thirds; holes and chips drawn on your screen only.
-- D1b–c: drawing **T-03** marks hole spots and a target depth (1–3 thirds) on the receiver. Score = how close each hole is to its spot + right depth − holes in the wrong place. Too far off or too deep → warning, then Scrapped Part (same rule as the mill's overcut).
+- Built (D1a, preview): camera on the vise; **left stick** slides the vise, **A** spindle on/off, **RT** feed — how far you squeeze is how deep; vise locks while the bit is down; laser cross; depth gauge in thirds.
+- D1b–c: drawing **T-03** marks hole spots and a target depth (1–3 thirds) on the receiver. Score = how close each hole is to its spot + right depth − holes in the wrong place. Too far off or too deep → warning, then Scrapped Part. Detail: [[AI & Game Workspace/Game Design/Drill Press Spec]].
 - *Questions for Luke after the D1a playtest:* does the trigger-depth feel right? Should the vise move freely or snap to the drawing's hole spots (easier)?
 
-### Lathe (D2) — to be specced in D2a
-- Starting idea (*proposal*): the stock spins; you steer a cutting tool along the bar (**left stick**: along and in/out). The drawing is a side profile; you cut down to the line. Same accuracy / overcut / scrap rules as the mill, one dimension simpler.
+### Lathe (D5) — to be specced in D5a
+- Starting idea (*proposal*): the Round Stock spins; you steer a cutting tool along the bar (**left stick**: along and in/out). The drawing is a side profile; you cut down to the line. Same accuracy / overcut / scrap rules as the mill, one dimension simpler.
 
-### FDM Printer (D3) — to be specced in D3a
-- Starting idea (*proposal*): choose **orientation** (3 options) and **infill** (low / medium / high) on a small panel, then a timed print you can watch (no other input). Best settings per part are a little puzzle; the wrong choice lowers quality, never fails outright. Prints are the only Phase D part with a timer (it's a Process machine).
-- Its power draw is higher than a Generator can cover alongside the mill → introduces the **Battery** (charges only from spare grid power, locked 2026-10-15).
+### FDM Printer (D6) — to be specced in D6a
+- Its recipes are **Print Files** (magazine, grip, stock).
+- Starting idea (*proposal*): choose **orientation** (3 options) and **infill** (low / medium / high) on a small panel, then a timed print you can watch (no other input). Best settings per part are a little puzzle; the wrong choice lowers quality, never fails outright.
 
-### Assembly Bench (D4) — to be specced in D4a
-- Locked: hands-on all game — move parts into place, rotate, snap, drive fasteners; hand tools (screwdriver, hammer + punch, file); limited camera angles; right stick rotates.
-- Starting idea (*proposal*): parts sit in trays; pick one, a glow shows its slot; snap it close enough; then each fastener is a short timed press. Quality = snap accuracy + fastener timing + right order.
+### Assembly Bench (D7) — to be specced in D7a
+- **Changed 2026-10-22:** big parts only — **no hand tools, no fasteners, no small internals.** Still hands-on: pick up each part, rotate it, snap it into its slot; limited camera angles; right stick rotates.
+- Starting idea (*proposal*): parts sit in trays; pick one, a glow shows its slot; snap it close enough; quality = snap accuracy + right order.
+- Also where a worn gun is repaired by swapping the worn part (Phase 3, F8).
 
 ## Act 1 contract chain (Wire Jockeys)
-Blueprints come as **rewards** — finishing one step hands you the machine for the next.
+Rewards hand you what the next step needs. Names and amounts settle in the chunks; L1 then fits Merv's tutorial onto this chain.
 
-| # | Contract | Deliver | Reward (*proposal*) | Status |
+| # | Contract | Deliver | Reward (*proposal*) | Chunk |
 |---|---|---|---|---|
 | 1 | First Cut | 1 Mk1 Receiver | 100 Cells | built |
 | 2 | Rotor Mount | 1 Rotor Mount (repairs Merv) | Merv repaired | built |
-| 3 | Mk1 Receiver | 2 Mk1 Receivers | 300 Cells **+ Drill Press blueprint** | built; blueprint reward added in D1d |
-| 4 | Drilled Blanks | 1 Drilled Mk1 Receiver | Cells + **Lathe blueprint** | D1d |
-| 5 | Barrel Run | 1 Mk1 Barrel | Cells + **Printer blueprint** + Battery blueprint | D2d |
-| 6 | Merv's Housing | print 1 Sensor Housing (installed in Merv) | Merv line, small Cells | D3d |
-| 7 | Printed Furniture | 1 Mk1 Stock | Cells + **Assembly Bench blueprint** | D3d |
-| 8 | Hold the Line | 1 Mk1 Rifle | big Cells; **Act 1 ends** | D4e |
+| 3 | Mk1 Receiver | 2 Mk1 Receivers | 300 Cells **+ Drill Press blueprint** | built; blueprint in D1d |
+| 4 | Drilled Blanks | Drilled Mk1 Receivers | Cells + **Uncommon E-Forge upgrade chip** (unlocks Round Stock) | D1d (Cells), D4b (chip) |
+| 5 | Round Stock | Round Stock | Cells + **Lathe blueprint** | D4b |
+| 6 | Barrel Run | 1 Mk1 Barrel | Cells + **FDM Printer blueprint** | D5d |
+| 7 | Printed Furniture | Mk1 Magazine + Grip + Stock | Cells + **Assembly Bench blueprint** | D6d |
+| 8 | Hold the Line | 1 Mk1 Rifle | big Cells; the build chain ends, shooting begins | D7d |
 
-- Saves that already finished contract 3 get the Drill Press blueprint once, on load (D1d).
+- Saves that already finished a contract get its new reward once, on load, in the chunk that adds it.
+- **Merv's Sensor Housing moved to after launch** (after the first loop, once the player is hooked). It was contract "Merv's Housing" here.
 - Merv mentions the broken forklift once in this chain ("We'll get that running when you're moving real volume").
 
 Related: [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Bench Mill Spec]] · [[AI & Game Workspace/Game Design/Progression & Campaign]] · [[AI & Game Workspace/Game Design/Products Catalog]]

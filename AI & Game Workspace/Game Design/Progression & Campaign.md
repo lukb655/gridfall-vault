@@ -82,17 +82,21 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 Each machine unlocks through a Wire Jockeys story contract, makes one part you can sell, and that part goes into the first gun. Blueprints arrive as contract rewards in Terminal Mail (*proposal*).
 1. Loading screen → start screen → save slot → (once the hub map exists) **central spawn**, **Merv flies up and guides you to your plot** → **Merv's tutorial** (built: B3 + B3.1).
 2. **"First Cut"** — deliver your first Mk1 Receiver (built, B3.2).
-3. **"Rotor Mount"** — mill Merv's repair part (drawing T-02) and deliver it; he stops sputtering (built, B3.2). His scanner stays offline until Phase G.
+3. **"Rotor Mount"** — mill Merv's repair part (drawing T-02) and deliver it; he stops sputtering (built, B3.2). His scanner stays offline until after launch.
 4. **"Mk1 Receiver"** — 2 for Sable, first real pay (built, B3.2).
-5. **Drill Press** — the Wire Jockeys want receivers *drilled* (pin and screw holes); a drilled receiver sells for more than a blank.
-6. **Lathe** — a survivor contract for **Mk1 Barrels**.
-7. **FDM Printer** — Merv needs a part only a printer can make (his **Sensor Housing**, which his scanner uses later); then print the **Mk1 Stock**. Printer power draw introduces the **Battery** (power lesson).
-8. **Assembly Bench** + hand tools — drilled receiver + barrel + stock + Market hardware kit = the **Mk1 rifle**. Contract names and rewards: [[AI & Game Workspace/Game Design/First Gun Spec]]. The Wire Jockeys need it to hold off the drones. **Act 1 ends.**
+5. **Drill Press** — the Wire Jockeys want receivers *drilled* (pin holes); a drilled receiver sells for more than a blank. Delivering them earns the first **Uncommon upgrade chip**.
+6. **E-Forge upgrade** — install the chip and smelt **Round Stock**; a contract asks for some.
+7. **Lathe** — turn Round Stock into **Mk1 Barrels**.
+8. **FDM Printer** — print the **Mk1 Magazine, Grip and Stock** from Nylon Filament. (Merv's Sensor Housing and the Battery moved to after launch, 2026-10-22.)
+9. **Assembly Bench** — big parts only: drilled receiver + barrel + magazine + grip + stock + a bought sealed fire-control module = the **Mk1 rifle**. Contract names and rewards: [[AI & Game Workspace/Game Design/First Gun Spec]].
+10. **Shoot it** — anywhere you have ammo, at props and drones in the map; score → XP → personal level. Sell guns through Terminal contracts. **Act 1 ends; this whole act is the launch game's tutorial (GRIDFALL: WEAPONSMITH, 2026-10-22).** Roadmap L1 fits Merv's tutorial steps onto it.
 
 The broken forklift sits in its bay the whole time; Merv mentions it once ("We'll get that running when you're moving real volume").
 
 ### Act 2 — First Iron (light guidance)
-1. **Weapon line:** shoot your rifle on a simple test lane, buy ammo with Cells (locked), guns wear out (durability), new parts and variants.
+> [!note] After launch (2026-10-22): **raids come first**, then rooms (with a firing range room); the rest of this act's order is redecided then. Shooting, ammo and durability moved into Act 1.
+
+1. **Weapon line:** new parts and variants beyond the Mk1 (shooting, ammo with Cells and durability are in Act 1 now).
 2. Side contracts start arriving from all three factions; their first ranks bring the **Finish Booth** (paint) and **Round Press** (ammo crafting) (*proposal*).
 3. **Forklift:** the repair is now a quick "use what you know" job — cylinder head (Bench Mill), holes (Drill Press), axle shaft (Lathe), glowing snap-in → first crate to the first **shipping truck**; batch contracts begin.
 4. **Hub map + Merv's scanner:** central spawn, supply crates (story + random).
@@ -108,7 +112,7 @@ The story chain returns: build the substation parts, unlock the late machines, p
 ## 3. The machine list — exact, in unlock order
 **17 production machines + 5 power + the Terminal.** **Launch with 9** (Luke: fewer than 12): the six core machines + one machine per faction, so all three paths exist on day one. The rest arrive as updates — each update is a reason for players to come back.
 
-**Launch 9:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as it is until its rework (§5 #1), which now comes before launch (Roadmap Phase H).
+**Full roster target (was "Launch 9"; GRIDFALL: WEAPONSMITH launches with only Generator, E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, 2026-10-22):** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as it is until its rework (§5 #1), which now comes before launch (Roadmap Phase H).
 
 **Update order (proposal):** 1) Band Saw + armor · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (CNC rework + Crew moved before launch, Roadmap Phase H, 2026-10-20.)
 
@@ -205,16 +209,16 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 
 | When | Ability | Status |
 |---|---|---|
-| First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Roadmap Phase G) |
+| First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Roadmap Phases 2 and 5) |
 | Tutorial | Talks, points, flies to each target | Built (B3.1) |
 | Act 1 | Arrives damaged; the **Rotor Mount** contract fixes him | Built (B3.2) |
-| Act 2 | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; Roadmap Phase G (moved from right after the repair, 2026-10-20) |
+| Act 2 | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; after launch (2026-10-22) |
 | Act 2 | Warns before plot raids; first **weapon module** after the first raid | Locked; *proposal:* stun zap first |
 | Act 3 | **Re-flashed** when you switch faction; faction module slot | Locked |
 | Act 4 | The reveal; Relight Night; he **chooses to stay** | Locked |
 
 **Supply crates (random + specific; no resource nodes).**
-- **Story crates:** at authored spots once the scanner is online (Phase G). (The Drill Press and Lathe blueprints now come from Act 1 contracts instead, 2026-10-20.)
+- **Story crates:** at authored spots once the scanner is online (after launch). (The Drill Press and Lathe blueprints now come from Act 1 contracts instead, 2026-10-20.)
 - **Random crates:** drop around the map on a timer; the scanner pings ones in range (needs the map).
 - *Proposal:* opening one is a short hands-on job (cut the lock, pry the lid). Contents are things the Market doesn't sell — **blueprints, rare parts, Merv upgrade parts, lore logs, contract leads**, a few Cells — never bulk materials, so "buy, don't gather" holds. One crate per player per drop.
 
@@ -292,7 +296,7 @@ flowchart TD
   DP --> LA[Lathe<br/>Mk1 Barrel: sell]
   LA --> PR[FDM Printer + Battery<br/>Merv part, grip/stock]
   PR --> AB[Assembly Bench<br/>Mk1 rifle: end of Act 1]
-  AB --> WL[Weapon line<br/>test lane, ammo, durability,<br/>Finish Booth, Round Press]
+  AB --> WL[Weapon line<br/>new parts and variants,<br/>Finish Booth, Round Press]
   WL --> FK[Forklift repair<br/>first truck, batch contracts]
   FK --> HM[Hub map + Merv's scanner<br/>supply crates]
   HM --> WD[First plot raid<br/>end of Act 2]

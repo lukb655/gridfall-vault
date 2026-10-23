@@ -20,7 +20,7 @@ ELI5: the repo is the recipe book, GitHub is the shared shelf, Script Sync is th
 ## Which tool for which job
 | Job | Use | Why |
 |---|---|---|
-| Building a Roadmap chunk (R, V, C, P) | **Claude Code** — "Do Roadmap D1b." | Reads only `CLAUDE.md` + one page, runs the offline tests, commits itself. Cheapest per line of code. |
+| Building a Roadmap chunk (R, V, C, P) | **Claude Code** — "Do the next Roadmap chunk." | Reads only `CLAUDE.md` + one page, runs the offline tests, commits itself. Cheapest per line of code. |
 | Design answers (S chunks), audits, re-plans, mockups | **The Claude app (chat)** with both repos attached, or Claude Design for visuals | Needs back-and-forth with Luke; no code. Keep these rare — they read many pages. |
 | Live Studio debugging | Studio connection, only when Luke asks | Every Studio tool call is expensive. |
 | Models | Blender connection, its own chunk | Gameplay chunks use code-built models. |
@@ -32,9 +32,9 @@ Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, t
 |---|---|
 | Rules for Claude | game repo `CLAUDE.md` |
 | What changed, every commit | [[AI & Game Workspace/Changelog]] (automatic) |
-| The plan + next chunk (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only) |
+| The plan + next chunk (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only); Luke's plain-language version: [[Human Workspace/GRIDFALL Roadmap]] |
 | What's built and tested | [[AI & Game Workspace/Game Design/Project Status]] |
-| Phase D design | [[AI & Game Workspace/Game Design/First Gun Spec]] |
+| Phase 1 design (Mk1 parts, E-Forge outputs, item types, upgrade chips, Act 1 chain) | [[AI & Game Workspace/Game Design/First Gun Spec]] |
 | Decisions | [[AI & Game Workspace/Game Design/Decisions Log]] + the topic page |
 | Any UI, HUD, menu, icon | [[AI & Game Workspace/Game Design/UI & Screens]] (Look section) **and open the image** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
 | Merv, story contracts, factions, crates, raids | [[AI & Game Workspace/Game Design/Progression & Campaign]] (the § you need, e.g. §5b Merv) |

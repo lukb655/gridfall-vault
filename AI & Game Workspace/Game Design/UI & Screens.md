@@ -54,7 +54,7 @@ Roblox has no CSS `clip-path`, so:
 - **Stripes:** `ui_hazard_stripe_tile.png` (32 × 32) with `ScaleType = Tile`.
 - **Sheen:** a `UIGradient` (rotation 90, white → slightly darker) on plates and panels. **Shadow:** a black frame offset 4 px down at 60–70% transparency behind the panel. **Glow:** a `UIStroke` in orange at high transparency on the power bar.
 - **Font:** the mockup uses Barlow Condensed. In Roblox use a built-in condensed bold face, e.g. `Font.fromEnum(Enum.Font.Oswald)` with `Enum.FontWeight.Bold`. Check it on a TV-size screen.
-- Sprites live in the game repo's `assets/ui/` (the vault keeps only the reference image). Luke uploads them once (Asset Manager); their ids go in `Theme.SPRITES` (Roadmap Track U1).
+- Sprites live in the game repo's `assets/ui/` (the vault keeps only the reference image). Luke uploads them once (Asset Manager); their ids go in `Theme.SPRITES` (Roadmap L6).
 
 ### What stays different
 - **Terminal and machine displays** are in-world screens: they keep their screen look (RobotoMono, the Terminal's green screen) for now.
@@ -65,7 +65,7 @@ Roblox has no CSS `clip-path`, so:
 Logo, tip line, progress bar; skips to the main screen when assets are ready.
 
 ## 2. Main opening screen — built (B1, PR #10)
-PLAY / SETTINGS / UPDATES over a live background. Restyle to A+: Roadmap Track U2.
+PLAY / SETTINGS / UPDATES over a live background. Restyle to A+: Roadmap L7.
 
 ## 3. Player menu — built (B2 PR #11, B4 PR #17)
 Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · SETTINGS · SHOP** (Q / E or LB / RB).
@@ -77,7 +77,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - 11 server-checked steps (Generator → fuel → E-Forge → Terminal → buy Scrap → billet → Bench Mill → first cut); contracts appear only after FINISH or Skip. Code: `Data/Tutorial`, `TutorialRules`, `TutorialService`, `Client/TutorialController`.
 - Merv (Luke's Blender model) talks in a speech panel (typed lines + chirps), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
 - Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
-- **Later (Roadmap Phase G):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
+- **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```

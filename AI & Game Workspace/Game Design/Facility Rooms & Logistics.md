@@ -47,7 +47,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 - **Crates** hold many items of one product (e.g. 10 receivers) or a contract's full order.
 - **Forklift (locked: 1 per plot, starts broken, upgradeable):** a drivable Roblox vehicle with lift/lower; controller-first (left stick drive, RT/LT lift). Crates are physical, server-owned objects.
-  - **Starts broken in the corner** and stays there through Act 1 (Merv mentions it once). **Repaired in Act 2, after the first gun** (Roadmap Phase F, 2026-10-20), when there's volume to haul. Each repair step still uses a separate machine (2026-10-18) — but the player already knows them all, so it's a quick, satisfying job, not a lesson:
+  - **Starts broken in the corner** and stays there through Act 1 (Merv mentions it once). **Repaired in Act 2, after the first gun** (after launch, after raids and rooms — 2026-10-22), when there's volume to haul. Each repair step still uses a separate machine (2026-10-18) — but the player already knows them all, so it's a quick, satisfying job, not a lesson:
 
     | Step | Machine | Part (fictional) |
     |---|---|---|

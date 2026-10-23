@@ -27,7 +27,7 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFAL
 1. **Hands-on machines.** Every machine is a 3D, player-operated view (RoPair-style workbench feel): you cut, drill, turn, paint and assemble yourself. This is the main difference from other games.
 2. **Skill → quality → rarity.** A part's rarity comes from how accurately it was made; a finished product's from its parts and how well it was assembled (like blade-smith games). **Machine tier decides which items a machine can make**, not the rarity cap.
 3. **A workshop that grows.** Start in a garage; add **premade rooms** (storage, display, power, assembly, paint…) and move crates around with a **forklift**.
-4. **Use what you make.** **PvE wave defense** and a **test range** let players shoot what they built. **No PvP.**
+4. **Use what you make.** Shoot what you built **anywhere you have ammo** — props and drones in the map, later raids, a firing range room and **PvE wave defense**. **PvP only when both players opt in** (2026-10-22).
 5. **Power matters.** Generators, gas, a supply-vs-demand budget; later batteries and fuel-free sources.
 
 ## What players make → [[AI & Game Workspace/Game Design/Products Catalog]]
@@ -74,9 +74,9 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 - **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner**. Fixing it comes **after the first gun** (Act 2): E-Forge + Bench Mill (cylinder head) → Drill Press (holes in the head) → Lathe (axle shaft) → glowing snap-into-place assembly, using machines the player already knows. Upgrades later use the same snap.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
 
-## Combat (PvE only) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
-- **No PvP**, ever as a focus.
-- A **simple test lane** comes with the weapon line right after the first gun (2026-10-20); then **wave defense** in an arena players **teleport** to (another area of the map, or a separate server if needed); the full **test range** shares the same shooting code.
+## Combat (PvE first) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
+- **PvP only when both players opt in** in Settings (marker with level above the head, combat timer) — never a focus (2026-10-22; was No PvP).
+- **Launch (GRIDFALL: WEAPONSMITH):** shoot anywhere with ammo at bottles, signs, targets and drones that scan you and attack only if you're armed; score → XP → personal level (2026-10-22). After launch: **raids** first, a **firing range room**, then **wave defense** in an arena players **teleport** to.
 - **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
 - **Multiplayer co-op** wave defense.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.

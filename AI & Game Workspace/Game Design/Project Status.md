@@ -29,22 +29,22 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Plots in a ring, garage workshop, 16 × 16 cells; build / move / destroy with blueprints; session-locked saves with migrations | Studio-tested | Old saves' out-of-bounds machines are carried inside on load. |
 | 3 save slots + autosave (5 min, after placing, on leave) | Studio-tested | DataStore `GridfallSlots_v1`; old `GridfallPlayer_v1` kept read-only. |
 | Inventory (24 slots, stack 4, rarity), Cells, starter kit (1000 Cells + Generator / Bench Mill / E-Forge blueprints + Terminal) | Studio-tested | |
-| Power: Generators (gas, hold to refuel), supply vs demand | Studio-tested | HUD gauge shows free kW. No Battery yet (D3e). |
+| Power: Generators (gas, hold to refuel), supply vs demand | Studio-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). |
 | E-Forge: Scrap Metal → Metal Billet | Studio-tested | Simple panel. |
 | **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver, T-02 Rotor Mount. |
-| CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Stays as is until its rework (Phase H). |
+| CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checks nothing still shows it. |
 | Rugged Terminal: Mail (contracts + history), Market (buy, blueprints, sell) | Studio-tested | |
 | Act 1 story contracts: First Cut → Rotor Mount (repairs Merv) → Mk1 Receiver | Studio-tested | Rewards TBD. |
-| Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Track U2). |
+| Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
-| Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Track U2). |
-| HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Track U1). |
+| Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
+| HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
 | **Drill Press 3D view (D1a)** — code-built model, vise, spindle, quill feed, holes | **Implemented** | Preview: client only, nothing scored or saved. Blueprint from the Dev panel only. Waiting on Luke's playtest. |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)
-- Items `RefinedMetal`, `FrameHousing`, `GripAssembly`, `SightingModule`, `ControlModule`, `PolymerComposite`, `ElectronicComponents` — old-direction ids. Never reuse them for something else; Polymer may come back for the Printer (D3d).
-- Placeables `Workbench`, `MaterialBin`, `Shelf` (and `Printer` until D3 turns it into the real FDM Printer).
+- Items `RefinedMetal`, `FrameHousing`, `GripAssembly`, `SightingModule`, `ControlModule`, `PolymerComposite`, `ElectronicComponents` — old-direction ids. Never reuse them for something else; the Printer uses a new item, `NylonFilament` (D6d).
+- Placeables `Workbench`, `MaterialBin`, `Shelf` (and `Printer` until D6 turns it into the real FDM Printer).
 
 ## Known issues / risks
 - **Runtime mesh editing** must be allowed in Game Settings › Security or the carved billet won't work in a published game.

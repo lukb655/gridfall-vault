@@ -19,9 +19,29 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Setting:** Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout** (solar storm + MERIDIAN's grid failure); survivors, shops working together (2026-10-19; the same-day retro-futurism pass was reverted).
 
 ## Combat
-- **No PvP** (2026-10-18).
-- Players shoot what they built: a **simple test lane** comes with the weapon line (Phase E), before the **PvE wave-defense** arena; the full test range grows from it (2026-10-20; was wave defense first, 2026-10-18).
+- **PvP only when both players opt in** (2026-10-22; was No PvP): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.
+- **Shoot anywhere you have ammo** (2026-10-22): the map has bottles, signs, targets, drones and more to shoot; a **firing range room** comes with the rooms expansion (replaces the test lane at the workshop).
+- **Score** = hits on targets, with **multipliers for consecutive hits and criticals**; score gives **XP → personal level**, just a number in the first loop (2026-10-22).
+- **Criticals** come from **weak points**; the rifle's **rarity sets round accuracy**, especially under sustained fire; a Common rifle can still crit (2026-10-22).
+- **Drones** buzz around the map, **scan you when you get close**, and attack only if a gun is in your **hotbar** (2026-10-22).
+- **Dying:** respawn at your garage with all your stuff; weapons don't take damage from dying (they wear only from firing); armor will take damage once armor exists — **no armor in the first loop** (2026-10-22).
+- **Hotbar:** 4 slots, holds anything; every holdable item needs a model (2026-10-22).
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
+
+## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
+Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
+- **Release name: GRIDFALL: WEAPONSMITH.** It ships after Phase 6 with only the core loop: buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
+- **Phase order:** 1 Make a gun → 2 Map blockout + smaller garage → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish → 7 After launch (**raids first, then rooms**, then decide).
+- **Player goal at launch:** the best-stat **Mk1 rifle** you can machine; Mk1 only.
+- **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
+- **Assembly Bench:** big parts, no hand tools or fasteners.
+- **E-Forge rework:** smelt scrap into raw materials — Billet, **Round Stock**, later Wire and Sheet — unlocked by machine upgrades.
+- **Upgrade chips:** floppy-disk chips with rarity; the first is **Uncommon** (Round Stock), earned by delivering drilled receivers, followed by a Round Stock contract. Chips are never used up; each machine has an inventory to put them in and take them out.
+- **Item types:** Machine Blueprint, Part Drawing, Print File, Upgrade Chip.
+- **Terminal Market:** category list + item list with icons; details with a spinning 3D view for raw materials and components (not prints).
+- **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
+- **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
+- **CNC Mill hidden** until automation. **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
 - **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
@@ -48,12 +68,12 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
   - **Lore:** the **very first drone MERIDIAN built**, made to manage the grid; after the takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
   - **Players start with the Wire Jockeys.** Changing faction **re-flashes Merv** (paint, voice, faction module) instead of a new drone; his upgrades stay.
   - **Central spawn:** Merv flies up and guides new players to their plot (details after the map).
-  - His **scanner** (back in Act 2 / Roadmap Phase G; the Rotor Mount only fixes his rotor, 2026-10-20) → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
+  - His **scanner** (after launch, with Merv's Sensor Housing after the first loop — 2026-10-22; the Rotor Mount only fixes his rotor, 2026-10-20) → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
   - **Merv's upgrades include weapons.**
 - **Merv's model** is Luke's Blender build (`assets/blender/build_merv.py`, imported to `ServerStorage.Models.Merv`): quad-rotor drone, glowing eye, bent front-right bracket; part names `Merv_*` are fixed because code finds them (2026-10-19).
 - **Merv runs the tutorial from the very start**, rather than a plain popup tutorial with Merv arriving afterwards to introduce the campaign (2026-10-19). The popup step list (B3) stays as the base; Merv takes over its presentation (B3.1).
 - **Machine order:** Bench Mill → Drill Press → Lathe → **FDM Printer → Assembly Bench** (2026-10-19).
-- **Weapons first (2026-10-20):** after learning the mill, Act 1 sets up the rest of the shop to make the **first gun (Mk1 rifle)**. Each new machine makes a part that sells right away and goes into that rifle; the printer also makes a Merv part. Story lives inside the manufacturing (emails, Merv's lines, faction requests). Phase order: **D First Gun → E weapon line → F logistics (forklift) → G hub map + Merv's scanner + raids → H automation** → factions, rooms, Relight — [[AI & Game Workspace/Game Design/Roadmap]].
+- **Weapons first (2026-10-20):** after learning the mill, Act 1 sets up the rest of the shop to make the **first gun (Mk1 rifle)**. Each new machine makes a part that sells right away and goes into that rifle; the printer's Merv part moved after launch (2026-10-22). Story lives inside the manufacturing (emails, Merv's lines, faction requests). Phase order: see **Launch plan** above (2026-10-22).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19; still true after the 2026-10-20 re-order).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
@@ -99,7 +119,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Machines can sit anywhere**; some rooms are **specialized**, others are **simple empty rooms** for players to build their own space (2026-10-18).
 - **Hallways** connect rooms so players can add more rooms than the plot square allows (2026-10-18).
 - **Forklift:** **1 per plot** with **upgrades**, in its own **room slot**; **every player starts with it broken in the corner** and **machines parts to fix it** (2026-10-18).
-- **Forklift repair** uses a separate machine per step — **E-Forge + Bench Mill** (cylinder head) → **Drill Press** (holes) → **Lathe** (axle shaft) → **snap in** (2026-10-18). Since 2026-10-20 it comes **after the first gun** (Roadmap Phase F) as a use-what-you-know job, not the machine tutorial; the forklift still sits broken in the corner from day one.
+- **Forklift repair** uses a separate machine per step — **E-Forge + Bench Mill** (cylinder head) → **Drill Press** (holes) → **Lathe** (axle shaft) → **snap in** (2026-10-18). Since 2026-10-20 it comes **after launch** (2026-10-22; was Phase F right after the weapon line) as a use-what-you-know job, not the machine tutorial; the forklift still sits broken in the corner from day one.
 - **Forklift assembly is a glowing snap-into-place**, no Assembly Bench; used again only for upgrades (2026-10-18).
 - **Rooms are all identical in size**; some special rooms are bigger. **Hallways are room-sized**; they work as plot expansion but are presented as hallways (2026-10-18).
 - **Forklift** to move **crates**; **shipping trucks** (2026-10-18).
@@ -138,6 +158,16 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| No PvP | PvP only when both players opt in (marker with level, combat timer) | 2026-10-22 |
+| Simple test lane at the workshop with the weapon line; full test range later | Shoot anywhere with ammo at props and drones in the map; firing range room in the rooms expansion | 2026-10-22 |
+| Phase order D First Gun → E weapon line → F logistics → G hub map + raids → H automation → … → polish → launch | 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Polish → 5 Map art → 6 Publish (WEAPONSMITH) → 7 raids, rooms, then the rest | 2026-10-22 |
+| Mk1 = drilled receiver + barrel (from billet) + one printed stock + bought Hardware Kit | Receiver, pin holes, barrel (Round Stock), printed magazine + grip + stock (Nylon Filament), bought sealed fire-control module | 2026-10-22 |
+| Assembly Bench with hand tools and fasteners | Big parts only, no hand tools or fasteners | 2026-10-22 |
+| E-Forge: Scrap → Metal Billet only | E-Forge outputs Billet, Round Stock (chip), later Wire and Sheet | 2026-10-22 |
+| Machine placement limits by level (proposal) | Limits from shop size; garage one door wide | 2026-10-22 |
+| Printer brings the Battery and Merv's Sensor Housing in Act 1 | Both after launch | 2026-10-22 |
+| CNC rework + Crew before launch (Phase H) | CNC hidden until automation, after launch | 2026-10-22 |
+| Character level as a machine cap (Phase I) | Personal level from shooting XP, just a number in the first loop | 2026-10-22 |
 | Build menu (side bar Build button, item bar of every machine); destroying a machine loses its blueprint; Terminal free from the build bar | **No build menu: blueprints are the menu** — Inventory → pick a blueprint → Place; **Reorganize Shop** (Inventory) moves or removes machines; **removing gives the blueprint back**; the Terminal has its own blueprint that can't be destroyed and is re-given on join if missing; **CNC locked** (off the Market too) until automation | 2026-10-22 |
 | Forklift repair chain teaches the Drill Press + Lathe (Act 1), then printer → Assembly Bench (Act 2); Merv's scanner + story crates right after the Rotor Mount | **First-gun chain** teaches Drill Press → Lathe → Printer → Assembly Bench in Act 1; forklift, scanner, crates and raids follow in Act 2 | 2026-10-20 |
 | Wave defense first, then the test range | Simple test lane with the weapon line, then wave defense | 2026-10-20 |

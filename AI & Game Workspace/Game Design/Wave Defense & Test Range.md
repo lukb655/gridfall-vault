@@ -7,11 +7,14 @@ aliases: [Wave defense, Test range, PvE]
 
 # Wave Defense & Test Range
 
-Players want to shoot what they build. Luke, 2026-10-18: **no PvP**. Re-ordered 2026-10-20: a **simple test lane** comes first with the weapon line (Roadmap Phase E), then **wave defense** (Phase G); the full test range grows from the lane and shares its code. Everything below the "Locked" list is a *proposal*.
+> [!important] Updated 2026-10-22 — read this first
+> The launch plan changed: players **shoot anywhere they have ammo** (props, targets and drones in the map), **PvP only when both players opt in**, raids come first after launch and a **firing range room** comes with rooms. The test lane below is retired. Current rules: [[AI & Game Workspace/Game Design/Decisions Log]] → Combat; Phase 3 chunks F1–F2 rewrite this page.
+
+Players want to shoot what they build. Luke, 2026-10-18: **no PvP** (changed 2026-10-22: opt-in PvP). Re-ordered 2026-10-20: a **simple test lane** comes first with the weapon line (Roadmap Phase E), then **wave defense** (Phase G); the full test range grows from the lane and shares its code. Everything below the "Locked" list is a *proposal*.
 
 ## Locked (Luke)
-- PvE only; no PvP.
-- **Test lane first** (with the weapon line), wave defense after (2026-10-20; was wave defense first, 2026-10-18).
+- PvE first; PvP only when both players opt in (2026-10-22; was no PvP).
+- ~~Test lane first~~ → shoot anywhere in the map at launch; raids, then a firing range room, then wave defense (2026-10-22).
 - Players use the guns (and later ammo, armor, explosives) they manufactured.
 - **Wave defense is a "teleport"** to a different area of the game, or to a **separate server / place** if needed (2026-10-18).
 - **Multiplayer:** players can run wave defense together (co-op) (2026-10-18).

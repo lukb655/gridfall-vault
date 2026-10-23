@@ -7,10 +7,10 @@ aliases: [Luke's Roadmap, Human Roadmap, WEAPONSMITH]
 
 # GRIDFALL Roadmap
 
-Draft written by Claude on 2026-10-22 for Luke to read and edit. Plain language, whole game, start to launch and beyond. **Updated twice that night with Luke's answers.**
+Written by Claude on 2026-10-22 for Luke to read and edit. Plain language, whole game, start to launch and beyond. **Updated twice that night with Luke's answers.**
 
-> [!important] Draft, not yet the working plan
-> Claude Code still works from [[AI & Game Workspace/Game Design/Roadmap]] (the step-by-step chunk list). Once you're happy with this page, ask for the AI Roadmap to be rebuilt to match it.
+> [!important] Approved 2026-10-22
+> This is the plan. Claude Code works from the step-by-step chunk version, [[AI & Game Workspace/Game Design/Roadmap]], which was rebuilt to match this page. Change this page any time; ask Claude to sync the chunk list after.
 
 > [!summary] The idea in one line
 > The launch game, **GRIDFALL: WEAPONSMITH**, **is** the tutorial and Act 1: make the best Mk1 rifle you can, shoot it, sell guns, upgrade. Publish that, then add raids, rooms and the rest.
