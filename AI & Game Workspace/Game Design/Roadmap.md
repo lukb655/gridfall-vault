@@ -7,7 +7,7 @@ aliases: [Long-Term Roadmap, Task order]
 
 # Roadmap
 
-The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. **Re-planned 2026-10-20 (Luke): weapons come first.** After the Bench Mill, the next job is setting up the rest of the shop to make the first gun; then raids, drops, the forklift, bulk deliveries and automation follow. Each task is about **one chat**; each gets its own feature branch; Luke playtests before it merges. No dates yet.
+The whole plan on one page (the old Long-Term Roadmap and its 2026-10-13 dates are retired). Rewritten 2026-10-18 for [[AI & Game Workspace/Game Design/Game Direction]]. **Re-planned 2026-10-20 (Luke): weapons come first.** After the Bench Mill, the next job is setting up the rest of the shop to make the first gun; then raids, drops, the forklift, bulk deliveries and automation follow. Each task is about **one session**; commits go straight to `main` (no branches); Luke playtests. The next task is the first unticked box in the phase marked ← **now**. No dates yet.
 
 > [!success] Re-plan (Luke, 2026-10-20)
 > **D First Gun → E Weapon line → F Logistics (forklift) → G Hub map + threat → H Automation**, then factions, rooms and Relight. The old Phase D (Merv's scanner + forklift repair chain) and the old Phase E (hub map) moved later. The broken forklift still sits in the corner from day one; fixing it waits until there's volume to haul.
@@ -43,6 +43,7 @@ Each step unlocks one machine, makes one sellable part, and that part goes into 
 | D4–D5 | **Assembly Bench** + hand tools | **Mk1 rifle** = drilled receiver + barrel + grip/stock + Market hardware kit | big payout | the Wire Jockeys need it to hold off drones — ends Act 1 |
 
 - [ ] **D1 Drill Press** — Cut engine with depth (reuses `MachiningRules`); 3D view like the Bench Mill; drawing for the receiver's holes; blueprint + contract. Spec: [[AI & Game Workspace/Game Design/Drill Press Spec]] (proposal). Split: **D1a** spec + rules + server ✅ 2026-10-21 · **D1b** 3D view + controls · **D1c** model + playtest
+  - D1b head start: a client-only **3D view preview** is on `main` (game `8b72d3b`, merged in `b689bb9`), waiting on Luke's playtest. Code-built model (saved id `DrillPress`, 1 × 1 cell), Operate → camera on the vise; stick slides the vise, **A** spindle on/off, **RT** feed (how far you squeeze = how deep), vise locks while the bit is down; holes, chips, laser cross, depth gauge in thirds. Nothing scored or saved yet, no billet used. *Controls are proposals.* D1b wires it to the D1a server rules.
 - [ ] **Item stat cards + rarity points** (Luke 2026-10-21; *proposal: right after D1, before the Assembly Bench needs part rarities*) — every component remembers each process (mill, drill, lathe…) with its score and the rarity points it added; viewable from the backpack like the mill's finish card. Replaces the drill's rarity cap.
 - [ ] **Machine placement limits** (Luke 2026-10-21: by level "or something like it, maybe not XP") — design task; *proposal:* before Phase E so new machines can't be spammed. Today the only gate is the blueprint.
 - [ ] **D2 Lathe** — Cut engine round a spinning bar; Mk1 Barrel drawing; blueprint + contract

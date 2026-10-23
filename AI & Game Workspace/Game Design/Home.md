@@ -28,6 +28,7 @@ The master outline. Every page in the vault is one click from here.
 
 ## Plan and status
 - [[AI & Game Workspace/Game Design/Roadmap]] — phases and tasks, current task marked.
+- [[AI & Game Workspace/Changelog]] — every game commit, added automatically.
 - [[AI & Game Workspace/Game Design/Project Status]] — what's on `main` and how it was tested.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Luke's Studio checklists.
 - [[AI & Game Workspace/Roblox Data/Data & Systems Index]] — code modules, data files, saved ids.
@@ -39,8 +40,8 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/References/Reference Library]] — visual direction, palette, design canvases and their PNG exports.
 
 ## Repos
-- Game code: `lukb655/ROBLOXGAME101226` (local `C:\Dev\gridfall`); short status in its `STATUS.md`, technical notes in `docs/CHANGES.md` (the old design doc is archived in `docs/archive/` — not for agents).
+- Game code: `lukb655/ROBLOXGAME101226` (local `C:\Dev\gridfall`, loaded into Studio by Script Sync). Every commit is logged in [[AI & Game Workspace/Changelog]].
 - This vault: `lukb655/gridfall-vault` — the single source of truth for decisions, status, plan and tests. Pull with Obsidian Git after Claude or ChatGPT push.
 
 ## Shared-source rule
-Before proposing or building anything, read [[AI & Game Workspace/Game Design/Game Direction]], [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Decisions Log]]. Record what was actually tested; offline tests are never Studio verification.
+Read only the topic page a task needs (search [[AI & Game Workspace/Game Design/Decisions Log]] for past decisions). Record what was actually tested; offline tests are never Studio verification.

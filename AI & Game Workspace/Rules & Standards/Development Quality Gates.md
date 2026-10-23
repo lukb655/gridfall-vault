@@ -21,7 +21,7 @@ Never collapse these labels into a generic “done.”
 - [ ] Test save/load and reconnect behavior where persistence is involved.
 - [ ] Run relevant automated checks.
 - [ ] Verify in Roblox Studio for engine-dependent behavior.
-- [ ] Log the change in the game repo's `docs/CHANGES.md` and `STATUS.md`; update the vault at milestones (Project Status, Session Log, Current State).
+- [ ] Commit with a plain-English subject (it lands in [[AI & Game Workspace/Changelog]] automatically); finished task → tick it in the Roadmap and update Project Status.
 - [ ] Summarize exactly what remains unverified.
 
 ## Asset checklist

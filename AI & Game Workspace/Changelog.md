@@ -1,0 +1,30 @@
+---
+title: Changelog
+tags: [status, log]
+aliases: [Change log, Game changes]
+---
+
+# Changelog
+
+Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
+
+<!-- log -->
+- 2026-10-21 `8b72d3b` Drill Press 3D view preview: code-built model, vise, quill feed and holes
+- 2026-10-21 `d516054` CLAUDE.md: design-only sessions commit the vault directly
+- 2026-10-21 `5fa2b03` Lean Claude Code setup: one short CLAUDE.md, Script Sync only, auto vault log
+
+## Before 2026-10-21 (moved from the game repo's `docs/CHANGES.md`)
+### 2026-10-20
+- **Workflow** (`feat/back-to-script-sync`): back to editing in Studio with Script Sync; `CLAUDE.md` rewritten (one task per chat, one screenshot per UI change, Luke commits). Rojo files left in place, unused; tag `last-rojo` = last Rojo `main`. LocalScripts move from `.client.luau` to Script Sync's `.local.luau` when Luke re-links the folders.
+- **C2** A+ restyle (`feat/hud-refresh`, not merged): `Theme` A+ tokens (`PANEL`/`PLATE`/`GLYPH`/`MERV`/`TRACK`, `HUD_FONT` Oswald Bold, `SPRITES` ids TBD), `RADIUS`/`RADIUS_PANEL` = 0 (all screens go square). New `HudKit` (panel/plate/stripes/glyph; square fallback until sprites are uploaded). Restyled `SideBar`, `HudBar` (+ Cells from `leaderstats`), `ContractTracker`, `ControlTip`, Merv's tutorial card (moved to bottom centre per the locked HUD layout), `MillUiKit` badges. No server or save changes.
+- **Docs** (`docs/agent-docs`): `GSD.md` archived; this file started; `STATUS.md` rewritten; `CLAUDE.md` read order and cost rules; A+ UI reference + sprites in `assets/ui/`.
+- **B5** smaller plot (PR #18): plot 16 × 16 cells (64 studs), ring radius 160; `BuildRules.fitToPlot` moves out-of-bounds machines from old saves to the first free spot on load (never deletes).
+- **B4** player menu tabs (PR #17): `StatsRules` + `data.stats`; `Data/HowTo`; settings one set per player in the slots binder (`Data/Settings`, `Shared/SettingsRules`, `Client/Settings`).
+- **B3.2** Act 1 story contracts (PR #16): First Cut → Rotor Mount (T-02, item `RotorMount`, `MervRepaired` attribute) → Mk1 Receiver; intro contract ids retired; CNC Mk1 recipe unlocks with Act 1 "Mk1 Receiver".
+
+### 2026-10-19
+- **Palette Steel Town** (PR #15): `Theme.luau` + hard-coded colour copies + Blender palette.
+- **B3.1** Merv runs the tutorial (PR #13), Merv build script (PR #14): `Client/Merv`, `Client/MervRig`, `Data/Merv`; `ServerStorage.Models.Merv` copied to `ReplicatedStorage.ClientModels`.
+- **B3** tutorial (PR #12): `Data/Tutorial`, `TutorialRules`, `TutorialService`, `Client/TutorialController`.
+- **B2** save slots (PR #11): DataStore `GridfallSlots_v1`; old `GridfallPlayer_v1` only read (backup).
+- **B1** loading + start screen (PR #10).

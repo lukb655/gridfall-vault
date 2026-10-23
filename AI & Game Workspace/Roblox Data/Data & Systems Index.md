@@ -1,6 +1,6 @@
 # Roblox Data & Systems Index
 
-Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `daaa90f` PR #18, 2026-10-20). Folders map through Rojo's `default.project.json`. Status per system: [[AI & Game Workspace/Game Design/Project Status]].
+Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main` = `daaa90f` PR #18, 2026-10-20). Folders map into Studio through Script Sync (table in the game repo's `CLAUDE.md`). Status per system: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## Data (`src/Shared/Shared/Data/`)
 | File | Holds |
