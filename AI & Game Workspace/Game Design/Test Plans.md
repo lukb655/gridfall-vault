@@ -46,8 +46,24 @@ Nothing here is scored or saved yet; it's about feel.
 - [ ] Touch (Studio device emulator): stick, SPINDLE, FEED (hold), NEW, LEAVE all work.
 - **Answer for D1b:** does trigger-depth feel right? Should the vise move freely or snap to the drawing's hole spots? Anything confusing?
 
+## D1c — Drill Press scored run — 12 minutes
+Needs a Drill Press placed (D1a steps), a fuelled generator and **2 Mk1 Receivers** in the backpack (cut on the Bench Mill).
+- [ ] Operate → a card picker titled **DRILL PRESS · PICK A DRAWING** shows **T-03 Drilled Mk1 Receiver**; with no Mk1 Receiver it says what's missing and won't load.
+- [ ] Load it → one Mk1 Receiver leaves the backpack; the view opens with the bit just off the receiver's back-left corner (move in with the stick). Hole marks are on the receiver: white **THRU** ×3, yellow **DEPTH 2** ×2, each with a tag.
+- [ ] Top left reads **T-03 · OVERCUTS 0/8 · …**; the top bar shows the depth gauge with the stop mark at the end (STOP THRU).
+- [ ] Line up on a THRU mark, **A / E** spindle, hold **RT / Space** → the bit sinks slowly (~2.5 s through), **CUT %** rises; let go → springs up.
+- [ ] **LB / RB**, **1 / 2 / 3**, or touch **STOP** move the depth stop; at STOP 2 the bit stops at two thirds. Drill both DEPTH 2 marks that way.
+- [ ] Drill a THRU mark with STOP 2 → it's short (CUT % doesn't reach 100); drill a DEPTH 2 mark at THRU → overcuts go up with a beep / rumble.
+- [ ] **Shift + Space** plunges fast (rough) — the score's finish row drops.
+- [ ] **B / Backspace / PAUSE** → the pause menu (title DRILL PRESS · …): Resume works; Step away keeps the job — Operate again carries on with the holes still shown.
+- [ ] Generator out of fuel mid-job → NO POWER, the spindle stops; refuel → "Power's back".
+- [ ] Drill all 5 → hold **X / F** 1 s → the receiver lifts off the vise in its rarity colour (the head hides), score card shows; backpack gets a **Drilled Mk1 Receiver** of that rarity. **A / Enter** = drill another, **B** = done.
+- [ ] Ruin one on purpose (drill into the receiver body a few times) → crack, red, **Scrapped Part** card; a Scrapped Part is in the backpack.
+- [ ] Touch (device emulator): stick, SPINDLE, FEED (hold), STOP, PAUSE (Finish inside it) all work.
+- **Watch for:** the bit refusing to go down with a toast loop, or the view freezing for a moment (server refused a batch) — note when it happened.
+
 ## Next to be written (with their code)
-- D1c Drill Press scored run · D2 Lathe · D3 Printer + Battery · D4 Assembly Bench · Phase D gate.
+- D2 Lathe · D3 Printer + Battery · D4 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
 - Phase C — HUD layout + A+ restyle (2026-10-20) — passed overall (Luke)

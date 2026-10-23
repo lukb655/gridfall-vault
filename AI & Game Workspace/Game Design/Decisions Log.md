@@ -127,6 +127,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - Machine limit per character level, once leveling exists (2026-10-14).
 
 - **Drill Press:** the table locks while the bit is down (2026-10-21) — [[AI & Game Workspace/Game Design/Drill Press Spec]].
+- **Drill Press controls as built (D1c, 2026-10-22):** keyboard depth stop on **1 / 2 / 3** (not Q / E: E is the spindle); RT squeeze = depth (D1a feel) capped by the stop, clean plunge rate in the metal, Shift = fast — until Luke's playtest.
 
 ## UI
 - **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).

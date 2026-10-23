@@ -39,7 +39,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
-| **Drill Press 3D view (D1a)** — code-built model, vise, spindle, quill feed, holes | **Implemented** | Preview: client only, nothing scored or saved. Blueprint from the Dev panel only. Waiting on Luke's playtest. |
+| **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Implemented** (rules offline-tested) | Blueprint from the Dev panel or the Mk1 Receiver mail. Price, Market and the "Drilled Blanks" contract are D1d. Waiting on Luke's D1c playtest. |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)

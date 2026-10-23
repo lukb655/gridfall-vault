@@ -49,9 +49,11 @@ Simple on purpose. The new verbs are **pull the handle** and **set the depth sto
 |---|---|
 | WASD (+ Ctrl fine) | Move the table |
 | Space / left mouse hold | Plunge at the clean rate · **+ Shift** = fast plunge |
-| Q / E | Depth stop down / up |
+| 1 / 2 / 3 | Depth stop (E stays the spindle switch from D1a; 2026-10-22, D1c) |
 | Arrows | Nudge 1 cell |
-| F hold 1 s · Esc | Finish · Pause |
+| F hold 1 s · Backspace | Finish · Pause |
+
+*As built in D1c (2026-10-22):* the D1a trigger feel stays — how far you squeeze RT = how deep, capped by the depth stop; in the metal the quill always moves at the clean plunge rate on gamepad and touch (only keyboard **Shift** plunges fast). **A / E** toggle the spindle. Revisit after Luke's playtest.
 
 ### Touch
 - Left: floating stick (table). Right: big **DRILL** hold button (clean rate). A small **FAST** toggle above it. **− / +** buttons for the depth stop.
