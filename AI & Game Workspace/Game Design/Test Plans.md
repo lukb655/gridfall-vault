@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## D3c — Machine chip slots (2026-11-03) — 5 minutes
+*No chip item exists yet (the first one comes in D4b), so today only the empty slot can be checked. Installing, swapping and taking out get tested in the D4 playtest.*
+- [ ] Walk up to the E-Forge → two prompts: **Use** and, under it, **Chips** (hold **F** / **Y**).
+- [ ] Hold **Chips** → a panel **E-FORGE · CHIPS**: cream slot plate says **Empty slot · 1 chip slot**, below it **No chips for this machine yet**.
+- [ ] Same on the Bench Mill and Drill Press (their **Operate** prompt still works). Generator and Terminal have **no** Chips prompt.
+- [ ] Close it: **✕**, **Esc**, controller **B**, or walk away → it closes; the HUD comes back.
+- [ ] E-Forge **Use** still opens the forge panel, and controller **X/Y** inside it still load/unload (no Chips panel pops up).
+- [ ] Touch: the Chips prompt can be tapped; ✕ is easy to hit.
+- [ ] Reorganize Shop → move the E-Forge → the Chips prompt is still on it.
+
+---
+
 ## D2a — Item stat cards + drilling rarity limit (2026-11-03) — 8 minutes
 - [x] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
 - [x] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.
