@@ -92,6 +92,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - No item ids anywhere in the UI (2026-10-13).
 
 ## Economy and contracts
+- **Contract 4 "Drilled Blanks" is the "Drill Press" contract** (`ActOneDrillPress`, Rosie Hale): the Drill Press blueprint comes attached to it instead of being the "Mk1 Receiver" reward; D4b's E-Forge chip goes on it (2026-11-03, records what D1a built).
 - **Rugged Terminal:** one desk + computer per plot, free, placed anywhere on the plot; Mail = contracts as emails from survivors (finished ones stay as read-only history); Market = buy materials/blueprints + sell (2026-10-14/18).
 - Terminal runs on an internal battery; grid power unlocks extra features later (2026-10-14).
 - Contracts unlock recipes / materials and can require a minimum rarity (2026-10-15/17).

@@ -32,14 +32,14 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Power: Generators (gas, hold to refuel), supply vs demand | Studio-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). |
 | E-Forge: Scrap Metal → Metal Billet | Studio-tested | Simple panel. |
 | **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver, T-02 Rotor Mount. |
-| CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checks nothing still shows it. |
+| CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checked (guard test). |
 | Rugged Terminal: Mail (contracts + history), Market (buy, blueprints, sell) | Studio-tested | |
 | Act 1 story contracts: First Cut → Rotor Mount (repairs Merv) → Mk1 Receiver | Studio-tested | Rewards TBD. |
 | Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
-| **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Implemented** (rules offline-tested) | Blueprint from the Dev panel or the Mk1 Receiver mail. Price, Market and the "Drilled Blanks" contract are D1d. Waiting on Luke's D1c playtest. |
+| **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Studio-tested** (Luke, 2026-11-03) | Blueprint arrives attached to Rosie's "Drill Press" mail; deliver 2 → 400 Cells, sells for 200 (D1d done). Bugs found: D1f (Cells shared between slots), D1g (placement facing). |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-03 `6000f5f` Drill Press chain checked done (D1d, D1e): add a test that keeps the CNC hidden; log playtest bugs in the Roadmap
 - 2026-10-22 `ff8d25d` Drill Press runs a real scored job: pick T-03, drill the marked holes with a depth stop, hold Finish for the Bench Mill's reveal (Drilled Mk1 Receiver or Scrapped Part)
 - 2026-10-22 `cb092b9` Apply approved launch plan (GRIDFALL: WEAPONSMITH): opt-in PvP rule, Phase 1 spec pointers, UI styling in Phase 4
 - 2026-10-22 `d8a4766` Drill Press: Blender model script, DrillRig turns about machine axes

@@ -43,12 +43,14 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 
 ### D1 Drill Press → Drilled Mk1 Receiver
 - [x] **D1a** V — 3D view preview: code-built model, vise, spindle, quill feed, holes (client only, nothing scored). On `main` 2026-10-21.
-- [ ] **Luke:** playtest D1a ([[AI & Game Workspace/Game Design/Test Plans]] → D1a) and answer the control questions there.
+- [x] **Luke:** playtest D1a ([[AI & Game Workspace/Game Design/Test Plans]] → D1a) and answer the control questions there.
 - [x] **D1b** R — hole engine in `MachiningRules`, template **T-03**, offline tests. Done in game `b27f0c4` (2026-10-21; spec in [[AI & Game Workspace/Game Design/Drill Press Spec]]).
 - [x] **D1c** V — server session for the Drill Press in `MachiningService` (input: one Mk1 Receiver; validate spindle on, feed speed, bounds, ownership), wire the D1a view to it, finish reveal → **Drilled Mk1 Receiver** (or Scrapped Part). *Server half in `b27f0c4`; view wired + hole marks + depth stop + Bench Mill finish reveal 2026-10-22.*
-- [ ] **Luke:** playtest D1c ([[AI & Game Workspace/Game Design/Test Plans]] → D1c).
-- [ ] **D1d** C — `DrilledMk1Receiver` item, sell price, Market listing rules, contract **"Drilled Blanks"** (deliver drilled receivers; reward Cells for now — its Uncommon E-Forge chip reward is attached in D4b), Drill Press blueprint as the reward of "Mk1 Receiver" (+ grant it to saves that already finished it), Merv lines. *Partly done in `b27f0c4` (blueprint attached to the Mk1 Receiver mail, claim once) — check what's left first.*
-- [ ] **D1e** C — make sure the **CNC Mill is fully hidden** from players (already off the Market 2026-10-22): no blueprint in starter kits, contracts or Mail; saves with one placed still load. Small.
+- [x] **Luke:** playtest D1c ([[AI & Game Workspace/Game Design/Test Plans]] → D1c).
+- [x] **D1d** C — `DrilledMk1Receiver` item, sell price, Market listing rules, contract **"Drilled Blanks"** (deliver drilled receivers; reward Cells for now — its Uncommon E-Forge chip reward is attached in D4b), Drill Press blueprint as the reward of "Mk1 Receiver" (+ grant it to saves that already finished it), Merv lines. *All built in `b27f0c4` (checked 2026-11-03): "Drilled Blanks" shipped as Rosie Hale's story contract **"Drill Press"** (`ActOneDrillPress`) — it arrives after "Mk1 Receiver" with the blueprint attached (claim once; old saves get it automatically), deliver 2 Drilled Mk1 Receivers → 400 Cells, sell 200, sell-only, Merv line.*
+- [x] **D1e** C — make sure the **CNC Mill is fully hidden** from players (already off the Market 2026-10-22): no blueprint in starter kits, contracts or Mail; saves with one placed still load. Small. *2026-11-03: already true; guard test added.*
+- [ ] **D1f** R+V — **bug (Luke's D1 playtest):** Cells carry over between save slots — a new slot starts with the Cells the player had in the last slot played. Each slot must keep its own Cells (new slot = starting Cells). Tests.
+- [ ] **D1g** V — **bug (Luke's D1 playtest):** the Generator, E-Forge and Terminal don't face the player when placed, and there's no way to see which side is the front while rotating. Place facing the player; show a front arrow / marker on the ghost while rotating (all machines).
 - [ ] **Luke:** D1 playtest + tune (feel, depth, scoring).
 
 ### D2 Item stat cards
@@ -58,13 +60,13 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [ ] **D3a** S — spec: the four item types (**Machine Blueprint, Part Drawing, Print File, Upgrade Chip** — names locked) with icons; **machine inventory** (how many chip slots, put in / take out, chips never used up); the Terminal Market layout (locked direction: category list on the left, item list with icons, details panel with a **spinning 3D view for raw materials and components only**, lock reason "Unlocks from: …", "For my machines" filter, Buy and Sell share the categories). Writes into [[AI & Game Workspace/Game Design/First Gun Spec]] (item types, chips) and [[AI & Game Workspace/Game Design/UI & Screens]] (Market). Luke present.
 - [ ] **D3b** C+R — an item **category** on every item row (existing blueprints → Machine Blueprint, mill templates → Part Drawing); saved ids unchanged. Tests.
 - [ ] **D3c** R+V — machine inventory with chip slots: put a chip in / take it out, a chip unlocks what its machine can make; saves keep installed chips. Tests.
-- [ ] **D3d** V — Market rework (functional, existing kit style): category list, item list with icons, details panel with the 3D view, lock reasons, filter. A+ styling comes in L.
+- [ ] **D3d** V — Market rework (functional, existing kit style): category list, item list with icons, details panel with the 3D view, lock reasons, filter. A+ styling comes in L. *Luke's D1 playtest: the Terminal is too cramped — text and buttons spill out the sides and some buttons are redundant. Fix the layout here (room for text, drop duplicates).*
 - [ ] **Luke:** D3 playtest (Market and chip slots).
 
 ### D4 E-Forge rework → Round Stock
 - [ ] **D4a** S — E-Forge rework spec: pick an output (Billet always; **Round Stock** with the Uncommon E-Forge chip installed; Wire and Sheet listed as locked "coming later"), cost and time per output, the chip's name. Short; Luke present.
-- [ ] **D4b** R+C — E-Forge outputs gated by installed chip; `RoundStock` item; the Uncommon E-Forge upgrade chip item; attach the chip as the reward of "Drilled Blanks" (+ grant to saves that already finished it); new contract **"Round Stock"** (deliver round stock → Lathe blueprint). Tests.
-- [ ] **D4c** V — E-Forge panel: output picker (locked outputs show the chip they need) + its chip slot.
+- [ ] **D4b** R+C — E-Forge outputs gated by installed chip; `RoundStock` item; the Uncommon E-Forge upgrade chip item; attach the chip as the reward of "Drill Press" (`ActOneDrillPress`) (+ grant to saves that already finished it); new contract **"Round Stock"** (deliver round stock → Lathe blueprint). Tests.
+- [ ] **D4c** V — E-Forge panel: output picker (locked outputs show the chip they need) + its chip slot. *Luke's D1 playtest: item icons in the E-Forge have no quantity marker (can't tell a slot holds 2) — add the count badge.*
 - [ ] **Luke:** D4 playtest.
 
 ### D5 Lathe → Mk1 Barrel
