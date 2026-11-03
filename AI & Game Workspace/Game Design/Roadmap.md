@@ -62,7 +62,7 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 
 ### D3 Item types, machine inventory, upgrade chips, Market categories
 - [x] **D3a** S — spec: the four item types (**Machine Blueprint, Part Drawing, Print File, Upgrade Chip** — names locked) with icons; **machine inventory** (how many chip slots, put in / take out, chips never used up); the Terminal Market layout (locked direction: category list on the left, item list with icons, details panel with a **spinning 3D view for raw materials and components only**, lock reason "Unlocks from: …", "For my machines" filter, Buy and Sell share the categories). Writes into [[AI & Game Workspace/Game Design/First Gun Spec]] (item types, chips) and [[AI & Game Workspace/Game Design/UI & Screens]] (Market). Luke present.
-- [ ] **D3b** C+R — an item **category** on every item row (existing blueprints → Machine Blueprint, mill templates → Part Drawing); saved ids unchanged. Tests.
+- [x] **D3b** C+R — an item **category** on every item row (existing blueprints → Machine Blueprint, mill templates → Part Drawing); saved ids unchanged. Tests.
 - [ ] **D3c** R+V — machine inventory with chip slots: put a chip in / take it out, a chip unlocks what its machine can make; saves keep installed chips. Tests.
 - [ ] **D3d** V — Market rework (functional, existing kit style): category list, item list with icons, details panel with the 3D view, lock reasons, filter. A+ styling comes in L. *Luke's D1 playtest: the Terminal is too cramped — text and buttons spill out the sides and some buttons are redundant. Fix the layout here (room for text, drop duplicates).*
 - [ ] **Luke:** D3 playtest (Market and chip slots).
