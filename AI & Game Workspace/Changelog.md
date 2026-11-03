@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-03 `6438476` Backpack stat cards: hand-made parts show each machine step with its score, rarity change and rarity added (D2a2)
 - 2026-11-03 `cebb3f4` Drilling can raise a part's rarity by at most 2 ranks (a Common blank drills to Rare at best)
 - 2026-11-03 `282afa8` Hand-made parts now keep a saved log of each machine step (score, rarity, rarity gained) for the coming stat cards (D2a1)
 - 2026-11-03 `1541f50` Bench Mill's FRONT marker now sits on its operator side while placing (follows the model's turn)

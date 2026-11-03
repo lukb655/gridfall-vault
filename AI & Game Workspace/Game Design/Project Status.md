@@ -40,7 +40,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
 | **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Studio-tested** (Luke, 2026-11-03) | Blueprint arrives attached to Rosie's "Drill Press" mail; deliver 2 → 400 Cells, sells for 200 (D1d done). Bugs found: D1f (HUD showed the last slot's Cells — fixed 2026-11-03, waiting on Luke), D1g (placement facing — fixed 2026-11-03, waiting on Luke). |
-| **Item process history (D2a1)** — every hand-made part keeps a log of each machine step (machine, drawing, score, rarity, rarity added), saved on the item | **Implemented** (offline-tested) | Nothing to see yet: the backpack stat card is D2a2. |
+| **Item stat cards (D2a1–2)** — every hand-made part keeps a log of each machine step (machine, drawing, score, rarity, rarity added), saved on the item; **Stat card** in the backpack shows it. Drilling lifts rarity at most 2 ranks. | **Implemented** (rules offline-tested) | Waiting on Luke's D2a playtest. |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)
