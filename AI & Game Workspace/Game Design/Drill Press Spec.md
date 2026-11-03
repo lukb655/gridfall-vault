@@ -111,7 +111,7 @@ Benchtop drill press, same futuristic-industrial style as the Bench Mill. Named 
 
 ## Answered (Luke, 2026-10-21)
 1. Blueprint attached to the email, claim once, then place. Not in the shop.
-2. No cap: drilling can raise rarity. Add rarity points / per-item stat cards so players see what each process added.
+2. No cap: drilling can raise rarity — **but at most 2 ranks per step** (2026-11-03: a Common blank drills to Rare at best; Epic+ needs finishing). Add rarity points / per-item stat cards so players see what each process added.
 3. Table locks while the bit is down.
 4. Names should be a little recognisable → **Rosie Hale**.
 Also raised: machine placement should be limited by **level or something like it (maybe not XP)** — see Roadmap.
