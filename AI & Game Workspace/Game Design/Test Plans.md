@@ -17,24 +17,24 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ---
 
 ## D2a — Item stat cards + drilling rarity limit (2026-11-03) — 8 minutes
-- [ ] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
-- [ ] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.
-- [ ] Drill that receiver on the Drill Press → open the Drilled Mk1 Receiver's card → **two rows**: the Bench Mill row first, then **DRILL PRESS · T-03**, its score, **(blank's rarity) → (new rarity)**.
-- [ ] Drill a **Common** receiver really cleanly (Dev panel: **+2 Mk1 Receiver (Common)**, then drill well, or the **Drill robot: clean holes**) → it comes out **Rare at best**, never Epic or Legendary.
-- [ ] Controller: on a part, **Y** opens the card, **B** closes the card (the Inventory stays open), **B** again closes the Inventory.
-- [ ] Touch: tap the slot → tap **Stat card** → tap **✕**.
-- [ ] Old parts (made before today) and Dev-panel receivers → no Stat card button (nothing logged).
-- [ ] Metal Billet, Scrap Metal and blueprints → no Stat card button.
+- [x] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
+- [x] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.
+- [x] Drill that receiver on the Drill Press → open the Drilled Mk1 Receiver's card → **two rows**: the Bench Mill row first, then **DRILL PRESS · T-03**, its score, **(blank's rarity) → (new rarity)**.
+- [x] Drill a **Common** receiver really cleanly (Dev panel: **+2 Mk1 Receiver (Common)**, then drill well, or the **Drill robot: clean holes**) → it comes out **Rare at best**, never Epic or Legendary.
+- [x] Controller: on a part, **Y** opens the card, **B** closes the card (the Inventory stays open), **B** again closes the Inventory.
+- [x] Touch: tap the slot → tap **Stat card** → tap **✕**.
+- [x] Old parts (made before today) and Dev-panel receivers → no Stat card button (nothing logged).
+- [x] Metal Billet, Scrap Metal and blueprints → no Stat card button.
 
 ---
 
 ## D1g — Machines face you when placed + front marker (2026-11-03) — 5 minutes
-- [ ] Inventory → a Generator / E-Forge / Terminal blueprint → **Place** → the ghost has an orange **FRONT** stripe on one side and an orange **chevron** on the floor pointing away from it, on the side toward you.
-- [ ] Walk around the ghost (or move the aim to the other side of you) → it turns so the FRONT side keeps facing you; the info line says **"Facing you (rotate to turn it)"**.
-- [ ] Press **R** / **X** (gamepad) / **Rotate** (touch) → it turns a quarter each press and stops following you; the info line shows **Rotation N°**; the stripe and chevron turn with it.
-- [ ] Place it → the real machine's front (E-Forge door, Generator panel, Terminal screen) is on the side the stripe was on.
-- [ ] Reorganize Shop → pick a machine up → stripe + chevron show its current front; rotating moves them; drop → front matches.
-- [ ] Bench Mill and Drill Press: same check (operator side = FRONT).
+- [x] Inventory → a Generator / E-Forge / Terminal blueprint → **Place** → the ghost has an orange **FRONT** stripe on one side and an orange **chevron** on the floor pointing away from it, on the side toward you.
+- [x] Walk around the ghost (or move the aim to the other side of you) → it turns so the FRONT side keeps facing you; the info line says **"Facing you (rotate to turn it)"**.
+- [x] Press **R** / **X** (gamepad) / **Rotate** (touch) → it turns a quarter each press and stops following you; the info line shows **Rotation N°**; the stripe and chevron turn with it.
+- [x] Place it → the real machine's front (E-Forge door, Generator panel, Terminal screen) is on the side the stripe was on.
+- [x] Reorganize Shop → pick a machine up → stripe + chevron show its current front; rotating moves them; drop → front matches.
+- [x] Bench Mill and Drill Press: same check (operator side = FRONT).
 
 ---
 
