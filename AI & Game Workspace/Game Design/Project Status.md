@@ -39,7 +39,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
-| **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Studio-tested** (Luke, 2026-11-03) | Blueprint arrives attached to Rosie's "Drill Press" mail; deliver 2 → 400 Cells, sells for 200 (D1d done). Bugs found: D1f (Cells shared between slots), D1g (placement facing). |
+| **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Studio-tested** (Luke, 2026-11-03) | Blueprint arrives attached to Rosie's "Drill Press" mail; deliver 2 → 400 Cells, sells for 200 (D1d done). Bugs found: D1f (HUD showed the last slot's Cells — fixed 2026-11-03, waiting on Luke), D1g (placement facing). |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)
