@@ -47,23 +47,31 @@ The E-Forge smelts **Scrap Metal** into different raw materials. One machine, pi
 
 Luke used the name **Round Stock** (not bar stock). Printer material **Nylon Filament** (`NylonFilament`) is bought in the Market, not smelted.
 
-## Item types (names locked 2026-10-22)
-Every item gets a type so players can tell them apart at a glance and the Market can sort by it. Icons are *proposals*.
+## Item types (names locked 2026-10-22; icons locked D3a 2026-11-03)
+Every item gets a type so players can tell them apart at a glance and the Market can sort by it. Icons are flat 2D Stencil Plate icons (cream plate, charcoal line art, rarity colour as a stripe), built in D3d.
 
-| Type | What it does | Icon (*proposal*) |
-|---|---|---|
-| **Machine Blueprint** | Places a machine in your shop (today's blueprints) | rolled blue sheet |
-| **Part Drawing** | Lets a machine (mill, drill, lathe) make a part (today's templates T-01…) | folded technical drawing |
-| **Print File** | Lets the FDM Printer make a part | memory card |
-| **Upgrade Chip** | Upgrades a machine while installed; has a rarity | floppy disk |
+| Type | What it does | Icon | Saved `category` (D3b) | Used up? |
+|---|---|---|---|---|
+| **Machine Blueprint** | Places a machine in your shop (today's blueprints) | rolled blue sheet | `Blueprint` (unchanged) | No: placing uses it, removing gives it back |
+| **Part Drawing** | Lets a mill, drill press or lathe make a part (today's templates T-01…) | folded technical drawing | `PartDrawing` | No: owned for good |
+| **Print File** | Lets the FDM Printer make a part | memory card | `PrintFile` | No: owned for good |
+| **Upgrade Chip** | Upgrades one machine while installed; has a rarity | floppy disk, label in its rarity colour | `UpgradeChip` | No: never used up |
 
-Other types the Market sorts by: Raw Materials, Weapon Parts, Ammo (and later Armor, Explosives, …).
+Other types the Market sorts by: Raw Materials (`Material`), Weapon Parts (`Component`), Ammo (and later Armor, Explosives, …). Saved item ids never change; D3b only adds the category field.
 
-## Upgrade chips + machine inventory (locked 2026-10-22)
+## Upgrade chips + machine inventory (locked 2026-10-22; slots locked D3a 2026-11-03)
 - Machine upgrades are **floppy-disk-style chips with a rarity**. The first is **Uncommon** and unlocks Round Stock at the E-Forge.
-- Chips are **never used up.** Each machine has its own **small inventory**: put a chip in to upgrade it, take it out to move it. *Proposal:* number of slots per machine decided in D3a.
+- **One chip slot per machine** (Luke, D3a). More slots may come with later machine tiers — not in Phase 1.
+- **Each chip names the machine type it fits** (an E-Forge chip only goes in an E-Forge). Wrong machine → the slot greys it out with "Fits: E-Forge".
+- **No stacking:** a chip's effect counts once. A spare copy can go in a **second machine of the same type**.
+- **Put in / take out at the machine** (Luke, D3a): the machine's prompt gets a **Chips** option → small panel with the slot + your backpack's chips that fit. Pick one → installed; slot full → it **swaps** (old chip back to the backpack). **Take out** → back to the backpack; backpack full → refused with "Backpack full". Controller-first: one button opens the panel, D-pad picks, A installs, X takes out.
+- **Chips are never used up** and stay installed when the machine is moved (Reorganize Shop). Removing the machine returns its chip to the backpack along with the blueprint.
+- **What a chip does is data** on the chip row: `fitsMachine`, plus `unlocks` (outputs or recipes the machine can now make) and later stat boosts. The server checks the installed chip every time the machine starts a job.
+- **Saves** store the installed chip on the placed machine (chip uid + item id). A chip taken out mid-job: the running job finishes; the next one checks again.
+- **Selling chips:** chips can't be sold in Phase 1 (a story chip sold by mistake would block Act 1). Revisit when chips drop from raids.
+- Machines with no chips yet show the slot as empty with "No chips for this machine yet".
 
-## Terminal Market (direction locked 2026-10-22; detail in D3a → [[AI & Game Workspace/Game Design/UI & Screens]])
+## Terminal Market (direction locked 2026-10-22; full layout specced in D3a → [[AI & Game Workspace/Game Design/UI & Screens]] §7)
 - **Category list on the left:** Raw Materials · Weapon Parts · Ammo · Machine Blueprints · Part Drawings · Print Files · Upgrade Chips. A new item type later = a new category, no redesign.
 - **Item list with icons** on the right: icon, name, rarity colour, price, 🔒 "Unlocks from: <contract>" when locked.
 - **Details panel:** what it does, which machine uses it, stat card for parts. **Raw materials and components get a slowly spinning 3D view** (a ViewportFrame); prints, blueprints, drawings and chips show their icon.

@@ -38,6 +38,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **E-Forge rework:** smelt scrap into raw materials — Billet, **Round Stock**, later Wire and Sheet — unlocked by machine upgrades.
 - **Upgrade chips:** floppy-disk chips with rarity; the first is **Uncommon** (Round Stock), earned by delivering drilled receivers, followed by a Round Stock contract. Chips are never used up; each machine has an inventory to put them in and take them out.
 - **Item types:** Machine Blueprint, Part Drawing, Print File, Upgrade Chip.
+- **D3a (Luke, 2026-11-03):** **one chip slot per machine**; a chip fits one machine type and counts once (no stacking); chips are put in / taken out **at the machine** (Chips option, swap returns the old one); chips can't be sold in Phase 1; item-type icons locked (rolled blue sheet, folded drawing, memory card, floppy disk); Market = Buy/Sell toggle + 3 columns (categories · item list · details), locked items stay listed with "Unlocks from". Detail: [[AI & Game Workspace/Game Design/First Gun Spec]], [[AI & Game Workspace/Game Design/UI & Screens]] §7.
 - **Terminal Market:** category list + item list with icons; details with a spinning 3D view for raw materials and components (not prints).
 - **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
 - **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
@@ -145,7 +146,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **3 save slots**, plus a **safety autosave every 5 minutes and whenever a machine is placed** (2026-10-18).
 - **Tutorial** for controls and the basic idea, replacing contracts as the starting direction (2026-10-18); **led by Merv** from the first second (2026-10-19).
 - **Confirm boxes only for destructive actions:** Play, Load and New never ask; Delete (and saving over another filled slot) shows a big red CONFIRM (2026-10-19).
-- Terminal UI is good for now; refine later (2026-10-18).
+- Terminal UI is good for now; refine later (2026-10-18). Market layout specced in D3a (2026-11-03).
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 
 ## Workflow

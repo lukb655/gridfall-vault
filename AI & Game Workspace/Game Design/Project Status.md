@@ -41,6 +41,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | HUD A+ "Stencil Plate": side bar (Inventory + Build), multi-bar (power gauge, Cells, gear), contract card | Studio-tested before the restore | Square corners until the 3 sprite ids are in `Theme.SPRITES` (Roadmap L6). |
 | **Drill Press (D1a–c)** — code-built model, vise, spindle, quill feed, hole marks, depth stop; scored server job (T-03: 1 Mk1 Receiver → Drilled Mk1 Receiver or Scrapped Part) with the Bench Mill's finish reveal | **Studio-tested** (Luke, 2026-11-03) | Blueprint arrives attached to Rosie's "Drill Press" mail; deliver 2 → 400 Cells, sells for 200 (D1d done). Bugs found: D1f (HUD showed the last slot's Cells — fixed 2026-11-03, waiting on Luke), D1g (placement facing — fixed 2026-11-03, waiting on Luke). |
 | **Item stat cards (D2a1–2)** — every hand-made part keeps a log of each machine step (machine, drawing, score, rarity, rarity added), saved on the item; **Stat card** in the backpack shows it. Drilling lifts rarity at most 2 ranks. | **Implemented** (rules offline-tested) | Waiting on Luke's D2a playtest. |
+| **Item types, chip slots, Market layout (D3a)** — spec only: 4 item types + icons, 1 chip slot per machine (installed at the machine), 3-column Market with lock reasons and "For my machines" | **Specced** | Next: D3b (item categories in data). |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)
