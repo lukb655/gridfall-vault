@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-03 `77d6bc6` New machines turn to face you while placing, with an orange FRONT stripe and floor arrow showing the front (D1g)
 - 2026-11-03 `f6daf97` New save slots show their own Cells: the HUD now follows the new slot's balance instead of freezing on the last slot's (D1f)
 - 2026-11-03 `6000f5f` Drill Press chain checked done (D1d, D1e): add a test that keeps the CNC hidden; log playtest bugs in the Roadmap
 - 2026-10-22 `ff8d25d` Drill Press runs a real scored job: pick T-03, drill the marked holes with a depth stop, hold Finish for the Bench Mill's reveal (Drilled Mk1 Receiver or Scrapped Part)

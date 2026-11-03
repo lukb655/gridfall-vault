@@ -51,7 +51,8 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [x] **D1e** C — make sure the **CNC Mill is fully hidden** from players (already off the Market 2026-10-22): no blueprint in starter kits, contracts or Mail; saves with one placed still load. Small. *2026-11-03: already true; guard test added.*
 - [x] **D1f** R+V — **bug (Luke's D1 playtest):** Cells carry over between save slots — a new slot starts with the Cells the player had in the last slot played. Each slot must keep its own Cells (new slot = starting Cells). Tests. *2026-11-03: saves were already separate; the HUD's Cells number kept watching the old slot's leaderboard value. Fixed in `HudBar`; slot test added.*
 - [ ] **Luke:** playtest D1f ([[AI & Game Workspace/Game Design/Test Plans]] → D1f).
-- [ ] **D1g** V — **bug (Luke's D1 playtest):** the Generator, E-Forge and Terminal don't face the player when placed, and there's no way to see which side is the front while rotating. Place facing the player; show a front arrow / marker on the ghost while rotating (all machines).
+- [x] **D1g** V — **bug (Luke's D1 playtest):** the Generator, E-Forge and Terminal don't face the player when placed, and there's no way to see which side is the front while rotating. Place facing the player; show a front arrow / marker on the ghost while rotating (all machines). *2026-11-03: the ghost turns to face you until you press Rotate (then it's manual); orange FRONT stripe on its front face + a chevron on the floor in front, in Place and Reorganize Shop. `BuildController` only.*
+- [ ] **Luke:** playtest D1g ([[AI & Game Workspace/Game Design/Test Plans]] → D1g).
 - [ ] **Luke:** D1 playtest + tune (feel, depth, scoring).
 
 ### D2 Item stat cards

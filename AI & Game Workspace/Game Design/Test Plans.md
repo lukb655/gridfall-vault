@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## D1g — Machines face you when placed + front marker (2026-11-03) — 5 minutes
+- [ ] Inventory → a Generator / E-Forge / Terminal blueprint → **Place** → the ghost has an orange **FRONT** stripe on one side and an orange **chevron** on the floor pointing away from it, on the side toward you.
+- [ ] Walk around the ghost (or move the aim to the other side of you) → it turns so the FRONT side keeps facing you; the info line says **"Facing you (rotate to turn it)"**.
+- [ ] Press **R** / **X** (gamepad) / **Rotate** (touch) → it turns a quarter each press and stops following you; the info line shows **Rotation N°**; the stripe and chevron turn with it.
+- [ ] Place it → the real machine's front (E-Forge door, Generator panel, Terminal screen) is on the side the stripe was on.
+- [ ] Reorganize Shop → pick a machine up → stripe + chevron show its current front; rotating moves them; drop → front matches.
+- [ ] Bench Mill and Drill Press: same check (operator side = FRONT).
+
+---
+
 ## D1f — Each save slot keeps its own Cells (2026-11-03) — 4 minutes
 - [ ] Load a slot, spend or earn Cells so it isn't 1,000 (Dev panel **+200 Cells**) → the top-centre bar shows the new amount.
 - [ ] Player menu → Saves → **New** in an empty slot → the top-centre bar shows **1,000** Cells, not the old slot's amount.
