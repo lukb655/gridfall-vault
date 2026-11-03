@@ -80,6 +80,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
+- **Item stat card data (D2a1, 2026-11-03):** each hand-made part keeps up to 12 process steps (machine, drawing, score, rarity, input rarity); **"rarity points added" = rarity ranks gained in that step** (raw stock counts as Common, never below 0).
 - **All materials are bought** at the Terminal Market; no gathering, no resource nodes (2026-10-17, reaffirmed 2026-10-19). Supply crates hold extras, not bulk materials (*proposal* for contents).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).

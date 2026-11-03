@@ -56,7 +56,8 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [ ] **Luke:** D1 playtest + tune (feel, depth, scoring).
 
 ### D2 Item stat cards
-- [ ] **D2a** R+V — every component remembers each process (mill, drill, lathe, print…) with its score and the rarity points it added; viewable from the backpack like the mill's finish card. Needed before the Assembly Bench turns part quality into rifle stats.
+- [x] **D2a1** R — every component remembers each process (mill, drill, lathe, print…) with its score and the rarity points it added: `ItemHistory` (saved as `history` on the item's inventory entry, max 12 steps, cleaned on load), written by the Bench Mill and Drill Press finish; a drilled receiver carries its blank's mill step forward. Tests. *Split from D2a 2026-11-03.*
+- [ ] **D2a2** V — the stat card: open any item from the backpack → its process list (machine, drawing, score, rarity, +points) in the mill's finish-card style; send `history` in the inventory snapshot; items in one stack can differ, so the card is per item. Needed before the Assembly Bench turns part quality into rifle stats.
 
 ### D3 Item types, machine inventory, upgrade chips, Market categories
 - [ ] **D3a** S — spec: the four item types (**Machine Blueprint, Part Drawing, Print File, Upgrade Chip** — names locked) with icons; **machine inventory** (how many chip slots, put in / take out, chips never used up); the Terminal Market layout (locked direction: category list on the left, item list with icons, details panel with a **spinning 3D view for raw materials and components only**, lock reason "Unlocks from: …", "For my machines" filter, Buy and Sell share the categories). Writes into [[AI & Game Workspace/Game Design/First Gun Spec]] (item types, chips) and [[AI & Game Workspace/Game Design/UI & Screens]] (Market). Luke present.
