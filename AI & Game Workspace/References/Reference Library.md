@@ -35,6 +35,7 @@ Agents can't open a canvas — they read the **PNG exports** in `Assets/UI/`.
 | Canvas | Board | Export |
 |---|---|---|
 | **GRIDFALL UI Directions** (2026-10-19) | **A+** = the picked HUD style (A "Stencil Plate" + some of C's flash). A, B "Control Room", C "Hazard Signage" kept for comparison | `Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
+| **E-Forge & Generator Concepts** (2026-11-04) | Picked for the E-Forge + Generator rework: look-at prompts, E-Forge slide-open Operation + Chips panels (models are placeholders) | `Assets/UI/GRIDFALL_EForge_*.png`, `Assets/UI/GRIDFALL_Generator_*.png` — rules in UI & Screens §9 |
 | *GRIDFALL Terminal Mockups* (2026-10-14) | Older Field Unit-era Terminal + Bench Mill HUD | — (Terminal layout only; its colours and rounded style are retired) |
 
 UI sprites for Roblox (white, tint with `ImageColor3`) live in the game repo's `assets/ui/`: `ui_chamfer_9slice.png` (9-slice, 64 px, 12 px cuts, `SliceCenter` 16,16,48,48), `ui_octagon_glyph.png` (controller button), `ui_hazard_stripe_tile.png` (tile).

@@ -36,6 +36,7 @@ Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, t
 | What's built and tested | [[AI & Game Workspace/Game Design/Project Status]] |
 | Phase 1 design (Mk1 parts, E-Forge outputs, item types, upgrade chips, Act 1 chain) | [[AI & Game Workspace/Game Design/First Gun Spec]] |
 | Decisions | [[AI & Game Workspace/Game Design/Decisions Log]] + the topic page |
+| E-Forge or Generator rework (prompts, panels, slide-open UI) | [[AI & Game Workspace/Game Design/UI & Screens]] §9 **and open** `References/Assets/UI/GRIDFALL_EForge_panels_operation.png` + `GRIDFALL_Generator_prompt_panel.png` |
 | Any UI, HUD, menu, icon | [[AI & Game Workspace/Game Design/UI & Screens]] (Look section) **and open the image** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png` |
 | Merv, story contracts, factions, crates, raids | [[AI & Game Workspace/Game Design/Progression & Campaign]] (the § you need, e.g. §5b Merv) |
 | Bench Mill / machining | [[AI & Game Workspace/Game Design/Bench Mill Spec]] |

@@ -129,6 +129,35 @@ Apps: **Mail** (contracts, history) and **Market**. A **Library** (owned drawing
 ## 8. Machine views
 3D close-ups with a thin HUD, never panels — [[AI & Game Workspace/Game Design/Bench Mill Spec]]. Stats and readouts follow the A+ type and plates.
 
+## 9. Simple machines — E-Forge & Generator (reference picked 2026-11-04, not built)
+Luke picked this UI for the **E-Forge and Generator rework**; models get improved later (this is about prompts and panels). **Use it as the reference when reworking either machine.** Canvas: *E-Forge & Generator Concepts* (Claude Design). Exports in `References/Assets/UI/`:
+
+| Export | Shows |
+|---|---|
+| `GRIDFALL_EForge_prompt_panel.png` / `GRIDFALL_EForge_prompt_chips.png` | Look-at prompts on the E-Forge |
+| `GRIDFALL_Generator_prompt_panel.png` / `GRIDFALL_Generator_prompt_fuel.png` | Look-at prompts on the Generator |
+| `GRIDFALL_EForge_panels_operation.png` / `GRIDFALL_EForge_panels_chips.png` | E-Forge slide-open panels |
+
+**Look-at prompts (replace the floating title + stacked prompts):**
+- No floating title. The machine's name is a **stencil decal on the model** (e.g. "E-FORGE" on the cabinet, "GENERATOR" on the tank).
+- Each action lives on **one part** of the model, and its prompt shows **only while the player aims at that part**, in range. One prompt on screen at a time; aim away = nothing.
+  - E-Forge: **interface panel** → Use / Operate; **chip slot** (side) → Chips.
+  - Generator: **control panel** → Start / Stop; **fuel cap** → Hold to Refuel (progress bar in the prompt plate). No chip slot.
+- The aimed part gets an orange outline with corner brackets. Prompt = cream A+ plate, octagon glyph, big verb, small status line under it (e.g. "INTERFACE PANEL · IDLE", "RUNNING · 5 kW OUT").
+- Built-in readouts on the model (chamber temp, fuel gauge, time left) carry state, so the prompt stays short.
+
+**E-Forge panels (slide open like the Terminal, but smaller):**
+- Slide in from the right; the 3D scene stays visible, dimmed. B closes.
+- **Two separate panels side by side:** **Operation** (tabs Smelt / Heat Treat, recipe rows, chamber temp + power draw, progress, batch stepper, START) and **Chips**.
+- Opening from the interface panel focuses Operation; opening from the chip slot focuses Chips (orange header + outline). D-pad left/right switches panel.
+- **Material icons are required:** every recipe row shows the input and output **material icons** (the same icons / still 3D snapshots the Market uses, §7) beside names and counts; the Chips panel shows chip icons. The mockup draws text only — add the icons when building.
+
+**When building, follow the vault over the mockup** (it was drawn before these were checked):
+- Chips panel = **one slot** per machine (D3a), not the three drawn.
+- E-Forge recipes = the real ones (Scrap → Billet; Round Stock with its chip; later Wire, Sheet), not "Alumiscrap".
+- Colours from `Theme.luau` (cream `#E8DFC8`, charcoal `#2B2D2F`), glyph colours per the Rules table (A green, B red, X blue, Y yellow), and the current keys (Use = E; Chips = hold F / Y).
+- Chip names and bonuses in the mockup are placeholders.
+
 ## Design workflow
 1. Mock up on the Claude Design canvas; Luke picks.
 2. **Export a PNG of the picked board into `References/Assets/UI/`** — agents can't open the canvas, only files.

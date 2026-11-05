@@ -148,6 +148,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Confirm boxes only for destructive actions:** Play, Load and New never ask; Delete (and saving over another filled slot) shows a big red CONFIRM (2026-10-19).
 - Terminal UI is good for now; refine later (2026-10-18). Market layout specced in D3a (2026-11-03).
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
+- **E-Forge & Generator rework reference (Luke, 2026-11-04):** use the *E-Forge & Generator Concepts* UI — no floating titles (name decal on the model); **look-at prompts**, one per part, shown only while aiming at it (E-Forge: interface panel → Use, chip slot → Chips; Generator: control panel → Start/Stop, fuel cap → hold Refuel); E-Forge opens a **Terminal-style slide-in, smaller**, with separate **Operation** and **Chips** panels; recipe rows show **material icons**. Models improved later. Detail: [[AI & Game Workspace/Game Design/UI & Screens]] §9.
 
 ## Workflow
 - The vault (`lukb655/gridfall-vault`) is the single source of truth for design; every game commit is logged automatically in [[AI & Game Workspace/Changelog]] (2026-10-21: `STATUS.md` and `docs/CHANGES.md` retired; the Roadmap's ticked boxes show what's next). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
