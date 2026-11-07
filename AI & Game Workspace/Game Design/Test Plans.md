@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## G1 — Controller glyph standard (2026-11-07) — 5 minutes
+- [ ] Controller plugged in: HUD tips (Inventory, Build, power, gear) show **round glossy** A/B/X/Y and a **D-pad cross** with the pressed arm orange.
+- [ ] Start screen, player menu (Saves / Stats / Info / Settings), Bench Mill pause menu and drawing picker: the footer line shows glyphs, not "▲ ▼" text.
+- [ ] Open an E-Forge: the **Chips** button has the D-pad-down glyph; the footer shows LB RB, X, Y, RT, D-pad down, B glyphs.
+- [ ] Tutorial card + top-right tutorial card: control tips show glyphs (e.g. D-pad Up Inventory, Y Place).
+- [ ] Switch to keyboard: glyphs turn into cream key caps / plain text; touch hides them.
+
+---
+
 ## D2a — Item stat cards + drilling rarity limit (2026-11-03) — 8 minutes
 - [x] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
 - [x] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.

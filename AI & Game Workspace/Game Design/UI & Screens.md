@@ -50,7 +50,7 @@ ELI5: the HUD looks like labelled steel plates bolted to a dark control panel in
 Roblox has no CSS `clip-path`, so:
 - **Remove rounding:** set `Theme.RADIUS` and `Theme.RADIUS_PANEL` to `0` and don't add `UICorner` to HUD panels.
 - **Cut corners:** use the 9-slice sprite `ui_chamfer_9slice.png` (white, 64 × 64, 12 px cuts) as an `ImageLabel` with `ScaleType = Slice`, `SliceCenter = Rect.new(16,16,48,48)`, tinted with `ImageColor3`. One sprite gives both charcoal panels and cream plates. Until Luke uploads it, plain square corners are fine. **Never round.**
-- **Glyphs:** `ui_octagon_glyph.png` (white, 64 × 64) tinted per button, with the letter as a `TextLabel` on top.
+- **Glyphs (G1, 2026-11-07):** no sprite — `ControlTip.glyph` draws them from frames (round gloss face buttons, D-pad cross, pills, key caps). Hint lines write `{A} select  {UpDown} choose` and `ControlTip.setText` swaps the tokens for glyphs.
 - **Stripes:** `ui_hazard_stripe_tile.png` (32 × 32) with `ScaleType = Tile`.
 - **Sheen:** a `UIGradient` (rotation 90, white → slightly darker) on plates and panels. **Shadow:** a black frame offset 4 px down at 60–70% transparency behind the panel. **Glow:** a `UIStroke` in orange at high transparency on the power bar.
 - **Font:** the mockup uses Barlow Condensed. In Roblox use a built-in condensed bold face, e.g. `Font.fromEnum(Enum.Font.Oswald)` with `Enum.FontWeight.Bold`. Check it on a TV-size screen.
@@ -144,7 +144,7 @@ Luke picked this UI for the **E-Forge and Generator rework**; models get improve
 - Each action lives on **one part** of the model, and its prompt shows **only while the player aims at that part**, in range. One prompt on screen at a time; aim away = nothing.
   - E-Forge: **interface panel** → Use / Operate; **chip slot** (side) → Chips.
   - Generator: **control panel** → Start / Stop; **fuel cap** → Hold to Refuel (progress bar in the prompt plate). No chip slot.
-- The aimed part gets an orange outline with corner brackets. Prompt = cream A+ plate, octagon glyph, big verb, small status line under it (e.g. "INTERFACE PANEL · IDLE", "RUNNING · 5 kW OUT").
+- The aimed part gets an orange outline with corner brackets. Prompt = cream A+ plate, round controller glyph, big verb, small status line under it (e.g. "INTERFACE PANEL · IDLE", "RUNNING · 5 kW OUT").
 - Built-in readouts on the model (chamber temp, fuel gauge, time left) carry state, so the prompt stays short.
 
 **E-Forge panels (slide open like the Terminal, but smaller):**
