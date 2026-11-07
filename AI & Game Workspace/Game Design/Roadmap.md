@@ -68,7 +68,7 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [x] **Luke:** D3 playtest (Market and chip slots). *Passed 2026-11-07.*
 
 ### D4 E-Forge rework → Round Stock
-- [ ] **D4a** S — E-Forge rework spec: pick an output (Billet always; **Round Stock** with the Uncommon E-Forge chip installed; Wire and Sheet listed as locked "coming later"), cost and time per output, the chip's name. Short; Luke present.
+- [x] **D4a** S — E-Forge rework spec: pick an output (Billet always; **Round Stock** with the Uncommon E-Forge chip installed; Wire and Sheet listed as locked "coming later"), cost and time per output, the chip's name. Short; Luke present. *Done 2026-11-07: both outputs 2 Scrap → 1 in 30 s, always Rare; chip = **Round Die Chip** (`EForgeRoundDieChip`); "Round Stock" contract = deliver 2 → 300 Cells + Lathe blueprint. See [[AI & Game Workspace/Game Design/First Gun Spec]].*
 - [ ] **D4b** R+C — E-Forge outputs gated by installed chip; `RoundStock` item; the Uncommon E-Forge upgrade chip item; attach the chip as the reward of "Drill Press" (`ActOneDrillPress`) (+ grant to saves that already finished it); new contract **"Round Stock"** (deliver round stock → Lathe blueprint). Tests.
 - [ ] **D4c** V — E-Forge panel: output picker (locked outputs show the chip they need) + its chip slot. *Luke's D1 playtest: item icons in the E-Forge have no quantity marker (can't tell a slot holds 2) — add the count badge.*
 - [ ] **Luke:** D4 playtest.

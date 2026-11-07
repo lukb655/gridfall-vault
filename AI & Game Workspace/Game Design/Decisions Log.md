@@ -86,6 +86,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **All materials are bought** at the Terminal Market; no gathering, no resource nodes (2026-10-17, reaffirmed 2026-10-19). Supply crates hold extras, not bulk materials (*proposal* for contents).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).
+- **E-Forge rework (D4a):** Round Stock = 2 Scrap → 1 in 30 s, always Rare, not in the Market; chip named **Round Die Chip** (`EForgeRoundDieChip`, Uncommon); "Round Stock" contract = 2 → 300 Cells + Lathe blueprint. (2026-11-07, Luke)
 - First component **Mk1 Receiver** (`Mk1Receiver`) (2026-10-15).
 - Refined Metal removed for now; id `RefinedMetal` kept. Iron Ore removed (2026-10-14/17).
 - Materials have one fixed rarity per type; only components and products have their own rarity (2026-10-14).
