@@ -81,7 +81,7 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 
 ### D5 Lathe → Mk1 Barrel
 - [x] **D5a** S — Lathe spec section (camera, controls, the profile drawing, what "clean" means). Input is **Round Stock**. Short, Luke present. *Done 2026-11-07: side camera, left stick = carriage + tool in/out, 40-slice T-04 profile, mill scoring + surface finish (chatter rings). See [[AI & Game Workspace/Game Design/First Gun Spec]] → Lathe.*
-- [ ] **D5b** R — turn engine: the bar is a row of radius cells along its length; the drawing is a target profile; same accuracy / overcut / scrap rules as the mill. Template **T-04** (Mk1 Barrel). Tests.
+- [x] **D5b** R — turn engine: the bar is a row of radius cells along its length; the drawing is a target profile; same accuracy / overcut / scrap rules as the mill. Template **T-04** (Mk1 Barrel). Tests. *Done 2026-11-07: `Shared/LatheRules` (40 slices × whole radius cells; tool tip cuts a slice to `ceil(y − 0.5)`; scoring/finish/scrap reuse `MachiningRules`); finish = last pass that removed metal (≤ clean feed and feed change ≤ `lathe.jerkLimit` 3 cells/s per sample, TBD); `LatheTool` (width 1.2) + `MachiningConfig.lathe`; T-04 `Mk1Barrel` drawing (stock radius 8, kept out of `Templates.order` until D5c/D5d). 12 tests.*
 - [ ] **D5c** V — code-built Lathe model + 3D view (spinning stock, carriage on two axes) + server session + finish reveal.
 - [ ] **D5d** C — `Mk1Barrel`, Lathe blueprint wired as the "Round Stock" reward, contract **"Barrel Run"** (→ FDM Printer blueprint), prices, Merv lines.
 - [ ] **Luke:** D5 playtest + tune.

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-07 `9866ed5` Add the Lathe turn engine and the T-04 Mk1 Barrel drawing (D5b)
 - 2026-11-07 `6cc1d87` Inventory opens from a new backpack tile on the top bar next to the settings gear; the side Inventory button is gone
 - 2026-11-07 `308300e` Terminal, Inventory, start screen, settings, info and tutorial buttons use the glossy button kit; the last text control hints are drawn as controller glyphs
 - 2026-11-07 `541e9a1` One glossy button kit for every machine panel: shine, bevel, hover / press / selected looks and the controller glyph on the left (E-Forge, Chips, Drill Press, Bench Mill)
