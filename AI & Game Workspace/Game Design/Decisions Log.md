@@ -87,6 +87,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).
 - **E-Forge rework (D4a):** Round Stock = 2 Scrap → 1 in 30 s, always Rare, not in the Market; chip named **Round Die Chip** (`EForgeRoundDieChip`, Uncommon); "Round Stock" contract = 2 → 300 Cells + Lathe blueprint. (2026-11-07, Luke)
+- Chips get their **own letter**, "Upgrade Chips" (Rosie, after "Drill Press"; the chip is attached, claiming it finishes the letter) — not bundled with the Drill Press reward (2026-11-07, Luke).
 - First component **Mk1 Receiver** (`Mk1Receiver`) (2026-10-15).
 - Refined Metal removed for now; id `RefinedMetal` kept. Iron Ore removed (2026-10-14/17).
 - Materials have one fixed rarity per type; only components and products have their own rarity (2026-10-14).
@@ -136,6 +137,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 
 ## UI
 - **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
+- Terminal **Mail** simplified: full screen, INBOX / OLD MAIL tabs, bigger condensed headings, buttons kept inside the screen (2026-11-07, Luke).
 - **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
 - **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).

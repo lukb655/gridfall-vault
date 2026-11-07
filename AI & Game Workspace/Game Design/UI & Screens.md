@@ -100,7 +100,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - Select it to open a bigger panel in the same style: each generator with its gas, each machine drawing power.
 
 ## 7. Terminal — Market layout specced (D3a, 2026-11-03)
-Apps: **Mail** (contracts, history) and **Market**. A **Library** (owned drawings, files, chips) later if needed. The Terminal keeps its in-world green-screen look; D3d builds the layout with the existing kit, A+ styling comes in Phase 4 (L chunks).
+Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type): full screen; left = **INBOX / OLD MAIL** tabs (LB / RB) and the letters (big subject, sender, READY/DONE/ATTACHMENT tag); INBOX = open contracts + finished letters with an unclaimed attachment; right = the letter (large subject, From, body, BRING / PAYS / ATTACHED headings) with DELIVER and CLAIM side by side at the bottom, inside the glass. A **Library** (owned drawings, files, chips) later if needed. The Terminal keeps its in-world green-screen look; D3d builds the layout with the existing kit, A+ styling comes in Phase 4 (L chunks).
 
 ### Market layout (three columns, fills the Terminal screen)
 ```

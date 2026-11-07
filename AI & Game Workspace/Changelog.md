@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-07 `1db84ba` Chips get their own Upgrade Chips letter (no longer the Drill Press reward); Mail is full screen with Inbox / Old Mail tabs, bigger text and buttons that stay on screen
 - 2026-11-07 `9ccf4f4` E-Forge makes Round Stock with the new Round Die Chip; Drill Press contract pays the chip (old saves claim it in Mail); new Round Stock contract
 - 2026-11-07 `c142b0b` Market: drop the For my machines button and Scrap Metal x4, hide locked categories, pin Materials and Blueprints on top
 - 2026-11-07 `100a398` Rebuild the Terminal Market: categories, item list, details with 3D view, lock reasons, filter and buy quantity
