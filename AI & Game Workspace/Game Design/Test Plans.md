@@ -16,16 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D3d — Terminal Market rework (2026-11-07) — 8 minutes
-- [ ] Log in at the Terminal → **MARKET** → it fills the whole screen: top **BUY | SELL**, **[ ] FOR MY MACHINES**, your Cells, **< BACK**. No text spills out of any box.
-- [ ] Left: 7 categories (Raw Materials … Upgrade Chips). Empty ones (Ammo, Print Files, Upgrade Chips) are **dimmed but still there**.
-- [ ] **Raw Materials** → Scrap Metal x4, Scrap Metal, Metal Billet, each with icon, rarity stripe and price. Pick one → right side: **slowly spinning 3D view**, name, rarity, **Used by:**, a line of what it does.
-- [ ] Press **+** a few times → button reads **BUY <total> CELLS**; buy → Cells drop by the total and that many land in the backpack. Can't go past what you can afford (max 10).
-- [ ] **Machine Blueprints** → Bench Mill / Generator / E-Forge with prices; **Drill Press Blueprint** greyed with 🔒 **Unlocks from: Drill Press** (or **MAIL** once that contract is done). Details show a big icon, not a 3D view.
+## D3d — Terminal Market rework (2026-11-07, updated same day) — 8 minutes
+- [ ] Log in at the Terminal → **MARKET** → it fills the whole screen: top **BUY | SELL**, your Cells, **< BACK**. No filter button. No text spills out of any box.
+- [ ] Left: **Raw Materials** then **Machine Blueprints** on top, then Weapon Parts / Part Drawings. **Ammo, Print Files, Upgrade Chips are not shown** (nothing unlocked in them).
+- [ ] **Raw Materials** → Scrap Metal and Metal Billet only (**no Scrap Metal x4**), each with icon, rarity stripe and price. Pick one → right side: **slowly spinning 3D view**, name, rarity, **Used by:**, a line of what it does.
+- [ ] Scrap Metal, press **+** three times → **BUY 20 CELLS**; buy → 4 scrap in one backpack slot. Can't go past what you can afford (max 10).
+- [ ] **Machine Blueprints** → Bench Mill / Generator / E-Forge with prices; **Drill Press Blueprint** greyed with 🔒 **Unlocks from: Drill Press** (or **MAIL** once done). Details show a big icon, not a 3D view.
 - [ ] **Part Drawings** → T-01 **OWNED**; later drawings 🔒 with their contract until done.
-- [ ] **SELL** → same categories; only what you hold. Pick Mk1 Receiver → "You hold: …" by rarity, stepper, **SELL 3 FOR …** works.
-- [ ] **FOR MY MACHINES** on → only items your placed machines use (e.g. Scrap with an E-Forge placed). Log out, back in → still on. Settings page doesn't show it as a row.
-- [ ] Controller: **LB/RB** switch Buy/Sell, **Y** toggles the filter, D-pad up/down in a column and left/right between columns, **A** buys/sells, **B** back to the desktop.
+- [ ] **SELL** → only categories you hold something in. Pick Mk1 Receiver → "You hold: …" by rarity, stepper, **SELL 3 FOR …** works.
+- [ ] Controller: **LB/RB** switch Buy/Sell, D-pad up/down in a column and left/right between columns, **A** buys/sells, **B** back to the desktop.
 - [ ] Touch: rows and **− / +** are easy to tap; the item list scrolls by drag.
 - [ ] Mail still looks as before (title row, < DESKTOP).
 

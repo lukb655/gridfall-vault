@@ -104,26 +104,26 @@ Apps: **Mail** (contracts, history) and **Market**. A **Library** (owned drawing
 
 ### Market layout (three columns, fills the Terminal screen)
 ```
-[ BUY | SELL ]                 [ For my machines ☐ ]      Cells 1,240
+[ BUY | SELL ]                                            Cells 1,240
 ┌ Categories ┐┌ Items ─────────────────┐┌ Details ───────────────┐
-│ Raw Mat.   ││ ▣ Scrap Metal   5  ×4  ││  [ spinning 3D view ]   │
-│ Weapon Pts ││ ▣ Metal Billet 25      ││  Metal Billet  COMMON   │
-│ Ammo       ││ ▣ Round Stock 🔒       ││  Used by: Bench Mill    │
-│ Blueprints ││   Unlocks from: …      ││  What it does: …        │
-│ Drawings   ││                        ││  [qty − 1 +]  [ BUY 25 ]│
-│ Print Files││                        ││                         │
-│ Chips      ││                        ││                         │
+│ Raw Mat.   ││ ▣ Scrap Metal   5      ││  [ spinning 3D view ]   │
+│ Blueprints ││ ▣ Metal Billet 25      ││  Metal Billet  COMMON   │
+│ Weapon Pts ││ ▣ Round Stock 🔒       ││  Used by: Bench Mill    │
+│ Drawings   ││   Unlocks from: …      ││  What it does: …        │
+│            ││                        ││  [qty − 1 +]  [ BUY 25 ]│
+│            ││                        ││                         │
+│            ││                        ││                         │
 └────────────┘└────────────────────────┘└─────────────────────────┘
 ```
-- **Top bar:** Buy / Sell toggle (same categories in both), **For my machines** filter, your Cells. Nothing else up there (D1 playtest: drop duplicate buttons).
-- **Categories (left, ~20% width):** Raw Materials · Weapon Parts · Ammo · Machine Blueprints · Part Drawings · Print Files · Upgrade Chips. A category with nothing in it (this mode + filter) is shown dimmed, not hidden, so the list never jumps. New item type later = one more row.
+- **Top bar:** Buy / Sell toggle (same categories in both), your Cells, a small < BACK. Nothing else up there (D1 playtest: drop duplicate buttons; filter removed 2026-11-07).
+- **Categories (left, ~20% width):** **Raw Materials and Machine Blueprints pinned on top**, then Weapon Parts · Ammo · Part Drawings · Print Files · Upgrade Chips. A category stays **hidden until it holds something that isn't locked** (Luke 2026-11-07, replaces "dimmed, not hidden"). New item type later = one more row.
 - **Item list (middle, ~40%):** one row per offer: icon (type icon, or a still snapshot of the 3D model for materials/parts), name, rarity colour stripe, price (Buy) or "you get N each" + how many you hold (Sell). **Locked rows** stay in the list, greyed, with 🔒 **"Unlocks from: <contract name>"** under the name. Owned-for-good items (drawings, files) show **OWNED** instead of a price.
 - **Details (right, ~40%):** **slowly spinning 3D view (ViewportFrame) for raw materials and components only**; blueprints, drawings, print files and chips show their big icon. Then name + rarity, **Used by: <machine>**, one or two lines of what it does, and a **stat card** for hand-made parts (Sell side, from D2a). Bottom: quantity stepper (Buy and Sell) and one big action button with the total (BUY 25 / SELL 3 FOR 36). Locked → button replaced by the unlock reason.
 - **Text never spills:** names wrap to 2 lines then truncate with "…"; prices are right-aligned in a fixed column; every label uses `TextScaled` off with fixed sizes and room to spare (D1 playtest fix).
-- **For my machines:** keeps only items a machine you've placed can use (its input, a drawing/file for it, a chip that fits it), plus Ammo. Off by default; remembered per player.
+- ~~For my machines filter~~ — removed after D3d (Luke 2026-11-07). The server still marks rows `forMine` if it comes back.
 - **What's in each category (Phase 1):** Raw Materials = Scrap, Billet, Round Stock, Nylon Filament; Weapon Parts = the bought fire-control module + parts you made (Sell); Machine Blueprints = starter ones for sale (Mill, Generator, E-Forge), story ones shown locked with "Unlocks from: <contract>" (they arrive in Mail, never sold); Part Drawings / Print Files = locked or OWNED (come from contracts); Upgrade Chips = locked, "Unlocks from: Drill Press"; chips and blueprints have no Sell rows.
 - **Sell side** lists only what you hold, grouped the same way; categories with nothing to sell are dimmed.
-- **Controller:** LB/RB switch Buy/Sell, D-pad up/down moves in the focused column, left/right moves between columns, A = buy/sell, Y = filter, B = back to the Terminal home. Keyboard/mouse: click anything, scroll wheel on lists. Touch: tap, lists scroll by drag; buttons ≥ 44 px.
+- **Controller:** LB/RB switch Buy/Sell, D-pad up/down moves in the focused column, left/right moves between columns, A = buy/sell, B = back to the Terminal home. Keyboard/mouse: click anything, scroll wheel on lists. Touch: tap, lists scroll by drag; buttons ≥ 44 px.
 - **Server:** same as today — every Buy/Sell request is checked (offer exists, unlocked, price, count bounds, Cells, backpack room, cooldown). Locks come from the server's view of finished contracts, not the client.
 
 ## 8. Machine views
