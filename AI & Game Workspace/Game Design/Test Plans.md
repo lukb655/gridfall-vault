@@ -16,18 +16,6 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D4 — Upgrade Chips letter, Round Stock, E-Forge panel (2026-11-07) — 10 minutes
-- [ ] Finish "Drill Press" → +400 Cells only; Merv announces **Upgrade Chips**.
-- [ ] Mail → "Upgrade Chips" shows only **CLAIM ATTACHMENT**; claim → Round Die Chip in the backpack, letter moves to OLD MAIL, **Round Stock** arrives.
-- [ ] Open the E-Forge → **OUTPUT** row: Metal Billet, Round Stock (🔒 "Round Die Chip"), Wire and Sheet (🔒 "Coming later"). Chip row says **CHIP SLOT: empty**.
-- [ ] Pick Round Stock → "Needs the Round Die Chip - install it with Chips"; Load does nothing useful.
-- [ ] Press **Chips** (D-pad ↓ on controller) → the Chips panel opens for this forge; install the chip; reopen the E-Forge → chip row shows **CHIP: Round Die Chip (Uncommon)**, Round Stock unlocked.
-- [ ] Load 2 units of Round Stock → each deck slot shows **×2**; the input icon shows ×2. Start, wait 30 s each, collect → 2 Round Stock (Rare).
-- [ ] While loaded, LB/RB or clicking another tile → "Unload the deck before switching output".
-- [ ] Deliver 2 Round Stock to "Round Stock" → +300 Cells.
-
----
-
 ## D2a — Item stat cards + drilling rarity limit (2026-11-03) — 8 minutes
 - [x] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
 - [x] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.
@@ -63,6 +51,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - D2 Lathe · D3 Printer + Battery · D4 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
+- D4 — Upgrade Chips letter, Round Stock, E-Forge output picker + chip slot, Mail tabs, centred tutorial card (2026-11-07) — passed
 - D3c + D3d — Machine chip slots, Terminal Market rework (2026-11-07) — passed
 - D1c — Drill Press scored run (2026-11-03) — passed (bugs → Roadmap D1f, D1g, D3d, D4c)
 - D1a — Drill Press 3D view (2026-11-03) — passed
