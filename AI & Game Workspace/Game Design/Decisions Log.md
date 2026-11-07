@@ -138,6 +138,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## UI
 - **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
 - Terminal **Mail** simplified: full screen, INBOX / OLD MAIL tabs, bigger condensed headings, buttons kept inside the screen (2026-11-07, Luke).
+- Merv's tutorial card: **centre of the screen, larger**; A / Select dismisses it, the step waits on the HUD contract card until done, then the next card pops up; skip = hold X (2026-11-07, Luke).
 - **Safety orange `#FF7A1A` is locked** in every palette (2026-10-19).
 - **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
