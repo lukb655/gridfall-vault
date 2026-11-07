@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-07 `189a6ae` Lathe 3D view: spinning sliced bar, profile line, carriage and cross slide on the stick, chatter rings, finish reveal (D5c-2)
 - 2026-11-07 `ac15843` Add the Lathe machine, its code-built model and the server session (D5c-1)
 - 2026-11-07 `9866ed5` Add the Lathe turn engine and the T-04 Mk1 Barrel drawing (D5b)
 - 2026-11-07 `6cc1d87` Inventory opens from a new backpack tile on the top bar next to the settings gear; the side Inventory button is gone

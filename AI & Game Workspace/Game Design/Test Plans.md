@@ -16,6 +16,23 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## D5c-2 — Lathe view (2026-11-07) — 12 minutes
+Setup: as D5c-1 (Lathe placed, Round Stock in the backpack, T-04 unlocked).
+- [ ] Hold E / X on the Lathe → drawing picker → T-04 → 1 Round Stock is taken, the camera drops to the bar from your side: chuck on the LEFT, tailstock on the RIGHT, tool at the bottom of the screen. A gold line runs along the bar's near side.
+- [ ] HUD: "LATHE" plate top-left (T-04 · OVERCUTS 0/8 · pace), top-centre SPINDLE OFF · FEED gauge with a dark clean mark · CUT 0%; control tips along the bottom.
+- [ ] Spindle off: push the tool into the bar (W / stick up) → it stops at the metal with "Turn the spindle on first".
+- [ ] A / E → SPINDLE ON, the bar + chuck spin (scribe marks blur), motor sound. Push in slowly → chips fly, the slice under the tool shrinks and goes bright; the line turns green where you hit it.
+- [ ] Go too deep → the line goes red there, the slice turns rust-red, overcut pulse + sound; OVERCUTS counts up.
+- [ ] Slam the stick (or Shift + A/D while cutting) → feed gauge turns amber, "CHATTER", dark rings on the bar. A slow skim over them (with metal left above the line) makes them bright again.
+- [ ] With the tool in the metal, A → "Back the tool out before you stop the spindle".
+- [ ] Keyboard: hold left mouse → the tool follows the pointer; arrows nudge one cell; LT / Ctrl = slow; right-mouse drag orbits a little and snaps back; wheel / Y zooms toward the tool; R resets.
+- [ ] B / Backspace / Menu → pause menu (spindle stops). Resume with the tool in metal → "Back the tool out, then start the spindle"; S backs it out.
+- [ ] Step away from the pause menu → view closes; Operate again → the bar comes back exactly as cut.
+- [ ] Turn every slice to its line, hold X / F → the barrel rises off the lathe in its rarity colour and turns; the card shows ACCURACY / OVERCUTS / FINISH / TIME; Mk1 Barrel in the backpack. Its stat card row says LATHE · T-04.
+- [ ] Cut another bar and ruin it (8 overcuts) → red flash + crack, Scrapped Part card.
+- [ ] Generator off mid-cut → NO POWER, the bar winds down; back the tool out; power back → spindle starts again.
+- [ ] Phone (Studio device emulator): left-half drag moves the tool, SPINDLE / FINE / FINISH (hold) / PAUSE buttons work.
+
 ## Backpack on the top bar (2026-11-07) — 2 minutes
 - [ ] The left side buttons are gone; the top bar shows POWER · CELLS · backpack · gear.
 - [ ] Click / tap the backpack → Inventory opens and the tile gets an orange outline; close it → outline goes.
