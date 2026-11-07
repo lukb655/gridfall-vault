@@ -16,6 +16,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Backpack on the top bar (2026-11-07) — 2 minutes
+- [ ] The left side buttons are gone; the top bar shows POWER · CELLS · backpack · gear.
+- [ ] Click / tap the backpack → Inventory opens and the tile gets an orange outline; close it → outline goes.
+- [ ] I (keyboard) and D-pad Up (controller) still open it; the tile's corner shows the I key cap / D-pad Up glyph.
+- [ ] The bar still fits on a phone screen.
+
 ## G3 — Kit on every screen (2026-11-07) — 8 minutes
 - [ ] Terminal: desktop app buttons, Mail / Market buttons and rows are square with the shine, phosphor text and a dim green outline that turns bright green under the cursor; LOG OUT is red. Footer shows glyphs (D-pad, A, LB RB, B) on a controller.
 - [ ] Market categories: picking one turns its name amber (not stuck green).

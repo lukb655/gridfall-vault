@@ -154,6 +154,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Confirm boxes only for destructive actions:** Play, Load and New never ask; Delete (and saving over another filled slot) shows a big red CONFIRM (2026-10-19).
 - Terminal UI is good for now; refine later (2026-10-18). Market layout specced in D3a (2026-11-03).
 - **Market after D3d (Luke, 2026-11-07):** no "For my machines" filter; a category stays **hidden** until it holds something that isn't locked; **Raw Materials and Machine Blueprints pinned** to the top; the Scrap Metal x4 offer is gone (the quantity stepper buys several).
+- **Inventory lives on the top bar (Luke, 2026-11-07):** a flat cream **backpack** tile beside the settings gear (I / D-pad Up, orange outline while open); the left side buttons are gone (Build opens from the Inventory). Detail: [[AI & Game Workspace/Game Design/UI & Screens]] §5.
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 - **E-Forge & Generator rework reference (Luke, 2026-11-04):** use the *E-Forge & Generator Concepts* UI — no floating titles (name decal on the model); **look-at prompts**, one per part, shown only while aiming at it (E-Forge: interface panel → Use, chip slot → Chips; Generator: control panel → Start/Stop, fuel cap → hold Refuel); E-Forge opens a **Terminal-style slide-in, smaller**, with separate **Operation** and **Chips** panels; recipe rows show **material icons**. Models improved later. Detail: [[AI & Game Workspace/Game Design/UI & Screens]] §9.
 
@@ -171,6 +172,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Inventory and Build side buttons on the left edge | Backpack tile on the top bar next to the gear; no side buttons (Build opens from the Inventory) | 2026-11-07 |
 | Market: empty categories dimmed, "For my machines" filter, Scrap Metal x4 offer | Locked/empty categories hidden, no filter, Materials + Blueprints pinned on top, buy several with the stepper | 2026-11-07 |
 | No PvP | PvP only when both players opt in (marker with level, combat timer) | 2026-10-22 |
 | Simple test lane at the workshop with the weapon line; full test range later | Shoot anywhere with ammo at props and drones in the map; firing range room in the rooms expansion | 2026-10-22 |

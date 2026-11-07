@@ -84,16 +84,16 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```
 +----------------------------------------------------------+
-|        [ POWER 42/60 kW ▬▬▬ | CELLS 1,250 | ⚙ ]            |
+|      [ POWER 42/60 kW ▬▬▬ | CELLS 1,250 | 🎒 | ⚙ ]         |
 |                                              [CONTRACT ]   |
-| [Y INVENTORY]                                (upper right, |
-| [X BUILD    ]                                 not corner)  |
+|                                              (upper right, |
+|                                               not corner)  |
 |                 [MERV | speech line ...]   [A SELECT][B BACK]|
 +----------------------------------------------------------+
 ```
-- **Left:** only **Inventory** and **Build**, glyph on the left, same cream plate for both.
+- **Left:** empty (Luke 2026-11-07). Inventory moved to the top bar; Build opens from the Inventory. Only the Studio Dev button uses the side column.
 - **Removed:** the Contracts tab (contracts live in the Terminal) and the Shop box (it's a menu tab).
-- **Top centre — the multi-bar** (flush with the top of the screen): a compact vertical power gauge + free kW, Cells, settings gear (Luke's HUD pass, 2026-10-20). *Proposal* later: a Merv scan button, notification bell.
+- **Top centre — the multi-bar** (flush with the top of the screen): a compact vertical power gauge + free kW, Cells, **backpack** (Inventory, I / D-pad Up, orange outline while open — flat cream icon like the gear, Luke 2026-11-07), settings gear (Luke's HUD pass, 2026-10-20). *Proposal* later: a Merv scan button, notification bell.
 - **Top-right corner:** **one tracked contract** (pick it in Terminal Mail; story contracts always pinned): orange CONTRACT header + stripe, part name, progress, reward on a cream tag. Settings → *Contract card* hides it (Luke, 2026-10-20; was "upper right, not the corner").
 - **Bottom right:** control tips for the current context.
 
