@@ -124,8 +124,8 @@ Rewards hand you what the next step needs. Names and amounts settle in the chunk
 | 1 | First Cut | 1 Mk1 Receiver | 100 Cells | built |
 | 2 | Rotor Mount | 1 Rotor Mount (repairs Merv) | Merv repaired | built |
 | 3 | Mk1 Receiver | 2 Mk1 Receivers | 300 Cells | built |
-| 4 | Drill Press (Rosie Hale; arrives with the **Drill Press blueprint** attached) | 2 Drilled Mk1 Receivers | 400 Cells + **Round Die Chip** (Uncommon E-Forge chip, unlocks Round Stock) | built (D1d); chip in D4b |
-| 5 | Round Stock | 2 Round Stock | 300 Cells + **Lathe blueprint** | D4b |
+| 4 | Drill Press (Rosie Hale; arrives with the **Drill Press blueprint** attached) | 2 Drilled Mk1 Receivers | 400 Cells + **Round Die Chip** (Uncommon E-Forge chip, unlocks Round Stock) | built (D1d); chip added D4b (old saves claim it from the letter) |
+| 5 | Round Stock | 2 Round Stock | 300 Cells + **Lathe blueprint** | built (D4b); blueprint in D5d |
 | 6 | Barrel Run | 1 Mk1 Barrel | Cells + **FDM Printer blueprint** | D5d |
 | 7 | Printed Furniture | Mk1 Magazine + Grip + Stock | Cells + **Assembly Bench blueprint** | D6d |
 | 8 | Hold the Line | 1 Mk1 Rifle | big Cells; the build chain ends, shooting begins | D7d |
