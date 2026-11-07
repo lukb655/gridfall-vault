@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-07 `419e2cd` Metal Billet and Round Stock show their new icons
 - 2026-11-07 `47b9a99` One controller glyph standard: round Xbox-style A/B/X/Y, D-pad cross and pills drawn by ControlTip on every screen; new Billet and Round Stock icons
 - 2026-11-07 `3cd9ebd` E-Forge panel gets an output picker with locked outputs, a chip slot row with a Chips button, and x2 count badges
 - 2026-11-07 `2906df7` Merv's tutorial card pops up in the centre, bigger; A or Select dismisses it and the step waits on the contract card until done
