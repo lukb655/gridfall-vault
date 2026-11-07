@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## G3 — Kit on every screen (2026-11-07) — 8 minutes
+- [ ] Terminal: desktop app buttons, Mail / Market buttons and rows are square with the shine, phosphor text and a dim green outline that turns bright green under the cursor; LOG OUT is red. Footer shows glyphs (D-pad, A, LB RB, B) on a controller.
+- [ ] Market categories: picking one turns its name amber (not stuck green).
+- [ ] Inventory: slots shine; the picked slot has the orange outline + edge. Controller: Place / Stat card show **Y**, Destroy 1 **X**, Reorganize Shop **LT**; page line shows LB RB glyphs; no "(Y)" text.
+- [ ] Build mode on a controller: the hint line shows RT / X / Y / B glyphs.
+- [ ] Start screen and Settings: rows have the shine; the picked row has the orange edge (Settings toggles still change value).
+- [ ] Player menu > Info: topic buttons' shine reaches both edges; text starts 12 px in.
+- [ ] Tutorial card: NEXT / OK shows **A** (ENTER on keyboard); card 1 SKIP shows **B** (BKSP); later cards on a controller show **X** + "HOLD TO SKIP" and holding X still skips.
+- [ ] Stat card (Inventory, Y on a part): footer shows LB RB / B glyphs. Chips panel and CNC footers show glyphs.
+
 ## G2 — Button kit (2026-11-07) — 6 minutes
 - [ ] Open an E-Forge: every button is square with a soft shine on its top half and a dark lip along the bottom (no rounded corners).
 - [ ] Mouse over a button → the shine brightens; click and hold → the shine goes off and the label sinks a little.
