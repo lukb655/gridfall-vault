@@ -16,32 +16,6 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D3d — Terminal Market rework (2026-11-07, updated same day) — 8 minutes
-- [ ] Log in at the Terminal → **MARKET** → it fills the whole screen: top **BUY | SELL**, your Cells, **< BACK**. No filter button. No text spills out of any box.
-- [ ] Left: **Raw Materials** then **Machine Blueprints** on top, then Weapon Parts / Part Drawings. **Ammo, Print Files, Upgrade Chips are not shown** (nothing unlocked in them).
-- [ ] **Raw Materials** → Scrap Metal and Metal Billet only (**no Scrap Metal x4**), each with icon, rarity stripe and price. Pick one → right side: **slowly spinning 3D view**, name, rarity, **Used by:**, a line of what it does.
-- [ ] Scrap Metal, press **+** three times → **BUY 20 CELLS**; buy → 4 scrap in one backpack slot. Can't go past what you can afford (max 10).
-- [ ] **Machine Blueprints** → Bench Mill / Generator / E-Forge with prices; **Drill Press Blueprint** greyed with 🔒 **Unlocks from: Drill Press** (or **MAIL** once done). Details show a big icon, not a 3D view.
-- [ ] **Part Drawings** → T-01 **OWNED**; later drawings 🔒 with their contract until done.
-- [ ] **SELL** → only categories you hold something in. Pick Mk1 Receiver → "You hold: …" by rarity, stepper, **SELL 3 FOR …** works.
-- [ ] Controller: **LB/RB** switch Buy/Sell, D-pad up/down in a column and left/right between columns, **A** buys/sells, **B** back to the desktop.
-- [ ] Touch: rows and **− / +** are easy to tap; the item list scrolls by drag.
-- [ ] Mail still looks as before (title row, < DESKTOP).
-
----
-
-## D3c — Machine chip slots (2026-11-03) — 5 minutes
-*No chip item exists yet (the first one comes in D4b), so today only the empty slot can be checked. Installing, swapping and taking out get tested in the D4 playtest.*
-- [ ] Walk up to the E-Forge → two prompts: **Use** and, under it, **Chips** (hold **F** / **Y**).
-- [ ] Hold **Chips** → a panel **E-FORGE · CHIPS**: cream slot plate says **Empty slot · 1 chip slot**, below it **No chips for this machine yet**.
-- [ ] Same on the Bench Mill and Drill Press (their **Operate** prompt still works). Generator and Terminal have **no** Chips prompt.
-- [ ] Close it: **✕**, **Esc**, controller **B**, or walk away → it closes; the HUD comes back.
-- [ ] E-Forge **Use** still opens the forge panel, and controller **X/Y** inside it still load/unload (no Chips panel pops up).
-- [ ] Touch: the Chips prompt can be tapped; ✕ is easy to hit.
-- [ ] Reorganize Shop → move the E-Forge → the Chips prompt is still on it.
-
----
-
 ## D2a — Item stat cards + drilling rarity limit (2026-11-03) — 8 minutes
 - [x] Cut a fresh Mk1 Receiver on the Bench Mill → Inventory → click it → a **Stat card** button sits above Destroy 1.
 - [x] Press **Stat card** → a card shows the receiver, its rarity, and one row: **BENCH MILL · T-01 · Mk1 Receiver**, score **N / 100**, **RAW STOCK → (rarity)**, **+N rarity**.
@@ -77,6 +51,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - D2 Lathe · D3 Printer + Battery · D4 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
+- D3c + D3d — Machine chip slots, Terminal Market rework (2026-11-07) — passed
 - D1c — Drill Press scored run (2026-11-03) — passed (bugs → Roadmap D1f, D1g, D3d, D4c)
 - D1a — Drill Press 3D view (2026-11-03) — passed
 - Blueprint build menu + Reorganize Shop (2026-11-03) — passed

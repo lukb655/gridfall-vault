@@ -65,7 +65,7 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [x] **D3b** C+R — an item **category** on every item row (existing blueprints → Machine Blueprint, mill templates → Part Drawing); saved ids unchanged. Tests.
 - [x] **D3c** R+V — machine inventory with chip slots: put a chip in / take it out, a chip unlocks what its machine can make; saves keep installed chips. Tests.
 - [x] **D3d** V — Market rework (functional, existing kit style): category list, item list with icons, details panel with the 3D view, lock reasons, filter. A+ styling comes in L. *Luke's D1 playtest: the Terminal is too cramped — text and buttons spill out the sides and some buttons are redundant. Fix the layout here (room for text, drop duplicates).*
-- [ ] **Luke:** D3 playtest (Market and chip slots).
+- [x] **Luke:** D3 playtest (Market and chip slots). *Passed 2026-11-07.*
 
 ### D4 E-Forge rework → Round Stock
 - [ ] **D4a** S — E-Forge rework spec: pick an output (Billet always; **Round Stock** with the Uncommon E-Forge chip installed; Wire and Sheet listed as locked "coming later"), cost and time per output, the chip's name. Short; Luke present.
