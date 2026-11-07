@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## D3d — Terminal Market rework (2026-11-07) — 8 minutes
+- [ ] Log in at the Terminal → **MARKET** → it fills the whole screen: top **BUY | SELL**, **[ ] FOR MY MACHINES**, your Cells, **< BACK**. No text spills out of any box.
+- [ ] Left: 7 categories (Raw Materials … Upgrade Chips). Empty ones (Ammo, Print Files, Upgrade Chips) are **dimmed but still there**.
+- [ ] **Raw Materials** → Scrap Metal x4, Scrap Metal, Metal Billet, each with icon, rarity stripe and price. Pick one → right side: **slowly spinning 3D view**, name, rarity, **Used by:**, a line of what it does.
+- [ ] Press **+** a few times → button reads **BUY <total> CELLS**; buy → Cells drop by the total and that many land in the backpack. Can't go past what you can afford (max 10).
+- [ ] **Machine Blueprints** → Bench Mill / Generator / E-Forge with prices; **Drill Press Blueprint** greyed with 🔒 **Unlocks from: Drill Press** (or **MAIL** once that contract is done). Details show a big icon, not a 3D view.
+- [ ] **Part Drawings** → T-01 **OWNED**; later drawings 🔒 with their contract until done.
+- [ ] **SELL** → same categories; only what you hold. Pick Mk1 Receiver → "You hold: …" by rarity, stepper, **SELL 3 FOR …** works.
+- [ ] **FOR MY MACHINES** on → only items your placed machines use (e.g. Scrap with an E-Forge placed). Log out, back in → still on. Settings page doesn't show it as a row.
+- [ ] Controller: **LB/RB** switch Buy/Sell, **Y** toggles the filter, D-pad up/down in a column and left/right between columns, **A** buys/sells, **B** back to the desktop.
+- [ ] Touch: rows and **− / +** are easy to tap; the item list scrolls by drag.
+- [ ] Mail still looks as before (title row, < DESKTOP).
+
+---
+
 ## D3c — Machine chip slots (2026-11-03) — 5 minutes
 *No chip item exists yet (the first one comes in D4b), so today only the empty slot can be checked. Installing, swapping and taking out get tested in the D4 playtest.*
 - [ ] Walk up to the E-Forge → two prompts: **Use** and, under it, **Chips** (hold **F** / **Y**).

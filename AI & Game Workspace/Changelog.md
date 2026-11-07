@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-07 `100a398` Rebuild the Terminal Market: categories, item list, details with 3D view, lock reasons, filter and buy quantity
 - 2026-11-03 `f04fe85` Give every machine one upgrade-chip slot with a Chips panel to put chips in and take them out
 - 2026-11-03 `2432483` Give every item and machine drawing an item type, plus the Market category list
 - 2026-11-03 `6438476` Backpack stat cards: hand-made parts show each machine step with its score, rarity change and rarity added (D2a2)
