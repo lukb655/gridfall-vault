@@ -22,6 +22,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] I (keyboard) and D-pad Up (controller) still open it; the tile's corner shows the I key cap / D-pad Up glyph.
 - [ ] The bar still fits on a phone screen.
 
+## D5c-1 — Lathe machine + server (Dev robot) (2026-11-07) — 8 minutes
+Setup: Dev panel → "+1 Lathe Blueprint" and "+2 Round Stock". Use "Mark next contract done" until "Round Stock" is finished (T-04 unlocks with it).
+- [ ] Place the Lathe from the Inventory: a 2 × 1 machine with a long bed, a dark chuck with 3 orange jaws on your left, a tailstock on your right, and a carriage with the tool in the middle. Nothing floats or pokes through the cabinet.
+- [ ] Its label says "Lathe / Ready" (or "No Power" without 6 kW spare).
+- [ ] Hold E / X on it: no error in Output (the view comes in D5c-2, so nothing opens yet).
+- [ ] Dev → "Lathe robot: clean barrel" (stand next to it): 1 Round Stock is taken, the grey bar appears in the chuck, the chuck lights orange, the label goes "Cutting". Output: `done cutting: 100% cleared, 0 overcuts, 100% clean`, then `Finish: OK Mk1 Barrel - … (100)`. A Mk1 Barrel is in the backpack.
+- [ ] "Lathe robot: rough (chatter)" → finishes, score about 75 (finish 0 of 25), lower rarity.
+- [ ] "Lathe robot: ruin it" → ends early with a Scrapped Part (too many overcuts).
+- [ ] "Lathe robot: turn half, stop" → stays loaded; "Bench Mill: Finish" → Scrapped Part (not finished). Repeat and use "Bench Mill: Abandon" → Scrapped Part.
+- [ ] Generators off mid-run: robot waits ("no power"), label "Paused"; power back → carries on.
+- [ ] Terminal Market lists the T-04 Mk1 Barrel drawing (used by the Lathe).
+
 ## G3 — Kit on every screen (2026-11-07) — 8 minutes
 - [ ] Terminal: desktop app buttons, Mail / Market buttons and rows are square with the shine, phosphor text and a dim green outline that turns bright green under the cursor; LOG OUT is red. Footer shows glyphs (D-pad, A, LB RB, B) on a controller.
 - [ ] Market categories: picking one turns its name amber (not stuck green).
