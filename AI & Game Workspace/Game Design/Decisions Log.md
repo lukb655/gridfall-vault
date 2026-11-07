@@ -48,6 +48,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
 
 ## Machines
+- **Lathe (D5a):** side camera; left stick = carriage along / tool in-out; A spindle, LT fine feed; T-04 profile of 40 slices; score = the mill's accuracy / overcut / time rules + **surface finish** from each slice's last pass (fast passes leave chatter rings) (2026-11-07, Luke).
 - **Blended model:** manual machines hands-on; CNC = setup + run, the automation upgrade; assembly hands-on all game (2026-10-17).
 - **Machines are 3D interactive views** (RoPair-style), nothing like the Terminal; limited camera angles, very simple controls; right stick = rotation; LB / RB free (2026-10-17).
 - **Roster order:** E-Forge + Bench Mill (starter) → **Drill Press → Lathe → FDM Printer → Assembly Bench** (the first-gun chain, 2026-10-20) → faction machines (Wiring Bench, Round Press, Finish Booth) → updates (Band Saw, CNC rework, Laser Engraver, Media Blaster, Injection Molder, Recycler, Metal Printer, Charge Bench). Full table: [[AI & Game Workspace/Game Design/Progression & Campaign]] §3 (2026-10-19; replaces the 2026-10-17 order).
@@ -143,6 +144,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **One consistent style** for every model, the map and all UI; props and machines fit Kessler Valley's time and place and stay Roblox-simple, not realistic (2026-10-19).
 - Modes open from **side-bar buttons**, not key presses (2026-10-13).
 - **UI style A+ "Stencil Plate"** (2026-10-19, night): modern and sleek in the retro-industrial look — charcoal **square / cut-corner** panels, **cream plates** for key numbers and labels, condensed bold uppercase type, hazard-stripe trim, polished coloured **octagon** controller glyphs, big numbers; **no bubbles or rounded corners**; Inventory and Build the **same cream**; light polish (sheen, edge highlight, shadow). Reference image + build rules: [[AI & Game Workspace/Game Design/UI & Screens]]. Replaces "more cartoony" (2026-10-18).
+- **Controller glyphs are round, Xbox-style** (glossy circle, A green, B red, X blue, Y yellow; D-pad = drawn cross with the pressed arm lit; LB/RB/LT/RT/View/Menu = dark pills) — one standard for every screen; **buttons get one flashy kit** (chunks G1–G3, pulled forward from Phase 4) (2026-11-07, Luke). Replaces the octagon glyphs.
 - Control tips use **controller button icons** (2026-10-18).
 - **HUD layout:** left side keeps only **Inventory** and **Build** with their control tips on the left; the **Contracts** tab and the **Shop** box are removed from the side bar (contracts live in the Terminal; the Shop moves into the settings menu); a **top-center multi-bar** holds Electricity, the **settings gear** and later other things; **one tracked contract** at most (2026-10-18).
 - **HUD pass (Luke, 2026-10-20):** power is a compact vertical gauge with the free kW; the multi-bar sits flush with the top of the screen; D-pad tips are drawn icons; the contract card sits **in the top-right corner** and can be hidden in Settings.
@@ -187,6 +189,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Mk1 sidearm as the first gun | Mk1 rifle | 2026-10-20 |
 | Field Unit colours (olive + graphite + orange) | Steel Town colours (charcoal, weathered steel, rust, cream + orange) | 2026-10-19 |
 | "Modern and cartoony" HUD (chunky rounded icons, soft bubbles) | A+ "Stencil Plate" (square/cut corners, cream plates, octagon glyphs) | 2026-10-19 |
+| Octagon controller glyphs | Round Xbox-style glyphs, one standard (G1) | 2026-11-07 |
 | Merv = a salvaged drone / a broken-off piece of MERIDIAN | MERIDIAN's very first drone, reclaimed by the Wire Jockeys | 2026-10-19 |
 | Player picks which faction to back first | Start with the Wire Jockeys; stay or switch at the end of Act 2; switching re-flashes Merv | 2026-10-19 |
 | Art Direction & World: American industrial retro-futurism, farming-town Home District, Brownout late 2030s | Reverted — back to the Appalachian Kessler Valley look (campaign decisions kept) | 2026-10-19 |

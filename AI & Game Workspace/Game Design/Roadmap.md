@@ -73,8 +73,14 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [x] **D4c** V — E-Forge panel: output picker (locked outputs show the chip they need) + its chip slot. *Luke's D1 playtest: item icons in the E-Forge have no quantity marker (can't tell a slot holds 2) — add the count badge.* *Done 2026-11-07: OUTPUT row (Metal Billet · Round Stock · Wire · Sheet; locked tiles name the chip or say "Coming later"), chip-slot row with a Chips button (D-pad ↓), "×2" badges on deck slots and recipe icons.*
 - [x] **Luke:** D4 playtest. *Passed 2026-11-07.*
 
+### G Controller glyphs + buttons (pulled forward from Phase 4, Luke 2026-11-07)
+- [ ] **G1** V — one glyph standard: `ControlTip` draws every controller / key glyph (round Xbox-style A/B/X/Y, D-pad cross, pills for LB/RB/LT/RT/View/Menu, key caps); `MillUiKit` badges and `HudKit.glyph` use it; no more text arrows in hints.
+- [ ] **G2** V — one flashy button kit (`HudKit.button` / `MillUiKit.button`): glossy face, bevel, hover / press / selected states, glyph on the left; machine panels (E-Forge, Chips, Drill Press, Bench Mill) moved onto it.
+- [ ] **G3** V — Terminal, Inventory, Build, menus and the tutorial card moved onto the G2 kit; remaining text hints use G1 glyphs.
+- [ ] **Luke:** G playtest (one screenshot round).
+
 ### D5 Lathe → Mk1 Barrel
-- [ ] **D5a** S — Lathe spec section (camera, controls, the profile drawing, what "clean" means). Input is **Round Stock**. Short, Luke present.
+- [x] **D5a** S — Lathe spec section (camera, controls, the profile drawing, what "clean" means). Input is **Round Stock**. Short, Luke present. *Done 2026-11-07: side camera, left stick = carriage + tool in/out, 40-slice T-04 profile, mill scoring + surface finish (chatter rings). See [[AI & Game Workspace/Game Design/First Gun Spec]] → Lathe.*
 - [ ] **D5b** R — turn engine: the bar is a row of radius cells along its length; the drawing is a target profile; same accuracy / overcut / scrap rules as the mill. Template **T-04** (Mk1 Barrel). Tests.
 - [ ] **D5c** V — code-built Lathe model + 3D view (spinning stock, carriage on two axes) + server session + finish reveal.
 - [ ] **D5d** C — `Mk1Barrel`, Lathe blueprint wired as the "Round Stock" reward, contract **"Barrel Run"** (→ FDM Printer blueprint), prices, Merv lines.

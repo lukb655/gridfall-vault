@@ -27,7 +27,7 @@ ELI5: the HUD looks like labelled steel plates bolted to a dark control panel in
 | Type | Condensed, bold, **UPPERCASE** labels with wide letter spacing; **big numbers** | Monospace for HUD labels (keep RobotoMono for in-world screens only) |
 | Accent | Safety orange `#FF7A1A`: power bar fill, the orange edge on buttons, section headers | Orange everywhere |
 | Hazard stripes | Thin trim only: top edge of the multi-bar, beside the CONTRACT header | Big striped areas |
-| Controller glyphs | Coloured **octagons** with the letter: A green, B red, X blue, Y yellow; key caps on keyboard, touch icons on mobile; swap by last input | Plain text "[X]" |
+| Controller glyphs | **Round, Xbox-style** (Luke 2026-11-07, replaces octagons): glossy circle with the letter — A green, B red, X blue, Y yellow; D-pad = drawn cross, pressed arm lit orange; LB/RB/LT/RT/View/Menu = dark pill with the name; key caps on keyboard; hidden on touch; swap by last input. **One module draws every glyph (`ControlTip`)** | Plain text "[X]", arrows like "↓" |
 | Polish | Light top-to-bottom sheen, a 1 px highlight on top edges, a soft shadow under panels, faint glow on the power bar | Heavy gradients, glossy plastic, neon |
 | Side buttons | **Inventory and Build look identical** — charcoal frame, glyph, cream label plate, orange left edge | One cream, one dark |
 
@@ -41,7 +41,7 @@ ELI5: the HUD looks like labelled steel plates bolted to a dark control panel in
 | Muted on plate | `#6A655A` | units ("/ 60 kW") |
 | Accent | `#FF7A1A` (locked) | |
 | Merv | `#6FA8C9` | Merv's name plate |
-| Glyphs | A `#3FA34D` · B `#D23C34` · X `#2F7FD8` · Y `#E8B923` | octagons |
+| Glyphs | A `#3FA34D` · B `#D23C34` · X `#2F7FD8` · Y `#E8B923` | round (G1) |
 | Track | `#34352F` | empty part of bars on dark |
 | Corner cut | 12–16 px panels, 8 px plates/glyphs | |
 | Text sizes (at 1080p) | labels 15–16 px wide-spaced · button labels 26 px · numbers 32 px · contract title 28 px | scale with screen |

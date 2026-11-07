@@ -104,8 +104,17 @@ Other types the Market sorts by: Raw Materials (`Material`), Weapon Parts (`Comp
 - D1b–c: drawing **T-03** marks hole spots and a target depth (1–3 thirds) on the receiver. Score = how close each hole is to its spot + right depth − holes in the wrong place. Too far off or too deep → warning, then Scrapped Part. Detail: [[AI & Game Workspace/Game Design/Drill Press Spec]].
 - *Questions for Luke after the D1a playtest:* does the trigger-depth feel right? Should the vise move freely or snap to the drawing's hole spots (easier)?
 
-### Lathe (D5) — to be specced in D5a
-- Starting idea (*proposal*): the Round Stock spins; you steer a cutting tool along the bar (**left stick**: along and in/out). The drawing is a side profile; you cut down to the line. Same accuracy / overcut / scrap rules as the mill, one dimension simpler.
+### Lathe (D5) — specced D5a (2026-11-07, Luke)
+Input **Round Stock** (Rare) → **Mk1 Barrel** (drawing **T-04**). Numbers are starting values (*TBD*, tuned in the D5 playtest).
+- **Camera:** side view, square on to the bar, the chuck on the left and the tailstock on the right; the tool post comes in from the front (bottom of the screen). Right stick / right mouse orbits a little (±30°) and snaps back, like the mill. The drawing's profile line glows over the bar.
+- **Controls (left stick, both axes):** left / right moves the **carriage** along the bar; up / down moves the **tool in / out** (in = cuts deeper). Mouse: the tool follows the mouse while left button is held; WASD also works. **A** spindle on/off (the bar only cuts while it spins), **LT** hold = fine feed (slow), **Start/Menu** pause (Finish / Abandon), same as the mill. Touch: drag pad left, spindle + Finish buttons right.
+- **The profile drawing (T-04):** the bar is a row of **slices** along its length (Mk1 barrel: **40 slices**); each slice has a start radius (the stock) and a **target radius** from the drawing (the barrel's steps and taper). You cut each slice down to its line. Data shape: `Templates` row with `kind = "lathe"`, `slices = { targetRadius… }`, `stockRadius`, `overcutLimit`, `par`. Same Part Drawing category as T-01…T-03.
+- **Clean = mill rules + surface finish (Luke):**
+  - **Accuracy (40)**, **Overcuts (25)**, **Time (10)**: exactly the Bench Mill's formulas ([[AI & Game Workspace/Game Design/Bench Mill Spec]] §3), per slice instead of per cell. Under 90 % of slices at their line → scrapped on Finish; overcuts at the limit (**Mk1 barrel: 8**) → ruined.
+  - **Surface finish (25):** what counts is the **last pass over each slice**: a slice finished at a steady feed (≤ the clean speed, no sudden stick jumps) is *smooth*; a fast or jerky last pass leaves **chatter** — visible dark rings on the barrel and in the reveal. Finish points = smooth slices / slices cut. You can fix chatter with another slow skim pass, if there's material left above the line.
+  - Rarity bands as the mill. The barrel's **stat card** row: LATHE · T-04 · score · rarity change.
+- **Feed:** rapid up to 10 slices/s (spindle off, tool clear), cutting up to 8, **clean ≤ 5**, fine feed caps at 2.5 — the mill's numbers.
+- **Server authority:** the server owns the session and checks every move (speed, bounds, spindle on), same as the Bench Mill (`MachiningRules` pattern); the client only draws.
 
 ### FDM Printer (D6) — to be specced in D6a
 - Its recipes are **Print Files** (magazine, grip, stock).
