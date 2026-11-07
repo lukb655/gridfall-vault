@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## G2 — Button kit (2026-11-07) — 6 minutes
+- [ ] Open an E-Forge: every button is square with a soft shine on its top half and a dark lip along the bottom (no rounded corners).
+- [ ] Mouse over a button → the shine brightens; click and hold → the shine goes off and the label sinks a little.
+- [ ] Controller: Load shows **X**, Unload **Y**, Hold to Start **RT**, Chips **D-pad down** on the left of the button; no "(X)" / "(RT)" text. Keyboard / touch: no glyphs, label centred.
+- [ ] E-Forge output tiles: the picked output has an orange outline + orange left edge.
+- [ ] Chips panel: Take out shows the X glyph on a controller; moving through chip rows with the D-pad shows the orange selected look (no blue rounded ring).
+- [ ] Bench Mill drawing picker: LOAD / CLOSE show A / B (ENTER / BKSP on keyboard); LOAD dims when the drawing can't load.
+- [ ] Bench Mill pause menu: the picked row has the orange edge; Abandon's confirm turns its outline red. Finish card: CUT ANOTHER / DONE with A / B glyphs.
+- [ ] Phone: Drill Press FEED / SPINDLE / STOP / PAUSE are cream glossy buttons; Bench Mill CUT / FINE / PAUSE are see-through dark ones; tapping shows the press.
+
 ## G1 — Controller glyph standard (2026-11-07) — 5 minutes
 - [ ] Controller plugged in: HUD tips (Inventory, Build, power, gear) show **round glossy** A/B/X/Y and a **D-pad cross** with the pressed arm orange.
 - [ ] Start screen, player menu (Saves / Stats / Info / Settings), Bench Mill pause menu and drawing picker: the footer line shows glyphs, not "▲ ▼" text.

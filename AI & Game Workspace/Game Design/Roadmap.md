@@ -75,7 +75,7 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 
 ### G Controller glyphs + buttons (pulled forward from Phase 4, Luke 2026-11-07)
 - [x] **G1** V — one glyph standard: `ControlTip` draws every controller / key glyph (round Xbox-style A/B/X/Y, D-pad cross, pills for LB/RB/LT/RT/View/Menu, key caps); `MillUiKit` badges and `HudKit.glyph` use it; no more text arrows in hints. *Done 2026-11-07: every hint line (menus, pause, drawing picker, Bench Mill, E-Forge, tutorial tips) uses `{Token}` glyphs; E-Forge Chips button shows the D-pad-down glyph.*
-- [ ] **G2** V — one flashy button kit (`HudKit.button` / `MillUiKit.button`): glossy face, bevel, hover / press / selected states, glyph on the left; machine panels (E-Forge, Chips, Drill Press, Bench Mill) moved onto it.
+- [x] **G2** V — one flashy button kit (`HudKit.button` / `MillUiKit.button`): glossy face, bevel, hover / press / selected states, glyph on the left; machine panels (E-Forge, Chips, Drill Press, Bench Mill) moved onto it. *Done 2026-11-07: `HudKit.button(parent, text, props, opts)` is the one button (`MillUiKit.button` calls it); `opts.glyph = {key, pad}` draws the glyph and slides the label over; `HudKit.setSelected` for own-cursor menus; old "(X)" / "A  CUT ANOTHER" text hints replaced by glyphs. G3 note: Info topics and the tutorial card add a UIPadding to their buttons, which insets the shine — move them to `opts.glyph` there.*
 - [ ] **G3** V — Terminal, Inventory, Build, menus and the tutorial card moved onto the G2 kit; remaining text hints use G1 glyphs.
 - [ ] **Luke:** G playtest (one screenshot round).
 
