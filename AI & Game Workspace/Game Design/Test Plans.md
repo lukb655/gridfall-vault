@@ -23,6 +23,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Market Sell tab lists Mk1 Barrel at 220.
 - [ ] New save (Dev: reset contracts): deliver 2 Round Stock → "+300 Cells, +1 Lathe Blueprint" and no CLAIM on that letter afterwards.
 
+## D6e — Printer fix pass (2026-11-08) — 5 minutes
+- [ ] Open the slicer, load filament (A or click): status READY, **PRINT** + **UNLOAD** buttons show; both work with mouse and controller.
+- [ ] Stop the Generator with the panel open: red **NO POWER · …** line, Print greyed; press Print → red message from the server. Start it again → line clears.
+- [ ] With the Generator stopped: printer's screen power light goes dark, status icon red (panel shut too).
+- [ ] ORIENTATION: 0° = part flat on the bed; turning it tips the part up (90° on end), dial stands behind the bed, needle follows the part.
+- [ ] Print → the part builds up in layers at its tilt.
+- [ ] Anything still dead: copy any red / orange `[PrinterController]` or `[MachineService]` lines from Output to Claude.
+
 ## D6d — Print Files + Printed Furniture (2026-11-08) — 8 minutes
 Also the full print loop the D6c-2 checklist couldn't test.
 - [ ] Your current save (Barrel Run done): Mail → "Barrel Run" shows ATTACHED: FDM Printer Blueprint + 3 Print Files → CLAIM (needs 4 free slots) → all four in the backpack; can't claim again.

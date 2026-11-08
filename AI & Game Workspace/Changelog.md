@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `d1092cc` Printer fixes: slicer buttons can't freeze after a server error, NO POWER warning on the panel, lights keep updating when power goes off, orientation now tips the part up instead of spinning it flat
 - 2026-11-08 `d1f6fa0` Printer parts: buy Nylon Filament, print Mk1 Magazines, Grips and Stocks from Print Files, Barrel Run pays the printer + files, new contract Printed Furniture pays the Assembly Bench blueprint (D6d)
 - 2026-11-08 `111d80a` FDM Printer slicer panel: 3D bed preview you can orbit, orientation / infill / speed sliders with hints, time + risk + best score, print controls and a fault warning with countdown (D6c-2)
 - 2026-11-08 `33168a9` Chips row in the hands-on pause menu: swap a machine's chip mid-cut, B goes straight back to the cut (LA3b)
