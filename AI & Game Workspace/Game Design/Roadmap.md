@@ -88,8 +88,8 @@ Goal: every machine needed to go from bought scrap to a finished Mk1 rifle, all 
 - [ ] **Luke:** D5 playtest + tune.
 
 ### D6 FDM Printer → Mk1 Magazine, Grip, Stock
-- [ ] **D6a** S — Printer spec section: **Print Files** are its recipes; the short hands-on part (orientation + infill, then a timed print you can watch), what decides quality, power draw (must run on Generators — no Battery in the launch game). Luke present.
-- [ ] **D6b** R — print recipes on the existing process-machine code (`MachineJobs`): settings → time + quality → rarity. Tests.
+- [x] **D6a** S — Printer spec section: **Print Files** are its recipes; the short hands-on part (orientation + infill, then a timed print you can watch), what decides quality, power draw (must run on Generators — no Battery in the launch game). Luke present. *Done 2026-11-08: slicer screen on an arm; 360° orientation (5°/1° steps), infill 0–100 %, speed with clean/pushed/too-fast zones, all with hints; score 40/30/30 → mill bands, perfect combo = Legendary; 45–90 s layer-by-layer print; pause/cancel; catchable faults (5 s, else Scrapped); 4 kW. [[AI & Game Workspace/Game Design/First Gun Spec]].*
+- [ ] **D6b** R — print recipes on the existing process-machine code (`MachineJobs`): settings (angle, infill, speed) → time + score + fault chance → rarity; fault save / miss → Scrapped. Tests.
 - [ ] **D6c** V — Printer machine (reuses saved id `Printer`), its panel in the existing machine-panel style, print bed visual.
 - [ ] **D6d** C — `NylonFilament` (Market), `Mk1Magazine`, `Mk1Grip`, `Mk1Stock` and their Print Files, Printer blueprint wired as the "Barrel Run" reward, contract **"Printed Furniture"** (→ Assembly Bench blueprint), prices.
 - [ ] **Luke:** D6 playtest.

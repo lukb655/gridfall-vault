@@ -116,9 +116,22 @@ Input **Round Stock** (Rare) → **Mk1 Barrel** (drawing **T-04**). Numbers are 
 - **Feed:** rapid up to 10 slices/s (spindle off, tool clear), cutting up to 8, **clean ≤ 5**, fine feed caps at 2.5 — the mill's numbers.
 - **Server authority:** the server owns the session and checks every move (speed, bounds, spindle on), same as the Bench Mill (`MachiningRules` pattern); the client only draws.
 
-### FDM Printer (D6) — to be specced in D6a
-- Its recipes are **Print Files** (magazine, grip, stock).
-- Starting idea (*proposal*): choose **orientation** (3 options) and **infill** (low / medium / high) on a small panel, then a timed print you can watch (no other input). Best settings per part are a little puzzle; the wrong choice lowers quality, never fails outright.
+### FDM Printer (D6) — specced D6a (2026-11-08, Luke)
+Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Grip / Stock**. Its recipes are **Print Files** (one per part, owned for good). Numbers are starting values (*TBD*, tuned in the D6 playtest).
+- **Slicer screen:** a code-built monitor on an arm, bolted to the printer (like a small Terminal). Interact with it to open the **slicer panel**: a 3D preview (ViewportFrame) of the part sitting on the print bed, plus three settings. Right stick / right mouse orbits the preview. Uses the existing machine-panel style (`MillUiKit` / `HudKit`).
+- **Three settings (all hands-on, all with hints):**
+  - **Orientation** — the part turns a full **360°** on the bed in **5° steps** (hold **LT** for **1° steps**). The Print File shows a **hint arc** (a glowing ±20° band) where the best angle lies; the exact best angle is hidden — trial and error finds it.
+  - **Infill** — slider **0–100 %**, with a hint band (e.g. "40–60 %"). Exact best value hidden.
+  - **Speed** — slider (**Slow → Insane**). Three zones per Print File: **clean** (up to the best speed: no penalty), **pushed** (a bit too fast: costs points, roughly one rarity step), **too fast** (very high fault chance — likely a Scrapped Part). The bar is coloured by zone only after you've printed that part once.
+  - Controls: **D-pad up/down** (or Tab / click) picks a setting, **left stick / D-pad left-right** (or drag / A-D) changes it, **A Print**, **B close**. Touch: tap a setting, drag its slider, PRINT button.
+  - The panel shows **estimated time**, **fault risk** (Low / Med / High) and your **best score so far** for that Print File, so trial and error is trackable.
+- **Score (0–100) → rarity, same bands as the Bench Mill:** **Orientation 40** (full points within 1° of the best angle, falling to 0 at 45° off), **Infill 30** (full within ±2 % of best, 0 at ±30 %), **Speed 30** (full in the clean zone, falls off through *pushed*, 0 in *too fast*). Only a **perfect combo of all three → Legendary**.
+- **Timed print you can watch:** the part builds up **layer by layer** on the bed (and on the screen). Time **45–90 s**: more infill = longer, faster speed = shorter (magazine shortest, stock longest). You can walk away and use other machines.
+- **Pause / Cancel:** pause holds the print (no power drawn). Cancel gives the filament back.
+- **Faults:** each print may throw **one fault** (layer shift / spaghetti) partway through. Chance grows with worse presets: speed in the pushed / too-fast zone and orientation far off the best angle (base chance small at good settings, ~TBD). A fault flashes the printer light + screen + a HUD prompt; press **A at the printer** (or the screen's SAVE button) **within 5 s** → saved (small quality cost, a few seconds added). Missed → the print fails → **Scrapped Part**. The server rolls and times the fault and checks the save press.
+- **Power:** **4 kW while printing** (0 when idle or paused). Runs on Generators alone — one 15 kW Generator runs it next to the E-Forge (10 kW). No gas → the print pauses, it doesn't fail.
+- **Data shape (D6b/D6d):** each Print File row carries `bestAngle`, `angleHint`, `bestInfill`, `infillHint`, `cleanSpeed`, `pushedSpeed`, `baseTime`; recipe runs on `MachineJobs`.
+- **Server authority:** settings are validated (angle 0–359 integer, infill 0–100, speed in range, owns the Print File + filament, machine powered); the server computes score, time, fault and rarity — the client only draws.
 
 ### Assembly Bench (D7) — to be specced in D7a
 - **Changed 2026-10-22:** big parts only — **no hand tools, no fasteners, no small internals.** Still hands-on: pick up each part, rotate it, snap it into its slot; limited camera angles; right stick rotates.
