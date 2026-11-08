@@ -32,6 +32,17 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
 - [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
 
+## LA2b — Look-at prompts on the E-Forge + Generator (2026-11-08) — 4 minutes
+- [ ] E-Forge: no floating title; **"E-FORGE"** stencil above the door. A small dark **chip box** (stencil "CHIPS", little window) under the gauge on the right-hand strip.
+- [ ] Aim at the right-hand **control strip**: outline + plate "USE" / "IDLE · EMPTY" (or "LOADED · READY", "NO POWER"). E / X opens the Forge panel.
+- [ ] Aim at the **chip box**: plate "CHIPS"; a press opens the Chips panel. Install a chip → its window turns orange and the line shows the chip's name.
+- [ ] Generator: no floating "Generator / kW" title; **"GENERATOR"** stencil on the yellow tank. The gas gauge above it still counts down.
+- [ ] Aim at the **red filler cap** (not full): plate "HOLD TO REFUEL" / "FUEL 40% · 2:10 LEFT" (or "OUT OF GAS · FUEL 0%"). Hold E / X: glug sound + bar fills; at full, "Refueled" toast and the engine starts. Let go early → nothing.
+- [ ] Full tank: aiming at the cap shows nothing. Left click / RT no longer refuel on their own.
+- [ ] Touch: aim the centre at the cap, hold the plate.
+- [ ] Tutorial step "FILL IT UP" shows the new key hint and still completes.
+- [ ] Output window: no red errors / LookAtService warnings.
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 

@@ -172,8 +172,8 @@ The §9 rule (no floating title, name decal on the model, aim at a part → one 
 | **FDM Printer** | "FDM PRINTER" on the cabinet front | **Screen** (bezel) → **Use** (opens the slicer panel, D6c-2) | IDLE · READY / PRINTING · 42% · 0:38 LEFT / PAUSED / DONE · COLLECT |
 | | | **Drawer** (front cabinet) → **Chips** | CHIP SLOT · EMPTY / CHIP SLOT · ‹chip name› |
 | | | **Nozzle / print head** → **Fix fault** (only while a fault is open; status lamp flashes orange to point at it) | FAULT · ‹fault name› · 4 s |
-| **E-Forge** | "E-FORGE" on the cabinet | Interface panel → **Use**; chip box (front) → **Chips** | as §9 (INTERFACE PANEL · IDLE / SMELTING · 0:12) |
-| **Generator** | "GENERATOR" on the tank | Control panel → **Start / Stop**; fuel cap → **Hold to Refuel** | RUNNING · 5 kW OUT / STOPPED / OUT OF GAS · FUEL 0% |
+| **E-Forge** | "E-FORGE" above the door | Control strip (right of the door) → **Use**; chip box under the gauge → **Chips** | as §9 (INTERFACE PANEL · IDLE / SMELTING · 0:12) |
+| **Generator** | "GENERATOR" on the tank | Control panel → **Start / Stop** (LA2c); fuel cap → **Hold to Refuel** | RUNNING · 5 kW OUT / STOPPED / OUT OF GAS · FUEL 0% |
 | **Bench Mill** | "BENCH MILL" on the column | **Control pendant / handwheel** → **Operate** (hands-on view) | READY · BILLET LOADED / NO STOCK / NO POWER / CUTTING |
 | | | **Chip box** on the base front (or a base cabinet door if the model has one) → **Chips** | CHIP SLOT · EMPTY / ‹chip name› |
 | **Drill Press** | "DRILL PRESS" on the head | **Feed handle** (feed hub + spokes) → **Operate** | READY / NO STOCK / NO POWER / DRILLING |
