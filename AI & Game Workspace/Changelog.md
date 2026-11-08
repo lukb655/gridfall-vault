@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `3be4d25` FDM Printer machine: placeable printer with code-built model, growing print on the bed, print start/pause/resume/fix-fault on the server
 - 2026-11-08 `db754bb` Printer print rules: settings decide print time, quality and fault risk; prints can pause, cancel and fail
 - 2026-11-08 `16ad682` Barrel Run contract: Round Stock now pays the Lathe blueprint (claimable in Mail for earlier saves), deliver a Mk1 Barrel for 450 Cells, barrel sells for 220
 - 2026-11-08 `5a171f7` Lathe tool easier to see: bigger light-gold insert with a bright edge and outline on a near-black holder

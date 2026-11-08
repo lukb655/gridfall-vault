@@ -23,6 +23,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Market Sell tab lists Mk1 Barrel at 220.
 - [ ] New save (Dev: reset contracts): deliver 2 Round Stock → "+300 Cells, +1 Lathe Blueprint" and no CLAIM on that letter afterwards.
 
+## D6c-1 — FDM Printer machine (2026-11-08) — 3 minutes
+Only the machine itself: printing needs the slicer panel (D6c-2) and the Print Files (D6d).
+- [ ] Dev panel → **+1 FDM Printer Blueprint** → it's in the backpack (Blueprints) → place it. It's a steel cabinet with an open printer frame on top, a black bed, gantry with an orange head, a filament spool on the right and a small monitor on an arm at the front-left reading "SLICER / READY".
+- [ ] Rotate it while placing: the monitor and cabinet front always face you; the model stays inside its 1 × 1 square.
+- [ ] Label reads "FDM Printer / Empty" (or "No Power" without gas); the lamp on top follows (grey / red).
+- [ ] Walk up: "Use" prompt opens the old machine panel with no recipes (expected until D6c-2 / D6d). No "Fix fault" prompt shows.
+- [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
+- [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 

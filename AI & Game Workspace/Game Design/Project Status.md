@@ -57,6 +57,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Barrel Run (D5d)** — "Round Stock" pays the Lathe Blueprint (older saves: CLAIM on the finished letter in Mail, once); story contract "Barrel Run" (1 Mk1 Barrel → 450 Cells); Mk1 Barrel sells for 220; Merv's line | **Offline-tested** (2026-11-08) | FDM Printer blueprint joins the Barrel Run reward in D6d. |
 | **FDM Printer spec (D6a)** — slicer screen; orientation / infill / speed with hints; score 40/30/30, perfect = Legendary; 45–90 s print; catchable faults; 4 kW | **Specced** (Luke, 2026-11-08) | D6b rules next. D6c (screen + faults) may split in two. |
 | **Print rules (D6b)** — `PrintRules` + `PrintConfig`; print jobs on `MachineJobs` (settings → time / score / rarity, pause, cancel, fault save / miss) | **Offline-tested** (2026-11-08) | No Printer in game yet: D6c builds it and wires the remotes; D6d adds the Print Files. |
+| **Printer machine + server (D6c-1)** — `Printer` placeable from `PrinterBlueprint`, code-built model with the growing print, slicer monitor text, print remotes, Fix fault prompt, prints pause on leave | **Built, not Studio-tested** (2026-11-08) | Slicer panel in D6c-2; Print Files in D6d — until then the printer can be placed but not run. |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)
