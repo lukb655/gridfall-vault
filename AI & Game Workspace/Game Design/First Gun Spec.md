@@ -96,7 +96,7 @@ Other types the Market sorts by: Raw Materials (`Material`), Weapon Parts (`Comp
 
 - **No Battery in the launch game** (after launch unless Luke decides it's needed). The Printer's power draw must work with Generators alone.
 - **CNC Mill hidden** until automation (after launch).
-- Every machine is code-built first (like the Drill Press), so nothing waits on Blender. A Blender model named the same as `handsOn.model` in `ServerStorage.Models` replaces it later.
+- Every machine is code-built first (like the Drill Press), so nothing waits on Blender. A Blender model named the same as `handsOn.model` (or `Printer` for the FDM Printer) in `ServerStorage.Models` replaces it later — planned for the Lathe, FDM Printer and Assembly Bench and the rest (Roadmap W4, Luke 2026-11-08).
 - The garage holds exactly one of each launch machine (Roadmap M1/M2).
 
 ### Drill Press (D1)

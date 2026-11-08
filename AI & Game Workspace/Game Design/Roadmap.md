@@ -142,6 +142,7 @@ Goal: the grey-box turned into finished Kessler Valley art in the one house styl
 - [ ] **W1** S — art direction for spawn (with Merv), plot ring, shooting areas and props; one reference image. Luke present.
 - [ ] **W2** Blender / Studio build chunks, split by area once W1 is done.
 - [ ] **W3** V — performance check with full servers, many machines and drones.
+- [ ] **W4** Blender machine models (Luke 2026-11-08): Lathe, FDM Printer, Assembly Bench, then every other code-built machine. The code-built models are placeholders until then. One machine per chunk; each keeps its placeholder's part names (the code moves them by name), saved in `ServerStorage.Models` under the same name.
 - [ ] **Luke:** the map looks finished and every reachable area is dressed.
 
 ## Phase 6 — 🚩 Publish gate: GRIDFALL: WEAPONSMITH
