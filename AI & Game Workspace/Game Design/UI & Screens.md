@@ -157,8 +157,34 @@ Luke picked this UI for the **E-Forge and Generator rework**; models get improve
 **When building, follow the vault over the mockup** (it was drawn before these were checked):
 - Chips panel = **one slot** per machine (D3a), not the three drawn.
 - E-Forge recipes = the real ones (Scrap → Billet; Round Stock with its chip; later Wire, Sheet), not "Alumiscrap".
-- Colours from `Theme.luau` (cream `#E8DFC8`, charcoal `#2B2D2F`), glyph colours per the Rules table (A green, B red, X blue, Y yellow), and the current keys (Use = E; Chips = hold F / Y).
+- Colours from `Theme.luau` (cream `#E8DFC8`, charcoal `#2B2D2F`), glyph colours per the Rules table (A green, B red, X blue, Y yellow), and the keys in §9a (one key for every look-at action).
 - Chip names and bonuses in the mockup are placeholders.
+
+### 9a. Look-at interactions for every machine (LA1, Luke 2026-11-08)
+The §9 rule (no floating title, name decal on the model, aim at a part → one prompt, orange outline + corner brackets, cream plate with glyph + verb + status line) covers **every machine**. Built in LA2 (Printer, E-Forge, Generator) and LA3 (Bench Mill, Drill Press, Lathe, Terminal).
+
+**Keys — one key for everything.** Only one prompt is ever on screen, so the part you aim at picks the action. Every look-at action = **E** (keyboard) / **X** (gamepad, blue glyph) / **tap the plate** (touch). Chips and Refuel are **holds** (Chips 0.3 s, Refuel = hold while filling, progress bar in the plate) so they aren't hit by accident; the rest are taps (Operate keeps its 0.4 s hold so walking past doesn't start it). Touch: the plate shows for the part in the screen centre / last tapped part. Replaces the old split keys (Chips = F / Y, Fix fault = A).
+
+**Chips — a chip box on the front of every chip machine.** The chip slot is on the **front** of the model: a cabinet door / drawer where the model has one, otherwise a **small chip box** bolted on the front (stencil "CHIPS", one slot window, lit orange when a chip is in). Aiming at it → **Chips** opens the Chips panel **on its own** (slides in from the right, scene dimmed, B closes). Hands-on machines (Bench Mill, Drill Press, Lathe) **also** get a **Chips** button inside the hands-on view that opens the same panel over it (B returns to the cut). E-Forge: Chips panel sits beside Operation as §9 says.
+
+| Machine | Name decal (stencil, on…) | Part → action | Status line |
+|---|---|---|---|
+| **FDM Printer** | "FDM PRINTER" on the cabinet front | **Screen** (bezel) → **Use** (opens the slicer panel, D6c-2) | IDLE · READY / PRINTING · 42% · 0:38 LEFT / PAUSED / DONE · COLLECT |
+| | | **Drawer** (front cabinet) → **Chips** | CHIP SLOT · EMPTY / CHIP SLOT · ‹chip name› |
+| | | **Nozzle / print head** → **Fix fault** (only while a fault is open; status lamp flashes orange to point at it) | FAULT · ‹fault name› · 4 s |
+| **E-Forge** | "E-FORGE" on the cabinet | Interface panel → **Use**; chip box (front) → **Chips** | as §9 (INTERFACE PANEL · IDLE / SMELTING · 0:12) |
+| **Generator** | "GENERATOR" on the tank | Control panel → **Start / Stop**; fuel cap → **Hold to Refuel** | RUNNING · 5 kW OUT / STOPPED / OUT OF GAS · FUEL 0% |
+| **Bench Mill** | "BENCH MILL" on the column | **Control pendant / handwheel** → **Operate** (hands-on view) | READY · BILLET LOADED / NO STOCK / NO POWER / CUTTING |
+| | | **Chip box** on the base front (or a base cabinet door if the model has one) → **Chips** | CHIP SLOT · EMPTY / ‹chip name› |
+| **Drill Press** | "DRILL PRESS" on the head | **Feed handle** (feed hub + spokes) → **Operate** | READY / NO STOCK / NO POWER / DRILLING |
+| | | **Chip box** on the base front → **Chips** | CHIP SLOT · EMPTY / ‹chip name› |
+| **Lathe** | "LATHE" on the headstock | **Apron / saddle** (carriage) → **Operate** | READY · BAR LOADED / NO STOCK / NO POWER / TURNING |
+| | | **Chip box** on the bed-stand front (or a stand cabinet door) → **Chips** | CHIP SLOT · EMPTY / ‹chip name› |
+| **Terminal** | "TERMINAL" on the case | **Screen** → **Log in** | ONLINE · 2 CONTRACTS / ONLINE · NEW MAIL |
+
+- Another player's machine: no outline, no prompt (as now — only the plot owner gets prompts).
+- Built-in readouts on the model (Printer's monitor + status lamp, Mill/Drill/Lathe lamps, fuel gauge) carry the detail; the status line stays one short line, CAPS, ` · ` between parts.
+- Code-built models (Printer, Drill Press, Lathe) get a tagged part per action (e.g. `LookAt = "Use" / "Chips" / "Fix"`) and the chip box part; the Bench Mill's place-file model gets its chip box added from code until its Blender chunk.
 
 ## Design workflow
 1. Mock up on the Claude Design canvas; Luke picks.
