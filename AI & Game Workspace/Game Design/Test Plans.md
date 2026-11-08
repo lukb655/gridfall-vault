@@ -16,8 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## D5d — Barrel Run contract (2026-11-08) — 5 minutes
+- [ ] Your current save (Round Stock already done): Terminal → Mail → old mail "Round Stock" shows ATTACHED: Lathe Blueprint + CLAIM ATTACHMENT. Claim → Lathe Blueprint in the backpack; the button goes and can't be claimed again.
+- [ ] Mail now has "Barrel Run" from Rosie (1 Mk1 Barrel → 450 Cells); Merv flies over with his lathe line (mentions the forklift).
+- [ ] Turn a barrel, deliver it → +450 Cells, the barrel leaves the backpack.
+- [ ] Market Sell tab lists Mk1 Barrel at 220.
+- [ ] New save (Dev: reset contracts): deliver 2 Round Stock → "+300 Cells, +1 Lathe Blueprint" and no CLAIM on that letter afterwards.
+
 ## Next to be written (with their code)
-- D5d Barrel Run · D6 FDM Printer · D7 Assembly Bench · Phase D gate.
+- D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
 - Machine tuning pass — shared top stat row + lathe feel (2026-11-08) — passed

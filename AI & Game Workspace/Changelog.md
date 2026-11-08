@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `16ad682` Barrel Run contract: Round Stock now pays the Lathe blueprint (claimable in Mail for earlier saves), deliver a Mk1 Barrel for 450 Cells, barrel sells for 220
 - 2026-11-08 `5a171f7` Lathe tool easier to see: bigger light-gold insert with a bright edge and outline on a near-black holder
 - 2026-11-08 `61d2870` Machine views share one top stat row (overcuts, surface finish, each machine's own tiles); lathe tool touches the metal when it cuts, finer stick control, thicker guide line that previews the cut
 - 2026-11-07 `189a6ae` Lathe 3D view: spinning sliced bar, profile line, carriage and cross slide on the stick, chatter rings, finish reveal (D5c-2)
