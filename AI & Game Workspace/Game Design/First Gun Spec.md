@@ -149,8 +149,8 @@ Rewards hand you what the next step needs. Names and amounts settle in the chunk
 | 4 | Drill Press (Rosie Hale; arrives with the **Drill Press blueprint** attached) | 2 Drilled Mk1 Receivers | 400 Cells | built (D1d) |
 | 4b | **Upgrade Chips** (Rosie Hale; a *letter*: nothing to deliver, claiming the attachment finishes it) | — | **Round Die Chip** attached (Uncommon E-Forge chip, unlocks Round Stock) | built (Luke 2026-11-07: chips get their own letter, not bundled with the Drill Press) |
 | 5 | Round Stock | 2 Round Stock | 300 Cells + **Lathe blueprint** | built (D4b, blueprint D5d; older saves claim it in Mail) |
-| 6 | Barrel Run | 1 Mk1 Barrel | 450 Cells + **FDM Printer blueprint** | built (D5d); blueprint in D6d |
-| 7 | Printed Furniture | Mk1 Magazine + Grip + Stock | Cells + **Assembly Bench blueprint** | D6d |
+| 6 | Barrel Run | 1 Mk1 Barrel | 450 Cells + **FDM Printer blueprint** + the three **Print Files** | built (D5d, D6d; older saves claim them in Mail) |
+| 7 | Printed Furniture | Mk1 Magazine + Grip + Stock | 600 Cells + **Assembly Bench blueprint** (placeable from D7) | built (D6d) |
 | 8 | Hold the Line | 1 Mk1 Rifle | big Cells; the build chain ends, shooting begins | D7d |
 
 - Saves that already finished a contract get its new reward once, on load, in the chunk that adds it.

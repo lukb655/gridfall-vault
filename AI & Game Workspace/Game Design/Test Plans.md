@@ -23,6 +23,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Market Sell tab lists Mk1 Barrel at 220.
 - [ ] New save (Dev: reset contracts): deliver 2 Round Stock → "+300 Cells, +1 Lathe Blueprint" and no CLAIM on that letter afterwards.
 
+## D6d — Print Files + Printed Furniture (2026-11-08) — 8 minutes
+Also the full print loop the D6c-2 checklist couldn't test.
+- [ ] Your current save (Barrel Run done): Mail → "Barrel Run" shows ATTACHED: FDM Printer Blueprint + 3 Print Files → CLAIM (needs 4 free slots) → all four in the backpack; can't claim again.
+- [ ] Mail has "Printed Furniture" from Rosie (magazine + grip + stock → 600 Cells + Assembly Bench Blueprint); Merv's printer line plays.
+- [ ] Market Buy → Raw Materials lists **Nylon Filament** (15). Buy 3. Print Files show under Print Files, locked (not for sale).
+- [ ] Place the printer → screen → Use: the picker shows the three files (LB/RB). A loads a spool; set angle / infill / speed → A Print. Part grows on the bed; EST. TIME counts down.
+- [ ] If a PRINT FAULT shows: A within 5 s saves it; let one run out once → Scrapped Part.
+- [ ] Collect → part in the backpack with a rarity; BEST SCORE updates; speed zones now coloured.
+- [ ] Print all three and deliver → +600 Cells + Assembly Bench Blueprint (it can't be placed yet — expected until D7).
+- [ ] Dev panel **+3 Print Files + 4 Nylon Filament** works on a fresh save.
+
 ## D6c-1 — FDM Printer machine (2026-11-08) — 3 minutes
 Only the machine itself: printing needs the slicer panel (D6c-2) and the Print Files (D6d).
 - [ ] Dev panel → **+1 FDM Printer Blueprint** → it's in the backpack (Blueprints) → place it. It's a steel cabinet with an open printer frame on top, a black bed, gantry with an orange head, a filament spool on the right and a small monitor on an arm at the front-left reading "SLICER / READY".
