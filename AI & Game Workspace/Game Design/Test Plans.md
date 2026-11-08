@@ -63,6 +63,14 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Gamepad + touch: aim with screen centre; X / tap work. Another player's machines: nothing shows.
 - [ ] Output window: no red errors, no "[LookAtService] … no UsePrompt" warnings (if the mill warns, tell me its saddle/handwheel part names).
 
+## Chip box redesign (2026-11-08) — 4 minutes
+- [ ] Printer, E-Forge, Bench Mill, Drill Press, Lathe each show the same chip box on the **operator side**: slot on top, small LED, screen below. Bench Mill's is now on the front, not the rear (its "BENCH MILL" plate moved with it).
+- [ ] Empty: screen reads "CHIP SLOT / ▲ INSERT CHIP", LED dark.
+- [ ] Install the Round Die Chip in the E-Forge: LED orange; screen shows a **green** (Uncommon) floppy with a ◎ on its label, "UNCOMMON" + "ROUND DIE". Remove it → back to empty.
+- [ ] Aim at each chip box → "CHIPS" prompt; press opens the Chips panel. Printer: Chips is the box now, not the whole drawer.
+- [ ] Nothing clips badly: E-Forge box sits between the deck tray and the (raised) gauge; Drill box over the drawers' right end; Lathe box on the right cabinet door; Printer box on the drawer's right.
+- [ ] Output: no red errors.
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 

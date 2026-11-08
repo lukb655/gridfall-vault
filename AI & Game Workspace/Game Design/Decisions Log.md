@@ -142,6 +142,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Drill Press controls as built (D1c, 2026-10-22):** keyboard depth stop on **1 / 2 / 3** (not Q / E: E is the spindle); RT squeeze = depth (D1a feel) capped by the stop, clean plunge rate in the metal, Shift = fast — until Luke's playtest.
 
 ## UI
+- **Chip box redesign** (Luke 2026-11-08): one bigger chip box on every chip machine's front — card slot on top, screen below showing a rarity-coloured floppy icon with a feature glyph (round die etc.) and the chip name; replaces the small "CHIPS" box and the Printer drawer as the Chips target.
 - **Palette B "Steel Town"** — charcoal, weathered steel, rust, cream + safety orange — in `Client/Theme.luau` and the Blender palette; values in [[AI & Game Workspace/References/Reference Library]] (2026-10-19; replaces Field Unit's olive colours, Field Unit layout stays).
 - Terminal **Mail** simplified: full screen, INBOX / OLD MAIL tabs, bigger condensed headings, buttons kept inside the screen (2026-11-07, Luke).
 - Merv's tutorial card: **centre of the screen, larger**; A / Select dismisses it, the step waits on the HUD contract card until done, then the next card pops up; skip = hold X (2026-11-07, Luke).

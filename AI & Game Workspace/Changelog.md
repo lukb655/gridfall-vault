@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `2350500` Bigger chip box on every chip machine: card slot on top, screen showing a rarity-coloured floppy with the chip's feature icon; Bench Mill's moved to its front
 - 2026-11-08 `628f8e6` Look-at prompts on the Bench Mill, Drill Press, Lathe and Terminal, with front chip boxes and name stencils (LA3a)
 - 2026-11-08 `d98a928` Generator Start / Stop on its control panel: stopping keeps the gas, machines lose power, Start resumes (LA2c)
 - 2026-11-08 `c894125` Refuel by aiming at the Generator's whole gas tank, not just the cap
