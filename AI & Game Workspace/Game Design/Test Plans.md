@@ -53,16 +53,6 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Rejoin while stopped: still stopped, same gas left.
 - [ ] Output window: no red errors / LookAtService warnings.
 
-## LA3a — Look-at prompts on Bench Mill, Drill Press, Lathe, Terminal (2026-11-08) — 5 minutes
-- [ ] No floating titles on any of the four. Drill Press: "DRILL PRESS" on the belt cover; Lathe: "LATHE" on the headstock; Bench Mill: "BENCH MILL" plate low on its front.
-- [ ] Each hands-on machine has a small dark **chip box** ("CHIPS" + little window) on its front: Drill on the top drawer, Lathe on the right-hand cabinet door, Mill on the footprint front (placeholder spot - say if it floats or sinks into the model).
-- [ ] Bench Mill: aim at the **saddle / handwheels** → outline + "OPERATE" / "READY" (or "NO POWER"). Hold E / X (short bar) → the hands-on view opens.
-- [ ] Drill Press: aim at the **feed handle** (hub + spokes) → whole handle outlined, "OPERATE". Lathe: aim at the **carriage** → "OPERATE"; with a bar loaded "READY · BAR LOADED".
-- [ ] Aim at a chip box → "CHIPS" / "CHIP SLOT · EMPTY"; press → the Chips panel opens. Install a chip → window glows orange, line shows the chip name.
-- [ ] Terminal: aim at the **screen** → "LOG IN" / "ONLINE · 2 CONTRACTS" (or "NO NEW MAIL"); press → Terminal opens.
-- [ ] Gamepad + touch: aim with screen centre; X / tap work. Another player's machines: nothing shows.
-- [ ] Output window: no red errors, no "[LookAtService] … no UsePrompt" warnings (if the mill warns, tell me its saddle/handwheel part names).
-
 ## Chip box redesign (2026-11-08) — 4 minutes
 - [ ] Printer, E-Forge, Bench Mill, Drill Press, Lathe each show the same chip box on the **operator side**: slot on top, small LED, screen below. Bench Mill's is now on the front, not the rear (its "BENCH MILL" plate moved with it).
 - [ ] Empty: screen reads "CHIP SLOT / ▲ INSERT CHIP", LED dark.
@@ -71,10 +61,19 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Nothing clips badly: E-Forge box sits between the deck tray and the (raised) gauge; Drill box over the drawers' right end; Lathe box on the right cabinet door; Printer box on the drawer's right.
 - [ ] Output: no red errors.
 
+## LA3b — Chips inside the hands-on views (2026-11-08) — 3 minutes
+- [ ] Bench Mill: load a billet, press B (or Backspace / touch PAUSE) → pause menu shows RESUME, **CHIPS**, FINISH, ABANDON, STEP AWAY.
+- [ ] Pick CHIPS → pause menu hides, the Chips panel opens over the cut. D-pad / A install a chip, X takes it out, the machine's chip screen updates.
+- [ ] Press B (or ✕ / Esc) → the panel closes and you're straight back in the cut (not the pause menu); the cut carries on normally.
+- [ ] Same on the Drill Press and Lathe.
+- [ ] Touch: PAUSE → tap CHIPS → tap ✕ returns to the cut.
+- [ ] Output: no red errors.
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
+- LA3a — Look-at prompts on Bench Mill, Drill Press, Lathe, Terminal (2026-11-08) — passed 2026-11-08
 - LA2a — Look-at prompts on the FDM Printer (2026-11-08) — passed 2026-11-08
 - Machine tuning pass — shared top stat row + lathe feel (2026-11-08) — passed
 - D5c-2 — Lathe view (2026-11-07) — passed 2026-11-08
