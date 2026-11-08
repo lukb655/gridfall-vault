@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `0cf9a25` Printer: hide the Fix fault prompt unless a print actually has a fault
 - 2026-11-08 `e9363d6` Printer monitor: big round status light top-left, power light turns off with no power
 - 2026-11-08 `93839ad` Printer monitor now faces the player and has a green power light and status icon
 - 2026-11-08 `3be4d25` FDM Printer machine: placeable printer with code-built model, growing print on the bed, print start/pause/resume/fix-fault on the server
