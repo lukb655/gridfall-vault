@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `1fc4b6c` Chips prompt is a plain press, no hold
 - 2026-11-08 `93cde4a` Look-at prompts on the FDM Printer: aim at the screen, drawer or print head for one prompt (LA2a)
 - 2026-11-08 `0cf9a25` Printer: hide the Fix fault prompt unless a print actually has a fault
 - 2026-11-08 `e9363d6` Printer monitor: big round status light top-left, power light turns off with no power

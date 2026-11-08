@@ -32,23 +32,11 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
 - [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
 
-## LA2a — Look-at prompts on the FDM Printer (2026-11-08) — 4 minutes
-New: aim at a part of the Printer → orange outline + corner brackets + one cream prompt plate. Other machines still use the old prompts.
-- [ ] Place an FDM Printer. No floating title above it; **"FDM PRINTER"** stencil on the cabinet front, under the drawer.
-- [ ] Walk up and aim at the **monitor**: orange outline + brackets on it, plate "USE" with "IDLE · READY" (or "NO POWER" without gas). **E** (keyboard) / **X** (controller) opens the machine panel.
-- [ ] Aim at the **drawer**: plate "CHIPS" / "CHIP SLOT · EMPTY". **Hold** E / X: orange bar fills, then the Chips panel opens. Put a chip in → the line shows its name.
-- [ ] Aim away from the printer (floor, wall): no outline, no plate. Only one plate is ever on screen.
-- [ ] Mouse: the pointer aims; controller + touch: the screen centre aims. Touch: tap the plate.
-- [ ] Too far (over ~10 studs): nothing shows. A friend's printer: nothing shows.
-- [ ] Build mode / a panel open: no plate.
-- [ ] (Needs a print, D6c-2) During a fault the print head shows "FIX FAULT · FAULT · FIX IT · 4 S" and the monitor shows nothing.
-- [ ] E-Forge, Generator, Bench Mill, Terminal next to it: their old prompts still work.
-- [ ] Output window: no red errors from LookAtController / LookAtService.
-
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 
 ## Passed (checklists in git history)
+- LA2a — Look-at prompts on the FDM Printer (2026-11-08) — passed 2026-11-08
 - Machine tuning pass — shared top stat row + lathe feel (2026-11-08) — passed
 - D5c-2 — Lathe view (2026-11-07) — passed 2026-11-08
 - Backpack on the top bar (2026-11-07) — passed 2026-11-08
