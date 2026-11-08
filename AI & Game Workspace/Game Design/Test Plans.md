@@ -27,10 +27,23 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 Only the machine itself: printing needs the slicer panel (D6c-2) and the Print Files (D6d).
 - [ ] Dev panel → **+1 FDM Printer Blueprint** → it's in the backpack (Blueprints) → place it. It's a steel cabinet with an open printer frame on top, a black bed, gantry with an orange head, a filament spool on the right and a small monitor on an arm at the front-left reading "SLICER / READY".
 - [ ] Rotate it while placing: the monitor and cabinet front always face you; the model stays inside its 1 × 1 square.
-- [ ] Label reads "FDM Printer / Empty" (or "No Power" without gas); the lamp on top follows (grey / red).
+- [ ] The lamp on top follows the state (grey / red). (The floating "FDM Printer" label is gone since LA2a.)
 - [ ] Walk up: "Use" prompt opens the old machine panel with no recipes (expected until D6c-2 / D6d). No "Fix fault" prompt shows.
 - [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
 - [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
+
+## LA2a — Look-at prompts on the FDM Printer (2026-11-08) — 4 minutes
+New: aim at a part of the Printer → orange outline + corner brackets + one cream prompt plate. Other machines still use the old prompts.
+- [ ] Place an FDM Printer. No floating title above it; **"FDM PRINTER"** stencil on the cabinet front, under the drawer.
+- [ ] Walk up and aim at the **monitor**: orange outline + brackets on it, plate "USE" with "IDLE · READY" (or "NO POWER" without gas). **E** (keyboard) / **X** (controller) opens the machine panel.
+- [ ] Aim at the **drawer**: plate "CHIPS" / "CHIP SLOT · EMPTY". **Hold** E / X: orange bar fills, then the Chips panel opens. Put a chip in → the line shows its name.
+- [ ] Aim away from the printer (floor, wall): no outline, no plate. Only one plate is ever on screen.
+- [ ] Mouse: the pointer aims; controller + touch: the screen centre aims. Touch: tap the plate.
+- [ ] Too far (over ~10 studs): nothing shows. A friend's printer: nothing shows.
+- [ ] Build mode / a panel open: no plate.
+- [ ] (Needs a print, D6c-2) During a fault the print head shows "FIX FAULT · FAULT · FIX IT · 4 S" and the monitor shows nothing.
+- [ ] E-Forge, Generator, Bench Mill, Terminal next to it: their old prompts still work.
+- [ ] Output window: no red errors from LookAtController / LookAtService.
 
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
