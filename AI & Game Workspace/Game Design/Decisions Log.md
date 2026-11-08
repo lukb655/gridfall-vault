@@ -119,6 +119,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
 - **Electricity lives on the HUD** in the **top-center multi-bar**: a simple supply-vs-demand comparison (2026-10-18), drawn in the A+ style (2026-10-19).
+- **Generator Start / Stop** (control panel): Stop keeps the gas left and burns none; refused while running machines need that generator (same rule as picking it up), so a job never loses power halfway; refuelling a stopped generator leaves it stopped (2026-11-08, LA2c).
 
 ## Facility and world
 - Plots in a ring around a **central spawn**; the centre is open for the Kessler hub map (substation, Rail Depot) (2026-10-13/17/19).

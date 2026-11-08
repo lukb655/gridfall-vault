@@ -43,6 +43,16 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Tutorial step "FILL IT UP" shows the new key hint and still completes.
 - [ ] Output window: no red errors / LookAtService warnings.
 
+## LA2c — Generator Start / Stop (2026-11-08) — 3 minutes
+- [ ] Fuel a Generator. Aim at the small olive **control panel** on its front: plate "STOP" / "RUNNING · 15 KW OUT".
+- [ ] Press E / X: toast "Generator stopped"; panel screen says **STOPPED**, lamp red, gauge above reads "Stopped 3:40" and stops counting down. Plate now "START" / "STOPPED · FUEL 70%".
+- [ ] While stopped: a machine's Start says "Generator is stopped - start it at its control panel". HUD Electricity panel shows the generator as STOPPED.
+- [ ] Press Start: toast "Generator running"; gas carries on from the same amount; machines can start again.
+- [ ] Start a deck (or spin the Bench Mill), then try Stop → refused "Machines are running on this power - wait for them to finish".
+- [ ] Stop, then hold to refuel: tank fills, generator stays STOPPED until you press Start.
+- [ ] Rejoin while stopped: still stopped, same gas left.
+- [ ] Output window: no red errors / LookAtService warnings.
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 
