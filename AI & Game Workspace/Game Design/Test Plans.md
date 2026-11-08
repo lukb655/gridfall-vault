@@ -32,6 +32,15 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
 - [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
 
+## D6c-2 — Printer slicer panel (2026-11-08) — 4 minutes
+No Print Files exist until D6d, so this checks the panel itself; the full print → fault → collect loop joins the D6d checklist.
+- [ ] Aim at the printer's screen → **Use** → the **FDM PRINTER · SLICER** panel opens (not the old machine panel). Left: a 3D bed with a ring of ticks and an orange needle; right: Print File box reading **NO PRINT FILES**, three sliders, EST. TIME / FAULT RISK / BEST SCORE (all "—"), no main button.
+- [ ] Controller: D-pad up/down moves the orange edge between ORIENTATION / INFILL / SPEED; left stick / D-pad left-right changes the value in 5s (hold for repeat); hold **LT** → steps of 1. ORIENTATION wraps 355° → 0°, and the part + needle on the bed turn with it.
+- [ ] Right stick orbits the 3D view (the world camera doesn't spin). Keyboard: W/S pick, A/D change (Shift = 1s), right-drag the view orbits. Touch: drag a slider; drag the view to orbit.
+- [ ] Speed reads SLOW / STEADY / FAST / INSANE and "ZONES SHOW AFTER YOUR FIRST PRINT".
+- [ ] B (or Backspace / CLOSE) closes it; walking ~16 studs away closes it; the screen's Use prompt comes back.
+- [ ] Output: no red errors from PrinterController / MachineService.
+
 ## LA2b — Look-at prompts on the E-Forge + Generator (2026-11-08) — 4 minutes
 - [ ] E-Forge: no floating title; **"E-FORGE"** stencil above the door. A small dark **chip box** (stencil "CHIPS", little window) under the gauge on the right-hand strip.
 - [ ] Aim at the right-hand **control strip**: outline + plate "USE" / "IDLE · EMPTY" (or "LOADED · READY", "NO POWER"). E / X opens the Forge panel.
