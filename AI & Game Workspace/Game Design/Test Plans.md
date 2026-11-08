@@ -53,6 +53,16 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Rejoin while stopped: still stopped, same gas left.
 - [ ] Output window: no red errors / LookAtService warnings.
 
+## LA3a — Look-at prompts on Bench Mill, Drill Press, Lathe, Terminal (2026-11-08) — 5 minutes
+- [ ] No floating titles on any of the four. Drill Press: "DRILL PRESS" on the belt cover; Lathe: "LATHE" on the headstock; Bench Mill: "BENCH MILL" plate low on its front.
+- [ ] Each hands-on machine has a small dark **chip box** ("CHIPS" + little window) on its front: Drill on the top drawer, Lathe on the right-hand cabinet door, Mill on the footprint front (placeholder spot - say if it floats or sinks into the model).
+- [ ] Bench Mill: aim at the **saddle / handwheels** → outline + "OPERATE" / "READY" (or "NO POWER"). Hold E / X (short bar) → the hands-on view opens.
+- [ ] Drill Press: aim at the **feed handle** (hub + spokes) → whole handle outlined, "OPERATE". Lathe: aim at the **carriage** → "OPERATE"; with a bar loaded "READY · BAR LOADED".
+- [ ] Aim at a chip box → "CHIPS" / "CHIP SLOT · EMPTY"; press → the Chips panel opens. Install a chip → window glows orange, line shows the chip name.
+- [ ] Terminal: aim at the **screen** → "LOG IN" / "ONLINE · 2 CONTRACTS" (or "NO NEW MAIL"); press → Terminal opens.
+- [ ] Gamepad + touch: aim with screen centre; X / tap work. Another player's machines: nothing shows.
+- [ ] Output window: no red errors, no "[LookAtService] … no UsePrompt" warnings (if the mill warns, tell me its saddle/handwheel part names).
+
 ## Next to be written (with their code)
 - D6 FDM Printer · D7 Assembly Bench · Phase D gate.
 
