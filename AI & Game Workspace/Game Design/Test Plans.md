@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Machine tuning pass: shared top row + lathe feel (2026-11-08) — 8 minutes
+- [ ] Bench Mill, Drill Press and Lathe all show the same tile row at the top: PROGRESS · OVERCUTS · SURFACE · … · ON PACE, with a status line under it and the machine's name plate on the left below that. Nothing overlaps on a phone-size screen.
+- [ ] Mill: FEED tile has a little gauge with a cream clean mark; goes red ROUGH past it.
+- [ ] Drill: SPINDLE ON / OFF tile; DEPTH · STOP tile shows level and stop (e.g. 1/3 · THRU) with the gauge + stop mark; "Spindle off - A / E to start it" under the tiles while it's off.
+- [ ] Lathe: the camera looks down more steeply; the tool's tip touches the bar's edge the moment chips start (no longer sinks in first).
+- [ ] Lathe: small stick pushes creep; tool in / out is half the carriage speed; LT is slow (1.2).
+- [ ] Lathe: the guide line is thicker; under the tool it's fatter and already shows the result (gold = still above, green = this depth lands on the line, red = too deep). A slice that reaches its line flashes.
+- [ ] Lathe: TO LINE tile counts down (e.g. 1.5 … 0.3) → ON LINE (green) → OVER (red) as you push in; SURFACE shows the smooth %.
+
 ## D5c-2 — Lathe view (2026-11-07) — 12 minutes
 Setup: as D5c-1 (Lathe placed, Round Stock in the backpack, T-04 unlocked).
 - [ ] Hold E / X on the Lathe → drawing picker → T-04 → 1 Round Stock is taken, the camera drops to the bar from your side: chuck on the LEFT, tailstock on the RIGHT, tool at the bottom of the screen. A gold line runs along the bar's near side.
