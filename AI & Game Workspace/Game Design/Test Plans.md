@@ -37,9 +37,9 @@ Only the machine itself: printing needs the slicer panel (D6c-2) and the Print F
 - [ ] Aim at the right-hand **control strip**: outline + plate "USE" / "IDLE · EMPTY" (or "LOADED · READY", "NO POWER"). E / X opens the Forge panel.
 - [ ] Aim at the **chip box**: plate "CHIPS"; a press opens the Chips panel. Install a chip → its window turns orange and the line shows the chip's name.
 - [ ] Generator: no floating "Generator / kW" title; **"GENERATOR"** stencil on the yellow tank. The gas gauge above it still counts down.
-- [ ] Aim at the **red filler cap** (not full): plate "HOLD TO REFUEL" / "FUEL 40% · 2:10 LEFT" (or "OUT OF GAS · FUEL 0%"). Hold E / X: glug sound + bar fills; at full, "Refueled" toast and the engine starts. Let go early → nothing.
-- [ ] Full tank: aiming at the cap shows nothing. Left click / RT no longer refuel on their own.
-- [ ] Touch: aim the centre at the cap, hold the plate.
+- [ ] Aim at the **yellow gas tank** (not full): plate "HOLD TO REFUEL" / "FUEL 40% · 2:10 LEFT" (or "OUT OF GAS · FUEL 0%"). Hold E / X: glug sound + bar fills; at full, "Refueled" toast and the engine starts. Let go early → nothing.
+- [ ] Full tank: aiming at the tank shows nothing. Left click / RT no longer refuel on their own.
+- [ ] Touch: aim the centre at the tank, hold the plate.
 - [ ] Tutorial step "FILL IT UP" shows the new key hint and still completes.
 - [ ] Output window: no red errors / LookAtService warnings.
 

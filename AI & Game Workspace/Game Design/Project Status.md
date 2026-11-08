@@ -60,7 +60,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Printer machine + server (D6c-1)** — `Printer` placeable from `PrinterBlueprint`, code-built model with the growing print, slicer monitor text, print remotes, Fix fault prompt, prints pause on leave | **Built, not Studio-tested** (2026-11-08) | Slicer panel in D6c-2; Print Files in D6d — until then the printer can be placed but not run. |
 | **Look-at interactions spec (LA1)** — every machine: part → action, status lines, name decals, one key (E / X / tap), front chip box + Chips in hands-on view, Terminal included | **Specced** (Luke, 2026-11-08) | LA2 builds the system on the Printer, E-Forge, Generator. |
 | **Look-at prompts (LA2a)** — aim at a part → outline + brackets + one cream prompt plate; on the FDM Printer (screen = Use, drawer = Chips, head = Fix fault); one key E / X / tap (Chips = a press); name decal | **Studio-tested** (Luke, 2026-11-08) | LA2b: E-Forge + Generator. |
-| **Look-at prompts on E-Forge + Generator (LA2b)** — E-Forge control strip = Use, chip box = Chips; Generator filler cap = Hold to Refuel; name decals | **Built, not Studio-tested** (2026-11-08) | LA2c: Generator Start / Stop. |
+| **Look-at prompts on E-Forge + Generator (LA2b)** — E-Forge control strip = Use, chip box = Chips; Generator gas tank = Hold to Refuel; name decals | **Built, not Studio-tested** (2026-11-08) | LA2c: Generator Start / Stop. |
 | Studio-only Dev panel (kits, mill robot, reset contracts / tutorial) | Studio-tested | |
 
 ## Parked in data (kept so saves load; not in the game)

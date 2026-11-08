@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-08 `c894125` Refuel by aiming at the Generator's whole gas tank, not just the cap
 - 2026-11-08 `e26ed71` Look-at prompts on the E-Forge and Generator: control strip, chip box and fuel cap, with name decals (LA2b)
 - 2026-11-08 `1fc4b6c` Chips prompt is a plain press, no hold
 - 2026-11-08 `93cde4a` Look-at prompts on the FDM Printer: aim at the screen, drawer or print head for one prompt (LA2a)
