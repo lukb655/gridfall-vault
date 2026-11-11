@@ -31,7 +31,7 @@ Make a **Mk1 rifle with the highest stats possible**, all from how well you mach
 
 Later (after launch): mill **Part Drawings** for metal magazines, grips and stocks.
 
-**Rarity and stats:** each part has its own rarity from how well it was made (stat cards, chunk D2a). The rifle's rarity and stats = parts + assembly quality (D7b). Drilling can only keep or lower a receiver's rarity. **The rifle's rarity sets how accurate its rounds are, especially under sustained fire** (F1); which part drives which other stat is decided in F1.
+**Rarity and stats:** each part has its own rarity from how well it was made (stat cards, chunk D2a). The rifle's rarity and stats = parts + assembly quality (D7b). Drilling can only keep or lower a receiver's rarity. **The rifle's rarity sets how accurate its rounds are, especially under sustained fire**; which part drives which stat is locked in **K1** (proposal table: [[AI & Game Workspace/Game Design/Core Loop]] §4c), before `AssemblyRules` is written (re-ordered 2026-11-11; was F1).
 
 **Prices (*proposal*, tune in playtests):** a drilled receiver sells for at least 1.5× a blank; each made part sells for more than its materials; the rifle sells for more than its parts added up.
 
@@ -136,7 +136,7 @@ Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Gri
 ### Assembly Bench (D7) — to be specced in D7a
 - **Changed 2026-10-22:** big parts only — **no hand tools, no fasteners, no small internals.** Still hands-on: pick up each part, rotate it, snap it into its slot; limited camera angles; right stick rotates.
 - Starting idea (*proposal*): parts sit in trays; pick one, a glow shows its slot; snap it close enough; quality = snap accuracy + right order.
-- Also where a worn gun is repaired by swapping the worn part (Phase 3, F8).
+- Also where a worn gun is repaired by swapping the worn part: **designed here in D7a** (the rifle keeps each part's rarity and history), built in F8.
 
 ## Act 1 contract chain (Wire Jockeys)
 Rewards hand you what the next step needs. Names and amounts settle in the chunks; L1 then fits Merv's tutorial onto this chain.

@@ -21,7 +21,8 @@ ELI5: the repo is the recipe book, GitHub is the shared shelf, Script Sync is th
 | Job | Use | Why |
 |---|---|---|
 | Building a Roadmap chunk (R, V, C, P) | **Claude Code** — "Do the next Roadmap chunk." | Reads only `CLAUDE.md` + one page, runs the offline tests, commits itself. Cheapest per line of code. |
-| Design answers (S chunks), audits, re-plans, mockups | **The Claude app (chat)** with both repos attached, or Claude Design for visuals | Needs back-and-forth with Luke; no code. Keep these rare — they read many pages. |
+| Design answers (S chunks) for one machine, mockups | **The Claude app (chat)** with both repos attached, or Claude Design for visuals | Needs back-and-forth with Luke; no code. |
+| New systems, re-plans, audits (performance, security, saves, graphics), "why isn't this fun" | **Fable in the Claude app**, with [[AI & Game Workspace/AI Instructions/Fable Design Brief]] pasted in | Reads everything, checks the docs against the code, ends with chunks Opus can build. Keep these rare. |
 | Live Studio debugging | Studio connection, only when Luke asks | Every Studio tool call is expensive. |
 | Models | Blender connection, its own chunk | Gameplay chunks use code-built models. |
 
@@ -33,6 +34,7 @@ Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, t
 | Rules for Claude | game repo `CLAUDE.md` |
 | What changed, every commit | [[AI & Game Workspace/Changelog]] (automatic) |
 | The plan + next chunk (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only); Luke's plain-language version: [[Human Workspace/GRIDFALL Roadmap]] |
+| The gameplay loop, pay rules, work orders, Shop Rank, proof stamp | [[AI & Game Workspace/Game Design/Core Loop]] |
 | What's built and tested | [[AI & Game Workspace/Game Design/Project Status]] |
 | Phase 1 design (Mk1 parts, E-Forge outputs, item types, upgrade chips, Act 1 chain) | [[AI & Game Workspace/Game Design/First Gun Spec]] |
 | Decisions | [[AI & Game Workspace/Game Design/Decisions Log]] + the topic page |

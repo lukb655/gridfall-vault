@@ -319,6 +319,6 @@ flowchart TD
 ~~End goal~~ · ~~Companions~~ · ~~Skill trees~~ · ~~Launch 9~~ · ~~Printer vs Assembly Bench~~ · ~~Plot raids + rules~~ · ~~Faction names~~ · ~~Drone name (Merv)~~ — all answered 2026-10-19.
 
 ## Roadmap
-The phases that build this page are on [[AI & Game Workspace/Game Design/Roadmap]] (D First Gun → E weapon line → F forklift + logistics → G hub map, scanner, raids → H automation → I factions → J rooms → K Relight).
+The launch game builds only Act 1; the order is on [[AI & Game Workspace/Game Design/Roadmap]] (re-ordered 2026-11-11) and its loop on [[AI & Game Workspace/Game Design/Core Loop]]. Everything from Act 2 on is Roadmap Phase 7. **Stale on this page since the 2026-10-22 launch plan** (kept for the long game, not for launch): "Launch with 9", machine limits by level (now shop size), CNC rework before launch (now after), Battery Bank in Act 1 (now after).
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] · [[AI & Game Workspace/Game Design/Products Catalog]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]

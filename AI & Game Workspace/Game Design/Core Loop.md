@@ -1,0 +1,121 @@
+---
+title: Core Loop
+date: 2026-11-11
+tags: [design, loop, economy]
+aliases: [Gameplay loop, The Order Loop, Loop audit]
+---
+
+# Core Loop
+
+**What the player does over and over, and why.** Written 2026-11-11 by Claude (Fable design pass, whole vault + game repo read) because Luke's playtesters say the loop is lacking. §1–2 are findings from the code. §3–4 are the loop this plan builds. **§5 lists the six things that are *proposals* until Luke answers them** — nothing in §5 is built before he does. Build order: [[AI & Game Workspace/Game Design/Roadmap]].
+
+ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
+
+## 1. Why testers say it lacks (checked in the game repo, 2026-11-11)
+| # | Finding | Evidence |
+|---|---|---|
+| 1 | **The loop has never been closed.** The game ends after 8 one-time story contracts; the last one pays an Assembly Bench blueprint that can't be placed. There is no rifle and nothing to do twice. | `Contracts.luau` (8 `ActOne…` rows, all one-shot); Roadmap D7 unbuilt |
+| 2 | **Skill doesn't pay.** A Legendary receiver sells for the same 120 Cells as a Common one, and no contract asks for a quality bar. The whole identity (skill → quality → rarity) has no effect on the player's wallet. | `Market.luau` `sell` is one flat price per item; no contract row sets `minRarity` |
+| 3 | **Cells have no job.** A new save starts with 1000 Cells, scrap costs 5, gas is free, and machine blueprints arrive free in Mail. The Market sells materials and three duplicate blueprints. The loop's last word is "upgrade" and there is nothing to upgrade. | `Market.luau` `buy`; `Placeables.luau` ("filling is free"); only chip in the game is the story Round Die Chip |
+| 4 | **Nothing repeats.** The contracts that buy guns (L3) and economy tuning (L4) were filed under Phase 4 "polish". They are the loop, not polish. | old Roadmap Phase 4 |
+| 5 | **Shooting was planned as a side toy.** Hits → score → XP → a level that is "just a number". Nothing from the range comes back to the shop. | Decisions Log → Combat |
+| 6 | **Detail got built before function.** Since 2026-11-03: glyph + button kit (G1–G3), look-at prompts and chip boxes on every machine (LA1–LA3b), monitor lights, spinning 3D Market views, print models queued (D6f) — while the Assembly Bench, the rifle and any repeatable order are unbuilt. | Changelog 2026-11-03 → 11-08 |
+
+None of this is a rewrite. The machines are the hard part and they work. What's missing is small: pay rules, an order generator, a few chips, a rank number.
+
+## 2. What the theme already promises
+From [[AI & Game Workspace/Game Design/Game Direction]]: *you are the machinist*, quality comes from your hands, power is scarce, survivors email you for what they need. The loop below uses only those four ideas, so it needs no new fiction.
+
+## 3. The loop — "The Order Loop"
+Three loops, one inside the next. Each must work before the next is built.
+
+| Loop | Length | What the player does | Reward | Status |
+|---|---|---|---|---|
+| **The cut** | 1–3 min | Run one machine by hand; score → rarity | The finish reveal | Built, fun (Luke 2026-10-18) |
+| **The order** | 10–20 min | Read a work order in Mail (who, what, quality bar, pay) → buy stock → make the parts → assemble → **proof-fire** → deliver | Cells that **scale with quality**, bonus for beating the bar | Missing: assembly, pay rules, repeatable orders, proof |
+| **The shop** | a session | Spend Cells on things that change how your hands work (chips, harder drawings, a second machine); rank up; better orders appear | Higher bars become reachable → better pay → next upgrade | Missing: sinks, rank |
+
+Long goal (unchanged, Luke 2026-10-22): **the best Mk1 rifle you can machine.** A personal-best plate in the garage shows your best rifle's stats.
+
+```mermaid
+flowchart LR
+  O[Work order in Mail<br/>part or rifle + quality bar] --> B[Buy stock]
+  B --> M[Machine + print parts<br/>skill → rarity]
+  M --> A[Assemble the rifle]
+  A --> P[Proof-fire it<br/>stats show, proof stamp]
+  P --> D[Deliver<br/>pay scales with quality]
+  D --> U[Spend: chips, drawings, machines<br/>Shop Rank goes up]
+  U --> O
+```
+
+## 4. How each missing piece works
+Numbers are starting values (*TBD*, tuned in the E5 playtest).
+
+### 4a. Quality pays (chunk E1)
+- Sell price and order pay = base × rarity: Common ×1 · Uncommon ×1.25 · Rare ×1.6 · Epic ×2.2 · Legendary ×3.
+- An order pays its listed price for parts at the bar and the multiplier above it for parts over the bar.
+- A Scrapped Part costs you the stock. That is the only penalty.
+
+### 4b. Work orders (chunks E2–E3)
+- **Repeatable orders generated from a data table**, next to the one-time story contracts. Same Mail app, same deliver code, same `minRarity` field that already exists.
+- Up to 3 open at a time (`maxActive` already is 3). Deliver or decline one → a new one arrives. **No timers** (locked: no machining timers).
+- An order row: sender pool, item, count, quality bar by Shop Rank, base pay. Early orders ask for single parts (every machine stays useful); rifle orders pay the most.
+- ELI5: the story contracts are the lessons; work orders are the job you got after school.
+
+### 4c. Rifle stats (chunk K1, used by D7b and F3)
+Each part drives one or two stats, so players learn which machine to practise for which result. **This table must be locked before `AssemblyRules` (D7b) is written** — the old plan left it until F1, after the code that needs it.
+
+| Part | Machine | Drives (*proposal*) |
+|---|---|---|
+| Barrel | Lathe | Accuracy (spread), surface finish → spread growth under sustained fire |
+| Drilled receiver | Bench Mill + Drill Press | Reliability (wear rate, jams when Damaged) |
+| Stock | FDM Printer | Stability (recoil) |
+| Grip | FDM Printer | Handling (aim speed, sway) |
+| Magazine | FDM Printer | Reload speed |
+| Assembly | Assembly Bench | Scales everything a little; sets the rifle's rarity with the parts |
+
+### 4d. Proof-firing (chunks F3–F8)
+- Shooting stays "anywhere you have ammo" (locked). The **proving yard** adds one thing: fire one magazine at the proof plate → a **proof score** is stamped on the rifle's stat card (a new step in the existing `ItemHistory`).
+- A proofed rifle pays a bonus on rifle orders. So the fire step feeds the shop instead of ending in a number nobody uses.
+- The score comes mostly from the rifle's stats (the build), a little from aim. A great machinist with average aim still gets a good stamp.
+
+### 4e. Things to buy (chunks U1–U4)
+- **Upgrade Chips sold in the Market, unlocked by Shop Rank.** One slot per machine (locked) makes each a real choice. They make you better or faster, never play for you (same rule as the Trades perks). Starting list (*proposal*):
+
+| Chip | Machine | Effect |
+|---|---|---|
+| Laser Guide | Bench Mill | Shows where the cutter will land a moment ahead |
+| Steady Feed | Bench Mill | Clean-feed speed limit a little higher |
+| Chatter Damper | Lathe | Wider jerk limit before chatter |
+| Hint Lens | FDM Printer | Narrower hint bands on orientation and infill |
+| Fault Sensor | FDM Printer | 8 s to catch a fault instead of 5 |
+| Twin Crucible | E-Forge | Smelts two at once |
+| Economiser | Generator | A tank lasts longer |
+
+- **Harder Part Drawings** for the same part (a second receiver style with a higher stat ceiling) — the start of Luke's modular-parts idea (2026-10-23), as data rows.
+- A second machine of a type; the sealed Fire-Control Module (one per rifle, so a rifle is a real investment); ammo.
+
+### 4f. Shop Rank (chunk U2)
+- One number, 1–10 at launch, earned from delivered work weighted by quality (and proof stamps). It unlocks order tiers, chips and drawings in the Market.
+- It gives the planned "personal level" a job from day one.
+
+## 5. Proposals waiting for Luke (answer in chat: "1 yes, 2 yes, 3 change to…")
+| # | Question | Recommended | Changes a locked decision? |
+|---|---|---|---|
+| 1 | Sell price and order pay scale with rarity (§4a)? | Yes | No — new rule |
+| 2 | Repeatable work orders with quality bars, right after the first rifle (§4b)? | Yes | No — moves L3 earlier |
+| 3 | Part → stat table as in §4c? | Yes, tune later | No — decides an open item |
+| 4 | **Shop Rank** from deliveries (and proof stamps) replaces "personal level from shooting XP, just a number" (§4f)? | Yes — one number, two ways to earn it | **Yes** (Combat, 2026-10-22) |
+| 5 | Proof stamp from the proving yard that raises a rifle's order pay (§4d)? | Yes | No — adds to "shoot anywhere" |
+| 6 | Chips sold in the Market by rank, with the starting list in §4e? | Yes; pick which 4–6 ship | No — chips "can't be sold *by players* in Phase 1" still holds |
+
+Also Luke's call, flagged in the Roadmap rather than decided here: whether **drones + player health**, **opt-in PvP** and **a hotbar that holds every item** ship at launch or right after. They are locked for the launch game today; the Roadmap only moves them behind the "is the loop fun" gate so they can't delay it.
+
+*Not proposed:* gas costing Cells. It fits "power is scarce", but a running cost can feel like a punishment to new players. Revisit after the E5 economy playtest if Cells still pile up.
+
+## 6. Gate questions (ask real testers, not Claude)
+1. **After the first rifle:** "Do you want to build a second one? Why?" If the answer isn't about making it *better* or getting *paid more*, the loop still isn't working.
+2. **After proof-firing:** "Could you feel the difference between your good rifle and your bad one?"
+3. **After 45 minutes, nobody helping:** "What were you saving up for?"
+
+Related: [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/Game Design/First Gun Spec]] · [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/AI Instructions/Fable Design Brief]]

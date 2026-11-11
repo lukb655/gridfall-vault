@@ -2,6 +2,13 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-11-11 — Fable design pass: loop defined, roadmap re-ordered
+- **Asked (Luke):** a Fable design brief; go through the vault and rework it; fix the roadmap being split between wants and needs; order every step so Opus never works backwards; a clear gameplay loop (testers say it lacks); highest-priority tasks first, detail after.
+- **Found (Claude, vault + game repo):** the loop was never closed (8 one-time contracts, no rifle); sell prices are flat per item so quality doesn't pay; Cells buy nothing; no repeatable orders; detail work (glyphs, look-at prompts, chip boxes) was built ahead of the Assembly Bench; rifle stats were due to be coded (D7b) before being designed (F1).
+- **Done (Claude):** new [[AI & Game Workspace/Game Design/Core Loop]] and [[AI & Game Workspace/AI Instructions/Fable Design Brief]]; [[AI & Game Workspace/Game Design/Roadmap]] rewritten (Close the loop → Fire it → Give Cells a job → Teach + lay out → Detail → Publish) with *Needs* on every chunk and a Parking lot; Current State rewritten; Decisions Log, Home, agent instructions, First Gun Spec and stale pointers updated. No game code changed.
+- **Waiting on Luke:** the six yes/no answers in Core Loop §5; the printer re-test; the testers' actual words.
+- **Resume here:** answer §5 → Claude Code: "Do the next Roadmap chunk" (R0).
+
 ## 2026-10-21 (night) — full audit + chunked roadmap
 - **Asked (Luke):** clean up both repos to match every change; find anything broken, redundant, old or mismatching; a clear framework for the rest of Phase D into E; pick Claude Code vs the chat app.
 - **Found + fixed (Claude):** Luke's last HUD commit (`e882276`) was pushed to `feat/back-to-script-sync` after it merged → restored to `main`. D1a Drill Press preview was only on branch `d1-drill-press-3d-view` → on `main`. Build menu listed 4 free placeholder boxes → removed from the menu (saves still load). CNC preview cards teased old-direction parts → first-gun parts. Removed `InventoryDebug`, `assets/Untitled.blend`, the vault's 23 MB of unused Meshy STLs, duplicate UI sprites and `desktop.ini`. Status, Data Index, Test Plans rewritten; stale lines fixed in Game Direction, Decisions Log, Wave Defense, Products, Progression, UI & Screens, Bench Mill Spec. Old branches checked: nothing on them is missing from `main` any more; deleting them on GitHub was left for Luke (needs his OK). New `tools/test.sh`; 173/173 offline tests.

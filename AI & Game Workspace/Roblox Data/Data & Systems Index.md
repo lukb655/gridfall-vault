@@ -45,7 +45,7 @@ Where things live in the game code (`lukb655/ROBLOXGAME101226`, `main`). Rewritt
 - `assets/`: `blender/` build scripts (Bench Mill, Merv), `gridfall_parts.blend`, `icons/`, `sounds/` (+ build scripts), `ui/` (A+ reference + 3 sprites to upload).
 
 ## Coming next (Phase D) — [[AI & Game Workspace/Game Design/First Gun Spec]]
-Hole engine in `MachiningRules` + T-03 (D1b) · Drill Press server session (D1c) · turn engine + `Lathe` (D2) · `Printer` recipes + `Battery` in `PowerService` (D3) · `AssemblyRules` + Assembly Bench view (D4).
+*(Updated 2026-11-11; the tables above still date from 2026-10-21 and miss the Lathe, Printer, chips, look-at and Market modules — see [[AI & Game Workspace/Game Design/Project Status]].)* `AssemblyRules` + Assembly Bench (D7) · pay by rarity in `EconomyRules` (E1) · `Orders.luau` + generator (E2) · `WeaponRules` (F3). Order: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Data rules
 - Stable saved ids: change `displayName`, never the key; never reuse a parked or retired id for something new.

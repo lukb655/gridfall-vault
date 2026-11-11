@@ -9,6 +9,9 @@ aliases: [Luke's Roadmap, Human Roadmap, WEAPONSMITH]
 
 Written by Claude on 2026-10-22 for Luke to read and edit. Plain language, whole game, start to launch and beyond. **Updated twice that night with Luke's answers.**
 
+> [!warning] Build order changed 2026-11-11
+> The goal, the Mk1 build and every answer on this page still stand. The **order of work** was re-done so the loop is playable before any detail: see the table just below and [[Human Workspace/Current State & Next Steps]]. The phase sections further down (Phase 1–7) describe the old order; read them for *what* each piece is, not *when*. Chunk list: [[AI & Game Workspace/Game Design/Roadmap]]. Loop: [[AI & Game Workspace/Game Design/Core Loop]].
+
 > [!important] Approved 2026-10-22
 > This is the plan. Claude Code works from the step-by-step chunk version, [[AI & Game Workspace/Game Design/Roadmap]], which was rebuilt to match this page. Change this page any time; ask Claude to sync the chunk list after.
 
@@ -25,18 +28,21 @@ After that, the game throws players into battles, more components and more upgra
 
 ## Where we are today
 - **Built and playtested:** plots and the garage workshop, saves, inventory, Cells, Generators (power), E-Forge (scrap → billet), Bench Mill (billet → Mk1 Receiver), the Terminal (Mail + Market), blueprints as the build menu, Merv's tutorial, Act 1 story contracts, the A+ HUD.
-- **In progress:** the Drill Press. Its 3D view and its scoring rules are built; it still needs hooking up end to end and your playtest.
+- **Also built since (2026-11-08):** Drill Press, item stat cards, item types + chip slots, the Market rework, E-Forge Round Stock, the Lathe, the FDM Printer (waiting on your re-test), look-at prompts.
+- **Next:** the Assembly Bench and the rifle, then pay-by-quality and work orders.
 - Full detail: [[AI & Game Workspace/Game Design/Project Status]].
 
 ## The whole plan at a glance
 
+**Order since 2026-11-11:**
+
 | # | Phase | Size | Map work |
 |---|---|---|---|
-| 1 | Make a gun | Large | none |
-| 2 | Map blockout + smaller garage | Small | **grey-box layout** (spawn, plots, shooting areas) |
-| 3 | Fire it | Large | shootable props and drones placed on the blockout |
-| 4 | Core loop polish (tutorial = Act 1) | Medium | none |
-| 5 | Map art pass | Medium | **full art pass** (spawn, plots, shooting areas, props) |
+| 1 | Close the loop: Assembly Bench, Mk1 rifle, pay by quality, repeatable work orders | Medium (five machines are already built) | none |
+| 2 | Fire it (minimum): shoot, proving yard, proof stamp, ammo, repair | Medium | one grey-box proving yard |
+| 3 | Give Cells a job: Shop Rank, real chips, order tiers, economy tuning | Medium | none |
+| 4 | Teach it + lay out the world: tutorial = Act 1, garage size, blockout, the extras you keep (drones, PvP, full hotbar) | Large | **grey-box layout** (spawn, plots, shooting areas) |
+| 5 | Character and detail: sounds, A+ restyles, Blender machines, print models, map art | Large | **full art pass** |
 | 6 | 🚩 **Publish gate: GRIDFALL: WEAPONSMITH** | Medium | final walk-through |
 | 7 | After launch: raids first, then rooms | Large (many updates) | firing range room, more areas |
 

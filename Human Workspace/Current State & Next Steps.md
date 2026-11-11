@@ -1,34 +1,56 @@
 # Current State & Next Steps
 
-Updated 2026-10-21 (Claude, after the full audit you asked for).
+Updated 2026-11-11 (Claude, Fable design pass you asked for: whole vault and game repo read, roadmap re-ordered, gameplay loop defined).
 
-> [!summary] GRIDFALL in one minute
-> **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself and build fictional guns, ammo, armor, accessories and explosives in **Kessler Valley**, an Appalachian steel-and-rail valley 20 years after the 2079 Brownout. **Merv**, MERIDIAN's very first drone (reclaimed by the Wire Jockeys), guides you. Your workshop grows room by room; you defend it from MERIDIAN's drones and end the campaign by relighting the substation. **No PvP.** Full picture: [[AI & Game Workspace/Game Design/Game Direction]].
+> [!summary] The short version
+> The machines are good. The game around them is missing. Five machines work, but there is no rifle, nothing to do twice, quality doesn't change what you're paid, and Cells buy nothing. That is why testers say it lacks. The new order fixes those four things first and pushes every bit of detail work behind them.
 
-## Where things stand
-- **Phases A, B, C done.** Phase D (First Gun) has started: the Drill Press 3D view (D1a) is built and waiting on your playtest.
-- **The audit found and fixed:** your last HUD pass (compact power gauge, D-pad tips, corner contract card + setting, the side-button fix) had never reached `main` — restored. The Drill Press preview was stuck on a branch — now on `main`. Four do-nothing placeholder boxes are gone from the build menu. Old files and stale pages cleaned up; every status page now matches the code. Details: [[AI & Game Workspace/Game Design/Project Status]].
-- Offline tests: 173 / 173.
+## What I found
+1. **The loop was never closed.** The game ends after 8 one-time contracts. The last one pays an Assembly Bench you can't place yet.
+2. **Skill doesn't pay.** A Legendary receiver sells for 120 Cells. So does a Common one. No contract asks for quality.
+3. **Cells have no job.** You start with 1000, scrap costs 5, gas is free, blueprints arrive free. There is nothing to save for.
+4. **Detail got ahead of function.** Since Nov 3: glyphs, the button kit, look-at prompts, chip boxes, monitor lights and spinning Market views were built while the Assembly Bench and the rifle weren't.
+5. **One real ordering bug:** the old plan wrote the code that turns parts into rifle stats (D7b) before deciding which part drives which stat (F1). That would have been written twice.
+
+Full write-up with the evidence: [[AI & Game Workspace/Game Design/Core Loop]].
+
+ELI5: you built a shop full of great tools and taught the player to use each one once. Nobody has hired them yet. The plan below gives them customers, pays more for good work, and puts things in the store worth buying.
+
+## The loop we're building
+**Take an order → buy stock → machine and print the parts → assemble → proof-fire → deliver → upgrade → better orders.**
+Three loops, one inside the next: the cut (built, fun), the order (10–20 minutes), the shop (a session).
+
+## Priority order
+| # | Phase | What you get | You're done when testers say… |
+|---|---|---|---|
+| 1 | **Close the loop** | Assembly Bench, Mk1 rifle, pay that scales with quality, repeatable work orders | "I want to build a second rifle" |
+| 2 | **Fire it** (minimum) | Shoot your rifle, proving yard, proof stamp, ammo, repair | "I could feel my good rifle from my bad one" |
+| 3 | **Give Cells a job** | Shop Rank, chips that really change machines, order tiers | "I was saving up for…" |
+| 4 | **Teach it + lay out the world** | Tutorial on the finished loop, garage size, map blockout, the extras you keep | A new player finishes alone |
+| 5 | **Character and detail** | Sounds, A+ restyles, Blender machines with chip boxes, print models, map art | Nothing looks like a placeholder |
+| 6 | 🚩 **Publish** | GRIDFALL: WEAPONSMITH | Alpha passes |
+
+Chunk-by-chunk version Opus works from: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Your next steps — in order
-**Updated 2026-10-22:** the launch plan is approved — [[Human Workspace/GRIDFALL Roadmap]] (yours, plain language) and the AI working plan [[AI & Game Workspace/Game Design/Roadmap]] now match. D1b is done.
-1. In Claude Code: **"Do the next Roadmap chunk."** That's **D1c** (wire the Drill Press view to the server + finish reveal). Keep saying it after each chunk.
-2. When D1c is in, `git pull` in `C:\Dev\gridfall` and run the **D1a/D1c** checklists in [[AI & Game Workspace/Game Design/Test Plans]]; answer the D1a control questions.
-3. Before Phase 4: upload the 3 UI sprites (`assets/ui/`) and send the ids (Roadmap L6).
+1. **Answer six yes/no questions** in [[AI & Game Workspace/Game Design/Core Loop]] §5. Reply in chat like "1 yes, 2 yes, 3 yes, 4 yes, 5 yes, 6 yes" or change any. Nothing past the printer can start until you do. Question 4 is the only one that changes something you locked (the personal level becomes a Shop Rank).
+2. **Re-test the printer** (buy filament → print all three parts → deliver "Printed Furniture"). Function only; ignore how it looks.
+3. In Claude Code with Opus: **"Do the next Roadmap chunk."** Keep saying it. The order is R0 → K1 → D7a → D7b → D7c-1 → D7c-2 → D7d → E1 → E2 → E3.
+4. **Gate 1:** two or three testers play to their first rifle and one work order. Ask "do you want to build a second one, and why?" Write down their exact words.
 
-## How we work from here
-- **Claude Code for building**, one chunk per session, `/clear` between. Opus for new engines and views, Sonnet for data rows and tuning.
-- **This chat app for design** (the S chunks: Item types + Market, E-Forge rework, Lathe, Printer, Assembly Bench, then the weapon and world specs) and the occasional audit — with you there to answer.
-- **UI styling happens in Phase 4** with a reference image and two revision rounds max. No restyling inside machine work.
-- Plan with chunks: [[AI & Game Workspace/Game Design/Roadmap]]. Phase 1 design: [[AI & Game Workspace/Game Design/First Gun Spec]].
+## New rules for Opus (in the Roadmap)
+- **Needs:** a chunk that depends on something unfinished or unanswered stops and tells you, instead of guessing.
+- **Parking lot:** if you ask for a detail (a model, an icon, a prompt, a restyle) before Phase 5, Opus adds it to the list and says so. Say "do it now" to override. It's your game; this just makes the trade visible.
 
-ELI5: the Bench Mill was cheap because we did it like a recipe — write it down, build the rules, build the screen, you test it. We're doing every machine the same way, one step per session, and keeping the fiddly look-and-feel work in its own box so it can't eat the budget.
+## Three things only you can decide (Phase 4, no rush)
+Drones with player health, opt-in PvP, and a hotbar that holds every item with its own model are all locked for launch today. None is needed for the loop. Keep them for launch or move them to the first update — the Roadmap has a box for it.
 
-## Still open (no rush)
-- D1a playtest questions (trigger-depth, free vise vs snapping to holes).
-- First Gun Spec proposals: chip slots per machine, item icons, contract names and reward amounts.
-- Merv: faction modules, switch fee/cool-down, crate contents, stun zap as first weapon.
-- Wave-defense party size; repair cost per durability step; specialized room bonuses and sizes.
+## When to use Fable instead of Opus
+New systems that touch server, client and saves; re-plans; audits (performance, security, saves, graphics); "why isn't this fun". The paste-in prompt: [[AI & Game Workspace/AI Instructions/Fable Design Brief]]. Everything else stays with Opus in Claude Code.
+
+## What I couldn't check
+- I haven't seen your testers' actual words. The diagnosis comes from the code and the vault. If they said something different, tell me and the plan gets adjusted.
+- Nothing was run in Studio. Performance and feel claims need your numbers.
 
 ## Status language
 **Planned**, **Implemented**, **Offline-tested**, **Studio-tested**, **Player-tested** are different things. A passing offline test is not a Studio test.

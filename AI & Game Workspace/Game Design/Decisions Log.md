@@ -28,10 +28,18 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Hotbar:** 4 slots, holds anything; every holdable item needs a model (2026-10-22).
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 
+## Build order (2026-11-11)
+- **Re-ordered at Luke's request (Fable design pass): function → loop → feel → look.** 1 Close the loop (Assembly Bench, rifle, pay by quality, work orders) → 2 Fire it, minimum (proving yard, proof stamp) → 3 Give Cells a job (Shop Rank, chips, order tiers) → 4 Teach it + lay out the world → 5 Character and detail → 6 Publish → 7 After launch. [[AI & Game Workspace/Game Design/Roadmap]].
+- **Detail waits for Phase 5.** Early requests for models, icons, prompts, decals or restyles go to the Roadmap's Parking lot unless Luke says "do it now".
+- **A chunk with an unmet *Needs:* stops** and tells Luke.
+- **The part → stat table is locked before `AssemblyRules`** (K1 before D7b; was F1). Repair-by-swap is designed with the Assembly Bench (D7a).
+- **Drones + health, opt-in PvP and the every-item hotbar** stay locked for launch but are built in Phase 4, after the loop gates; Luke decides there whether each ships at launch or first update.
+- The loop itself (pay by rarity, work orders, Shop Rank, proof stamp, Market chips) is a set of **proposals** until Luke answers [[AI & Game Workspace/Game Design/Core Loop]] §5; K1 records them here.
+
 ## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Release name: GRIDFALL: WEAPONSMITH.** It ships after Phase 6 with only the core loop: buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
-- **Phase order:** 1 Make a gun → 2 Map blockout + smaller garage → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish → 7 After launch (**raids first, then rooms**, then decide).
+- **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **raids first, then rooms**, then decide.
 - **Player goal at launch:** the best-stat **Mk1 rifle** you can machine; Mk1 only.
 - **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
 - **Assembly Bench:** big parts, no hand tools or fasteners.
@@ -188,6 +196,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Market: empty categories dimmed, "For my machines" filter, Scrap Metal x4 offer | Locked/empty categories hidden, no filter, Materials + Blueprints pinned on top, buy several with the stepper | 2026-11-07 |
 | No PvP | PvP only when both players opt in (marker with level, combat timer) | 2026-10-22 |
 | Simple test lane at the workshop with the weapon line; full test range later | Shoot anywhere with ammo at props and drones in the map; firing range room in the rooms expansion | 2026-10-22 |
+| Phase order 1 Make a gun → 2 Map blockout + garage → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish | 1 Close the loop → 2 Fire it (minimum) → 3 Give Cells a job → 4 Teach + lay out → 5 Character and detail → 6 Publish | 2026-11-11 |
 | Phase order D First Gun → E weapon line → F logistics → G hub map + raids → H automation → … → polish → launch | 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Polish → 5 Map art → 6 Publish (WEAPONSMITH) → 7 raids, rooms, then the rest | 2026-10-22 |
 | Mk1 = drilled receiver + barrel (from billet) + one printed stock + bought Hardware Kit | Receiver, pin holes, barrel (Round Stock), printed magazine + grip + stock (Nylon Filament), bought sealed fire-control module | 2026-10-22 |
 | Assembly Bench with hand tools and fasteners | Big parts only, no hand tools or fasteners | 2026-10-22 |
