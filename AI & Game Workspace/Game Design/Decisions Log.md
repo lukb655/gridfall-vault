@@ -21,7 +21,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 ## Combat
 - **PvP only when both players opt in** (2026-10-22; was No PvP): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.
 - **Shoot anywhere you have ammo** (2026-10-22): the map has bottles, signs, targets, drones and more to shoot; a **firing range room** comes with the rooms expansion (replaces the test lane at the workshop).
-- **Score** = hits on targets, with **multipliers for consecutive hits and criticals**; score gives **XP → personal level**, just a number in the first loop (2026-10-22).
+- **Score** = hits on targets, with **multipliers for consecutive hits and criticals** (2026-10-22). It no longer feeds a personal level: progression is **Shop Rank** (2026-11-11, see Core loop).
 - **Criticals** come from **weak points**; the rifle's **rarity sets round accuracy**, especially under sustained fire; a Common rifle can still crit (2026-10-22).
 - **Drones** buzz around the map, **scan you when you get close**, and attack only if a gun is in your **hotbar** (2026-10-22).
 - **Dying:** respawn at your garage with all your stuff; weapons don't take damage from dying (they wear only from firing); armor will take damage once armor exists — **no armor in the first loop** (2026-10-22).
@@ -34,7 +34,16 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **A chunk with an unmet *Needs:* stops** and tells Luke.
 - **The part → stat table is locked before `AssemblyRules`** (K1 before D7b; was F1). Repair-by-swap is designed with the Assembly Bench (D7a).
 - **Drones + health, opt-in PvP and the every-item hotbar** stay locked for launch but are built in Phase 4, after the loop gates; Luke decides there whether each ships at launch or first update.
-- The loop itself (pay by rarity, work orders, Shop Rank, proof stamp, Market chips) is a set of **proposals** until Luke answers [[AI & Game Workspace/Game Design/Core Loop]] §5; K1 records them here.
+
+## Core loop (Luke, 2026-11-11) — [[AI & Game Workspace/Game Design/Core Loop]]
+- **The loop:** take an order → buy stock → machine and print → assemble → proof-fire → deliver → upgrade → better orders.
+- **Quality pays:** sell price and order pay scale with rarity (starting multipliers Common ×1, Uncommon ×1.25, Rare ×1.6, Epic ×2.2, Legendary ×3; TBD).
+- **Repeatable work orders** with quality bars arrive in Mail next to the story contracts; up to 3 open; deliver or decline → a new one; no timers.
+- **Part → stat:** barrel = accuracy and spread growth · drilled receiver = reliability · stock = stability · grip = handling · magazine = reload · assembly scales all and sets rarity with the parts.
+- **Shop Rank** (1–10 at launch) from delivered work weighted by quality, plus proof stamps; unlocks order tiers, chips and drawings. Replaces the personal level from shooting XP.
+- **Proof stamp:** one magazine at the proving yard's proof plate stamps a score on the rifle; proofed rifles pay a bonus on rifle orders.
+- **Chips are sold in the Market by rank and found in the world**; some are found-only.
+- **Scavenging:** wreckage and supply crates sit randomly around the map and hold **chips, materials and parts**. Buying stays the dependable source; finds are the extra. Built in Phase 4 (X1–X4), no scanner needed.
 
 ## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
@@ -98,7 +107,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Materials and items
 - **Rarity raise limit (2026-11-03):** one process step can lift a part's rarity by **at most 2 ranks** — drilling a Common tops out at **Rare**; Epic and up need a later step (e.g. finishing). Data: `maxRarityRaise = 2` on drawing T-03 (TBD per machine).
 - **Item stat card data (D2a1, 2026-11-03):** each hand-made part keeps up to 12 process steps (machine, drawing, score, rarity, input rarity); **"rarity points added" = rarity ranks gained in that step** (raw stock counts as Common, never below 0).
-- **All materials are bought** at the Terminal Market; no gathering, no resource nodes (2026-10-17, reaffirmed 2026-10-19). Supply crates hold extras, not bulk materials (*proposal* for contents).
+- **Materials are bought** at the Terminal Market; no resource nodes (2026-10-17). **Wrecks and supply crates also hold small amounts of materials, plus chips and parts** (2026-11-11; was: crates never hold materials).
 - Routes: cheap **Scrap Metal** → E-Forge → **Metal Billet**, or buy Metal Billet (2026-10-17).
 - Metal Billet: one type, Rare; saved id `MachinedMetal`, display "Metal Billet"; future families follow "X Billet" (2026-10-15).
 - **E-Forge rework (D4a):** Round Stock = 2 Scrap → 1 in 30 s, always Rare, not in the Market; chip named **Round Die Chip** (`EForgeRoundDieChip`, Uncommon); "Round Stock" contract = 2 → 300 Cells + Lathe blueprint. (2026-11-07, Luke)
@@ -196,6 +205,8 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Market: empty categories dimmed, "For my machines" filter, Scrap Metal x4 offer | Locked/empty categories hidden, no filter, Materials + Blueprints pinned on top, buy several with the stepper | 2026-11-07 |
 | No PvP | PvP only when both players opt in (marker with level, combat timer) | 2026-10-22 |
 | Simple test lane at the workshop with the weapon line; full test range later | Shoot anywhere with ammo at props and drones in the map; firing range room in the rooms expansion | 2026-10-22 |
+| Score → XP → personal level, "just a number in the first loop" | **Shop Rank** from delivered work + proof stamps | 2026-11-11 |
+| Everything is bought; supply crates hold extras, never materials; crates after launch with Merv's scanner | Wrecks and supply crates around the map hold chips, materials and parts, at launch | 2026-11-11 |
 | Phase order 1 Make a gun → 2 Map blockout + garage → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish | 1 Close the loop → 2 Fire it (minimum) → 3 Give Cells a job → 4 Teach + lay out → 5 Character and detail → 6 Publish | 2026-11-11 |
 | Phase order D First Gun → E weapon line → F logistics → G hub map + raids → H automation → … → polish → launch | 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Polish → 5 Map art → 6 Publish (WEAPONSMITH) → 7 raids, rooms, then the rest | 2026-10-22 |
 | Mk1 = drilled receiver + barrel (from billet) + one printed stock + bought Hardware Kit | Receiver, pin holes, barrel (Round Stock), printed magazine + grip + stock (Nylon Filament), bought sealed fire-control module | 2026-10-22 |

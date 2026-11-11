@@ -217,6 +217,8 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 | Act 3 | **Re-flashed** when you switch faction; faction module slot | Locked |
 | Act 4 | The reveal; Relight Night; he **chooses to stay** | Locked |
 
+> [!note] Changed 2026-11-11 (Luke): wreckage and supply crates sit around the map **at launch**, no scanner needed, and hold **chips, materials and parts**. Rules: [[AI & Game Workspace/Game Design/Core Loop]] §4g; spec chunk X1 rewrites the bullets below.
+
 **Supply crates (random + specific; no resource nodes).**
 - **Story crates:** at authored spots once the scanner is online (after launch). (The Drill Press and Lathe blueprints now come from Act 1 contracts instead, 2026-10-20.)
 - **Random crates:** drop around the map on a timer; the scanner pings ones in range (needs the map).

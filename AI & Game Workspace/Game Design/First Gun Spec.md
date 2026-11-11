@@ -33,6 +33,19 @@ Later (after launch): mill **Part Drawings** for metal magazines, grips and stoc
 
 **Rarity and stats:** each part has its own rarity from how well it was made (stat cards, chunk D2a). The rifle's rarity and stats = parts + assembly quality (D7b). Drilling can only keep or lower a receiver's rarity. **The rifle's rarity sets how accurate its rounds are, especially under sustained fire**; which part drives which stat is locked in **K1** (proposal table: [[AI & Game Workspace/Game Design/Core Loop]] §4c), before `AssemblyRules` is written (re-ordered 2026-11-11; was F1).
 
+**Which part drives which stat (locked K1, Luke 2026-11-11; amounts tuned in playtests):**
+
+| Part | Machine | Drives |
+|---|---|---|
+| Barrel | Lathe | Accuracy (spread); surface finish → spread growth under sustained fire |
+| Drilled receiver | Bench Mill + Drill Press | Reliability (wear rate, jams when Damaged) |
+| Stock | FDM Printer | Stability (recoil) |
+| Grip | FDM Printer | Handling (aim speed, sway) |
+| Magazine | FDM Printer | Reload speed |
+| Assembly | Assembly Bench | Scales everything a little; sets the rifle's rarity with the parts |
+
+**Pay (locked K1):** sell price and order pay = base × rarity (Common ×1, Uncommon ×1.25, Rare ×1.6, Epic ×2.2, Legendary ×3; TBD). Detail: [[AI & Game Workspace/Game Design/Core Loop]] §4a–4b.
+
 **Prices (*proposal*, tune in playtests):** a drilled receiver sells for at least 1.5× a blank; each made part sells for more than its materials; the rifle sells for more than its parts added up.
 
 ## Raw materials (E-Forge rework, D4)

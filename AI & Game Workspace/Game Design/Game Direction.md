@@ -82,7 +82,8 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.
 
 ## Economy and progression
-- **Terminal Market** sells all materials (gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the Inventory) moves machines for free or removes them, and removing gives the blueprint back.
+- **Wrecks and supply crates** around the map hold chips, small amounts of materials, and parts (2026-11-11) — the lucky extra; the Market stays the dependable source. Loop: [[AI & Game Workspace/Game Design/Core Loop]].
+- **Terminal Market** sells all materials (node gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the Inventory) moves machines for free or removes them, and removing gives the blueprint back.
 - **Terminal Mail** brings contracts as emails from survivors. Contracts unlock recipes and materials and can demand a minimum rarity ("deliver an Uncommon-or-better receiver").
 - **Sell** works anywhere in the Market; contracts pay better.
 - Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).

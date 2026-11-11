@@ -21,7 +21,7 @@ Chunk ids: **D** = make a gun · **K** = loop spec · **E** = economy + orders �
 | 1 **Close the loop** | Assembly Bench, the Mk1 rifle, pay that scales with quality, repeatable work orders | "Do you want to build a second rifle?" |
 | 2 **Fire it** (minimum) | Equip, shoot, reload, proving yard, proof stamp, ammo, repair | "Could you feel your good rifle from your bad one?" |
 | 3 **Give Cells a job** | Shop Rank, chips with real effects, order tiers, a harder drawing, economy tuning | "What were you saving up for?" |
-| 4 **Teach it + lay out the world** | Tutorial = Act 1 on the finished loop, garage size, map blockout, the launch extras Luke keeps | A new player finishes Act 1 alone |
+| 4 **Teach it + lay out the world** | Tutorial = Act 1 on the finished loop, garage size, map blockout, **wrecks + supply crates**, the launch extras Luke keeps | A new player finishes Act 1 alone |
 | 5 **Character and detail** | Sounds, A+ restyles, Blender machines, print models, map art, performance | Nothing looks or sounds like a placeholder |
 | 6 🚩 **Publish** | GRIDFALL: WEAPONSMITH | Private alpha |
 | 7 After launch | Raids, rooms, the rest | — |
@@ -56,8 +56,8 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 
 - [ ] **R0** C — bring the game repo's `CLAUDE.md` in line with this page (5 lines): controller glyphs are round Xbox-style (not octagon); restyling happens in "Phase 5", not "Phase 4 L chunks"; add `Core Loop.md` (loop, pay, orders, rank, proof) to the one-page list; add rules 2 and 3 above (*Needs* and the Parking lot). No code.
 - [ ] **Luke:** re-test the printer (D6e fix + the D6c / D6d checklists in [[AI & Game Workspace/Game Design/Test Plans]]). Function only: can you buy filament, print all three parts and deliver "Printed Furniture"? If something is still dead, send the red Output lines and Claude re-opens D6e.
-- [ ] **Luke:** answer the six questions in [[AI & Game Workspace/Game Design/Core Loop]] §5 (in chat: "1 yes, 2 yes…").
-- [ ] **K1** S — record Luke's answers: lock the part → stat table, the rarity pay multipliers and the work-order shape in Core Loop; copy the stat table into First Gun Spec; one Decisions Log line each. *Needs: Luke's §5 answers.* Chat, short.
+- [x] **Luke:** answer the six questions in [[AI & Game Workspace/Game Design/Core Loop]] §5. *All yes, 2026-11-11, plus scavenging (Core Loop §4g → chunks X1–X4 in Phase 4).*
+- [x] **K1** S — *done 2026-11-11.* Record Luke's answers: lock the part → stat table, the rarity pay multipliers and the work-order shape in Core Loop; copy the stat table into First Gun Spec; one Decisions Log line each. *Needs: Luke's §5 answers.* Chat, short.
 - [ ] **D7a** S — Assembly Bench spec section in First Gun Spec: big parts only (drilled receiver, barrel, magazine, grip, stock, sealed fire-control module); pick up, rotate, snap; how assembly quality is scored; **how the rifle item stores its parts** (each part's rarity and history stay on the rifle, so the stat card and repair-by-swap need no rework later); **repair = swap one worn part** designed now, built in F8. No mockup first — a plain functional view. *Needs: K1.* Luke present.
 - [ ] **D7b** R — `AssemblyRules`: slots, order, snap tolerance → assembly quality; rifle rarity and stats from parts + assembly using K1's table. Tests. *Needs: D7a.*
 - [ ] **D7c-1** V — `AssemblyBench` placeable (blueprint already paid by "Printed Furniture"), plain code-built bench, server session on `AssemblyRules`, Dev kit "one of each part". *Needs: D7b.*
@@ -84,7 +84,7 @@ Goal: shoot the rifle you built, feel its build quality, and bring a proof stamp
 ## Phase 3 — Give Cells a job
 Goal: the "upgrade" step exists. A player always knows what they are saving for.
 
-- [ ] **U1** S — pick the launch chips (4–6 from Core Loop §4e), the Shop Rank ladder (what each rank unlocks), work-order tiers by rank, and one harder receiver drawing. Luke present. *Needs: Gate 2.*
+- [ ] **U1** S — pick the launch chips (4–6 from Core Loop §4e) **and which are found-only in wrecks and crates (§4g)**, the Shop Rank ladder (what each rank unlocks), work-order tiers by rank, and one harder receiver drawing. Luke present. *Needs: Gate 2.*
 - [ ] **U2** R+V — **Shop Rank**: points from delivered work (weighted by rarity and proof), saved on the slot, shown in the existing top multi-bar; `MarketRules` lock reason "Unlocks at Rank n". Tests. *Needs: U1.*
 - [ ] **U3a** R+C — chips for the Cut engine (Bench Mill, Lathe): effect fields on the chip row, read by `MachiningRules` / `LatheRules` at session start. Market rows. Tests. *Needs: U2.*
 - [ ] **U3b** R+C — chips for process machines and power (FDM Printer, E-Forge, Generator): read by `PrintRules` / `MachineJobs` / `PowerService`. Tests. *Needs: U2.*
@@ -101,6 +101,10 @@ Goal: the loop is final, so the things that depend on it get built once: the tut
 - [ ] **M1** S — layout spec in [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]: central spawn, plot ring, where the proving yard and other shooting areas sit, paths; garage **same length, one door wide — widen only if one of each launch machine won't fit** (Generator, E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Terminal). Luke present.
 - [ ] **M2** R+V — new garage size; **placement limits come from shop size**; old saves' out-of-bounds machines carried inside (existing migration). Tests. *Needs: M1, and every launch machine's footprint final (D7c-1).*
 - [ ] **M3** V — grey-box blockout of spawn, plot ring and shooting areas; the Y1 yard moves to its final spot.
+- [ ] **X1** S — scavenging spec (Core Loop §4g) into [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b: wreck and crate types, how many per map, the search action (hold to search), per-player loot and refill timer, loot tables (chips, small material amounts, pre-made parts at random rarity, Cells), backpack-full rule, where they sit on the blockout. Luke present. *Needs: M1, U1.*
+- [ ] **X2** R+C — `ScavengeRules` (pure) + `Loot.luau` tables: seeded per-player rolls, refill timer, rarity weights; state saved on the slot. Tests. *Needs: X1, U3a, U3b.*
+- [ ] **X3** V — wrecks and supply crates placed at random spots on the blockout (code-built), look-at prompt "Search", server gives the find. *Needs: X2, M3.*
+- [ ] **X4** P — scavenging tuning against U5's economy: a trip should feel worth it without replacing the Market.
 - [ ] **F2** S — world spec for the extras Luke kept: more shootable props around the map; drones (patrol, scan when close, attack only if a gun is in the hotbar); player health; death → respawn at the garage with all your stuff; PvP only when both players turn it on, level marker, combat timer. Luke present.
 - [ ] **F6** V+C — shootable props placed around the blockout. *Needs: M3.*
 - [ ] **F9** R+V — drones, health, respawn *(only if kept)*. *Split if needed.*
@@ -173,9 +177,10 @@ D1 feel + tune · D5 lathe tune · D5d Barrel Run · LA2b E-Forge / Generator pr
 | XP → personal level, "just a number" | Shop Rank (U2), *proposal 4* | Gives the number a job |
 | D6f print models, W4, restyles mixed into machine work | Phase 5 + Parking lot | Detail after function |
 | Assembly Bench mockup before the spec | Parked | Plain view first |
+| "Buy everything; crates never hold materials"; supply crates after launch with Merv's scanner | Wrecks + supply crates with chips, materials and parts at launch, X1–X4 in Phase 4 (Luke 2026-11-11) | Needs the map blockout and the chips to exist first, so it's built once |
 
 ## Risks
-- **K1 is the hinge.** Until Luke answers Core Loop §5, D7a onward can't start. It's a five-minute reply.
+- **Scavenging can undercut the economy** if finds are too generous: found parts stay mostly low rarity and materials small (X1), tuned in X4.
 - **F5 is the newest kind of code** (Tools, hit checks). Expect two sessions; split rather than push.
 - **Save data:** every new item, order and rank is a new saved field. Never rename; never reuse a retired id; migrate existing saves in the same chunk.
 - **Published-game settings:** the carved billet needs runtime mesh editing allowed — check before any public test.

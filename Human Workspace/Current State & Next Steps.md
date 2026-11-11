@@ -18,6 +18,7 @@ ELI5: you built a shop full of great tools and taught the player to use each one
 
 ## The loop we're building
 **Take an order → buy stock → machine and print the parts → assemble → proof-fire → deliver → upgrade → better orders.**
+You approved all six loop questions on 2026-11-11 and added **scavenging**: wrecks and supply crates around the map with chips, materials and parts. It's built in Phase 4, once the map blockout and the chips exist, so it's built once. Say "do it now" if you want it sooner.
 Three loops, one inside the next: the cut (built, fun), the order (10–20 minutes), the shop (a session).
 
 ## Priority order
@@ -33,9 +34,9 @@ Three loops, one inside the next: the cut (built, fun), the order (10–20 minut
 Chunk-by-chunk version Opus works from: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ## Your next steps — in order
-1. **Answer six yes/no questions** in [[AI & Game Workspace/Game Design/Core Loop]] §5. Reply in chat like "1 yes, 2 yes, 3 yes, 4 yes, 5 yes, 6 yes" or change any. Nothing past the printer can start until you do. Question 4 is the only one that changes something you locked (the personal level becomes a Shop Rank).
+1. ~~Answer the six questions~~ — done 2026-11-11, all yes.
 2. **Re-test the printer** (buy filament → print all three parts → deliver "Printed Furniture"). Function only; ignore how it looks.
-3. In Claude Code with Opus: **"Do the next Roadmap chunk."** Keep saying it. The order is R0 → K1 → D7a → D7b → D7c-1 → D7c-2 → D7d → E1 → E2 → E3.
+3. In Claude Code with Opus: **"Do the next Roadmap chunk."** Keep saying it. The order is R0 → D7a (design chat, you present) → D7b → D7c-1 → D7c-2 → D7d → E1 → E2 → E3.
 4. **Gate 1:** two or three testers play to their first rifle and one work order. Ask "do you want to build a second one, and why?" Write down their exact words.
 
 ## New rules for Opus (in the Roadmap)

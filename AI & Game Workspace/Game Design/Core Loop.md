@@ -7,7 +7,7 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 
 # Core Loop
 
-**What the player does over and over, and why.** Written 2026-11-11 by Claude (Fable design pass, whole vault + game repo read) because Luke's playtesters say the loop is lacking. §1–2 are findings from the code. §3–4 are the loop this plan builds. **§5 lists the six things that are *proposals* until Luke answers them** — nothing in §5 is built before he does. Build order: [[AI & Game Workspace/Game Design/Roadmap]].
+**What the player does over and over, and why.** Written 2026-11-11 by Claude (Fable design pass, whole vault + game repo read) because Luke's playtesters say the loop is lacking. §1–2 are findings from the code. §3–4 are the loop this plan builds. **Luke answered all six questions in §5 with yes on 2026-11-11 and added scavenging (§4g)**, so §3–4 are the plan; only numbers and lines still marked *proposal* are open. Build order: [[AI & Game Workspace/Game Design/Roadmap]].
 
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
@@ -33,7 +33,7 @@ Three loops, one inside the next. Each must work before the next is built.
 |---|---|---|---|---|
 | **The cut** | 1–3 min | Run one machine by hand; score → rarity | The finish reveal | Built, fun (Luke 2026-10-18) |
 | **The order** | 10–20 min | Read a work order in Mail (who, what, quality bar, pay) → buy stock → make the parts → assemble → **proof-fire** → deliver | Cells that **scale with quality**, bonus for beating the bar | Missing: assembly, pay rules, repeatable orders, proof |
-| **The shop** | a session | Spend Cells on things that change how your hands work (chips, harder drawings, a second machine); rank up; better orders appear | Higher bars become reachable → better pay → next upgrade | Missing: sinks, rank |
+| **The shop** | a session | Spend Cells on things that change how your hands work (chips, harder drawings, a second machine); scavenge wrecks and crates for the ones money can't buy; rank up; better orders appear | Higher bars become reachable → better pay → next upgrade | Missing: sinks, rank |
 
 Long goal (unchanged, Luke 2026-10-22): **the best Mk1 rifle you can machine.** A personal-best plate in the garage shows your best rifle's stats.
 
@@ -65,7 +65,7 @@ Numbers are starting values (*TBD*, tuned in the E5 playtest).
 ### 4c. Rifle stats (chunk K1, used by D7b and F3)
 Each part drives one or two stats, so players learn which machine to practise for which result. **This table must be locked before `AssemblyRules` (D7b) is written** — the old plan left it until F1, after the code that needs it.
 
-| Part | Machine | Drives (*proposal*) |
+| Part | Machine | Drives (locked K1, 2026-11-11; amounts tuned in playtests) |
 |---|---|---|
 | Barrel | Lathe | Accuracy (spread), surface finish → spread growth under sustained fire |
 | Drilled receiver | Bench Mill + Drill Press | Reliability (wear rate, jams when Damaged) |
@@ -80,7 +80,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - The score comes mostly from the rifle's stats (the build), a little from aim. A great machinist with average aim still gets a good stamp.
 
 ### 4e. Things to buy (chunks U1–U4)
-- **Upgrade Chips sold in the Market, unlocked by Shop Rank.** One slot per machine (locked) makes each a real choice. They make you better or faster, never play for you (same rule as the Trades perks). Starting list (*proposal*):
+- **Upgrade Chips sold in the Market, unlocked by Shop Rank — and found in wrecks and supply crates (§4g).** One slot per machine (locked) makes each a real choice. They make you better or faster, never play for you (same rule as the Trades perks). Starting list (*proposal*):
 
 | Chip | Machine | Effect |
 |---|---|---|
@@ -99,15 +99,28 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - One number, 1–10 at launch, earned from delivered work weighted by quality (and proof stamps). It unlocks order tiers, chips and drawings in the Market.
 - It gives the planned "personal level" a job from day one.
 
-## 5. Proposals waiting for Luke (answer in chat: "1 yes, 2 yes, 3 change to…")
-| # | Question | Recommended | Changes a locked decision? |
+### 4g. Scavenging: wrecks and supply crates (Luke 2026-11-11; chunks X1–X4)
+- **Wreckage and supply crates sit randomly around the map.** Search one → a find: **Upgrade Chips**, **materials**, **parts**, sometimes Cells.
+- This changes a locked rule (was: everything is bought, crates never hold materials). Buying stays the dependable way to stock up; scavenging is the lucky extra and the reason to leave the garage.
+- Rules that keep it from breaking the loop (*proposal*, settled in X1):
+  - Loot is rolled **by the server, per player** (your crate is yours; nobody can empty the map before you), with a refill timer.
+  - **Materials** come in small amounts — a trip saves you a few Cells, it doesn't replace the Market.
+  - **Found parts** are pre-made at a random rarity, mostly Common / Uncommon. Your own hands still make the best parts, so the machines stay the point.
+  - **Chips:** every chip can be found; a few are **found-only** (never in the Market). U1 picks which, so chips are designed once.
+  - No scanner needed at launch. Merv's scanner (after launch) later pings them.
+- ELI5: the Market is the hardware store. The wrecks are the scrapyard — you never know what's in the pile, and sometimes it's the good stuff.
+
+## 5. Luke's answers (2026-11-11)
+**All six: yes.** Plus: chips, materials and parts can be found in wreckage and supply crates around the map (§4g).
+
+| # | Question | Answer | Changes a locked decision? |
 |---|---|---|---|
-| 1 | Sell price and order pay scale with rarity (§4a)? | Yes | No — new rule |
-| 2 | Repeatable work orders with quality bars, right after the first rifle (§4b)? | Yes | No — moves L3 earlier |
-| 3 | Part → stat table as in §4c? | Yes, tune later | No — decides an open item |
-| 4 | **Shop Rank** from deliveries (and proof stamps) replaces "personal level from shooting XP, just a number" (§4f)? | Yes — one number, two ways to earn it | **Yes** (Combat, 2026-10-22) |
-| 5 | Proof stamp from the proving yard that raises a rifle's order pay (§4d)? | Yes | No — adds to "shoot anywhere" |
-| 6 | Chips sold in the Market by rank, with the starting list in §4e? | Yes; pick which 4–6 ship | No — chips "can't be sold *by players* in Phase 1" still holds |
+| 1 | Sell price and order pay scale with rarity (§4a)? | **Yes** | No — new rule |
+| 2 | Repeatable work orders with quality bars, right after the first rifle (§4b)? | **Yes** | No — moves L3 earlier |
+| 3 | Part → stat table as in §4c? | **Yes**, tune later | No — decides an open item |
+| 4 | **Shop Rank** from deliveries (and proof stamps) replaces "personal level from shooting XP, just a number" (§4f)? | **Yes** — one number, two ways to earn it | **Yes** (Combat, 2026-10-22) — logged |
+| 5 | Proof stamp from the proving yard that raises a rifle's order pay (§4d)? | **Yes** | No — adds to "shoot anywhere" |
+| 6 | Chips sold in the Market by rank, with the starting list in §4e? | **Yes**, and chips are also found (§4g); U1 picks which 4–6 ship | No — chips "can't be sold *by players* in Phase 1" still holds |
 
 Also Luke's call, flagged in the Roadmap rather than decided here: whether **drones + player health**, **opt-in PvP** and **a hotbar that holds every item** ship at launch or right after. They are locked for the launch game today; the Roadmap only moves them behind the "is the loop fun" gate so they can't delay it.
 
