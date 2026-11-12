@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-12 `6ce6c79` Assembly rules: six slots, receiver first, snap tolerance to fit and assembly score, rifle rarity and five stats from the parts, repair-by-swap rescoring, history steps get a kind (D7b)
 - 2026-11-12 `8540746` R0: CLAUDE.md matches the Roadmap (round Xbox glyphs, Phase 5 restyles, Core Loop page, Needs + Parking lot rules); vault: printer re-test passed 2026-11-12, D6c/D6d Studio-tested, printer look parked
 - 2026-11-08 `d1092cc` Printer fixes: slicer buttons can't freeze after a server error, NO POWER warning on the panel, lights keep updating when power goes off, orientation now tips the part up instead of spinning it flat
 - 2026-11-08 `d1f6fa0` Printer parts: buy Nylon Filament, print Mk1 Magazines, Grips and Stocks from Print Files, Barrel Run pays the printer + files, new contract Printed Furniture pays the Assembly Bench blueprint (D6d)
