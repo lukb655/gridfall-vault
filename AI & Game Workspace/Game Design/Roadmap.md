@@ -54,8 +54,8 @@ Rules that keep it cheap and stop rebuilds:
 ## Phase 1 — Close the loop ← **now**
 Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get paid more for doing it well, and be offered another order. Ugly is fine. Design: [[AI & Game Workspace/Game Design/Core Loop]], [[AI & Game Workspace/Game Design/First Gun Spec]].
 
-- [ ] **R0** C — bring the game repo's `CLAUDE.md` in line with this page (5 lines): controller glyphs are round Xbox-style (not octagon); restyling happens in "Phase 5", not "Phase 4 L chunks"; add `Core Loop.md` (loop, pay, orders, rank, proof) to the one-page list; add rules 2 and 3 above (*Needs* and the Parking lot). No code.
-- [ ] **Luke:** re-test the printer (D6e fix + the D6c / D6d checklists in [[AI & Game Workspace/Game Design/Test Plans]]). Function only: can you buy filament, print all three parts and deliver "Printed Furniture"? If something is still dead, send the red Output lines and Claude re-opens D6e.
+- [x] **R0** C — *done 2026-11-12.* bring the game repo's `CLAUDE.md` in line with this page (5 lines): controller glyphs are round Xbox-style (not octagon); restyling happens in "Phase 5", not "Phase 4 L chunks"; add `Core Loop.md` (loop, pay, orders, rank, proof) to the one-page list; add rules 2 and 3 above (*Needs* and the Parking lot). No code.
+- [x] **Luke:** re-test the printer (D6e fix + the D6c / D6d checklists in [[AI & Game Workspace/Game Design/Test Plans]]). Function only: can you buy filament, print all three parts and deliver "Printed Furniture"? If something is still dead, send the red Output lines and Claude re-opens D6e. *Passed 2026-11-12: full loop works. UI and models look bad → Parking lot.*
 - [x] **Luke:** answer the six questions in [[AI & Game Workspace/Game Design/Core Loop]] §5. *All yes, 2026-11-11, plus scavenging (Core Loop §4g → chunks X1–X4 in Phase 4).*
 - [x] **K1** S — *done 2026-11-11.* Record Luke's answers: lock the part → stat table, the rarity pay multipliers and the work-order shape in Core Loop; copy the stat table into First Gun Spec; one Decisions Log line each. *Needs: Luke's §5 answers.* Chat, short.
 - [ ] **D7a** S — Assembly Bench spec section in First Gun Spec: big parts only (drilled receiver, barrel, magazine, grip, stock, sealed fire-control module); pick up, rotate, snap; how assembly quality is scored; **how the rifle item stores its parts** (each part's rarity and history stay on the rifle, so the stat card and repair-by-swap need no rework later); **repair = swap one worn part** designed now, built in F8. No mockup first — a plain functional view. *Needs: K1.* Luke present.
@@ -152,9 +152,10 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
 - Sell-side stat card in the Market.
 - Build's phone buttons restyle (still Roblox's default buttons).
+- Printer UI (slicer panel) and the printer / print models look bad (Luke 2026-11-12) — restyle with D6f / the L chunks; works, so it waits.
 
 ## Built but not yet Studio-tested (Luke, any time — none blocks Phase 1 except the printer)
-D1 feel + tune · D5 lathe tune · D5d Barrel Run · LA2b E-Forge / Generator prompts · LA2c Generator Start / Stop · LA3b Chips in the pause menu · D6c-1 / D6c-2 / D6d printer loop (this one is the Phase 1 **Luke:** box).
+D1 feel + tune · D5 lathe tune · D5d Barrel Run · LA2b E-Forge / Generator prompts · LA2c Generator Start / Stop · LA3b Chips in the pause menu. (The D6c-1 / D6c-2 / D6d printer loop passed 2026-11-12.)
 
 ## Ordering rules (why this order)
 1. **Close the loop before widening it.** One rifle and one repeatable order beat five more features.
