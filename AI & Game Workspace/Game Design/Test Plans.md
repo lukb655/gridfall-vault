@@ -16,49 +16,30 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Tonight (2026-11-12) — about 25 minutes
+Today's work was the Assembly Bench spec (D7a) and its rules (D7b): rules only, nothing new to see in Studio yet. So tonight is one quick safety check, then the older checklists still open below.
+1. D7b safety check (2 min)
+2. D5d Barrel Run (5 min)
+3. LA2b E-Forge + Generator prompts (4 min)
+4. LA2c Generator Start / Stop (3 min)
+5. Chip box redesign (4 min)
+6. LA3b Chips in the pause menu (3 min)
+
+No checklist, just notes if something feels off: Drill Press feel (D1) and Lathe feel (D5).
+
+## D7b — Assembly rules safety check (2026-11-12) — 2 minutes
+D7b added one optional field to the step log every hand-made part carries (`ItemHistory`). This checks nothing old broke.
+- [ ] After `git pull`, press Play: your save loads, no red errors in Output.
+- [ ] Backpack → a part made before today → **Stat card**: every old step still shows (machine, drawing, score, rarity).
+- [ ] Mill or drill one new part → its Stat card shows the new step.
+- [ ] Leave and rejoin → both Stat cards read the same as before.
+
 ## D5d — Barrel Run contract (2026-11-08) — 5 minutes
 - [ ] Your current save (Round Stock already done): Terminal → Mail → old mail "Round Stock" shows ATTACHED: Lathe Blueprint + CLAIM ATTACHMENT. Claim → Lathe Blueprint in the backpack; the button goes and can't be claimed again.
 - [ ] Mail now has "Barrel Run" from Rosie (1 Mk1 Barrel → 450 Cells); Merv flies over with his lathe line (mentions the forklift).
 - [ ] Turn a barrel, deliver it → +450 Cells, the barrel leaves the backpack.
 - [ ] Market Sell tab lists Mk1 Barrel at 220.
 - [ ] New save (Dev: reset contracts): deliver 2 Round Stock → "+300 Cells, +1 Lathe Blueprint" and no CLAIM on that letter afterwards.
-
-## D6e — Printer fix pass (2026-11-08) — 5 minutes
-- [ ] Open the slicer, load filament (A or click): status READY, **PRINT** + **UNLOAD** buttons show; both work with mouse and controller.
-- [ ] Stop the Generator with the panel open: red **NO POWER · …** line, Print greyed; press Print → red message from the server. Start it again → line clears.
-- [ ] With the Generator stopped: printer's screen power light goes dark, status icon red (panel shut too).
-- [ ] ORIENTATION: 0° = part flat on the bed; turning it tips the part up (90° on end), dial stands behind the bed, needle follows the part.
-- [ ] Print → the part builds up in layers at its tilt.
-- [ ] Anything still dead: copy any red / orange `[PrinterController]` or `[MachineService]` lines from Output to Claude.
-
-## D6d — Print Files + Printed Furniture (2026-11-08) — 8 minutes
-Also the full print loop the D6c-2 checklist couldn't test.
-- [ ] Your current save (Barrel Run done): Mail → "Barrel Run" shows ATTACHED: FDM Printer Blueprint + 3 Print Files → CLAIM (needs 4 free slots) → all four in the backpack; can't claim again.
-- [ ] Mail has "Printed Furniture" from Rosie (magazine + grip + stock → 600 Cells + Assembly Bench Blueprint); Merv's printer line plays.
-- [ ] Market Buy → Raw Materials lists **Nylon Filament** (15). Buy 3. Print Files show under Print Files, locked (not for sale).
-- [ ] Place the printer → screen → Use: the picker shows the three files (LB/RB). A loads a spool; set angle / infill / speed → A Print. Part grows on the bed; EST. TIME counts down.
-- [ ] If a PRINT FAULT shows: A within 5 s saves it; let one run out once → Scrapped Part.
-- [ ] Collect → part in the backpack with a rarity; BEST SCORE updates; speed zones now coloured.
-- [ ] Print all three and deliver → +600 Cells + Assembly Bench Blueprint (it can't be placed yet — expected until D7).
-- [ ] Dev panel **+3 Print Files + 4 Nylon Filament** works on a fresh save.
-
-## D6c-1 — FDM Printer machine (2026-11-08) — 3 minutes
-Only the machine itself: printing needs the slicer panel (D6c-2) and the Print Files (D6d).
-- [ ] Dev panel → **+1 FDM Printer Blueprint** → it's in the backpack (Blueprints) → place it. It's a steel cabinet with an open printer frame on top, a black bed, gantry with an orange head, a filament spool on the right and a small monitor on an arm at the front-left reading "SLICER / READY".
-- [ ] Rotate it while placing: the monitor and cabinet front always face you; the model stays inside its 1 × 1 square.
-- [ ] The lamp on top follows the state (grey / red). (The floating "FDM Printer" label is gone since LA2a.)
-- [ ] Walk up: "Use" prompt opens the old machine panel with no recipes (expected until D6c-2 / D6d). No "Fix fault" prompt shows.
-- [ ] An old save that placed the greybox Printer before: it loads as the new printer model.
-- [ ] Output window: no red errors from MachineService / MachineVisuals / PrinterModel.
-
-## D6c-2 — Printer slicer panel (2026-11-08) — 4 minutes
-No Print Files exist until D6d, so this checks the panel itself; the full print → fault → collect loop joins the D6d checklist.
-- [ ] Aim at the printer's screen → **Use** → the **FDM PRINTER · SLICER** panel opens (not the old machine panel). Left: a 3D bed with a ring of ticks and an orange needle; right: Print File box reading **NO PRINT FILES**, three sliders, EST. TIME / FAULT RISK / BEST SCORE (all "—"), no main button.
-- [ ] Controller: D-pad up/down moves the orange edge between ORIENTATION / INFILL / SPEED; left stick / D-pad left-right changes the value in 5s (hold for repeat); hold **LT** → steps of 1. ORIENTATION wraps 355° → 0°, and the part + needle on the bed turn with it.
-- [ ] Right stick orbits the 3D view (the world camera doesn't spin). Keyboard: W/S pick, A/D change (Shift = 1s), right-drag the view orbits. Touch: drag a slider; drag the view to orbit.
-- [ ] Speed reads SLOW / STEADY / FAST / INSANE and "ZONES SHOW AFTER YOUR FIRST PRINT".
-- [ ] B (or Backspace / CLOSE) closes it; walking ~16 studs away closes it; the screen's Use prompt comes back.
-- [ ] Output: no red errors from PrinterController / MachineService.
 
 ## LA2b — Look-at prompts on the E-Forge + Generator (2026-11-08) — 4 minutes
 - [ ] E-Forge: no floating title; **"E-FORGE"** stencil above the door. A small dark **chip box** (stencil "CHIPS", little window) under the gauge on the right-hand strip.
@@ -98,9 +79,13 @@ No Print Files exist until D6d, so this checks the panel itself; the full print 
 - [ ] Output: no red errors.
 
 ## Next to be written (with their code)
-- D6 FDM Printer · D7 Assembly Bench · Phase D gate.
+- D7c-1 Assembly Bench machine · D7c-2 bench view · D7d Mk1 Rifle + "Hold the Line" · E3 work orders in Mail · Gate 1.
 
 ## Passed (checklists in git history)
+- D6e — Printer fix pass (2026-11-08) — passed 2026-11-12
+- D6d — Print Files + Printed Furniture, full print loop (2026-11-08) — passed 2026-11-12
+- D6c-2 — Printer slicer panel (2026-11-08) — passed 2026-11-12
+- D6c-1 — FDM Printer machine (2026-11-08) — passed 2026-11-12 (look parked for Phase 5)
 - LA3a — Look-at prompts on Bench Mill, Drill Press, Lathe, Terminal (2026-11-08) — passed 2026-11-08
 - LA2a — Look-at prompts on the FDM Printer (2026-11-08) — passed 2026-11-08
 - Machine tuning pass — shared top stat row + lathe feel (2026-11-08) — passed
