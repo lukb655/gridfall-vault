@@ -42,7 +42,7 @@ ELI5: a test lane is the same gun code shooting targets that don't fight back. B
 | **Broken** | red | can't fire until repaired |
 
 - *Proposal:* guns wear by shots fired and waves played; higher rarity wears slower.
-- *Proposal:* repair on your own machines/bench (replace or re-machine a worn part) — repairs feed back into the manufacturing loop. The display shows state as colour **plus** the word, never colour alone.
+- **Repair (designed D7a, 2026-11-12):** at the Assembly Bench, pull the worn part (it comes back to you as-is) and snap in a fresh one; the rifle is re-scored from its parts. Spec: [[AI & Game Workspace/Game Design/First Gun Spec]] § Assembly Bench. Durability = the worst part's wear; *proposal* barrel and magazine wear, the receiver sets the rate. The display shows state as colour **plus** the word, never colour alone.
 - ELI5: like tools in real life — use them hard and they wear; a quick fix at the bench brings them back.
 
 ## Test range (proposal)
