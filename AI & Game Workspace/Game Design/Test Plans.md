@@ -16,28 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D7c-2 — Assembly Bench view (2026-11-12, fix pass 2026-11-13) — 10 minutes
-Setup: Dev → **+1 Assembly Bench Blueprint** → place it (an old bench from D7c-1 is fine — re-place it so its trays swap sides); Dev → **+1 of each rifle part** twice (so there are two of each).
-- [ ] Operate the bench → your character stands still and **disappears** (your screen only; back when you leave), the camera looks down from the front-left: cradle in the middle, metal parts in the **left** tray, prints in the **right** tray. Six cards: receiver / barrel / module on the left, grip / stock / magazine on the right.
-- [ ] Right stick (or right-drag, or a touch drag) **orbits all the way round** the bench and stays where you leave it; up / down tilts the view; mouse wheel zooms; R3 snaps it back to the start.
-- [ ] D-pad / left stick (WASD / arrows on keyboard) moves the orange cursor between cards. Each card shows rarity · score · wear and "x2".
-- [ ] Pick the barrel first → "Receiver first", nothing happens. Pick the receiver → a short list of your two → A → it drops into the cradle, "Receiver in the cradle". Five glowing orange **snap points** appear round it: a see-through outline box, an orange diamond (visible through the bench) and the slot name.
-- [ ] Pick the barrel → it floats beside its slot, turned a bit, with a white dot and an orange line to its diamond. Left stick slides it (relative to the camera), **LB / RB turn**, **LT / RT tilt**, hold **Y** = slow; right stick still orbits. The other slots dim. The top line says TOO FAR (stud · degrees) until close, then SNAP OK · FIT ~N and the line, box and diamond turn green.
-- [ ] A while TOO FAR → the ghost pulses red, nothing sent. A while green → it snaps where you left it, toast "barrel on - fit N", card says ON · fit N.
-- [ ] Hold A on the fitted barrel's card → the bar fills → it comes off back to the tray; snap it again (only the last snap counts). Hold A on the receiver → "The receiver stays in".
-- [ ] B while holding a part → it goes back to the tray. B with nothing held → pause menu: Resume / Finish / Abandon / Step away. Finish says "Snap all six parts first (N / 6)" in red until all six are on.
-- [ ] Step away with 3 parts on → Operate again → the 3 parts are still on (now sitting dead-centre).
-- [ ] Abandon (press twice) → every part off, all still in the backpack.
-- [ ] Mouse: drag slides the held part, wheel turns it, Shift+wheel tilts, Q E / Z C too, a click snaps; right-drag looks. Touch (Studio device emulator): drag slides, two-finger twist turns, TILT ▲ ▼, SNAP, BACK, MENU, FINISH.
-- [ ] All six on → the top says ALL SIX ON · HOLD X TO FINISH → **hold X** (F on keyboard) → FINISHING % → the rifle lifts and turns in its rarity colour (no crash; Finish in the pause menu does the same); the card shows MK1 RIFLE, its rarity, the assembly score, six part rows (machine chain · rarity · wear · fit), ASSEMBLY, six stat bars and "IN YOUR BACKPACK".
-- [ ] BUILD ANOTHER reopens the bench (empty); DONE gives the camera back with a toast "... · in your backpack". Backpack: one Mk1 Rifle, the six parts gone.
-- [ ] Bench Mill / Drill Press / Lathe: Finish card and pause menu look and work as before.
-- [ ] Walk away mid-build → the view closes, "the parts stay on it". Output: no red errors.
+## D7d — Mk1 Rifle, Fire-Control Module and "Hold the Line" (2026-11-13) — 5 minutes
+Setup: a save that has finished "Printed Furniture" (Dev → contract resets if needed) with an Assembly Bench placed; Dev → **+1 of each rifle part**.
+- [ ] Terminal → Mail: **Hold the Line** from Rosie Hale is the open story contract, wants 1 Mk1 Rifle, pays 2000 Cells. Merv flies to the Terminal and says his rifle line once.
+- [ ] Terminal → Market → Buy → Weapon Parts: **Fire-Control Module**, 150 Cells, with a spinning view and "Used by: Assembly Bench". Buy one → it lands in the backpack as Common.
+- [ ] Market → Sell: the module is **not** listed (can't be sold back). Build a rifle on the bench → Sell lists it under a **Weapons** category (not Weapon Parts) at 1200; the rifle's six parts are not listed on their own.
+- [ ] Backpack: the rifle shows as MK1 RIFLE with its rarity; the six parts are gone.
+- [ ] Mail → Hold the Line → **Deliver** → +2000 Cells, the rifle gone, the contract in history; Mail shows no new story contract (Act 1 is over). Output: no red errors.
 
 ## Next to be written (with their code)
-- D7d Mk1 Rifle + "Hold the Line" · E3 work orders in Mail · Gate 1.
+- E1 quality pays · E3 work orders in Mail · Gate 1.
 
 ## Passed (checklists in git history)
+- D7c-2 — Assembly Bench view (2026-11-12, fix pass 2026-11-13) — passed 2026-11-13
 - D7c-1 — Assembly Bench machine + server (2026-11-12) — passed 2026-11-12
 - D7b — Assembly rules safety check (2026-11-12) — passed 2026-11-12
 - LA3b — Chips inside the hands-on views (2026-11-08) — passed 2026-11-12

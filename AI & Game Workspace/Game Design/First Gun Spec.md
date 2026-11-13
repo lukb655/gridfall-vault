@@ -26,8 +26,8 @@ Make a **Mk1 rifle with the highest stats possible**, all from how well you mach
 | Mk1 Magazine | `Mk1Magazine` | FDM Printer | **Nylon Filament** | yes |
 | Mk1 Grip | `Mk1Grip` | FDM Printer | Nylon Filament | yes |
 | Mk1 Stock | `Mk1Stock` | FDM Printer | Nylon Filament | yes |
-| Fire-Control Module (sealed, bought; most likely never made in-game) | `FireControlModule` | Market | Cells | — |
-| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | all of the above (drilled receiver, barrel, magazine, grip, stock, module) | big payout |
+| Fire-Control Module (sealed, bought; most likely never made in-game) | `FireControlModule` | Market (150 Cells, D7d) | Cells | no (never sold back) |
+| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | all of the above (drilled receiver, barrel, magazine, grip, stock, module) | 1200 (D7d; its parts go with it). Item type **Weapons** |
 
 Later (after launch): mill **Part Drawings** for metal magazines, grips and stocks.
 
@@ -199,7 +199,7 @@ Rewards hand you what the next step needs. Names and amounts settle in the chunk
 | 5 | Round Stock | 2 Round Stock | 300 Cells + **Lathe blueprint** | built (D4b, blueprint D5d; older saves claim it in Mail) |
 | 6 | Barrel Run | 1 Mk1 Barrel | 450 Cells + **FDM Printer blueprint** + the three **Print Files** | built (D5d, D6d; older saves claim them in Mail) |
 | 7 | Printed Furniture | Mk1 Magazine + Grip + Stock | 600 Cells + **Assembly Bench blueprint** (placeable from D7) | built (D6d) |
-| 8 | Hold the Line | 1 Mk1 Rifle | big Cells; the build chain ends, shooting begins | D7d |
+| 8 | Hold the Line (Rosie Hale) | 1 Mk1 Rifle | 2000 Cells; the build chain ends, shooting begins | built (D7d) |
 
 - Saves that already finished a contract get its new reward once, on load, in the chunk that adds it.
 - **Merv's Sensor Housing moved to after launch** (after the first loop, once the player is hooked). It was contract "Merv's Housing" here.

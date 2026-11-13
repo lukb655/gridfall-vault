@@ -109,6 +109,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
+- **Finished guns are their own item type (D7d, 2026-11-13):** `Weapon` ("Weapons" in the Market, spins in the details panel); `Mk1Rifle` moved there from Weapon Parts. The Fire-Control Module is **always Common** (it weighs 0 in assembly) and is never sold back.
 - **Rarity raise limit (2026-11-03):** one process step can lift a part's rarity by **at most 2 ranks** — drilling a Common tops out at **Rare**; Epic and up need a later step (e.g. finishing). Data: `maxRarityRaise = 2` on drawing T-03 (TBD per machine).
 - **Item stat card data (D2a1, 2026-11-03):** each hand-made part keeps up to 12 process steps (machine, drawing, score, rarity, input rarity); **"rarity points added" = rarity ranks gained in that step** (raw stock counts as Common, never below 0).
 - **The rifle stores its parts (D7a, 2026-11-12):** one inventory entry `Mk1Rifle` with `parts` (each part's whole entry: uid, rarity, history, wear), `fits` per slot and its own history step (`kind = "assembly"`; `kind` is a new optional `ItemHistory` field, D7b). Durability = the worst part's wear. **Repair (built F8) = pull one worn part — it returns to the inventory exactly as it is — snap a fresh one, re-score the rifle**; the receiver never comes out; no full disassembly at launch.
@@ -127,6 +128,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - No item ids anywhere in the UI (2026-10-13).
 
 ## Economy and contracts
+- **"Hold the Line" ends Act 1 (D7d, 2026-11-13):** Rosie Hale orders 1 Mk1 Rifle → 2000 Cells; the module costs 150 in the Market; the rifle sells for 1200, more than its parts added up (860). All TBD until the playtest; K1 / E1 add the rarity multiplier.
 - **Contract 4 "Drilled Blanks" is the "Drill Press" contract** (`ActOneDrillPress`, Rosie Hale): the Drill Press blueprint comes attached to it instead of being the "Mk1 Receiver" reward; D4b's E-Forge chip goes on it (2026-11-03, records what D1a built).
 - **Rugged Terminal:** one desk + computer per plot, free, placed anywhere on the plot; Mail = contracts as emails from survivors (finished ones stay as read-only history); Market = buy materials/blueprints + sell (2026-10-14/18).
 - Terminal runs on an internal battery; grid power unlocks extra features later (2026-10-14).
