@@ -61,7 +61,7 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 - [x] **D7a** S — *done 2026-11-12.* Assembly Bench spec section in First Gun Spec: big parts only (drilled receiver, barrel, magazine, grip, stock, sealed fire-control module); pick up, rotate, snap; how assembly quality is scored; **how the rifle item stores its parts** (each part's rarity and history stay on the rifle, so the stat card and repair-by-swap need no rework later); **repair = swap one worn part** designed now, built in F8. No mockup first — a plain functional view. *Needs: K1.* Luke present.
 - [x] **D7b** R — *done 2026-11-12.* `AssemblyRules` + `AssemblyConfig`: slots, order, snap tolerance → assembly quality; rifle rarity and stats from parts + assembly using K1's table. Tests. *Needs: D7a.*
 - [x] **D7c-1** V — *done 2026-11-12 (plain `FireControlModule` + `Mk1Rifle` item rows added so the bench can finish; D7d adds Market price, sell price, contract, item type).* `AssemblyBench` placeable (blueprint already paid by "Printed Furniture"), plain code-built bench, server session on `AssemblyRules`, Dev kit "one of each part"; `InventoryCore` must keep `parts`, `fits`, `wear`, `stats`, `score` on a rifle entry (today it saves only uid / itemId / rarity / history). *Needs: D7b.*
-- [ ] **D7c-2** V — bench view: fixed camera, part trays, pick up / rotate / snap with a glow, finish reveal (reuse `MillReveal`) showing the rifle's stat card. Existing kit, no styling. *Needs: D7c-1.*
+- [ ] **D7c-2** V — bench view: fixed camera, part trays, pick up / rotate / snap with a glow, finish reveal (reuse `MillReveal`) showing the rifle's stat card. Existing kit, no styling. **Get every part model from one `PartModel.build(entry)` function** (returns the placeholder today; the seam for custom-cut shapes). *Needs: D7c-1.*
 - [ ] **D7d** C — `FireControlModule` (Market, bought, one per rifle), `Mk1Rifle` item, story contract **"Hold the Line"** (deliver 1 Mk1 Rifle), sell price, Merv's line. *Needs: D7c-1.*
 - [ ] **Luke:** build a Mk1 rifle on a fresh save with no Dev panel.
 - [ ] **E1** R — **quality pays**: `EconomyRules` sell price and contract pay × rarity multiplier (data in `Market.luau`); pay over the bar when a delivered part beats `minRarity`. Tests. *Needs: K1.*
@@ -74,12 +74,24 @@ Goal: shoot the rifle you built, feel its build quality, and bring a proof stamp
 
 - [ ] **F1** S — weapon spec: equip, aim, fire, reload; how each K1 stat shows up when shooting (spread, spread growth, recoil, sway, reload time, wear); the 4 durability states (wear only from firing); ammo bought with Cells; **the proof run** (one magazine at the proof plate → score → stamp); criticals from weak points. Luke present. *Needs: Gate 1.*
 - [ ] **F3** R — `WeaponRules`: stats → spread under sustained fire, fire rate, magazine, ammo use, crits, wear per shot; proof score. Tests. *Needs: F1.*
-- [ ] **F4a** V — **hotbar**: 4 slots, built to hold anything later, but only items flagged `holdable` go in for now (rifle, ammo); one code-built held rifle model. *Needs: F1.*
+- [ ] **F4a** V — **hotbar**: 4 slots, built to hold anything later, but only items flagged `holdable` go in for now (rifle, ammo); one code-built held rifle model, **assembled from the same `PartModel.build(entry)` the bench uses** (so Phase 2b edits it, not rebuilds it). *Needs: F1.*
 - [ ] **F5** V — equip / fire / reload as a Roblox Tool; client shows the shot, **server checks** it (rate, ammo, line of sight); bullets pass through other players. *Split in two if it outgrows a session.* *Needs: F3, F4a.*
 - [ ] **Y1** V — **proving yard** grey-box in the open map centre: one lane, the proof plate, a handful of props with weak points (bottles, signs, targets) that react to hits. Code-built. *Needs: F5.*
 - [ ] **F7** R+V — proof run: score from `WeaponRules`, stamped on the rifle as an `ItemHistory` step (shows on the stat card); rifle work orders pay a proof bonus (`EconomyRules`). Tests. *Needs: Y1, E2.*
 - [ ] **F8** C+V — ammo item + Market price; repair at the Assembly Bench by swapping the worn part (as designed in D7a). *Needs: F5.*
 - [ ] **Luke:** 🚩 **Gate 2** — testers build two rifles (one careful, one sloppy) and shoot both. Ask: "Could you feel the difference?" and "Was shooting it worth the work?"
+
+## Phase 2b — Custom-cut parts (Luke 2026-11-12)
+Goal: receiver, barrel, stock and grip keep the shape the player cut, on the bench, on the rifle and in hand. Design and the test outline: [[AI & Game Workspace/Game Design/Custom-Cut Parts]]. After Phase 2 on purpose (Luke): the held rifle exists first, and these chunks edit it.
+
+- [ ] **CC1** S — whether Time keeps its 10 score points; names, ids, prices and weight numbers for the plastic and wood blanks; weight classes for orders; grid size after CC2's block counts (64 × 40 or 96 × 60); first extra magazine Print Files; the custom receiver and barrel drawings (core, band, waste, mounts, par, overcut limit); weight rows for the K1 stat table. Chat, Luke present. *Needs: Gate 2, CC2 (block counts).*
+- [ ] **CC2** R — `PartShape` (pure): encode / decode the kept-cell mask, drop islands, weight, merge cells into rectangles, barrel radii → cylinders. Tests report block counts at 64 × 40 and 96 × 60. Works for any grid size, so it runs **before** CC1. *Needs: Gate 2.*
+- [ ] **CC3** R — `MachiningRules` counts band cells in Finish and emits the shape; the mill session writes `shape` + `weight` on the part entry (optional fields, no migration); the Drill Press carries them through. Tests. *Needs: CC1.*
+- [ ] **CC4** V — `PartModel.build` builds merged blocks from a shape; billet shows both lines; mill reveal, bench view, held rifle and stat card show the cut shape and weight. *Needs: CC3, F4a.*
+- [ ] **CC5** R+V — Lathe: minimum / maximum radius per slice, saved radii, cylinder model. *Split if needed.* *Needs: CC2.*
+- [ ] **CC6** C — stock and grip drawings for the mill, plastic and wood blanks in the Market, order and contract wording, extra magazine Print Files. *Needs: CC4.*
+- [ ] **CC7** R — weight feeds `WeaponRules` (recoil and handling trade); work orders can carry a weight class. Tests. *Needs: CC3.*
+- [ ] **Luke:** run the Custom-Cut Parts test outline. Ask testers: "Show me your rifle. Why did you cut it that way?"
 
 ## Phase 3 — Give Cells a job
 Goal: the "upgrade" step exists. A player always knows what they are saving for.
@@ -181,6 +193,7 @@ Nothing open: D1 feel, D5 lathe tune, D5d, LA2b, LA2c, chip boxes, LA3b and the 
 | "Buy everything; crates never hold materials"; supply crates after launch with Merv's scanner | Wrecks + supply crates with chips, materials and parts at launch, X1–X4 in Phase 4 (Luke 2026-11-11) | Needs the map blockout and the chips to exist first, so it's built once |
 
 ## Risks
+- **Custom-cut parts raise the part count** (a rifle becomes roughly 100–150 welded blocks, estimate): cap blocks per part in CC2 and measure held rifles on a full server in W3.
 - **Scavenging can undercut the economy** if finds are too generous: found parts stay mostly low rarity and materials small (X1), tuned in X4.
 - **F5 is the newest kind of code** (Tools, hit checks). Expect two sessions; split rather than push.
 - **Save data:** every new item, order and rank is a new saved field. Never rename; never reuse a retired id; migrate existing saves in the same chunk.

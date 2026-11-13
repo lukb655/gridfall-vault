@@ -65,6 +65,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
 
 ## Machines
+- **Custom-cut parts (2026-11-12, Luke):** players shape their own **receiver and barrel** inside two lines — cutting inside the **main outline** = overcut, metal left outside the **outer boundary** = undercut, the band between is free; nothing is uncuttable (carve it all away = Scrapped Part); the cut shape is saved and shown on the bench, the rifle and in hand as **stepped merged blocks**; parts have a **weight**; chatter from fast feeds stays; premade parts and pattern drawings come later. **Stock and grip move to the Bench Mill** as custom-cut parts from new **plastic and wood** blanks; the **FDM Printer keeps the magazine** and gets different magazines to print; **the held rifle is built first** and custom-cut edits it (Roadmap Phase 2b). **Shape never changes rarity** (chatter, overcuts and undercuts do); **weight = steadiness trade**; work orders can ask for a weight; custom drawings use a **finer grid than 32 × 20** (64 × 40 to start); **plastic and wood differ in weight and looks** and either can make the grip or stock. [[AI & Game Workspace/Game Design/Custom-Cut Parts]]
 - **Assembly Bench (D7a, 2026-11-12, Luke):** fixed three-quarter camera, trays each side; receiver first, then **any order with no order score**; left stick moves, right stick rotates, A snaps, B back to tray; **free retries — only the last snap counts**; fit per slot (position + angle at the snap) → assembly score = mean of five fits, mill rarity bands, time weighs 0 until a playtest says otherwise.
 - **Rifle rarity (D7a, 2026-11-12, Luke):** weighted average of the five made parts' ranks — **barrel ×2, drilled receiver ×2**, grip / stock / magazine ×1 — rounded; a **Legendary assembly adds one rank, a Common assembly takes one**; the bought module is not counted. Assembly scales every stat by 0.95 → 1.05.
 - **Lathe (D5a):** side camera; left stick = carriage along / tool in-out; A spindle, LT fine feed; T-04 profile of 40 slices; score = the mill's accuracy / overcut / time rules + **surface finish** from each slice's last pass (fast passes leave chatter rings) (2026-11-07, Luke).
@@ -205,6 +206,8 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Magazine, grip and stock all printed on the FDM Printer (D6a) | Grip and stock are custom-cut on the Bench Mill from plastic or wood; the printer makes magazines only | 2026-11-12 |
+| Every drawing has one exact outline; a finished part is the same model every time | Custom drawings have a free band between two lines; the part keeps the shape the player cut (T-01 keeps its single outline) | 2026-11-12 |
 | Inventory and Build side buttons on the left edge | Backpack tile on the top bar next to the gear; no side buttons (Build opens from the Inventory) | 2026-11-07 |
 | Market: empty categories dimmed, "For my machines" filter, Scrap Metal x4 offer | Locked/empty categories hidden, no filter, Materials + Blueprints pinned on top, buy several with the stepper | 2026-11-07 |
 | No PvP | PvP only when both players opt in (marker with level, combat timer) | 2026-10-22 |

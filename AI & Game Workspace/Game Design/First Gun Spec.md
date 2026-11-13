@@ -31,6 +31,8 @@ Make a **Mk1 rifle with the highest stats possible**, all from how well you mach
 
 Later (after launch): mill **Part Drawings** for metal magazines, grips and stocks.
 
+**Custom-cut parts (Luke 2026-11-12):** the receiver and barrel become player-shaped (two lines, saved shape, weight); **stock and grip move to the Bench Mill** (plastic or wood blanks) and the printer keeps the magazine. Design and chunks: [[AI & Game Workspace/Game Design/Custom-Cut Parts]]. The tables on this page stay as built until Roadmap chunk CC6 changes them.
+
 **Rarity and stats:** each part has its own rarity from how well it was made (stat cards, chunk D2a). The rifle's rarity and stats = parts + assembly quality (D7b). Drilling can only keep or lower a receiver's rarity. **The rifle's rarity sets how accurate its rounds are, especially under sustained fire**; which part drives which stat is locked in **K1** (proposal table: [[AI & Game Workspace/Game Design/Core Loop]] §4c), before `AssemblyRules` is written (re-ordered 2026-11-11; was F1).
 
 **Which part drives which stat (locked K1, Luke 2026-11-11; amounts tuned in playtests):**

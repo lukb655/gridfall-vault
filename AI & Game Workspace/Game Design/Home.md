@@ -23,6 +23,7 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/Game Design/First Gun Spec]] — **Phase D:** the Mk1 rifle's parts, the four new machines, saved ids, the Act 1 contract chain.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
+- [[AI & Game Workspace/Game Design/Custom-Cut Parts]] — **player-shaped parts (2026-11-12):** two lines, free band, weight, saved shapes built from merged blocks; stock and grip move to the mill; built in Roadmap Phase 2b.
 - [[AI & Game Workspace/Game Design/UI & Screens]] — **the UI style (A+ "Stencil Plate") with reference image**, menus, Merv's tutorial, HUD, Electricity bar.
 - [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] — PvE combat.
 - [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] — premade rooms, crates, forklift, trucks, rebirth.
