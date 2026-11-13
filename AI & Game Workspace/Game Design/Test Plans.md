@@ -16,21 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D7c-2 — Assembly Bench view (2026-11-12) — 10 minutes
+## D7c-2 — Assembly Bench view (2026-11-12, fix pass 2026-11-13) — 10 minutes
 Setup: Dev → **+1 Assembly Bench Blueprint** → place it (an old bench from D7c-1 is fine — re-place it so its trays swap sides); Dev → **+1 of each rifle part** twice (so there are two of each).
-- [ ] Operate the bench → your character stands still, the camera looks down from the front-left: cradle in the middle, metal parts in the **left** tray, prints in the **right** tray. Six cards: receiver / barrel / module on the left, grip / stock / magazine on the right.
-- [ ] Right stick (or right-drag) looks a little left / right and springs back when you let go.
+- [ ] Operate the bench → your character stands still and **disappears** (your screen only; back when you leave), the camera looks down from the front-left: cradle in the middle, metal parts in the **left** tray, prints in the **right** tray. Six cards: receiver / barrel / module on the left, grip / stock / magazine on the right.
+- [ ] Right stick (or right-drag, or a touch drag) **orbits all the way round** the bench and stays where you leave it; up / down tilts the view; mouse wheel zooms; R3 snaps it back to the start.
 - [ ] D-pad / left stick (WASD / arrows on keyboard) moves the orange cursor between cards. Each card shows rarity · score · wear and "x2".
-- [ ] Pick the barrel first → "Receiver first", nothing happens. Pick the receiver → a short list of your two → A → it drops into the cradle, "Receiver in the cradle". Five orange ghost outlines appear around it.
-- [ ] Pick the barrel → it floats beside its ghost, turned a bit. Left stick slides it, right stick turns it, hold LT = slow. The top line says TOO FAR (stud · degrees) until close, then SNAP OK · FIT ~N and the ghost turns green.
+- [ ] Pick the barrel first → "Receiver first", nothing happens. Pick the receiver → a short list of your two → A → it drops into the cradle, "Receiver in the cradle". Five glowing orange **snap points** appear round it: a see-through outline box, an orange diamond (visible through the bench) and the slot name.
+- [ ] Pick the barrel → it floats beside its slot, turned a bit, with a white dot and an orange line to its diamond. Left stick slides it (relative to the camera), **LB / RB turn**, **LT / RT tilt**, hold **Y** = slow; right stick still orbits. The other slots dim. The top line says TOO FAR (stud · degrees) until close, then SNAP OK · FIT ~N and the line, box and diamond turn green.
 - [ ] A while TOO FAR → the ghost pulses red, nothing sent. A while green → it snaps where you left it, toast "barrel on - fit N", card says ON · fit N.
 - [ ] Hold A on the fitted barrel's card → the bar fills → it comes off back to the tray; snap it again (only the last snap counts). Hold A on the receiver → "The receiver stays in".
 - [ ] B while holding a part → it goes back to the tray. B with nothing held → pause menu: Resume / Finish / Abandon / Step away. Finish says "Snap all six parts first (N / 6)" in red until all six are on.
 - [ ] Step away with 3 parts on → Operate again → the 3 parts are still on (now sitting dead-centre).
 - [ ] Abandon (press twice) → every part off, all still in the backpack.
-- [ ] Mouse: drag slides the held part, right-drag turns it, a click snaps. Touch (Studio device emulator): drag slides, two-finger twist turns, TILT ▲ ▼, SNAP, BACK, MENU.
-- [ ] All six on → the top says READY → pause → hold Finish → the rifle lifts and turns in its rarity colour; the card lists six part rows (machine chain · rarity · wear · fit), ASSEMBLY score + rarity, six stat bars.
-- [ ] BUILD ANOTHER reopens the bench (empty); DONE gives the camera back. Backpack: one Mk1 Rifle, the six parts gone.
+- [ ] Mouse: drag slides the held part, wheel turns it, Shift+wheel tilts, Q E / Z C too, a click snaps; right-drag looks. Touch (Studio device emulator): drag slides, two-finger twist turns, TILT ▲ ▼, SNAP, BACK, MENU, FINISH.
+- [ ] All six on → the top says ALL SIX ON · HOLD X TO FINISH → **hold X** (F on keyboard) → FINISHING % → the rifle lifts and turns in its rarity colour (no crash; Finish in the pause menu does the same); the card shows MK1 RIFLE, its rarity, the assembly score, six part rows (machine chain · rarity · wear · fit), ASSEMBLY, six stat bars and "IN YOUR BACKPACK".
+- [ ] BUILD ANOTHER reopens the bench (empty); DONE gives the camera back with a toast "... · in your backpack". Backpack: one Mk1 Rifle, the six parts gone.
 - [ ] Bench Mill / Drill Press / Lathe: Finish card and pause menu look and work as before.
 - [ ] Walk away mid-build → the view closes, "the parts stay on it". Output: no red errors.
 
