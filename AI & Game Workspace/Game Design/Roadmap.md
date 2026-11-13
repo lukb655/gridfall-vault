@@ -60,7 +60,7 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 - [x] **K1** S — *done 2026-11-11.* Record Luke's answers: lock the part → stat table, the rarity pay multipliers and the work-order shape in Core Loop; copy the stat table into First Gun Spec; one Decisions Log line each. *Needs: Luke's §5 answers.* Chat, short.
 - [x] **D7a** S — *done 2026-11-12.* Assembly Bench spec section in First Gun Spec: big parts only (drilled receiver, barrel, magazine, grip, stock, sealed fire-control module); pick up, rotate, snap; how assembly quality is scored; **how the rifle item stores its parts** (each part's rarity and history stay on the rifle, so the stat card and repair-by-swap need no rework later); **repair = swap one worn part** designed now, built in F8. No mockup first — a plain functional view. *Needs: K1.* Luke present.
 - [x] **D7b** R — *done 2026-11-12.* `AssemblyRules` + `AssemblyConfig`: slots, order, snap tolerance → assembly quality; rifle rarity and stats from parts + assembly using K1's table. Tests. *Needs: D7a.*
-- [ ] **D7c-1** V — `AssemblyBench` placeable (blueprint already paid by "Printed Furniture"), plain code-built bench, server session on `AssemblyRules`, Dev kit "one of each part"; `InventoryCore` must keep `parts`, `fits`, `wear`, `stats`, `score` on a rifle entry (today it saves only uid / itemId / rarity / history). *Needs: D7b.*
+- [x] **D7c-1** V — *done 2026-11-12 (plain `FireControlModule` + `Mk1Rifle` item rows added so the bench can finish; D7d adds Market price, sell price, contract, item type).* `AssemblyBench` placeable (blueprint already paid by "Printed Furniture"), plain code-built bench, server session on `AssemblyRules`, Dev kit "one of each part"; `InventoryCore` must keep `parts`, `fits`, `wear`, `stats`, `score` on a rifle entry (today it saves only uid / itemId / rarity / history). *Needs: D7b.*
 - [ ] **D7c-2** V — bench view: fixed camera, part trays, pick up / rotate / snap with a glow, finish reveal (reuse `MillReveal`) showing the rifle's stat card. Existing kit, no styling. *Needs: D7c-1.*
 - [ ] **D7d** C — `FireControlModule` (Market, bought, one per rifle), `Mk1Rifle` item, story contract **"Hold the Line"** (deliver 1 Mk1 Rifle), sell price, Merv's line. *Needs: D7c-1.*
 - [ ] **Luke:** build a Mk1 rifle on a fresh save with no Dev panel.
@@ -155,7 +155,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - Printer UI (slicer panel) and the printer / print models look bad (Luke 2026-11-12) — restyle with D6f / the L chunks; works, so it waits.
 
 ## Built but not yet Studio-tested (Luke, any time — none blocks Phase 1 except the printer)
-D1 feel + tune · D5 lathe tune · D5d Barrel Run · LA2b E-Forge / Generator prompts · LA2c Generator Start / Stop · LA3b Chips in the pause menu. (The D6c-1 / D6c-2 / D6d printer loop passed 2026-11-12.)
+Nothing open: D1 feel, D5 lathe tune, D5d, LA2b, LA2c, chip boxes, LA3b and the D7b safety check all passed 2026-11-12.
 
 ## Ordering rules (why this order)
 1. **Close the loop before widening it.** One rifle and one repeatable order beat five more features.

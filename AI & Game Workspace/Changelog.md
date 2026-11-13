@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-12 `f9f2ddc` Assembly Bench: place it from its blueprint, plain code-built bench, server snaps six parts into one Mk1 Rifle that saves its parts, fits, stats and score; Dev kits for the parts and a bench robot (D7c-1). Vault: every open test plan passed 2026-11-12 (D5d, LA2b, LA2c, chip boxes, LA3b, D7b check)
 - 2026-11-12 `6ce6c79` Assembly rules: six slots, receiver first, snap tolerance to fit and assembly score, rifle rarity and five stats from the parts, repair-by-swap rescoring, history steps get a kind (D7b)
 - 2026-11-12 `8540746` R0: CLAUDE.md matches the Roadmap (round Xbox glyphs, Phase 5 restyles, Core Loop page, Needs + Parking lot rules); vault: printer re-test passed 2026-11-12, D6c/D6d Studio-tested, printer look parked
 - 2026-11-08 `d1092cc` Printer fixes: slicer buttons can't freeze after a server error, NO POWER warning on the panel, lights keep updating when power goes off, orientation now tips the part up instead of spinning it flat
