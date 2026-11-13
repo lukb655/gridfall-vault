@@ -16,23 +16,29 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D7c-1 — Assembly Bench machine + server (2026-11-12) — 5 minutes
-No bench screen yet (D7c-2): Operate does nothing. The Dev robot drives the real server checks.
-- [ ] Dev → **+1 Assembly Bench Blueprint** (or use the one from "Printed Furniture") → Backpack → Place. A plain steel table appears: orange cradle in the middle, a tray each side, "ASSEMBLY BENCH" on the front. It takes 2 × 1 cells; no power needed.
-- [ ] Walk up: an **Operate** prompt shows. Pressing it does nothing yet (no error in Output).
-- [ ] Dev → **+1 of each rifle part (Common)** → backpack has a Drilled Mk1 Receiver, Mk1 Barrel, Fire-Control Module, Mk1 Grip, Mk1 Stock, Mk1 Magazine.
-- [ ] Stand at the bench → Dev → **Bench robot: perfect snaps + Finish**. Output prints six "robot <slot>: <slot> on" lines (fit 100 on all but the receiver) then "rifle Uncommon, assembly 100 (Legendary), ...". Backpack: the six parts are gone, one **Mk1 Rifle** (Uncommon: all-Common parts + a Legendary assembly) is there.
-- [ ] Rifle → Stat card shows an ASSEMBLY BENCH step, score 100.
-- [ ] Leave and rejoin → the rifle is still there with the same rarity (its parts are saved inside it).
-- [ ] Give another set → **Bench robot: sloppy snaps + Finish** → a **Common** rifle, assembly about 60 (Uncommon assembly, no nudge).
-- [ ] Walk away from the bench (> 14 studs) and run the robot → "Get closer to the bench", nothing taken.
-- [ ] With no rifle parts left in the backpack, run the robot → "No DrilledMk1Receiver in your backpack".
-- [ ] Output: no red errors.
+## D7c-2 — Assembly Bench view (2026-11-12) — 10 minutes
+Setup: Dev → **+1 Assembly Bench Blueprint** → place it (an old bench from D7c-1 is fine — re-place it so its trays swap sides); Dev → **+1 of each rifle part** twice (so there are two of each).
+- [ ] Operate the bench → your character stands still, the camera looks down from the front-left: cradle in the middle, metal parts in the **left** tray, prints in the **right** tray. Six cards: receiver / barrel / module on the left, grip / stock / magazine on the right.
+- [ ] Right stick (or right-drag) looks a little left / right and springs back when you let go.
+- [ ] D-pad / left stick (WASD / arrows on keyboard) moves the orange cursor between cards. Each card shows rarity · score · wear and "x2".
+- [ ] Pick the barrel first → "Receiver first", nothing happens. Pick the receiver → a short list of your two → A → it drops into the cradle, "Receiver in the cradle". Five orange ghost outlines appear around it.
+- [ ] Pick the barrel → it floats beside its ghost, turned a bit. Left stick slides it, right stick turns it, hold LT = slow. The top line says TOO FAR (stud · degrees) until close, then SNAP OK · FIT ~N and the ghost turns green.
+- [ ] A while TOO FAR → the ghost pulses red, nothing sent. A while green → it snaps where you left it, toast "barrel on - fit N", card says ON · fit N.
+- [ ] Hold A on the fitted barrel's card → the bar fills → it comes off back to the tray; snap it again (only the last snap counts). Hold A on the receiver → "The receiver stays in".
+- [ ] B while holding a part → it goes back to the tray. B with nothing held → pause menu: Resume / Finish / Abandon / Step away. Finish says "Snap all six parts first (N / 6)" in red until all six are on.
+- [ ] Step away with 3 parts on → Operate again → the 3 parts are still on (now sitting dead-centre).
+- [ ] Abandon (press twice) → every part off, all still in the backpack.
+- [ ] Mouse: drag slides the held part, right-drag turns it, a click snaps. Touch (Studio device emulator): drag slides, two-finger twist turns, TILT ▲ ▼, SNAP, BACK, MENU.
+- [ ] All six on → the top says READY → pause → hold Finish → the rifle lifts and turns in its rarity colour; the card lists six part rows (machine chain · rarity · wear · fit), ASSEMBLY score + rarity, six stat bars.
+- [ ] BUILD ANOTHER reopens the bench (empty); DONE gives the camera back. Backpack: one Mk1 Rifle, the six parts gone.
+- [ ] Bench Mill / Drill Press / Lathe: Finish card and pause menu look and work as before.
+- [ ] Walk away mid-build → the view closes, "the parts stay on it". Output: no red errors.
 
 ## Next to be written (with their code)
-- D7c-2 bench view · D7d Mk1 Rifle + "Hold the Line" · E3 work orders in Mail · Gate 1.
+- D7d Mk1 Rifle + "Hold the Line" · E3 work orders in Mail · Gate 1.
 
 ## Passed (checklists in git history)
+- D7c-1 — Assembly Bench machine + server (2026-11-12) — passed 2026-11-12
 - D7b — Assembly rules safety check (2026-11-12) — passed 2026-11-12
 - LA3b — Chips inside the hands-on views (2026-11-08) — passed 2026-11-12
 - Chip box redesign (2026-11-08) — passed 2026-11-12

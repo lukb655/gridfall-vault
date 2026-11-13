@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-13 `e1fd10e` Assembly Bench view: fixed camera, tray cards, pick up / slide / turn / snap against a glowing ghost with a live fit preview, hold to pull a part off, pause menu, finish reveal with the rifle's stat card; every part model from PartModel.build; trays now on the right sides (D7c-2)
 - 2026-11-12 `f9f2ddc` Assembly Bench: place it from its blueprint, plain code-built bench, server snaps six parts into one Mk1 Rifle that saves its parts, fits, stats and score; Dev kits for the parts and a bench robot (D7c-1). Vault: every open test plan passed 2026-11-12 (D5d, LA2b, LA2c, chip boxes, LA3b, D7b check)
 - 2026-11-12 `6ce6c79` Assembly rules: six slots, receiver first, snap tolerance to fit and assembly score, rifle rarity and five stats from the parts, repair-by-swap rescoring, history steps get a kind (D7b)
 - 2026-11-12 `8540746` R0: CLAUDE.md matches the Roadmap (round Xbox glyphs, Phase 5 restyles, Core Loop page, Needs + Parking lot rules); vault: printer re-test passed 2026-11-12, D6c/D6d Studio-tested, printer look parked
