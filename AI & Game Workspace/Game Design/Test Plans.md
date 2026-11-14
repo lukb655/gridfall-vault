@@ -16,27 +16,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## D7d — Mk1 Rifle, Fire-Control Module and "Hold the Line" (2026-11-13) — 5 minutes
-Setup: a save that has finished "Printed Furniture" (Dev → contract resets if needed) with an Assembly Bench placed; Dev → **+1 of each rifle part**.
-- [ ] Terminal → Mail: **Hold the Line** from Rosie Hale is the open story contract, wants 1 Mk1 Rifle, pays 2000 Cells. Merv flies to the Terminal and says his rifle line once.
-- [ ] Terminal → Market → Buy → Weapon Parts: **Fire-Control Module**, 150 Cells, with a spinning view and "Used by: Assembly Bench". Buy one → it lands in the backpack as Common.
-- [ ] Market → Sell: the module is **not** listed (can't be sold back). Build a rifle on the bench → Sell lists it under a **Weapons** category (not Weapon Parts) at 1200; the rifle's six parts are not listed on their own.
-- [ ] Backpack: the rifle shows as MK1 RIFLE with its rarity; the six parts are gone.
-- [ ] Mail → Hold the Line → **Deliver** → +2000 Cells, the rifle gone, the contract in history; Mail shows no new story contract (Act 1 is over). Output: no red errors.
-
-## E2 + E3 — Work orders in Mail (2026-11-13) — 10 minutes
-Setup: a save that has finished "Mk1 Receiver" (Sable's two receivers); Dev → a few Mk1 Receivers of different rarity.
-- [ ] Terminal → Mail: under the story contract the INBOX lists **2 work orders** tagged ORDER (3 if Act 1 is finished and no story contract is open). The desktop Mail badge and the in-world screen ("n JOBS WAITING") count them.
-- [ ] Open an order: title "Order: Mk1 Receiver" (or "2 x …"), From, a one-line body, BRING with have / need, PAYS, and **DELIVER** + **DECLINE** side by side. An order with a quality bar shows "Quality: Uncommon or better" and doesn't count Common parts.
-- [ ] Hold enough parts → the row's tag turns READY → DELIVER → "+n Cells" message, parts gone, Cells up, and a **different** order takes its place. Holding a part above the bar: PAYS shows "(n with your parts' quality)" and the delivery pays that.
-- [ ] DECLINE → "Declined: …", no Cells or parts change, a different order arrives (not the same kind straight back).
-- [ ] Deliver the open story contract → Mail still shows it replaced by the next story contract; orders stay. Before "Mk1 Receiver" is done (fresh save) → no orders at all.
-- [ ] Leave and rejoin (or switch slot and back) → the same open orders are still there. Gamepad: D-pad reaches DELIVER then DECLINE; B goes back. Output: no red lines from TerminalService / OrderRules.
-
 ## Next to be written (with their code)
-- Gate 1.
+- Nothing open: every checklist has passed. Next is **Gate 1** (Luke: two or three testers play to their first rifle and one work order).
 
 ## Passed (checklists in git history)
+- E2 + E3 — Work orders in Mail (2026-11-13) — passed 2026-11-13
+- D7d — Mk1 Rifle, Fire-Control Module and "Hold the Line" (2026-11-13) — passed 2026-11-13
 - E1 — Quality pays + Market Sell by rarity, Mail-only items gone (2026-11-13) — passed 2026-11-13
 - D7c-2 — Assembly Bench view (2026-11-12, fix pass 2026-11-13) — passed 2026-11-13
 - D7c-1 — Assembly Bench machine + server (2026-11-12) — passed 2026-11-12
