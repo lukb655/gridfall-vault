@@ -24,8 +24,17 @@ Setup: a save that has finished "Printed Furniture" (Dev → contract resets if 
 - [ ] Backpack: the rifle shows as MK1 RIFLE with its rarity; the six parts are gone.
 - [ ] Mail → Hold the Line → **Deliver** → +2000 Cells, the rifle gone, the contract in history; Mail shows no new story contract (Act 1 is over). Output: no red errors.
 
+## E2 + E3 — Work orders in Mail (2026-11-13) — 10 minutes
+Setup: a save that has finished "Mk1 Receiver" (Sable's two receivers); Dev → a few Mk1 Receivers of different rarity.
+- [ ] Terminal → Mail: under the story contract the INBOX lists **2 work orders** tagged ORDER (3 if Act 1 is finished and no story contract is open). The desktop Mail badge and the in-world screen ("n JOBS WAITING") count them.
+- [ ] Open an order: title "Order: Mk1 Receiver" (or "2 x …"), From, a one-line body, BRING with have / need, PAYS, and **DELIVER** + **DECLINE** side by side. An order with a quality bar shows "Quality: Uncommon or better" and doesn't count Common parts.
+- [ ] Hold enough parts → the row's tag turns READY → DELIVER → "+n Cells" message, parts gone, Cells up, and a **different** order takes its place. Holding a part above the bar: PAYS shows "(n with your parts' quality)" and the delivery pays that.
+- [ ] DECLINE → "Declined: …", no Cells or parts change, a different order arrives (not the same kind straight back).
+- [ ] Deliver the open story contract → Mail still shows it replaced by the next story contract; orders stay. Before "Mk1 Receiver" is done (fresh save) → no orders at all.
+- [ ] Leave and rejoin (or switch slot and back) → the same open orders are still there. Gamepad: D-pad reaches DELIVER then DECLINE; B goes back. Output: no red lines from TerminalService / OrderRules.
+
 ## Next to be written (with their code)
-- E3 work orders in Mail (E2 is rules + data only: nothing to see in Studio yet) · Gate 1.
+- Gate 1.
 
 ## Passed (checklists in git history)
 - E1 — Quality pays + Market Sell by rarity, Mail-only items gone (2026-11-13) — passed 2026-11-13

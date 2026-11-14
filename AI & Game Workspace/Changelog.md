@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-13 `c270794` Mail lists work orders under the story contract with who is asking, what to bring, the quality bar and the pay, plus DELIVER and DECLINE buttons; a new order arrives after either, and the Terminal's mail count includes orders (E3)
 - 2026-11-13 `f14535a` Work orders: a data table of repeatable orders (Orders.luau) and pure rules that roll them, keep up to 3 open beside the story contract, pay through the contract deliver code and replace one when it is delivered or declined; saved on the slot, older saves load with an empty board (E2)
 - 2026-11-13 `8871e97` Market Sell lists one row per rarity you hold for parts and rifles, each at its own price, and selling takes that rarity so you choose which ones go; Mail-only blueprints, chips and print files are no longer listed in the Market
 - 2026-11-13 `841a081` Quality pays: selling pays each part its own rarity's price and a contract pays its listed Cells at the bar plus the rarity multiplier for parts over it, with the bonus in the receipt, message and Mail view; fixed-rarity materials always pay the listed price (E1)

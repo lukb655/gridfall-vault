@@ -66,7 +66,7 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 - [ ] **Luke:** build a Mk1 rifle on a fresh save with no Dev panel.
 - [x] **E1** R — *done 2026-11-13.* **quality pays**: `EconomyRules` sell price and contract pay × rarity multiplier (data in `Market.luau`); pay over the bar when a delivered part beats `minRarity`. Tests. *Needs: K1.*
 - [x] **E2** R+C — *done 2026-11-13.* **work orders**: new data file `Orders.luau` (sender pool, item, count, quality bar, base pay) and a pure generator; up to 3 open with the story contract, deliver or decline → a new one; saved on the slot with a migration for existing saves; reuses the contract deliver code. Tests. *Needs: E1.*
-- [ ] **E3** V — Mail lists work orders (who, what, quality bar, pay, DELIVER / DECLINE); the Market's Sell side shows what each rarity you hold will pay. Existing kit, no styling. *Needs: E2.*
+- [x] **E3** V — *done 2026-11-13.* Mail lists work orders (who, what, quality bar, pay, DELIVER / DECLINE); the Market's Sell side shows what each rarity you hold will pay. Existing kit, no styling. *Needs: E2.*
 - [ ] **Luke:** 🚩 **Gate 1** — two or three testers play to their first rifle and one work order. Ask: "Do you want to build a second rifle? Why?" Write their words into [[Human Workspace/Session Log]].
 
 ## Phase 2 — Fire it (minimum)
