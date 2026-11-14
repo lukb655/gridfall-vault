@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-13 `f14535a` Work orders: a data table of repeatable orders (Orders.luau) and pure rules that roll them, keep up to 3 open beside the story contract, pay through the contract deliver code and replace one when it is delivered or declined; saved on the slot, older saves load with an empty board (E2)
 - 2026-11-13 `8871e97` Market Sell lists one row per rarity you hold for parts and rifles, each at its own price, and selling takes that rarity so you choose which ones go; Mail-only blueprints, chips and print files are no longer listed in the Market
 - 2026-11-13 `841a081` Quality pays: selling pays each part its own rarity's price and a contract pays its listed Cells at the bar plus the rarity multiplier for parts over it, with the bonus in the receipt, message and Mail view; fixed-rarity materials always pay the listed price (E1)
 - 2026-11-13 `840c8ac` Fix the vault Changelog hook for commits made from a Claude worktree: find the vault next to the main checkout, drop git's inherited env so the vault commit can't land in the game branch, and never run inside itself

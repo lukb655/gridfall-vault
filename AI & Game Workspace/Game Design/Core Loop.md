@@ -61,6 +61,7 @@ Numbers are starting values (*TBD*, tuned in the E5 playtest).
 - **Repeatable orders generated from a data table**, next to the one-time story contracts. Same Mail app, same deliver code, same `minRarity` field that already exists.
 - Up to 3 open at a time (`maxActive` already is 3). Deliver or decline one → a new one arrives. **No timers** (locked: no machining timers).
 - An order row: sender pool, item, count, quality bar by Shop Rank, base pay. Early orders ask for single parts (every machine stays useful); rifle orders pay the most.
+- Built in E2 (2026-11-13, rules + data; Mail shows them in E3): the 3 slots are shared with the story contract, so 2 orders while a story contract is open and 3 after Act 1. A row unlocks when its story contract is done (receivers after "Mk1 Receiver", barrels after "Barrel Run", rifles after "Hold the Line"). Pay is per item × count and always beats the Market. Decline is free; the row you just closed doesn't come straight back. Until Shop Rank (U2) the quality bar is fixed per row.
 - ELI5: the story contracts are the lessons; work orders are the job you got after school.
 
 ### 4c. Rifle stats (chunk K1, used by D7b and F3)
