@@ -54,6 +54,7 @@ Numbers are starting values (*TBD*, tuned in the E5 playtest).
 ### 4a. Quality pays (chunk E1)
 - Sell price and order pay = base × rarity: Common ×1 · Uncommon ×1.25 · Rare ×1.6 · Epic ×2.2 · Legendary ×3.
 - An order pays its listed price for parts at the bar and the multiplier above it for parts over the bar.
+- Only rolled rarities count (E1, 2026-11-13): a material has one fixed rarity (Round Stock is always Rare), so it sells at its listed price and is always exactly at an order's bar. An order's listed pay is split evenly across the parts it asks for, so one Legendary part in a batch of three lifts a third of the pay.
 - A Scrapped Part costs you the stock. That is the only penalty.
 
 ### 4b. Work orders (chunks E2–E3)

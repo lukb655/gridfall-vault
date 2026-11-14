@@ -37,7 +37,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 
 ## Core loop (Luke, 2026-11-11) — [[AI & Game Workspace/Game Design/Core Loop]]
 - **The loop:** take an order → buy stock → machine and print → assemble → proof-fire → deliver → upgrade → better orders.
-- **Quality pays:** sell price and order pay scale with rarity (starting multipliers Common ×1, Uncommon ×1.25, Rare ×1.6, Epic ×2.2, Legendary ×3; TBD).
+- **Quality pays:** sell price and order pay scale with rarity (starting multipliers Common ×1, Uncommon ×1.25, Rare ×1.6, Epic ×2.2, Legendary ×3; TBD). Built in E1 (2026-11-13): only rolled rarities count — fixed-rarity materials sell at their listed price and never earn an order bonus; an order's listed pay is split evenly across its parts, each paid at its own rarity over the bar.
 - **Repeatable work orders** with quality bars arrive in Mail next to the story contracts; up to 3 open; deliver or decline → a new one; no timers.
 - **Part → stat:** barrel = accuracy and spread growth · drilled receiver = reliability · stock = stability · grip = handling · magazine = reload · assembly scales all and sets rarity with the parts.
 - **Shop Rank** (1–10 at launch) from delivered work weighted by quality, plus proof stamps; unlocks order tiers, chips and drawings. Replaces the personal level from shooting XP.

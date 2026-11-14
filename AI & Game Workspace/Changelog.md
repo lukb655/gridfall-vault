@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-13 `841a081` Quality pays: selling pays each part its own rarity's price and a contract pays its listed Cells at the bar plus the rarity multiplier for parts over it, with the bonus in the receipt, message and Mail view; fixed-rarity materials always pay the listed price (E1)
 - 2026-11-13 `840c8ac` Fix the vault Changelog hook for commits made from a Claude worktree: find the vault next to the main checkout, drop git's inherited env so the vault commit can't land in the game branch, and never run inside itself
 - 2026-11-13 `84f1914` Mk1 Rifle gets its own Weapons item type and a 1200 sell price, the Fire-Control Module is sold in the Market for 150, and Rosie's "Hold the Line" contract (deliver 1 Mk1 Rifle for 2000 Cells, with Merv's line) closes Act 1 (D7d)
 - 2026-11-13 `9419e7f` Fix the Assembly Bench finish reveal crash (the rifle model's move call), the Furnace screen refresh error (part name label) and the Terminal Market category highlight error
