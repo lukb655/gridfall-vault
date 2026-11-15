@@ -25,6 +25,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Criticals** come from **weak points**; the rifle's **rarity sets round accuracy**, especially under sustained fire; a Common rifle can still crit (2026-10-22).
 - **Drones** buzz around the map, **scan you when you get close**, and attack only if a gun is in your **hotbar** (2026-10-22).
 - **Dying:** respawn at your garage with all your stuff; weapons don't take damage from dying (they wear only from firing); armor will take damage once armor exists — **no armor in the first loop** (2026-10-22).
+- **Weapon spec (F1, 2026-11-15, Luke):** third person walking, **first person when aiming** · Mk1 fires **AUTO or SEMI with a switch** · **barrel, drilled receiver and fire-control module wear** (firing only); **grip, stock and magazine never wear**; the receiver can now be swapped in repair · the **magazine's Print File sets magazine size** and look, its quality still sets reload time · durability bands 25 / 60 / 90 and stat bases 40 / 55 / 70 / 85 / 100 locked · **proof score = 70 % build + 30 % aim**, newest stamp counts, bonus only if after the last repair. Numbers TBD at Gate 2. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **Hotbar:** 4 slots, holds anything; every holdable item needs a model (2026-10-22).
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 
@@ -209,6 +210,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Barrel and magazine wear; the receiver never wears and never comes out (D7a proposal) | Barrel, receiver and module wear; grip, stock, magazine never do; the receiver can be swapped | 2026-11-15 |
 | Magazine, grip and stock all printed on the FDM Printer (D6a) | Grip and stock are custom-cut on the Bench Mill from plastic or wood; the printer makes magazines only | 2026-11-12 |
 | Every drawing has one exact outline; a finished part is the same model every time | Custom drawings have a free band between two lines; the part keeps the shape the player cut (T-01 keeps its single outline) | 2026-11-12 |
 | Inventory and Build side buttons on the left edge | Backpack tile on the top bar next to the gear; no side buttons (Build opens from the Inventory) | 2026-11-07 |

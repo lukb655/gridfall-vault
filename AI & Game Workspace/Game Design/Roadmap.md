@@ -72,13 +72,13 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 ## Phase 2 — Fire it (minimum)
 Goal: shoot the rifle you built, feel its build quality, and bring a proof stamp back to the shop. Only what that needs. Design page: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] (F1 rewrites it).
 
-- [ ] **F1** S — weapon spec: equip, aim, fire, reload; how each K1 stat shows up when shooting (spread, spread growth, recoil, sway, reload time, wear); the 4 durability states (wear only from firing); ammo bought with Cells; **the proof run** (one magazine at the proof plate → score → stamp); criticals from weak points. Luke present. *Needs: Gate 1.*
-- [ ] **F3** R — `WeaponRules`: stats → spread under sustained fire, fire rate, magazine, ammo use, crits, wear per shot; proof score. Tests. *Needs: F1.*
+- [x] **F1** S — *done 2026-11-15 (Luke: first person when aiming; AUTO / SEMI switch; barrel, receiver and module wear; magazine = size; proof 70 / 30. Started while Gate 1 testers are still playing — Gate 1 stays open for their words).* weapon spec: equip, aim, fire, reload; how each K1 stat shows up when shooting (spread, spread growth, recoil, sway, reload time, wear); the 4 durability states (wear only from firing); ammo bought with Cells; **the proof run** (one magazine at the proof plate → score → stamp); criticals from weak points. Luke present. *Needs: Gate 1.*
+- [ ] **F3** R — `WeaponRules` + `WeaponConfig` (spec § 9): stats → spread under sustained fire, recoil, sway, aim-in / equip / reload times, fire rate per mode (AUTO / SEMI), magazine size from the magazine item, ammo use, crits, wear per shot; proof score. Tests. *Needs: F1.*
 - [ ] **F4a** V — **hotbar**: 4 slots, built to hold anything later, but only items flagged `holdable` go in for now (rifle, ammo); one code-built held rifle model, **assembled from the same `PartModel.build(entry)` the bench uses** (so Phase 2b edits it, not rebuilds it). *Needs: F1.*
-- [ ] **F5** V — equip / fire / reload as a Roblox Tool; client shows the shot, **server checks** it (rate, ammo, line of sight); bullets pass through other players. *Split in two if it outgrows a session.* *Needs: F3, F4a.*
+- [ ] **F5** V — equip / fire / reload as a Roblox Tool, **first person while aiming**, AUTO / SEMI switch, jam + clear; client shows the shot, **server checks** it (rate, ammo, line of sight); bullets pass through other players. *Split in two if it outgrows a session.* *Needs: F3, F4a.*
 - [ ] **Y1** V — **proving yard** grey-box in the open map centre: one lane, the proof plate, a handful of props with weak points (bottles, signs, targets) that react to hits. Code-built. *Needs: F5.*
 - [ ] **F7** R+V — proof run: score from `WeaponRules`, stamped on the rifle as an `ItemHistory` step (shows on the stat card); rifle work orders pay a proof bonus (`EconomyRules`). Tests. *Needs: Y1, E2.*
-- [ ] **F8** C+V — ammo item + Market price; repair at the Assembly Bench by swapping the worn part (as designed in D7a). *Needs: F5.*
+- [ ] **F8** C+V — ammo item + Market price; repair at the Assembly Bench by swapping the worn part (as designed in D7a; **barrel, receiver or module** — the receiver swap is new from F1). *Needs: F5.*
 - [ ] **Luke:** 🚩 **Gate 2** — testers build two rifles (one careful, one sloppy) and shoot both. Ask: "Could you feel the difference?" and "Was shooting it worth the work?"
 
 ## Phase 2b — Custom-cut parts (Luke 2026-11-12)
