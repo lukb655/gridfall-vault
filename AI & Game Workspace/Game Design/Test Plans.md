@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Y1 — Proving yard (2026-11-16) — 5 minutes
+Setup: as F5a, rifle drawn and loaded. Walk from your garage to the middle of the map.
+- [ ] In the map centre there is a long grey lane: an **orange line** on the floor at one end with a small post beside it, a big round **three-ring plate** in front of a tall wall at the other end. Nothing floats or is sunk into the ground.
+- [ ] Stand on the orange line and shoot the plate → the ring you hit **flashes white**; the orange centre shows the critical hit mark.
+- [ ] Shoot a **bottle's body** (table on the left) → it tips over backwards and stands back up after about 3 seconds. Shoot its **orange neck** → the bottle vanishes and is back after about 5 seconds.
+- [ ] Shoot a **hanging sign's plate** (right side) → it swings and settles. Shoot the **orange bolt** at its top → the plate drops to the floor and is hung again after about 5 seconds.
+- [ ] Shoot a **pop-up target's board** → it falls back and pops up after about 2.5 seconds. Shoot its **orange bull** → it flashes, falls and stays down about 5 seconds.
+- [ ] A second player (or a 2-player Studio test) sees the same props move.
+- Not built yet: the post at the orange line does nothing (the proof run is F7).
+
 ## F5e — Sprint, crouch, lean, inspect (2026-11-16) — 10 minutes
 Setup: as F5a, rifle drawn and loaded. All of this only works while a rifle is out.
 - [ ] Hold **Shift** and walk (controller: click the left stick, touch SPRINT) → you move clearly faster and the rifle **drops low**. The trigger and aim do nothing. Let go → about a quarter of a second later the rifle is back up and fires.
@@ -90,7 +100,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F6 / F7 / F8 write the next ones (F6 needs M3, F7 needs Y1). **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F6 / F7 / F8 write the next ones (F6 needs M3, F7 is ready: Y1 is built). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16

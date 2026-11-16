@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-16 `69c5e23` Y1: proving yard grey-box in the map centre - lane, proof plate, bottles, signs and pop-up targets that react to hits
 - 2026-11-16 `cdd913d` Lean works like Rainbow Six Siege: LB / RB (Q / E) lean only while aiming, pressing again stands you up, and the lean stays after you lower the sights
 - 2026-11-16 `6704b4a` F5e handling: with the rifle out you can sprint (rifle lowers, no firing), crouch for a steadier aim, lean left and right to peek, and hold T to inspect the rifle
 - 2026-11-16 `f90840b` F5d staged reload: reloading is now magazine out, magazine in, bolt; stopping part-way keeps the step you reached, and reloading before the rifle runs dry skips the bolt
