@@ -28,11 +28,11 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 
 | Action | Gamepad | Keyboard / mouse | Touch |
 |---|---|---|---|
-| Pick a hotbar slot (equip / put away) | D-pad left / right | 1–4 | tap the slot |
+| Pick a hotbar slot (equip / put away) | **D-pad Down** = next filled slot, then empty hands (built F4a: Up / Left / Right are the backpack, menu and power) | 1–4 | tap the slot |
 | Aim (hold) | LT | right mouse | AIM button (hold) |
 | Fire | RT | left mouse | FIRE button |
 | Reload · clear a jam | X | R | RELOAD button |
-| Switch AUTO / SEMI | D-pad up | V | tap the mode word |
+| Switch AUTO / SEMI | *F5 picks a free button* (D-pad Up is the backpack) | V | tap the mode word |
 
 - **Equip:** the rifle is a Roblox Tool built from `PartModel.build(entry)` (F4a). Drawing it takes the equip time from Handling (§3); you cannot fire until it ends.
 - **Camera (locked):** third person over the shoulder while walking. **Hold aim → first person** down the rifle after the aim-in time; release → back to third person. The same held model is what you see in first person; no separate "viewmodel" art until Phase 5. A plain dot crosshair, nothing styled.

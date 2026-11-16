@@ -16,8 +16,23 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F4a — Hotbar and the held rifle (2026-11-16) — 10 minutes
+Setup: a save with an Assembly Bench placed; Dev → **+1 of each rifle part** → **Bench robot: perfect snaps + Finish** (do it twice for two rifles if you can).
+- [ ] After loading the slot, **four empty boxes numbered 1–4** sit at the bottom centre. They are not there on the start screen.
+- [ ] Backpack → pick the Mk1 Rifle → a **To hotbar** button (controller: RT) is above Stat card → press it → status "Hotbar slot 1", the button now reads **Off hotbar (1)**, and box 1 shows the MK1 icon with a rarity stripe. A barrel or a blueprint has no such button.
+- [ ] Close the backpack → press **1** (touch: tap box 1; controller: **D-pad Down**) → a blocky rifle appears in your right hand, arm held out, muzzle pointing forward; box 1 gets the orange selected look. Press again → it is gone.
+- [ ] The held rifle is the six bench parts in the same places as on the bench (barrel in front, stock behind, grip and magazine under, module on top), just smaller.
+- [ ] Second rifle → To hotbar → box 2. Press 1 then 2 → the rifle swaps. Controller: D-pad Down goes box 1 → box 2 → empty hands. An empty box's number puts the rifle away.
+- [ ] Hold the rifle → open the backpack: the boxes hide and the rifle stays in hand. Walk to the Bench Mill and open it: **the rifle is put away** and the boxes hide; leave the machine → boxes back, hands empty. Build mode hides the boxes too.
+- [ ] Hold a rifle → Terminal → Market → Sell it (or deliver it to an order) → the rifle leaves your hand and its box empties. The other rifle's box is untouched.
+- [ ] Backpack → **Off hotbar** on a held rifle → hand empty, box empty, the rifle is still in the backpack.
+- [ ] Reset your character while holding → you respawn empty-handed, the boxes still filled.
+- [ ] Leave and rejoin (or switch slot and back) → the same boxes are filled, nothing in hand. A different save slot has its own hotbar.
+- [ ] Assembly Bench still works (trays, ghosts, snaps in the same places as before): its part models moved to a shared file. Output: no red lines from HotbarService, HotbarController or AssemblyBenchController.
+- [ ] Second player (Test → 2 players, if you have time): they see your rifle in your hand.
+
 ## Next to be written (with their code)
-- Nothing open: every checklist has passed. Next is **Gate 1** (Luke: two or three testers play to their first rifle and one work order).
+- F5 (the rifle fires) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - E2 + E3 — Work orders in Mail (2026-11-13) — passed 2026-11-13
