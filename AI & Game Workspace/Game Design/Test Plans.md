@@ -16,25 +16,29 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## F4a — Hotbar and the held rifle (2026-11-16) — 10 minutes
-Setup: a save with an Assembly Bench placed; Dev → **+1 of each rifle part** → **Bench robot: perfect snaps + Finish** (do it twice for two rifles if you can).
-- [ ] After loading the slot, **four empty boxes numbered 1–4** sit at the bottom centre. They are not there on the start screen.
-- [ ] Backpack → pick the Mk1 Rifle → a **To hotbar** button (controller: RT) is above Stat card → press it → status "Hotbar slot 1", the button now reads **Off hotbar (1)**, and box 1 shows the MK1 icon with a rarity stripe. A barrel or a blueprint has no such button.
-- [ ] Close the backpack → press **1** (touch: tap box 1; controller: **D-pad Down**) → a blocky rifle appears in your right hand, arm held out, muzzle pointing forward; box 1 gets the orange selected look. Press again → it is gone.
-- [ ] The held rifle is the six bench parts in the same places as on the bench (barrel in front, stock behind, grip and magazine under, module on top), just smaller.
-- [ ] Second rifle → To hotbar → box 2. Press 1 then 2 → the rifle swaps. Controller: D-pad Down goes box 1 → box 2 → empty hands. An empty box's number puts the rifle away.
-- [ ] Hold the rifle → open the backpack: the boxes hide and the rifle stays in hand. Walk to the Bench Mill and open it: **the rifle is put away** and the boxes hide; leave the machine → boxes back, hands empty. Build mode hides the boxes too.
-- [ ] Hold a rifle → Terminal → Market → Sell it (or deliver it to an order) → the rifle leaves your hand and its box empties. The other rifle's box is untouched.
-- [ ] Backpack → **Off hotbar** on a held rifle → hand empty, box empty, the rifle is still in the backpack.
-- [ ] Reset your character while holding → you respawn empty-handed, the boxes still filled.
-- [ ] Leave and rejoin (or switch slot and back) → the same boxes are filled, nothing in hand. A different save slot has its own hotbar.
-- [ ] Assembly Bench still works (trays, ghosts, snaps in the same places as before): its part models moved to a shared file. Output: no red lines from HotbarService, HotbarController or AssemblyBenchController.
-- [ ] Second player (Test → 2 players, if you have time): they see your rifle in your hand.
+## F5a — The rifle fires (2026-11-16) — 10 minutes
+Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → **Bench robot: perfect snaps + Finish** → backpack → To hotbar). Stand somewhere with walls or machines to shoot at.
+- [ ] Draw the rifle (**1**) → a small **dot** in the middle of the screen and a plate above the hotbar: **0 / --   AUTO   ■ PRISTINE**, with the note **EMPTY - RELOAD**. Click: nothing fires.
+- [ ] Press **R** (controller **X**, touch RELOAD) → the note says **RELOADING** for about 2–3 s, then the plate reads **20 / --**. (Rounds are free until F8.)
+- [ ] Hold **left mouse** (controller **RT**, touch FIRE) at a wall → a fast run of thin yellow streaks from the rifle to the wall, a small white mark at each hit, and the count runs down 20 → 0 in about 2 s. At 0 it stops by itself.
+- [ ] The hits land in a loose patch around the dot (hip fire is wide), and the patch gets wider during a long burst.
+- [ ] Reload → press **V** (controller **B**, touch MODE or tap the word) → the plate says **SEMI**. Hold the trigger: **one** shot. Click as fast as you can: it never fires faster than about 6 a second.
+- [ ] Fire the first shot the instant after drawing the rifle: nothing for about half a second (the draw time), then it fires.
+- [ ] Fire 5, reload → back to 20 (the 15 left are kept, not thrown away). Reload on a full magazine: nothing happens.
+- [ ] Start a reload and put the rifle away (**1**) before it ends → draw again: the count is what it was before the reload.
+- [ ] Fire some rounds → the top bar says **Not saved** (rounds and wear are part of the save; the Stat card does not show wear yet).
+- [ ] Save, leave, rejoin, draw the rifle → the same rounds are in the magazine and the mode is back to AUTO.
+- [ ] Open the backpack or the Bench Mill with the rifle out → the dot and plate hide and clicks do not fire. Clicking a HUD button never fires a shot.
+- [ ] Shoot at another player (Test → 2 players, if you have time): the streak goes **through** them to the wall behind, and they see your streaks.
+- [ ] Stand with a wall between the camera and your character and shoot: the shot leaves from your character, not from the camera.
+- [ ] Output: no red lines from WeaponService or WeaponController.
+- Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F5 (the rifle fires) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F5b (aiming, first person, recoil) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
+- F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16
 - E2 + E3 — Work orders in Mail (2026-11-13) — passed 2026-11-13
 - D7d — Mk1 Rifle, Fire-Control Module and "Hold the Line" (2026-11-13) — passed 2026-11-13
 - E1 — Quality pays + Market Sell by rarity, Mail-only items gone (2026-11-13) — passed 2026-11-13

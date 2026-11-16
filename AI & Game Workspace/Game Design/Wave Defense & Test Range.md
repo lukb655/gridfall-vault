@@ -32,7 +32,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 | Aim (hold) | LT | right mouse | AIM button (hold) |
 | Fire | RT | left mouse | FIRE button |
 | Reload · clear a jam | X | R | RELOAD button |
-| Switch AUTO / SEMI | *F5 picks a free button* (D-pad Up is the backpack) | V | tap the mode word |
+| Switch AUTO / SEMI | **B** (built F5a: free while walking; D-pad Up is the backpack) | V | MODE button, or tap the mode word |
 
 - **Equip:** the rifle is a Roblox Tool built from `PartModel.build(entry)` (F4a). Drawing it takes the equip time from Handling (§3); you cannot fire until it ends.
 - **Camera (locked):** third person over the shoulder while walking. **Hold aim → first person** down the rifle after the aim-in time; release → back to third person. The same held model is what you see in first person; no separate "viewmodel" art until Phase 5. A plain dot crosshair, nothing styled.
@@ -79,6 +79,7 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - **Repair** = swap the worn part at the Assembly Bench ([[AI & Game Workspace/Game Design/First Gun Spec]] § Repair). Because the receiver now wears, **the receiver can be swapped too** (the other five parts stay on the cradle and keep their fits). A worn module is replaced with a new bought one, so the module is a steady Cells cost.
 
 ## 5. Ammo
+- **Until F8, reloading is free** (built F5a): `WeaponConfig.ammoItem` is empty, the HUD shows `--` for rounds carried. F8 sets the item id and reloads start taking rounds.
 - One item, **Rifle Rounds** (saved id set in F8), a stack, flagged `holdable`. Market: a box of 20 for 20 Cells (*TBD*).
 - Reload fills the magazine from the stack; rounds already in the magazine are kept. The rifle entry saves `ammo` (rounds in the magazine; missing = 0, so no migration).
 - The server owns both counts. Crafted ammo is a later chunk.
@@ -99,6 +100,8 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - The hit score with streak multipliers (Decisions Log → Combat) is **not built in Phase 2**; only hit / critical and the proof points are.
 
 ## 8. Server checks (F5)
+*Built F5a (`Server/WeaponService`).* A **jam** is rolled before the shot leaves: a jammed pull fires nothing and adds no wear; clearing it takes the round. The streak and hit mark are drawn when the server answers (so they always match where the bullet really went); the shooter's rounds count comes from the server too. A part with the attribute `WeakPoint = true` is a critical. F5a shots are all from the hip; F5b tells the server when you aim.
+
 The client draws the shot at once; the server decides it. For each fire request it checks: the player holds that rifle and owns it · it is not Broken, jammed, reloading or still being drawn · a round is in the magazine · the time since the last shot fits the mode's rate (small allowance for lag) · the start point is within 8 studs of the character's head · the direction is a real unit vector. It then rolls the spread itself, ray-casts for line of sight, takes the round, adds wear, rolls a jam, and tells clients what was hit. Players are skipped by the ray (PvP is a later chunk). Reload, mode switch and proof start are checked the same way (ownership, state, cooldown).
 
 ## 9. What F3 needs from this page

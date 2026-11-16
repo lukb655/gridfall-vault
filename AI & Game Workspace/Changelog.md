@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-16 `1fe6db3` F5a the rifle fires: hold the trigger to shoot, R reloads, V switches AUTO / SEMI, with a rounds plate and crosshair; the server checks every shot and decides where it lands (aiming and recoil come in F5b)
 - 2026-11-16 `00a9695` F4a hotbar: four slots at the bottom of the screen, a To hotbar button in the backpack, and the Mk1 rifle you built appears in your hand (it does not fire yet)
 - 2026-11-15 `5f9d36c` F3 weapon rules: rifle stats now turn into spread, recoil, wear, jams and a proof score (rules and tests only, nothing in game yet)
 - 2026-11-13 `c270794` Mail lists work orders under the story contract with who is asking, what to bring, the quality bar and the pay, plus DELIVER and DECLINE buttons; a new order arrives after either, and the Terminal's mail count includes orders (E3)
