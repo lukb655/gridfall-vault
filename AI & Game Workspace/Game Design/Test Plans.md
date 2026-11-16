@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F5d — Staged reload (2026-11-16) — 5 minutes
+Setup: as F5a, rifle drawn. Watch the note on the plate above the hotbar.
+- [ ] Fire the magazine empty → press **R** once → the note steps through **MAG OUT → MAG IN → BOLT** by itself (about 3 s in all on a Common rifle), then the plate reads 20 and you can fire.
+- [ ] Fire 5 rounds → **R** → only **MAG OUT → MAG IN**, no BOLT, and it is clearly quicker. The plate reads 20.
+- [ ] Empty the rifle → **R** → as soon as the note says **MAG IN**, put the rifle away (**1**) → draw it again → the note says **MAG OUT - RELOAD** and the trigger does nothing → **R** → it carries on from MAG IN, then BOLT. It does not start again from MAG OUT.
+- [ ] Fire 5 → **R** → put the rifle away during MAG IN → draw → **MAG OUT - RELOAD**; pull the trigger: **one** shot fires (the chambered round), then nothing → **R** → MAG IN, then **BOLT** (the chamber is empty now).
+- [ ] Start a reload and open the backpack → close it → the note shows where it stopped (MAG OUT - RELOAD or BOLT - RELOAD), not a finished reload → **R** finishes it.
+- [ ] **R** on a full magazine → nothing happens.
+- [ ] Empty → **R** → during BOLT, leave the game and rejoin → the rifle is not stuck: draw it and reload normally.
+- [ ] Output: no red lines from WeaponService or WeaponController.
+- Not testable yet: clearing a jam (needs a Damaged rifle); covered by the offline tests.
+
 ## F5c — Bullets fly (2026-11-16) — 5 minutes
 Setup: as F5a. A long open stretch helps (the street outside the plot).
 - [ ] Fire at a near wall → a short **pale streak** leaves the rifle (not a yellow line across the whole gap) and a white mark appears where it lands. Up close it looks instant.
@@ -62,7 +74,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F5d (staged reload) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F5e (sprint, crouch, lean, inspect) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-16 `f90840b` F5d staged reload: reloading is now magazine out, magazine in, bolt; stopping part-way keeps the step you reached, and reloading before the rifle runs dry skips the bolt
 - 2026-11-16 `1658794` F5c bullets fly: each shot is now a fast bullet with travel time and a little drop, flown by the server and drawn as a faint streak instead of the instant yellow line
 - 2026-11-16 `82c0399` F5b first person: drawing the rifle goes first person with the rifle in view, hold right mouse / LT to aim for a tighter shot, shots kick the view and aiming sways; weapon feel design session recorded (flying bullets, staged reload, handling)
 - 2026-11-16 `78e1a11` Hotbar: controller RB / LB switch to the next / previous item, and the hotbar stays on screen in the backpack where clicking a slot takes the item off

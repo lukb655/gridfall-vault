@@ -118,7 +118,7 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - The server tells every client the launch point and velocity at once; each client flies the same bullet for show (a small fast streak, not the yellow line), then the server's hit report places the mark.
 - Bullets still pass through players until PvP (F10).
 
-## W2. Staged reload (replaces "reload fills the magazine", §5) — chunk F5d
+## W2. Staged reload (replaces "reload fills the magazine", §5) — chunk F5d (built 2026-11-16; sprint interrupts from F5e)
 - Three stages, shares of the Reload stat's time: **magazine out 30 % → magazine in 45 % → bolt 25 %**.
 - Each stage is a server step. **Put the rifle away, sprint or open a menu mid-reload and the stage reached is kept**; reload again and it carries on from there. Kept per rifle while you are in the game; leaving the game puts the magazine back as it was.
 - **A round still in the chamber skips the bolt stage** (reload before you run dry = 25 % faster). The magazine does not hold an extra round for it.
