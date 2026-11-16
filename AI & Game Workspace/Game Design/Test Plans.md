@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F5c — Bullets fly (2026-11-16) — 5 minutes
+Setup: as F5a. A long open stretch helps (the street outside the plot).
+- [ ] Fire at a near wall → a short **pale streak** leaves the rifle (not a yellow line across the whole gap) and a white mark appears where it lands. Up close it looks instant.
+- [ ] Fire at something far away (100+ studs) → you can **see the streak travel** and the mark appears a moment after the shot.
+- [ ] Aim at a far wall, hold the dot on one spot and fire single shots (SEMI) → the marks land **a little below** the dot; the farther the wall, the lower. At bench distance there is no visible drop.
+- [ ] Fire into the open sky → streaks fly off and vanish after about a second; no marks, no errors.
+- [ ] Fire AUTO for a full magazine → every round still counts down, the game does not stutter.
+- [ ] Stand with your muzzle almost touching a wall and fire → the mark is on that wall, not behind it.
+- [ ] Second player (if you have time): they see your streaks fly and the same marks.
+- [ ] Output: no red lines from WeaponService or WeaponController.
+
 ## F5b — First person, aiming, recoil (2026-11-16) — 10 minutes
 Setup: as F5a (a rifle on the hotbar, reloaded). The F5a list below still applies, except its hits are now seen in first person.
 - [ ] Draw the rifle (**1**) → the camera goes **first person** and a blocky copy of your rifle rises into view at the lower right over about half a second. You do not see a second rifle floating where your hand is.
@@ -51,7 +62,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F5c (bullets fly) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F5d (staged reload) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16

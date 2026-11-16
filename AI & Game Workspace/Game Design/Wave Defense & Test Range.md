@@ -41,7 +41,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 - **HUD while a rifle is held (HudKit, no styling):** rounds in magazine / rounds carried · AUTO or SEMI · durability word + colour · JAMMED when jammed.
 
 ## 2. Base Mk1 numbers (*TBD*)
-- **Replaced 2026-11-16 by § W1 (bullets fly).** *Old rule, still what F5a runs until F5c:* hitscan (the shot lands at once), range 300 studs, no bullet drop.
+- **Replaced 2026-11-16 by § W1 (bullets fly).** *Old rule (gone since F5c):* hitscan (the shot lands at once), range 300 studs, no bullet drop.
 - Magazine size comes from the magazine part: **Mk1 Magazine = 20 rounds**. Other Print Files give other sizes (CC1 lists them, e.g. a 30-round one that reloads slower).
 - Damage 20 a hit, critical × 2. Nothing has health until drones exist, so Phase 2 only uses "hit" and "critical".
 
@@ -112,7 +112,7 @@ The client draws the shot at once; the server decides it. For each fire request 
 # Weapon feel (design session, locked 2026-11-16, Luke)
 Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. These four answers **replace** the matching lines in §1, §2 and §5 above. Every number is a starting value (*TBD*). Everything is built plain first (blocks, no animation art); models, the rig's arms, animations, effects and sounds are Phase 5.
 
-## W1. Bullets fly (replaces "hitscan", §2) — chunk F5c
+## W1. Bullets fly (replaces "hitscan", §2) — chunk F5c (built 2026-11-16)
 - A bullet leaves the muzzle at **600 studs / s** and falls at **30 studs / s²** (about 0.1 s and no visible drop at the 60-stud proof plate; 0.5 s and about 4 studs of drop at 300). It lives **1 s** (600 studs), then is gone.
 - The **server flies every bullet** (a short ray each step along the arc) and decides the hit. It still rolls the spread itself. All F5a checks stay.
 - The server tells every client the launch point and velocity at once; each client flies the same bullet for show (a small fast streak, not the yellow line), then the server's hit report places the mark.
