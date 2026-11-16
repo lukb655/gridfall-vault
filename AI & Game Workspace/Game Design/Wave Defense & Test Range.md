@@ -132,12 +132,12 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
 - **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
 
-## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built: sprint Shift / left-stick click, crouch C / right-stick click, lean Q / E or D-pad Left / Right while aiming, inspect T / View button)
+## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built: sprint Shift / left-stick click, crouch C / right-stick click, lean **LB / RB (Q / E) only while aiming** — see the Lean row; inspect T / View button)
 | Action | Effect (*TBD*) | Keyboard | Gamepad |
 |---|---|---|---|
 | **Sprint** | faster walk; the rifle lowers, **no firing or aiming**; 0.25 s to raise it again | hold Shift | click left stick |
 | **Crouch** | sway and recoil × 0.75; slower walk | C | click right stick |
-| **Lean** | view and rifle tilt and shift about 1.5 studs to that side; only while aiming on a controller | Q / E while a rifle is out (E stays the machine prompt otherwise) | D-pad Left / Right while aiming |
+| **Lean** (Luke 2026-11-16, like Rainbow Six Siege) | view and rifle tilt and shift about 1.5 studs to that side. **Changed only while aiming:** press the side's button to lean, the same button again to stand upright, the other button to swap sides. **The lean stays when you lower the sights** (hip view stays leaned) until you aim and change it. Sprinting or putting the rifle away stands you up. | Q / E while aiming (E is the machine prompt otherwise) | **LB / RB while aiming** (they switch hotbar slots otherwise) |
 | **Inspect** | the rifle turns over in view so you can see the parts; later opens the weapon / attachment menu | hold T | hold D-pad Up *(if free while a rifle is out)* |
 
 ## W5. Phase 5 (parked: Roadmap → Parking lot)

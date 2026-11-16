@@ -22,13 +22,14 @@ Setup: as F5a, rifle drawn and loaded. All of this only works while a rifle is o
 - [ ] Sprint, then hold aim → the sprint stops and the sights come up. Controller: the stick-click sprint ends by itself when you stop moving.
 - [ ] Start a reload, then sprint during MAG IN → the reload stops (note **MAG OUT - RELOAD**); R while sprinting does nothing; stop and press R → it carries on.
 - [ ] Press **C** (controller: click the right stick, touch CROUCH) → the view drops, you walk slowly. Fire AUTO standing, then crouched → the climb is noticeably smaller crouched. Aim crouched → the drift is smaller. C again → stand.
-- [ ] Hold **Q** / **E** → the view slides and tilts left / right; let go → back to centre. Stand behind a corner, lean out and fire → the mark lands where the dot is (the shot comes from your eye, not from behind the wall).
-- [ ] Stand with a wall tight on your right and hold E → the view does **not** go through the wall.
-- [ ] Controller: hold LT, then D-pad Left / Right → lean. Without LT, D-pad Left / Right still open the menu / power as before.
+- [ ] **Lean (changed later the same day, Siege style).** Not aiming: Q / E and LB / RB do **not** lean (LB / RB still switch hotbar slots, E still opens machines).
+- [ ] Hold aim, press **RB** (keyboard **E**) → the view slides and tilts right and **stays** there. Press RB again → upright. Press **LB** (Q) → left; then RB → straight over to the right. The hotbar does not switch while you are aiming.
+- [ ] Lean right while aiming, then **let go of aim** → the hip view is **still leaned right**, and LB / RB now switch hotbar slots again. Aim again → still leaned; press RB → upright.
+- [ ] Stand behind a corner, aim, lean out and fire → the mark lands where the dot is. With a wall tight on your right, lean right → the view does **not** go through the wall.
+- [ ] Lean, then sprint → you stand upright. Lean, put the rifle away, draw it → upright.
 - [ ] Hold **T** (controller: View button) → the rifle moves to the middle and turns slowly side to side; the trigger does nothing; let go → back to the hip.
 - [ ] Put the rifle away while crouched or sprinting → normal height and normal walking speed. Shift, C, Q, T do nothing with empty hands.
 - [ ] Sprint straight into the Bench Mill and open it → you stand still in the machine view; leave it → normal walking speed (not stuck fast or slow).
-- [ ] Near a machine with the rifle out, **E** both leans and opens the machine: note if that is annoying.
 - [ ] Output: no red lines from WeaponController or WeaponService.
 
 ## F5d — Staged reload (2026-11-16) — 5 minutes
