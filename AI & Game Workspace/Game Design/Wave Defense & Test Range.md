@@ -132,7 +132,7 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
 - **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
 
-## W4. Handling actions — chunk F5e (built plain; bindings are proposals)
+## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built: sprint Shift / left-stick click, crouch C / right-stick click, lean Q / E or D-pad Left / Right while aiming, inspect T / View button)
 | Action | Effect (*TBD*) | Keyboard | Gamepad |
 |---|---|---|---|
 | **Sprint** | faster walk; the rifle lowers, **no firing or aiming**; 0.25 s to raise it again | hold Shift | click left stick |

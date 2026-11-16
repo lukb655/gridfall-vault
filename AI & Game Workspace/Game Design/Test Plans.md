@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F5e — Sprint, crouch, lean, inspect (2026-11-16) — 10 minutes
+Setup: as F5a, rifle drawn and loaded. All of this only works while a rifle is out.
+- [ ] Hold **Shift** and walk (controller: click the left stick, touch SPRINT) → you move clearly faster and the rifle **drops low**. The trigger and aim do nothing. Let go → about a quarter of a second later the rifle is back up and fires.
+- [ ] Sprint, then hold aim → the sprint stops and the sights come up. Controller: the stick-click sprint ends by itself when you stop moving.
+- [ ] Start a reload, then sprint during MAG IN → the reload stops (note **MAG OUT - RELOAD**); R while sprinting does nothing; stop and press R → it carries on.
+- [ ] Press **C** (controller: click the right stick, touch CROUCH) → the view drops, you walk slowly. Fire AUTO standing, then crouched → the climb is noticeably smaller crouched. Aim crouched → the drift is smaller. C again → stand.
+- [ ] Hold **Q** / **E** → the view slides and tilts left / right; let go → back to centre. Stand behind a corner, lean out and fire → the mark lands where the dot is (the shot comes from your eye, not from behind the wall).
+- [ ] Stand with a wall tight on your right and hold E → the view does **not** go through the wall.
+- [ ] Controller: hold LT, then D-pad Left / Right → lean. Without LT, D-pad Left / Right still open the menu / power as before.
+- [ ] Hold **T** (controller: View button) → the rifle moves to the middle and turns slowly side to side; the trigger does nothing; let go → back to the hip.
+- [ ] Put the rifle away while crouched or sprinting → normal height and normal walking speed. Shift, C, Q, T do nothing with empty hands.
+- [ ] Sprint straight into the Bench Mill and open it → you stand still in the machine view; leave it → normal walking speed (not stuck fast or slow).
+- [ ] Near a machine with the rifle out, **E** both leans and opens the machine: note if that is annoying.
+- [ ] Output: no red lines from WeaponController or WeaponService.
+
 ## F5d — Staged reload (2026-11-16) — 5 minutes
 Setup: as F5a, rifle drawn. Watch the note on the plate above the hotbar.
 - [ ] Fire the magazine empty → press **R** once → the note steps through **MAG OUT → MAG IN → BOLT** by itself (about 3 s in all on a Common rifle), then the plate reads 20 and you can fire.
@@ -74,7 +89,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F5e (sprint, crouch, lean, inspect) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F6 / F7 / F8 write the next ones (F6 needs M3, F7 needs Y1). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16
