@@ -165,6 +165,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
 - Sell-side stat card in the Market.
 - Build's phone buttons restyle (still Roblox's default buttons).
+- **Realistic gunplay** (Luke 2026-11-16: "like Phantom Forces and realistic weapon sims") — a first-person rig (arms + the rifle built from its real parts, each part its own moving piece: bolt, magazine, charging handle), animated draw / fire / reload / jam clear, a **staged reload** (magazine out → magazine in → bolt, can be interrupted and resumed), **real bullets** in place of the yellow streak (a fast, faint tracer with travel time and drop, impact dust and marks per material, shell casings, muzzle flash, sounds with L5), a weapon inspect / attachment menu. Needs an **S chunk with Luke first** (it changes the F1 spec: hitscan → bullets with travel time, reload → stages) and working part models (Blender chunk). F5b's camera, recoil and sway are the base it sits on, so F5b comes first. Proposal in [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Realistic gunplay.
 - Printer UI (slicer panel) and the printer / print models look bad (Luke 2026-11-12) — restyle with D6f / the L chunks; works, so it waits.
 
 ## Built but not yet Studio-tested (Luke, any time — none blocks Phase 1 except the printer)

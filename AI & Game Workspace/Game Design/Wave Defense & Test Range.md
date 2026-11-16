@@ -28,7 +28,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 
 | Action | Gamepad | Keyboard / mouse | Touch |
 |---|---|---|---|
-| Pick a hotbar slot (equip / put away) | **D-pad Down** = next filled slot, then empty hands (built F4a: Up / Left / Right are the backpack, menu and power) | 1–4 | tap the slot |
+| Pick a hotbar slot (equip / put away) | **RB** or **D-pad Down** = next filled slot, then empty hands · **LB** = the one before (added 2026-11-16) (built F4a: Up / Left / Right are the backpack, menu and power) | 1–4 | tap the slot |
 | Aim (hold) | LT | right mouse | AIM button (hold) |
 | Fire | RT | left mouse | FIRE button |
 | Reload · clear a jam | X | R | RELOAD button |
@@ -108,6 +108,15 @@ The client draws the shot at once; the server decides it. For each fire request 
 `WeaponRules` (pure, tested): stats + wear + weight → spread, growth, recoil, sway, aim-in, equip and reload times · spread after N shots and recovery · fire interval per mode · wear per shot and the durability state · jam roll · magazine size from the magazine item · proof build score, aim score and total. All numbers in one `WeaponConfig` data table.
 
 ---
+
+# Realistic gunplay (*proposal*, Luke 2026-11-16 — parked until its S chunk)
+Luke wants the shooting to feel like Phantom Forces and realistic weapon sims, not an arcade prototype. Possible in Roblox; it is detail work on top of F5a / F5b, in this order:
+1. **S chunk (Luke present):** bullets with travel time and drop or keep hitscan · reload stages and what interrupts them · what the inspect / attachment menu shows · which parts move.
+2. **Working models (Blender):** each Mk1 part as its own mesh with pivots (bolt, magazine, charging handle, trigger), plus first-person arms. The code-built blocks cannot be animated convincingly.
+3. **Viewmodel rig:** the rifle + arms drawn in front of the camera, driven by springs (sway, bob, recoil) — the standard way these games do it.
+4. **Animations:** draw, fire cycle (bolt, casing), staged reload (magazine out → in → bolt; each stage is a server step, so swapping away mid-reload keeps the stage reached), jam clear, inspect.
+5. **Bullets and impacts:** a fast faint tracer, impact dust / marks by material, muzzle flash, sounds (L5).
+The server checks from F5a stay as they are; with travelling bullets the server would simulate the flight in place of one ray.
 
 # Later phases
 

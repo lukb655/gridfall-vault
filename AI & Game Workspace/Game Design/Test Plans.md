@@ -31,6 +31,8 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - [ ] Open the backpack or the Bench Mill with the rifle out → the dot and plate hide and clicks do not fire. Clicking a HUD button never fires a shot.
 - [ ] Shoot at another player (Test → 2 players, if you have time): the streak goes **through** them to the wall behind, and they see your streaks.
 - [ ] Stand with a wall between the camera and your character and shoot: the shot leaves from your character, not from the camera.
+- [ ] **Hotbar (added later the same day):** controller **RB** goes to the next filled box, **LB** to the one before; from empty hands LB draws the last filled box. Neither does anything while a menu is open.
+- [ ] Open the backpack → the four boxes **stay on screen** over it with the line "HOTBAR - CLICK A SLOT TO TAKE IT OFF" → click a filled box → it empties, the item is still in the backpack, and its button reads **To hotbar** again. Check the boxes do not cover anything you need in the backpack.
 - [ ] Output: no red lines from WeaponService or WeaponController.
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
