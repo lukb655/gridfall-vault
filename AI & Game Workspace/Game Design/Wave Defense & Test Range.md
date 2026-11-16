@@ -35,13 +35,13 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 | Switch AUTO / SEMI | **B** (built F5a: free while walking; D-pad Up is the backpack) | V | MODE button, or tap the mode word |
 
 - **Equip:** the rifle is a Roblox Tool built from `PartModel.build(entry)` (F4a). Drawing it takes the equip time from Handling (§3); you cannot fire until it ends.
-- **Camera (locked):** third person over the shoulder while walking. **Hold aim → first person** down the rifle after the aim-in time; release → back to third person. The same held model is what you see in first person; no separate "viewmodel" art until Phase 5. A plain dot crosshair, nothing styled.
+- **Camera: replaced 2026-11-16 by § W3 (rifle drawn = first person with a viewmodel).** *Old rule:* third person over the shoulder while walking. **Hold aim → first person** down the rifle after the aim-in time; release → back to third person. The same held model is what you see in first person; no separate "viewmodel" art until Phase 5. A plain dot crosshair, nothing styled.
 - **Hip fire** (not aiming) is allowed: spread × 2.5, no sway.
 - **Fire modes (locked):** **AUTO** — hold to fire at 600 rounds / min. **SEMI** — one round per pull, at most 360 / min. The HUD shows the word. The mode is not saved; a rifle is drawn in AUTO.
 - **HUD while a rifle is held (HudKit, no styling):** rounds in magazine / rounds carried · AUTO or SEMI · durability word + colour · JAMMED when jammed.
 
 ## 2. Base Mk1 numbers (*TBD*)
-- Hitscan (the shot lands at once), range 300 studs, no bullet drop.
+- **Replaced 2026-11-16 by § W1 (bullets fly).** *Old rule, still what F5a runs until F5c:* hitscan (the shot lands at once), range 300 studs, no bullet drop.
 - Magazine size comes from the magazine part: **Mk1 Magazine = 20 rounds**. Other Print Files give other sizes (CC1 lists them, e.g. a 30-round one that reloads slower).
 - Damage 20 a hit, critical × 2. Nothing has health until drones exist, so Phase 2 only uses "hit" and "critical".
 
@@ -109,14 +109,39 @@ The client draws the shot at once; the server decides it. For each fire request 
 
 ---
 
-# Realistic gunplay (*proposal*, Luke 2026-11-16 — parked until its S chunk)
-Luke wants the shooting to feel like Phantom Forces and realistic weapon sims, not an arcade prototype. Possible in Roblox; it is detail work on top of F5a / F5b, in this order:
-1. **S chunk (Luke present):** bullets with travel time and drop or keep hitscan · reload stages and what interrupts them · what the inspect / attachment menu shows · which parts move.
-2. **Working models (Blender):** each Mk1 part as its own mesh with pivots (bolt, magazine, charging handle, trigger), plus first-person arms. The code-built blocks cannot be animated convincingly.
-3. **Viewmodel rig:** the rifle + arms drawn in front of the camera, driven by springs (sway, bob, recoil) — the standard way these games do it.
-4. **Animations:** draw, fire cycle (bolt, casing), staged reload (magazine out → in → bolt; each stage is a server step, so swapping away mid-reload keeps the stage reached), jam clear, inspect.
-5. **Bullets and impacts:** a fast faint tracer, impact dust / marks by material, muzzle flash, sounds (L5).
-The server checks from F5a stay as they are; with travelling bullets the server would simulate the flight in place of one ray.
+# Weapon feel (design session, locked 2026-11-16, Luke)
+Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. These four answers **replace** the matching lines in §1, §2 and §5 above. Every number is a starting value (*TBD*). Everything is built plain first (blocks, no animation art); models, the rig's arms, animations, effects and sounds are Phase 5.
+
+## W1. Bullets fly (replaces "hitscan", §2) — chunk F5c
+- A bullet leaves the muzzle at **600 studs / s** and falls at **30 studs / s²** (about 0.1 s and no visible drop at the 60-stud proof plate; 0.5 s and about 4 studs of drop at 300). It lives **1 s** (600 studs), then is gone.
+- The **server flies every bullet** (a short ray each step along the arc) and decides the hit. It still rolls the spread itself. All F5a checks stay.
+- The server tells every client the launch point and velocity at once; each client flies the same bullet for show (a small fast streak, not the yellow line), then the server's hit report places the mark.
+- Bullets still pass through players until PvP (F10).
+
+## W2. Staged reload (replaces "reload fills the magazine", §5) — chunk F5d
+- Three stages, shares of the Reload stat's time: **magazine out 30 % → magazine in 45 % → bolt 25 %**.
+- Each stage is a server step. **Put the rifle away, sprint or open a menu mid-reload and the stage reached is kept**; reload again and it carries on from there. Kept per rifle while you are in the game; leaving the game puts the magazine back as it was.
+- **A round still in the chamber skips the bolt stage** (reload before you run dry = 25 % faster). The magazine does not hold an extra round for it.
+- Rounds move at "magazine in": the magazine is topped up from the stack, rounds already in it are kept (unchanged from §5). While the magazine is out the rifle can fire only the chambered round.
+- A jam is cleared with the bolt stage alone (the 1 s clear is replaced by the bolt time).
+- HUD: the note shows the stage (MAG OUT / MAG IN / BOLT).
+
+## W3. First person with a viewmodel (replaces "Camera", §1) — chunk F5b
+- **Rifle drawn = first person.** Empty hands = the normal third-person camera. Menus and machine views give the normal camera and cursor back.
+- You see a **viewmodel**: a copy of your rifle (the same six parts) drawn in front of the camera, only on your screen. Other players see your character holding the rifle as before. Arms come in Phase 5.
+- **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
+- **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
+
+## W4. Handling actions — chunk F5e (built plain; bindings are proposals)
+| Action | Effect (*TBD*) | Keyboard | Gamepad |
+|---|---|---|---|
+| **Sprint** | faster walk; the rifle lowers, **no firing or aiming**; 0.25 s to raise it again | hold Shift | click left stick |
+| **Crouch** | sway and recoil × 0.75; slower walk | C | click right stick |
+| **Lean** | view and rifle tilt and shift about 1.5 studs to that side; only while aiming on a controller | Q / E while a rifle is out (E stays the machine prompt otherwise) | D-pad Left / Right while aiming |
+| **Inspect** | the rifle turns over in view so you can see the parts; later opens the weapon / attachment menu | hold T | hold D-pad Up *(if free while a rifle is out)* |
+
+## W5. Phase 5 (parked: Roadmap → Parking lot)
+Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging handle, trigger; first-person arms — Blender), animations for every action above, casings, muzzle flash, impact dust and marks by material, sounds (L5), the weapon / attachment menu.
 
 # Later phases
 

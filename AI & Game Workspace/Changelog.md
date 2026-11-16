@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-16 `82c0399` F5b first person: drawing the rifle goes first person with the rifle in view, hold right mouse / LT to aim for a tighter shot, shots kick the view and aiming sways; weapon feel design session recorded (flying bullets, staged reload, handling)
 - 2026-11-16 `78e1a11` Hotbar: controller RB / LB switch to the next / previous item, and the hotbar stays on screen in the backpack where clicking a slot takes the item off
 - 2026-11-16 `1fe6db3` F5a the rifle fires: hold the trigger to shoot, R reloads, V switches AUTO / SEMI, with a rounds plate and crosshair; the server checks every shot and decides where it lands (aiming and recoil come in F5b)
 - 2026-11-16 `00a9695` F4a hotbar: four slots at the bottom of the screen, a To hotbar button in the backpack, and the Mk1 rifle you built appears in your hand (it does not fire yet)

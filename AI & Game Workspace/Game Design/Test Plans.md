@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F5b — First person, aiming, recoil (2026-11-16) — 10 minutes
+Setup: as F5a (a rifle on the hotbar, reloaded). The F5a list below still applies, except its hits are now seen in first person.
+- [ ] Draw the rifle (**1**) → the camera goes **first person** and a blocky copy of your rifle rises into view at the lower right over about half a second. You do not see a second rifle floating where your hand is.
+- [ ] Put it away → the camera comes back out to third person behind your character (not stuck inside the head), and you can zoom as before.
+- [ ] Hold **right mouse** (controller **LT**, touch AIM) → the rifle slides to the middle under the dot and the view zooms in a little; release → back to the hip. A Common rifle takes about a third of a second.
+- [ ] Fire from the hip at a wall, then aimed at the same spot → the aimed group is **much tighter**. Tap aim and fire in the same instant → that first shot is still wide (the sights were not up yet).
+- [ ] Each shot **kicks the view up** (and a little sideways) and the rifle jumps back; hold AUTO → the view climbs and you have to pull down. Stop firing → it settles about half way back, not all the way.
+- [ ] Hold aim and keep still → the dot **drifts slowly** in a small circle. No drift from the hip.
+- [ ] Reload → the rifle **dips** while RELOADING and comes back up; holding aim during a reload does not bring the sights up.
+- [ ] With the rifle out, open the backpack → normal camera and a free mouse cursor; close it → first person again. Walk into the Bench Mill → the rifle is put away and the machine view looks as it always did (zoom not changed).
+- [ ] Second player (if you have time): they see your character holding the rifle normally, and nothing floating at your camera.
+- [ ] Output: no red lines from WeaponController or WeaponService.
+- Tell Claude how it feels: rifle too close / far / low, kick too strong, sway too fast. Those are single numbers in `WeaponConfig`.
+
 ## F5a — The rifle fires (2026-11-16) — 10 minutes
 Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → **Bench robot: perfect snaps + Finish** → backpack → To hotbar). Stand somewhere with walls or machines to shoot at.
 - [ ] Draw the rifle (**1**) → a small **dot** in the middle of the screen and a plate above the hotbar: **0 / --   AUTO   ■ PRISTINE**, with the note **EMPTY - RELOAD**. Click: nothing fires.
@@ -37,7 +51,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F5b (aiming, first person, recoil) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F5c (bullets fly) writes the next one. **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16
