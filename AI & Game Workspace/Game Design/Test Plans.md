@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F7 — Proof run (2026-12-15) — 10 minutes
+Setup: as F5a — a Mk1 rifle in the hotbar, drawn, magazine full (press **R** if not). Walk to the proving yard in the map centre. Have a work order for a Mk1 Rifle open in Mail if you can (Dev panel: reset orders until one asks for a rifle).
+- [ ] Walk up to the small post by the orange line → a prompt **"Proof run · Proof Stand"** shows (hold **E**, controller **Y**).
+- [ ] Fire 2 rounds, then hold the prompt → a plate at the top says **PROOF RUN · LOAD A FULL MAGAZINE FIRST** and goes after ~3 s. Press R, hold the prompt again → the plate reads **PROOF RUN · ROUNDS 0 / 20 · 0 PTS · 60 s** and counts down.
+- [ ] Fire the magazine at the plate → ROUNDS goes up per shot and PTS by 1 / 2 / 3 for outer / inner / orange centre; misses add a round but no points. After the last round → **PROOF nn / 100 · BUILD x + AIM y · STAMPED**, gone after ~6 s.
+- [ ] Open the backpack → the rifle's stat card has a new last row **PROOF** with the same score.
+- [ ] Proof it again (R, prompt, fire) → the card still has **one** PROOF row, with the new score.
+- [ ] Start a run, then walk forward past the orange line (or back off the end of the lane floor) → **NO STAMP · YOU LEFT THE FIRING LINE**. Start one and put the rifle away → **NO STAMP · YOU PUT THE RIFLE AWAY**. The card keeps the old PROOF score.
+- [ ] Start a run and fire only a few rounds → at 0 s it stamps anyway (unfired rounds count as misses).
+- [ ] Mail: the rifle work order's pay shows more than its listed Cells (about +25 % for a score of 100, on top of any rarity bonus); deliver → that amount is paid. The story contract "Hold the Line" pays its listed amount.
+- [ ] Output: no red lines from ProofRun, ProofRunController or WeaponService.
+- Not testable yet: a repair after the stamp removes the bonus (repair is F8; the offline tests cover it).
+
 ## Y1 — Proving yard (2026-11-16) — 5 minutes
 Setup: as F5a, rifle drawn and loaded. Walk from your garage to the middle of the map.
 - [ ] In the map centre there is a long grey lane: an **orange line** on the floor at one end with a small post beside it, a big round **three-ring plate** in front of a tall wall at the other end. Nothing floats or is sunk into the ground.
@@ -100,7 +113,7 @@ Setup: a save with a rifle on the hotbar (Dev → **+1 of each rifle part** → 
 - Not testable yet: jams and BROKEN need a rifle at 60+ wear (about 27 magazines on a Common); the rules are covered by the offline tests. Aiming is F5b.
 
 ## Next to be written (with their code)
-- F6 / F7 / F8 write the next ones (F6 needs M3, F7 is ready: Y1 is built). **Gate 1** is still open (Luke: testers' words into the Session Log).
+- F6 / F8 write the next ones (F6 needs M3; F8 is ready). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
 - F4a — Hotbar and the held rifle (2026-11-16) — passed 2026-11-16

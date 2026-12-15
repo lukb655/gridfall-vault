@@ -92,7 +92,8 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
   - **Aim** = 30 × points ÷ most possible points. Centre 3, inner 2, outer 1, miss 0; most possible = 3 × magazine size, so a bigger magazine is no advantage.
 - **Stamp:** an `ItemHistory` step on the rifle, `{ machine = "ProofPlate", kind = "proof", score }`, shown as a PROOF row on the stat card.
 - **Proof again** any time for the price of a magazine; the newest stamp is the one that counts. The pay bonus counts only if PROOF comes **after** the last REPAIR row (confirmed).
-- **Pay bonus (F7, *TBD*):** rifle work orders pay × (1 + 0.25 × score ÷ 100).
+- **Pay bonus (F7, *TBD*):** rifle work orders pay × (1 + 0.25 × score ÷ 100). Built 2026-12-15: work orders only (story contracts pay as listed), on top of the rarity multiplier.
+- **Built (F7, 2026-12-15):** the stand's prompt is hold **E / controller Y** (X reloads, B switches mode). "On the lane" = the lane floor behind the firing line (a toe over it is fine). A run that times out still stamps; unfired rounds are misses. A proof straight after another proof **replaces** it, so re-proofing never pushes build steps out of the 12-step history.
 
 ## 7. Criticals and weak points
 - A prop can carry a **weak point** (a marked part: the bottle's neck, the sign's bolt, the plate's centre). A hit there is a **critical**: a bigger reaction now, × 2 damage and score later.
