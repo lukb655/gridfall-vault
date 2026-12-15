@@ -73,7 +73,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Drilled receiver | Bench Mill + Drill Press | Reliability (wear rate, jams when Damaged) |
 | Stock | FDM Printer | Stability (recoil) |
 | Grip | FDM Printer | Handling (aim speed, sway) |
-| Magazine | FDM Printer | Reload speed |
+| Magazine | FDM Printer | Reload speed (quality); magazine size and look (which Print File; F1 2026-11-15). Never wears |
 | Assembly | Assembly Bench | Scales everything a little; sets the rifle's rarity with the parts |
 
 ### 4d. Proof-firing (chunks F3–F8)

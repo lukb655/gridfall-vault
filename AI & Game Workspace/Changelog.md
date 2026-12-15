@@ -9,6 +9,16 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-11-16 `69c5e23` Y1: proving yard grey-box in the map centre - lane, proof plate, bottles, signs and pop-up targets that react to hits
+- 2026-11-16 `cdd913d` Lean works like Rainbow Six Siege: LB / RB (Q / E) lean only while aiming, pressing again stands you up, and the lean stays after you lower the sights
+- 2026-11-16 `6704b4a` F5e handling: with the rifle out you can sprint (rifle lowers, no firing), crouch for a steadier aim, lean left and right to peek, and hold T to inspect the rifle
+- 2026-11-16 `f90840b` F5d staged reload: reloading is now magazine out, magazine in, bolt; stopping part-way keeps the step you reached, and reloading before the rifle runs dry skips the bolt
+- 2026-11-16 `1658794` F5c bullets fly: each shot is now a fast bullet with travel time and a little drop, flown by the server and drawn as a faint streak instead of the instant yellow line
+- 2026-11-16 `82c0399` F5b first person: drawing the rifle goes first person with the rifle in view, hold right mouse / LT to aim for a tighter shot, shots kick the view and aiming sways; weapon feel design session recorded (flying bullets, staged reload, handling)
+- 2026-11-16 `78e1a11` Hotbar: controller RB / LB switch to the next / previous item, and the hotbar stays on screen in the backpack where clicking a slot takes the item off
+- 2026-11-16 `1fe6db3` F5a the rifle fires: hold the trigger to shoot, R reloads, V switches AUTO / SEMI, with a rounds plate and crosshair; the server checks every shot and decides where it lands (aiming and recoil come in F5b)
+- 2026-11-16 `00a9695` F4a hotbar: four slots at the bottom of the screen, a To hotbar button in the backpack, and the Mk1 rifle you built appears in your hand (it does not fire yet)
+- 2026-11-15 `5f9d36c` F3 weapon rules: rifle stats now turn into spread, recoil, wear, jams and a proof score (rules and tests only, nothing in game yet)
 - 2026-11-13 `c270794` Mail lists work orders under the story contract with who is asking, what to bring, the quality bar and the pay, plus DELIVER and DECLINE buttons; a new order arrives after either, and the Terminal's mail count includes orders (E3)
 - 2026-11-13 `f14535a` Work orders: a data table of repeatable orders (Orders.luau) and pure rules that roll them, keep up to 3 open beside the story contract, pay through the contract deliver code and replace one when it is delivered or declined; saved on the slot, older saves load with an empty board (E2)
 - 2026-11-13 `8871e97` Market Sell lists one row per rarity you hold for parts and rifles, each at its own price, and selling takes that rarity so you choose which ones go; Mail-only blueprints, chips and print files are no longer listed in the Market
