@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## F8a + F8b — Rifle Rounds and repair by robot (2026-12-15) — 10 minutes
+Setup: as F7, a Mk1 rifle in the hotbar. For F8b also an Assembly Bench placed and the Dev kit **+1 of each rifle part**.
+- [ ] Terminal › Market › **Ammo**: **Rifle Rounds**, a box of 20 for 20 Cells. Buy 2 → the backpack shows 40 Rifle Rounds in one slot; the Sell side doesn't list them.
+- [ ] Draw the rifle, empty the magazine, press **R** → it reloads and the plate shows **20 / 20** (magazine / carried). Empty it and reload again → **20 / 0**. Empty it once more and press R → nothing reloads (note **No rounds**).
+- [ ] Reload a half-empty magazine with 5 rounds carried → the magazine gains 5, carried shows 0.
+- [ ] Drag Rifle Rounds into a hotbar slot → it takes the slot and shows the count; holding it does nothing (fine for now).
+- [ ] Dev panel **+100 Rifle Rounds** → +100 in the backpack.
+- [ ] Put the rifle away. Stand at your bench, Dev panel **Bench robot: swap the worst part of a rifle** → Output: `robot repair <slot> (<word>): <part> swapped - rifle X -> Y, assembly N`. The backpack now holds the **old** part (its stat card shows its history) and the spare is gone.
+- [ ] Open the rifle's stat card → the last row is **REPAIR**. If it had a PROOF row before, the Mail work-order pay no longer shows the proof bonus.
+- [ ] Draw the rifle and run the robot again → it refuses with **No rifle in your backpack (put it away first)**.
+- [ ] Output: no red lines from AssemblyService, DevTools or WeaponService.
+- Not built yet: the bench's REPAIR view (F8c). Receiver swaps can only be tried with the robot once the receiver is the worst part (the offline test covers it).
+
 ## F7 — Proof run (2026-12-15) — 10 minutes
 Setup: as F5a — a Mk1 rifle in the hotbar, drawn, magazine full (press **R** if not). Walk to the proving yard in the map centre. Have a work order for a Mk1 Rifle open in Mail if you can (Dev panel: reset orders until one asks for a rifle).
 - [ ] Walk up to the small post by the orange line → a prompt **"Proof run · Proof Stand"** shows (hold **E**, controller **Y**).

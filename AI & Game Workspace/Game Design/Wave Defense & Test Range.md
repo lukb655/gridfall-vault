@@ -83,6 +83,7 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - One item, **Rifle Rounds** (saved id set in F8), a stack, flagged `holdable`. Market: a box of 20 for 20 Cells (*TBD*).
 - Reload fills the magazine from the stack; rounds already in the magazine are kept. The rifle entry saves `ammo` (rounds in the magazine; missing = 0, so no migration).
 - The server owns both counts. Crafted ammo is a later chunk.
+- **Built (F8a, 2026-12-15):** id `RifleRounds`; each round is one backpack entry (the inventory has no counted stacks), 100 to a slot; not sold back. The box of 20 for 20 Cells is still *TBD* (U5).
 
 ## 6. The proof run
 - **Where:** the proof plate at the end of the proving yard lane (Y1), 60 studs from the firing line. The plate has three rings: **centre** (its weak point), **inner**, **outer**.

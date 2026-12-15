@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-15 `8da7f63` F8a + F8b: Rifle Rounds in the Market (box of 20 for 20 Cells) and reloads now use them; the Assembly Bench server can repair a rifle by swapping any worn part, receiver included (Dev robot to try it; the bench view is F8c)
 - 2026-12-15 `658d44f` F7 proof run: hold E / Y at the proof stand with a full magazine, fire it at the plate, and the score is stamped on the rifle (PROOF row on the stat card); stamped rifles earn up to +25 % on work orders
 - 2026-11-16 `69c5e23` Y1: proving yard grey-box in the map centre - lane, proof plate, bottles, signs and pop-up targets that react to hits
 - 2026-11-16 `cdd913d` Lean works like Rainbow Six Siege: LB / RB (Q / E) lean only while aiming, pressing again stands you up, and the lean stays after you lower the sights
