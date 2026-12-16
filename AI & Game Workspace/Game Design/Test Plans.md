@@ -16,24 +16,27 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## F8c — Bench REPAIR view (2026-12-15) — 10 minutes
-Setup: an Assembly Bench placed, a Mk1 rifle with some wear (fire a few magazines), the Dev kit **+1 of each rifle part**, the rifle **put away**, no rifle job open on the bench.
-- [ ] Operate the bench → under the left tray cards there's a **REPAIR · SWAP ONE WORN PART** card saying **1 rifle · swap a worn part**. D-pad / S down from the Module card reaches it.
-- [ ] Press A on it → a list **REPAIR WHICH RIFLE?** with a line like **Common · assembly 82 · Worn** in the durability colour (green Pristine, yellow Worn, orange Damaged, red Broken). Pick it.
-- [ ] The rifle sits in the cradle with all six parts; a small bar over each part shows its wear; the worst part (and its card's icon edge) pulses. Top right says **REPAIR · WORN** (its word); cards say e.g. **Worn · wear 42% · hold to pull off**; the cursor starts on the worst card.
-- [ ] Hold A on the worst card → the part disappears, a ghost + snap point shows where it goes, the card says **Snap a fresh one · …**. Hold A on another part → that one comes off and the first goes back.
-- [ ] Press A on the empty slot's card → the fresh part comes up as usual; snap it → toast **<part> swapped - rifle X -> Y, assembly N**. The new part is on with a short bar; the backpack holds the old part, the spare is gone; the stat card's last row is **REPAIR**.
-- [ ] Do it with the **receiver**: hold A on it → it goes, the other five stay; press A on its card → it drops straight in (no sliding) and swaps.
-- [ ] Hold X / F while repairing → a note says Repair needs no Finish. Pause (B) → only Resume and Walk away.
-- [ ] Press the REPAIR card again → **Back to building**, the cradle is empty; build as normal.
-- [ ] Draw the rifle, Operate → the list shows **in your hands**; picking it says **Put the rifle away first**. Put a receiver in the cradle (a build job) → the REPAIR card says **Finish or abandon the rifle on the bench first**.
-- [ ] Walk away mid-repair with a part pulled → Operate again: the rifle still has all six parts (nothing was saved with a hole).
+## RW2 — Bench parts form (2026-12-16) — 10 minutes
+Setup: an Assembly Bench placed, the Dev kit **+1 of each rifle part** twice (two of each), one Mk1 rifle with some wear, put away.
+- [ ] Operate the bench → two big cards, **ASSEMBLE** and **REPAIR**; D-pad / A-D / click moves between them. Nothing else is open.
+- [ ] ASSEMBLE → a flat drawing of the rifle with six boxes (receiver, barrel, module, grip, stock, magazine); all grey. Line under it says what the highlighted box holds. D-pad / WASD / left stick moves the highlight to the box in that direction.
+- [ ] Select **Barrel** (A / Enter / click) → a list of your barrels, each **ATTACH · rarity · score · wear**. Pick one → toast **barrel on**, the box fills in its rarity colour, top right **1 / 6 ON**.
+- [ ] Select Barrel again → top row **DETACH**, then the other barrel. Pick the other → it swaps. Pick DETACH → the box goes grey.
+- [ ] Attach in any order (start with the stock). All six on → **ASSEMBLE RIFLE** lights up; select it → the rifle rises and spins, stat card with one row per part and five stat bars, no ASSEMBLY row. **BUILD ANOTHER** reopens the cards.
+- [ ] Select ASSEMBLE RIFLE with parts missing → toast **Attach all six parts first (n / 6)**.
+- [ ] Put 2 parts on → **CLEAR BENCH** once → warning toast; again → parts off (still in the backpack).
+- [ ] B / Backspace / BACK: list → closes; outline → back to the cards; cards → leaves. Leave with parts on → toast **Parts left on the bench**; Operate again → still on. Walking away also closes it.
+- [ ] With parts on the bench, the REPAIR card says **Assemble or clear the rifle on the bench first**. Clear it → REPAIR → **REPAIR WHICH RIFLE?** list → pick → the outline coloured by wear (green / yellow / orange / red), the worst box pulses and starts highlighted; the line under says e.g. **Worn · wear 42% · select to swap · 1 spare**.
+- [ ] Select the worst box → **SWAP …** list of spares → ATTACH → toast **<part> swapped - rifle X -> Y**, the box turns green; backpack gets the old part back. Works on the receiver too.
+- [ ] Draw the rifle, Operate → REPAIR → the list says **in your hands**; swapping says **Put the rifle away first**.
+- [ ] Gamepad only, keyboard only and touch (Studio device emulator) can each do all of the above.
 - [ ] Output: no red lines from AssemblyService or AssemblyBenchController.
 
 ## Next to be written (with their code)
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
+- F8c — Bench REPAIR view (2026-12-15) — replaced by RW2 before it was tested
 - F8a + F8b — Rifle Rounds and repair by robot (2026-12-15) — passed 2026-12-15
 - F7 — Proof run (2026-12-15) — passed 2026-12-15
 - Y1 — Proving yard (2026-11-16) — passed 2026-12-15
