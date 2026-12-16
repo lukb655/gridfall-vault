@@ -23,6 +23,15 @@ Setup: a finished Mk1 rifle (an old one with a proof stamp if you have it), a ri
 - [ ] Mail → a rifle work order's pay preview = listed pay x rarity only (a proof-stamped rifle pays the same as an unstamped one of the same rarity). Deliver → the Cells match the preview.
 - [ ] An old stamped rifle's stat card shows no PROOF row; it still draws, fires and repairs.
 
+## RW6 — Sprint / crouch with nothing in hand (2026-12-16) — 3 minutes
+Setup: any save, empty hand first, then a rifle in the hotbar.
+- [ ] Output has **no errors** on Play.
+- [ ] Empty hand: hold **Shift** while walking → faster; let go → normal. Gamepad: click **left stick** → sprint until you stop. Touch: SPRINT button.
+- [ ] Empty hand: **C** / click **right stick** / CROUCH → view drops, slower; again → stands up. Sprinting stands you up.
+- [ ] Rifle drawn: sprinting lowers it (no fire / aim), it comes back up a moment after; hold aim → sprint stops. Crouched = less sway / recoil. Lean (aim + Q / E) still works, also while crouched.
+- [ ] Sprint or crouch into a machine (mill, bench) → the view opens normally; leave → normal walk, standing.
+- [ ] Open a menu while crouched → you stand up; close it → normal speed.
+
 ## Next to be written (with their code)
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 

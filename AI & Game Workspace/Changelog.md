@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-16 `23fa920` Sprint and crouch work with nothing in hand: a new Movement controller owns Shift / L3 sprint and C / R3 crouch everywhere outside menus and machine views; the rifle still lowers while sprinting and steadies when crouched
 - 2026-12-16 `41ac5f5` RW4: the proof run is gone - no proof stand or prompt at the proving yard, work orders pay by rarity only (no proof bonus in Mail or on delivery), and the proof rules and tuning are removed; old proof stamps stay saved but are ignored
 - 2026-12-16 `0027099` Assembly Bench controls: A opens a part's bar, bumpers or the stick choose, A attaches (TAKE OFF is the first card when a part is on); the highlight stays put while the bar is open; X is only for finishing - hold it for a second like the mill
 - 2026-12-16 `fb00257` Assembly Bench: tab-style highlight instead of a cursor (A selects, bumpers choose a part, X attaches; X on a fitted part takes it off), parts go onto the rifle being built and wipe their chalk outline, and the dashed lines are gone
