@@ -35,6 +35,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 - **Proof run as built (F7, 2026-12-15):** start = hold E / Y at the stand with a full magazine on the lane floor behind the line; a timed-out run still stamps (unfired = misses); a proof right after a proof replaces it (history stays short); the pay bonus is work orders only, multiplied on top of rarity.
 - **F8 as built (2026-12-15):** F8 split into F8a ammo, F8b repair rules + server, F8c bench repair view. Rifle Rounds = one backpack entry per round, 100 a slot, not sold back. A repair is one atomic swap on the server (pull-off is drawn only); refused while the rifle is drawn.
+- **Rework (Luke, 2026-12-15):** **sprint and crouch work with nothing in hand** (same keys and numbers as with the rifle; RW6) · **the rifle fires in third person** — drawing it no longer forces first person; hip fire works over the shoulder, aiming still goes to first-person sights (*proposal*; RW7) · **proof run, proof stamp and proof pay bonus removed** — stats are set by the machined parts; the proving yard is a firing range that pays Cells and / or Shop Rank (RW4 / RW5).
 
 ## Build order (2026-11-11)
 - **Re-ordered at Luke's request (Fable design pass): function → loop → feel → look.** 1 Close the loop (Assembly Bench, rifle, pay by quality, work orders) → 2 Fire it, minimum (proving yard, proof stamp) → 3 Give Cells a job (Shop Rank, chips, order tiers) → 4 Teach it + lay out the world → 5 Character and detail → 6 Publish → 7 After launch. [[AI & Game Workspace/Game Design/Roadmap]].
@@ -96,6 +97,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **CNC Mill** (`CncMill`, "Kestrel VM-1 CNC") keeps its Materials / Parts screen with locked entries until its rework (2026-10-15).
 - One shared **Scrapped Part** item for every failed part; a **Recycler** later returns material (2026-10-17).
 - Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; removing gives the blueprint back (2026-10-22, was: lost); machines cost only their blueprint (2026-10-15/17). Blueprints are the build menu (Inventory → Place); Reorganize Shop moves / removes (2026-10-22).
+- **Assembly Bench rework (Luke, 2026-12-15):** no hands-on assembly (no slide / turn / snap, no fits, no assembly score). Opening it shows **ASSEMBLE / REPAIR** cards; ASSEMBLE is a flat 2D outline of the rifle — select a zone → pick a part → ATTACH, any order; REPAIR keeps the 3D view with wear bars → select a part → pick a spare → ATTACH. Rifle rarity = part rank only. First Gun Spec → Assembly Bench (RW1–RW3).
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
@@ -157,6 +159,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
 - **Electricity lives on the HUD** in the **top-center multi-bar**: a simple supply-vs-demand comparison (2026-10-18), drawn in the A+ style (2026-10-19).
 - **Generator Start / Stop** (control panel): Stop keeps the gas left and burns none; refused while running machines need that generator (same rule as picking it up), so a job never loses power halfway; refuelling a stopped generator leaves it stopped (2026-11-08, LA2c).
+- **Generator Start / Stop removed (Luke, 2026-12-15):** the generator runs whenever it has gas; Refuel stays (RW8).
 
 ## Facility and world
 - Plots in a ring around a **central spawn**; the centre is open for the Kessler hub map (substation, Rail Depot) (2026-10-13/17/19).
@@ -204,6 +207,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Look-at interactions, all machines (LA1, Luke 2026-11-08):** one key for every look-at action (E / X / tap; only Refuel is a hold — Chips became a plain press after LA2a, Luke 2026-11-08); Chips lives in a **chip box / cabinet on the front** of each machine and opens its own panel, plus a Chips button inside the hands-on view; Printer: screen = Use, drawer = Chips, nozzle = Fix fault; Terminal gets it too. Table in [[AI & Game Workspace/Game Design/UI & Screens]] §9a.
 - UI is mocked up with **Claude Design** (UI kit, screens, icons, machine views) (2026-10-14).
 - **E-Forge & Generator rework reference (Luke, 2026-11-04):** use the *E-Forge & Generator Concepts* UI — no floating titles (name decal on the model); **look-at prompts**, one per part, shown only while aiming at it (E-Forge: interface panel → Use, chip slot → Chips; Generator: control panel → Start/Stop, fuel cap → hold Refuel); E-Forge opens a **Terminal-style slide-in, smaller**, with separate **Operation** and **Chips** panels; recipe rows show **material icons**. Models improved later. Detail: [[AI & Game Workspace/Game Design/UI & Screens]] §9.
+- **Look-at prompts removed (Luke, 2026-12-15):** every machine goes back to its name floating above it + proximity prompts on approach: Open = E / X, Chips = F / Y; Chips stays in the pause menus too. UI & Screens §9 (RW9). Logos for the bench's ASSEMBLE / REPAIR cards and a custom prompt plate are parked for Phase 5.
 
 ## Workflow
 - The vault (`lukb655/gridfall-vault`) is the single source of truth for design; every game commit is logged automatically in [[AI & Game Workspace/Changelog]] (2026-10-21: `STATUS.md` and `docs/CHANGES.md` retired; the Roadmap's ticked boxes show what's next). The old design document `docs/GSD.md` was archived 2026-10-20 — agents must not use it.
@@ -219,6 +223,11 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Hands-on assembly: slide / turn / snap, fit per slot, assembly score nudges rarity (D7a) | Pick a part from a list → ATTACH on a 2D outline; no fits; rarity = part rank | 2026-12-15 |
+| Proof run stamps a score on the rifle; proofed rifles pay up to +25 % (F7) | No proof; stats from the parts; the range pays Cells / Shop Rank | 2026-12-15 |
+| Rifle drawn = first person; sprint / crouch only with a rifle out (WF, F5e) | Third-person hip fire, first person only when aiming; sprint / crouch any time | 2026-12-15 |
+| Look-at prompts on every machine; name decals, no floating title (LA1) | Floating name + proximity prompts (Open X, Chips Y) | 2026-12-15 |
+| Generator Start / Stop on the control panel (LA2c) | Generator runs whenever it has gas | 2026-12-15 |
 | Barrel and magazine wear; the receiver never wears and never comes out (D7a proposal) | Barrel, receiver and module wear; grip, stock, magazine never do; the receiver can be swapped | 2026-11-15 |
 | Magazine, grip and stock all printed on the FDM Printer (D6a) | Grip and stock are custom-cut on the Bench Mill from plastic or wood; the printer makes magazines only | 2026-11-12 |
 | Every drawing has one exact outline; a finished part is the same model every time | Custom drawings have a free band between two lines; the part keeps the shape the player cut (T-01 keeps its single outline) | 2026-11-12 |

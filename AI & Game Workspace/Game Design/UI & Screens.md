@@ -140,6 +140,8 @@ Luke picked this UI for the **E-Forge and Generator rework**; models get improve
 | `GRIDFALL_Generator_prompt_panel.png` / `GRIDFALL_Generator_prompt_fuel.png` | Look-at prompts on the Generator |
 | `GRIDFALL_EForge_panels_operation.png` / `GRIDFALL_EForge_panels_chips.png` | E-Forge slide-open panels |
 
+> **Replaced (Luke 2026-12-15) — RW9:** look-at prompts are removed on every machine. Back to the **machine's name floating above it** (with its status line under the name) and Roblox **proximity prompts when you walk up**: **Open** = E / controller **X**, **Chips** = F / controller **Y** (chip machines only), Generator **Hold to Refuel**, Terminal **Log in**, Printer **Fix fault** only while faulted. Chips also stay in each machine's pause menu (LA3b). Default prompt look for now; a custom-styled prompt plate is parked for Phase 5. Name decals on models can stay as decoration. Generator Start / Stop is gone (RW8).
+
 **Look-at prompts (replace the floating title + stacked prompts):**
 - No floating title. The machine's name is a **stencil decal on the model** (e.g. "E-FORGE" on the cabinet, "GENERATOR" on the tank).
 - Each action lives on **one part** of the model, and its prompt shows **only while the player aims at that part**, in range. One prompt on screen at a time; aim away = nothing.
@@ -161,6 +163,7 @@ Luke picked this UI for the **E-Forge and Generator rework**; models get improve
 - Chip names and bonuses in the mockup are placeholders.
 
 ### 9a. Look-at interactions for every machine (LA1, Luke 2026-11-08)
+> **Replaced 2026-12-15** — see the note above §9's look-at prompts (RW9).
 The §9 rule (no floating title, name decal on the model, aim at a part → one prompt, orange outline + corner brackets, cream plate with glyph + verb + status line) covers **every machine**. Built in LA2 (Printer, E-Forge, Generator) and LA3 (Bench Mill, Drill Press, Lathe, Terminal).
 
 **Keys — one key for everything.** Only one prompt is ever on screen, so the part you aim at picks the action. Every look-at action = **E** (keyboard) / **X** (gamepad, blue glyph) / **tap the plate** (touch). **Refuel is a hold** (hold while filling, progress bar in the plate); everything else is a press — Chips too (Luke 2026-11-08) (Operate keeps its 0.4 s hold so walking past doesn't start it). Touch: the plate shows for the part in the screen centre / last tapped part. Replaces the old split keys (Chips = F / Y, Fix fault = A).

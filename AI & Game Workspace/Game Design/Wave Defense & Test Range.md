@@ -86,6 +86,10 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - **Built (F8a, 2026-12-15):** id `RifleRounds`; each round is one backpack entry (the inventory has no counted stacks), 100 to a slot; not sold back. The box of 20 for 20 Cells is still *TBD* (U5).
 
 ## 6. The proof run
+
+> **Removed (Luke 2026-12-15) — RW4.** No proof plate run, no proof stamp, no proof pay bonus. A rifle's stats are set by its machined parts the moment it is assembled. Saved PROOF history steps stay in the save but have no effect and are hidden on the stat card. The plate stays as a target.
+> **Range rewards (RW5, *proposal — Luke to pick*):** the stand starts a **60 s range run**: every hit on a yard target scores (plate rings 1 / 2 / 3, pop-ups and bottles 1, weak points ×2, streak multiplier from Combat), and the run pays **Cells** = points × a rate, **capped per hour** so the range never out-earns work orders. Open: Cells only, or also **Shop Rank** points (there is no separate XP — Shop Rank is the one progression number), and the rate / cap.
+
 - **Where:** the proof plate at the end of the proving yard lane (Y1), 60 studs from the firing line. The plate has three rings: **centre** (its weak point), **inner**, **outer**.
 - **Start:** use the plate's stand with a full magazine and a rifle that is not Broken. The server counts that magazine's shots. It ends when the magazine is empty, after 60 s, or if you leave the lane or put the rifle away (then no stamp, the rounds are spent).
 - **Score 0–100 = build (0–70) + aim (0–30)** (locked 70 / 30):

@@ -149,6 +149,14 @@ Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Gri
 - **Server authority:** settings are validated (angle 0–359 integer, infill 0–100, speed in range, owns the Print File + filament, machine powered); the server computes score, time, fault and rarity — the client only draws.
 
 ### Assembly Bench (D7) — specced D7a (2026-11-12, Luke)
+
+> **Rework (Luke 2026-12-15) — replaces the hands-on assembly below (pick up / slide / turn / snap, fits, assembly score, the 3D tray view).** Too much complexity for one game. Built in RW1–RW3. Kept: the bench's 3D model, the rifle storing its six parts with their history, and repair with wear bars.
+> - **Opening the bench** shows two big cards side by side: **ASSEMBLE** and **REPAIR** (plain kit now; their logos are parked for Phase 5).
+> - **ASSEMBLE** = a flat **outline of the Mk1 lying on the bench** (2D, side view) with six part zones, not the 3D viewer. **Nothing else is open** until you select a zone: D-pad / left stick / WASD / mouse move a highlight between the six zones; A / Enter / click opens a short **list of your matching parts** (rarity · score · wear) → **ATTACH**. An attached zone fills in on the outline; select it again to swap or **DETACH**. **Any order** (no receiver-first). All six on → **ASSEMBLE RIFLE** button → the existing reveal + stat card.
+> - **No fits, no assembly score.** Attach is instant and always the same. **Rifle rarity = the part rank** (the weighted average below, no assembly nudge); stats come from the parts only — "weapons have set stats from the machining". The stat card drops the ASSEMBLY row and the per-part fit. Saved rifles keep their `fits` / `score` fields (ignored, never renamed).
+> - **REPAIR** keeps the 3D cradle view with a **wear bar over each part** and the **worst part pulsing**. A highlight moves between the six parts (same controls); select one → list of your spares for that slot → **ATTACH** swaps it (old part back to the backpack exactly as it is, rescore, `repair` history step). No pull-off-then-snap, no pose. Still refused while that rifle is drawn.
+> - ELI5: the bench becomes a parts form. Tap a spot on the rifle drawing, pick a part, press Attach. For repairs you still see the real rifle so you can spot the tired part.
+
 Input **1 Drilled Mk1 Receiver + 1 Mk1 Barrel + 1 Mk1 Magazine + 1 Mk1 Grip + 1 Mk1 Stock + 1 Fire-Control Module** → **1 Mk1 Rifle**. No power, no drawing. Big parts only — no hand tools, fasteners or small internals (2026-10-22). Numbers are starting values (*TBD*, tuned in the D7 playtest). Plain functional view first; the Claude Design mockup stays in the Parking lot.
 
 **The bench view (D7c-2):**

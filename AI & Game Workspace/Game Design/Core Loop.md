@@ -74,9 +74,10 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Stock | FDM Printer | Stability (recoil) |
 | Grip | FDM Printer | Handling (aim speed, sway) |
 | Magazine | FDM Printer | Reload speed (quality); magazine size and look (which Print File; F1 2026-11-15). Never wears |
-| Assembly | Assembly Bench | Scales everything a little; sets the rifle's rarity with the parts |
+| Assembly | Assembly Bench | Puts the six parts together (no score since 2026-12-15); the parts set rarity and stats |
 
 ### 4d. Proof-firing (chunks F3–F8)
+> **Changed (Luke 2026-12-15):** proof-firing is removed (RW4). Stats are fixed by the machined parts; the proving yard becomes a **firing range that pays Cells and / or Shop Rank** (RW5, Wave Defense & Test Range §6). Shop Rank comes from deliveries only. Assembly no longer scores (First Gun Spec, Assembly Bench rework).
 - Shooting stays "anywhere you have ammo" (locked). The **proving yard** adds one thing: fire one magazine at the proof plate → a **proof score** is stamped on the rifle's stat card (a new step in the existing `ItemHistory`).
 - A proofed rifle pays a bonus on rifle orders. So the fire step feeds the shop instead of ending in a number nobody uses.
 - The score comes mostly from the rifle's stats (the build), a little from aim. A great machinist with average aim still gets a good stamp.
