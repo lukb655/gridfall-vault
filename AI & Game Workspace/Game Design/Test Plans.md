@@ -16,15 +16,24 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RW2b — Five-part rifle, trigger, chalk diagram (2026-12-16) — 5 minutes
+Setup: Dev kit **+1 of each rifle part** twice; an Assembly Bench.
+- [ ] The Dev kit gives five parts, no Fire-Control Module. The Market no longer sells the module; an old module in your backpack sells for **150**.
+- [ ] Operate → ASSEMBLE → five chalk boxes spread apart (stock left, receiver middle, barrel right, grip and magazine below), dashed lines to the receiver, names under the boxes. Nothing overlaps.
+- [ ] Attach a receiver → it lies in its box **with a trigger and trigger guard** underneath. Attach the rest → each lies inside its own box.
+- [ ] Barrel on → select Barrel again → ATTACH the other barrel → it **swaps** (no "Slot full").
+- [ ] All five on → status **5 / 5 ON · READY** → ASSEMBLE RIFLE → the spinning rifle and the held rifle both show the trigger. Stat card has five part rows.
+- [ ] An old rifle (built before today) still draws, fires and repairs; its stat card shows five rows.
+
 ## RW2 — Bench chalk board (2026-12-16) — 10 minutes
 Setup: an Assembly Bench placed, the Dev kit **+1 of each rifle part** twice (two of each), one Mk1 rifle with some wear, put away.
 - [ ] Operate → the camera looks straight down at the bench; the cradle, trays and rail vanish (your screen only); **ASSEMBLE** and **REPAIR** boxes and a **LEAVE** box are chalked on the bench top. No panel over the screen; only the control line at the bottom.
 - [ ] Mouse: the Windows cursor hides, an orange chalk **+** follows the mouse on the bench; over a box it thickens and beeps. Gamepad: left stick drives the **+** (slower over a box). WASD / arrows drive it too.
 - [ ] **The chalk reads the right way round** (not mirrored, not upside down) and fills the screen.
-- [ ] ASSEMBLE → a chalk outline of the rifle lying on its side, six labelled zones. Hover a zone → the line above the front edge says what it holds.
+- [ ] ASSEMBLE → a chalk parts diagram, five labelled boxes. Hover a zone → the line above the front edge says what it holds.
 - [ ] Select **Barrel** → chalk cards along the front edge, **ATTACH · rarity · score · wear**. Pick one → toast **barrel on**, a barrel lies in its zone, the zone is chalked in its rarity colour, **1 / 6 ON** top right. Hover it → the barrel glows.
 - [ ] Select Barrel again → **DETACH** card first, then the other barrel. Swap works; DETACH empties the zone.
-- [ ] Any order; all six on → **ASSEMBLE RIFLE** turns green → select → the chalk goes, the rifle rises and spins, stat card. **BUILD ANOTHER** reopens.
+- [ ] Any order; all five on → **ASSEMBLE RIFLE** turns green → select → the chalk goes, the rifle rises and spins, stat card. **BUILD ANOTHER** reopens.
 - [ ] ASSEMBLE RIFLE with parts missing → toast **Attach all six parts first**. **CLEAR BENCH** once → warning; again → all parts off.
 - [ ] B / Backspace / BACK: cards → gone; outline → home; home → leave. Leaving with parts on → **Parts left on the bench**; walking away also closes it.
 - [ ] REPAIR (bench empty) → rifle cards → pick → the rifle's parts lie in the outline, zones in wear colours, the worst pulses. Select it → spare cards → ATTACH → toast **swapped**, the zone turns green; old part back in the backpack. Receiver too.

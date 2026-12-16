@@ -65,7 +65,7 @@ Mini example (not a real drawing):
 ```
 
 - **The template format does not change.** `Templates.luau` already reads `#`, `1`–`3` and `.` ("spare stock, cutting it is free"). T-01 simply has no `.` cells. A custom drawing is a normal drawing with a band.
-- **Mount points live in the core.** Barrel seat, grip tang, stock tang, magazine well, module seat and the drilled pin holes are all core cells, so every custom part snaps exactly like a stock one. ELI5: the Lego studs never move; only the plastic between them changes.
+- **Mount points live in the core.** Barrel seat, grip tang, stock tang, magazine well, the **trigger mount** and the drilled pin holes are all core cells, so every custom part snaps exactly like a stock one. ELI5: the Lego studs never move; only the plastic between them changes.
 - **Islands fall off.** At Finish the server keeps only band cells that touch the core (through other kept cells, edge to edge). Loose crumbs are removed and cost nothing.
 - **Band width is the difficulty dial.** A narrow band (2–3 cells) leaves little room and is hard. A wide band is forgiving and gives more room for style.
 
@@ -154,6 +154,7 @@ ELI5: the game never saves a 3D model. It saves the graph paper, a short string 
 
 ### Building the model
 - Pure module **`PartShape`** (Shared): encode / decode, drop islands, weight, and **merge cells into the fewest rectangles** (greedy). Barrel: radii → cylinders.
+- **The trigger is never cut** (Luke 2026-12-16): every receiver drawing has a **trigger mount**; `PartModel.build` always adds the trigger + guard there as fixed hardware, whatever the cut shape. Cutting into the metal round the mount is an overcut (core). So every rifle always has a trigger. The bench draws parts as a generic exploded diagram, so it never depends on a part's shape.
 - One builder **`PartModel.build(entry)`**: rectangles → Parts of the drawing's thickness, welded to one root that carries the mount Attachments. No `shape` → the stock model. **Every place that shows a part calls this one function**: mill reveal, bench trays, the rifle on the bench, the held rifle, the stat card preview.
 - Budget (*estimate*): 20–60 blocks per milled part, about 10 cylinders per barrel, so roughly 100–150 blocks per rifle. Blocks are non-colliding, shadowless, massless and welded. Cap at 80 blocks per part; CC2's tests report real counts. Re-check in W3 with a full server holding rifles.
 - **Silhouette only in v1.** Parts are cut straight through, so sides are flat. The grid already stores depth 0–3; pockets and lightening cuts are a later drawing feature, not new tech.

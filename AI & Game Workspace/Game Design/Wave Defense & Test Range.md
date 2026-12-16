@@ -63,8 +63,8 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - **Magazine:** its quality drives reload time (K1, unchanged); its Print File drives size and look (Luke 2026-11-15). It never wears.
 
 ## 4. Durability and wear (locked: 4 states, wear only from firing)
-- **Three parts wear: barrel, drilled receiver, fire-control module** (Luke 2026-11-15). Grip, stock and magazine stay at wear 0 for ever.
-- Each shot fired adds wear × the Reliability multiplier (§3). *TBD per shot:* **barrel 0.10 · module 0.06 · receiver 0.03**. A Common rifle's barrel is Worn after about 11 magazines and Broken after about 41; a Legendary one lasts over twice as long.
+- **Two parts wear: barrel and drilled receiver** (was three with the fire-control module, retired 2026-12-16; the receiver took its wear). Grip, stock and magazine stay at wear 0 for ever.
+- Each shot fired adds wear × the Reliability multiplier (§3). *TBD per shot:* **barrel 0.10 · receiver 0.09** (was module 0.06 + receiver 0.03). A Common rifle's barrel is Worn after about 11 magazines and Broken after about 41; a Legendary one lasts over twice as long.
 - Nothing else adds wear: not reloading, not dying, not time.
 - Rifle durability = the **worst** of the three wears:
 

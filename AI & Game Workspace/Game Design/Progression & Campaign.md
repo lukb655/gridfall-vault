@@ -88,7 +88,7 @@ Each machine unlocks through a Wire Jockeys story contract, makes one part you c
 6. **E-Forge upgrade** — install the chip and smelt **Round Stock**; a contract asks for some.
 7. **Lathe** — turn Round Stock into **Mk1 Barrels**.
 8. **FDM Printer** — print the **Mk1 Magazine, Grip and Stock** from Nylon Filament. (Merv's Sensor Housing and the Battery moved to after launch, 2026-10-22.)
-9. **Assembly Bench** — big parts only: drilled receiver + barrel + magazine + grip + stock + a bought sealed fire-control module = the **Mk1 rifle**. Contract names and rewards: [[AI & Game Workspace/Game Design/First Gun Spec]].
+9. **Assembly Bench** — big parts only: drilled receiver + barrel + magazine + grip + stock = the **Mk1 rifle** (five parts; the fire-control module was retired 2026-12-16). Contract names and rewards: [[AI & Game Workspace/Game Design/First Gun Spec]].
 10. **Shoot it** — anywhere you have ammo, at props and drones in the map; score → XP → personal level. Sell guns through Terminal contracts. **Act 1 ends; this whole act is the launch game's tutorial (GRIDFALL: WEAPONSMITH, 2026-10-22).** Roadmap L1 fits Merv's tutorial steps onto it.
 
 The broken forklift sits in its bay the whole time; Merv mentions it once ("We'll get that running when you're moving real volume").

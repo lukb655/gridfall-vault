@@ -96,7 +96,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Economiser | Generator | A tank lasts longer |
 
 - **Harder Part Drawings** for the same part (a second receiver style with a higher stat ceiling) — the start of Luke's modular-parts idea (2026-10-23), as data rows.
-- A second machine of a type; the sealed Fire-Control Module (one per rifle, so a rifle is a real investment); ammo.
+- A second machine of a type; ammo. (The Fire-Control Module was retired 2026-12-16.)
 
 ### 4f. Shop Rank (chunk U2)
 - One number, 1–10 at launch, earned from delivered work weighted by quality (and proof stamps). It unlocks order tiers, chips and drawings in the Market.
