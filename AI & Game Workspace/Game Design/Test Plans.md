@@ -23,6 +23,17 @@ Setup: a finished Mk1 rifle (an old one with a proof stamp if you have it), a ri
 - [ ] Mail → a rifle work order's pay preview = listed pay x rarity only (a proof-stamped rifle pays the same as an unstamped one of the same rarity). Deliver → the Cells match the preview.
 - [ ] An old stamped rifle's stat card shows no PROOF row; it still draws, fires and repairs.
 
+## RW7 — Third-person firing (2026-12-16) — 5 minutes
+Setup: a working rifle with rounds, the proving yard.
+- [ ] Output has **no errors** on Play.
+- [ ] Draw the rifle → you stay in **third person**, camera over the right shoulder, the dot in the middle; the mouse turns the camera without holding a button; your character turns to face where you look. Gamepad / touch: the camera turns as usual and the character follows.
+- [ ] Hip fire at a bottle / the plate → bullets leave the rifle in your hand and land on the dot (close and far). Firing with a wall right in front of you still works.
+- [ ] Hold aim → **first person** sights as before (zoom, sway, lean with Q / E or LB / RB). Let go → back over the shoulder at about the same distance.
+- [ ] Hold T / View (inspect) → first person, rifle turning; let go → back to third person.
+- [ ] Sprint with the rifle → no firing; it fires again a moment after you stop.
+- [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
+- [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
+
 ## Next to be written (with their code)
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 

@@ -133,7 +133,7 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - HUD: the note shows the stage (MAG OUT / MAG IN / BOLT).
 
 ## W3. First person with a viewmodel (replaces "Camera", §1) — chunk F5b
-- **Rifle drawn = first person.** Empty hands = the normal third-person camera. Menus and machine views give the normal camera and cursor back.
+- **Rifle drawn = third person over the right shoulder (RW7, 2026-12-16; was first person).** The character faces where the camera looks; hip fire goes from the muzzle to the point under the dot. **Aim or inspect = first person** with the viewmodel below; lean works only there. Empty hands = the normal third-person camera. Menus and machine views give the normal camera and cursor back.
 - You see a **viewmodel**: a copy of your rifle (the same six parts) drawn in front of the camera, only on your screen. Other players see your character holding the rifle as before. Arms come in Phase 5.
 - **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
 - **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
