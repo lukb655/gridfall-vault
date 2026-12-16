@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-15 `acfe494` RW1: rifles no longer get an assembly score - parts attach in any order with no snapping, and a rifle's rarity and stats come from its machined parts alone; the stat card hides old proof stamps
 - 2026-12-15 `4508636` F8c: the Assembly Bench has a REPAIR card - pick a rifle, see a wear bar over each part (worst one pulses), hold A to pull a worn part off and snap a fresh one on to swap it (receiver too)
 - 2026-12-15 `8da7f63` F8a + F8b: Rifle Rounds in the Market (box of 20 for 20 Cells) and reloads now use them; the Assembly Bench server can repair a rifle by swapping any worn part, receiver included (Dev robot to try it; the bench view is F8c)
 - 2026-12-15 `658d44f` F7 proof run: hold E / Y at the proof stand with a full magazine, fire it at the plate, and the score is stamped on the rifle (PROOF row on the stat card); stamped rifles earn up to +25 % on work orders
