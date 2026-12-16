@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-16 `0027099` Assembly Bench controls: A opens a part's bar, bumpers or the stick choose, A attaches (TAKE OFF is the first card when a part is on); the highlight stays put while the bar is open; X is only for finishing - hold it for a second like the mill
 - 2026-12-16 `fb00257` Assembly Bench: tab-style highlight instead of a cursor (A selects, bumpers choose a part, X attaches; X on a fitted part takes it off), parts go onto the rifle being built and wipe their chalk outline, and the dashed lines are gone
 - 2026-12-16 `26a38be` Rifles now have five parts: the Fire-Control Module is retired (the receiver does its job, old ones sell back for 150), every receiver has a fixed trigger and guard, the bench's chalk rifle is a spread-out parts diagram that fits any part shape, and attaching to a filled spot swaps the part
 - 2026-12-16 `e39ec7c` Assembly Bench view redone as a chalk board: the camera looks straight down at the bench, the rifle outline, buttons and part cards are drawn in chalk on the bench top, and a free cursor lights up whatever it is over; repair uses the same board (no 3D cradle)
