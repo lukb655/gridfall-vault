@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RW8 — Generator always on while it has gas (2026-12-16) — 5 minutes
+Setup: a Generator with gas and one with none, a machine on the Generator's power (Printer or E-Forge), an old save with a stopped generator if you have one.
+- [ ] Output has **no errors** on Play.
+- [ ] Look at a generator → no Start/Stop prompt, only Refuel and the gas gauge.
+- [ ] Generator panel → reads "NN kW" with gas and "NO GAS" when dry, never STOPPED.
+- [ ] Refuel an empty generator → it runs straight away and a machine can start; "Refueled" toast still shows.
+- [ ] HUD gas readout → shows gas time or EMPTY, never STOPPED.
+- [ ] Rejoin with an old save that had a stopped generator → it runs with the same gas it was holding.
+
 ## RW4 — Proof run removed (2026-12-16) — 3 minutes
 Setup: a finished Mk1 rifle (an old one with a proof stamp if you have it), a rifle work order in Mail.
 - [ ] Output has **no errors** on Play (nothing asks for `ProofRun`).

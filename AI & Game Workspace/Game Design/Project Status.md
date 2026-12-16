@@ -29,7 +29,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Plots in a ring, garage workshop, 16 × 16 cells; build / move / destroy with blueprints; session-locked saves with migrations | Studio-tested | Old saves' out-of-bounds machines are carried inside on load. |
 | 3 save slots + autosave (5 min, after placing, on leave) | Studio-tested | DataStore `GridfallSlots_v1`; old `GridfallPlayer_v1` kept read-only. |
 | Inventory (24 slots, stack 4, rarity), Cells, starter kit (1000 Cells + Generator / Bench Mill / E-Forge blueprints + Terminal) | Studio-tested | |
-| Power: Generators (gas, hold to refuel), supply vs demand | Studio-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). |
+| Power: Generators (gas, hold to refuel), supply vs demand; always on while it has gas (RW8, no Start / Stop) | Offline-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). RW8 checklist in Test Plans. |
 | E-Forge: Scrap Metal → Metal Billet | Studio-tested | Simple panel. |
 | **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver, T-02 Rotor Mount. |
 | CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checked (guard test). |
