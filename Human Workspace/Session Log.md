@@ -6,7 +6,8 @@ Quick human-readable handoffs, **newest first**. Add an entry whenever a meaning
 - **Asked (Luke):** follow the TikTok's method — research GitHub for the best way to study YouTube, then study top videos on retention, gameplay loops, UI, monetization and what makes a game fun, and apply them to GRIDFALL; add it to the vault.
 - **Found (Claude):** kimtaeyoon83 transcript MCP is the tool, but YouTube blocks cloud sessions, so the six transcripts were read in a browser. Most findings back Launch & Growth; new ones are a 60 s first shot, a daily reason to return, a week-2 update, a gameplay video on the experience page, Standout nomination, and Robux-shop placement. The videos' Robux boosts clash with "never sell quality, stats or rarity".
 - **Done (Claude):** new [[AI & Game Workspace/AI Research & Training/Video Research - Game Design]]; Launch & Growth §7; links from Home and UI & Screens. Nothing decided, no Roadmap boxes, no game code changed.
-- **Waiting on Luke:** which proposals (Video Research §2) to keep; selling Cells for Robux yes/no.
+- **Decided (Luke, same day):** no Cells for Robux; Robux can buy blueprints, components, manufacturing kits with parts, machine-time reducers, automation upgrades and more (Decisions Log, Launch & Growth §5, Progression & Campaign).
+- **Waiting on Luke:** which proposals (Video Research §2) to keep; the open Robux-shop details in Launch & Growth §5.
 - **Resume here:** unchanged — the next game chunk in [[Human Workspace/Current State & Next Steps]].
 
 ## 2026-12-15 — launch & growth check, loaner rifle, analytics

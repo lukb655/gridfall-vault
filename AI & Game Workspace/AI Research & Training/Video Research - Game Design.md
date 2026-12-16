@@ -105,7 +105,7 @@ Video 3's algorithm details are a creator's summary of Roblox posts, not Roblox'
 ### Conflicts with locked rules (don't build without Luke changing the rule)
 | Video says | Locked rule | Where it could still fit |
 |---|---|---|
-| Sell speed boosts / 5x cash / auto-collect as Robux consumables | "**Never sell quality, stats or rarity**" (Launch & Growth §5); "no paying Robux to skip machining" (Progression & Campaign) | Consumables that don't touch skill: **finish applications** (a paint or finish used up per rifle), extra range ammo packs, a work-order **re-roll**. *Proposal*, Phase 7. Selling Cells for Robux is a grey area: it skips the order grind, not the machining. **Luke decides.** |
+| Sell speed boosts / 5x cash / auto-collect as Robux consumables | **Decided 2026-12-16 (Luke):** never sell Cells; blueprints, components, part kits, machine-time reducers and automation upgrades are allowed (Launch & Growth §5) | The video's "speed boost" maps to **machine-time reducers** (process machines) and its "auto-collect" to **automation upgrades**; "5x cash" stays out. Extra consumables: finish applications, range ammo packs, order re-rolls. |
 | Spin wheel with a cooldown | "Random loot boxes" deliberately skipped (Progression & Campaign) | Only as a free daily reward with no Robux attached, if Luke wants it |
 | Daily challenge resets | No machining timers (locked) | Fine as calendar rewards (proposal 3), never as machine waits |
 | Fredoka One font, bright yellow-orange gradients | A+ Stencil Plate (UI & Screens) | Techniques only, not the look (proposal 11) |

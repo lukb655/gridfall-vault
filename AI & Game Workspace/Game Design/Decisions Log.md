@@ -69,6 +69,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
 - **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
 - **CNC Mill hidden** until automation. **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
+- **Robux shop rules (Luke, 2026-12-16):** players can **never buy Cells** with Robux. Robux **can** buy things that help a player make Cells or better weapons: premium ("fancy") blueprints, components, **manufacturing kits that come with parts**, **machine-time reducers**, **automation upgrades** and more. Cosmetics stay in the shop too. Open details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
 - **Loaner rifle (2026-12-15):** new players get a beat-up loaner Mk1 from Merv early in the tutorial and shoot it at the proving yard before touching a machine; target first shot within 2 minutes. Details: [[AI & Game Workspace/Game Design/Launch & Growth]] § 3 (Roadmap O1–O3).
@@ -282,5 +283,6 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Contract card upper right, not the corner; wide "8 / 15 kW" power meter | Contract card in the corner (hideable); compact vertical gauge with free kW | 2026-10-20 |
 | Vault updated at milestones only | Vault updated with every change | 2026-10-21 |
 | Order board | Terminal Mail | 2026-10-14 |
+| Robux shop: cosmetics only, never sell quality, stats or rarity, no paying to skip machining (proposals) | No Cells for Robux; Robux buys blueprints, components, part kits, machine-time reducers, automation upgrades and more | 2026-12-16 |
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]]
