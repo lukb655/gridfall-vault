@@ -16,20 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## RW2 — Bench parts form (2026-12-16) — 10 minutes
+## RW2 — Bench chalk board (2026-12-16) — 10 minutes
 Setup: an Assembly Bench placed, the Dev kit **+1 of each rifle part** twice (two of each), one Mk1 rifle with some wear, put away.
-- [ ] Operate the bench → two big cards, **ASSEMBLE** and **REPAIR**; D-pad / A-D / click moves between them. Nothing else is open.
-- [ ] ASSEMBLE → a flat drawing of the rifle with six boxes (receiver, barrel, module, grip, stock, magazine); all grey. Line under it says what the highlighted box holds. D-pad / WASD / left stick moves the highlight to the box in that direction.
-- [ ] Select **Barrel** (A / Enter / click) → a list of your barrels, each **ATTACH · rarity · score · wear**. Pick one → toast **barrel on**, the box fills in its rarity colour, top right **1 / 6 ON**.
-- [ ] Select Barrel again → top row **DETACH**, then the other barrel. Pick the other → it swaps. Pick DETACH → the box goes grey.
-- [ ] Attach in any order (start with the stock). All six on → **ASSEMBLE RIFLE** lights up; select it → the rifle rises and spins, stat card with one row per part and five stat bars, no ASSEMBLY row. **BUILD ANOTHER** reopens the cards.
-- [ ] Select ASSEMBLE RIFLE with parts missing → toast **Attach all six parts first (n / 6)**.
-- [ ] Put 2 parts on → **CLEAR BENCH** once → warning toast; again → parts off (still in the backpack).
-- [ ] B / Backspace / BACK: list → closes; outline → back to the cards; cards → leaves. Leave with parts on → toast **Parts left on the bench**; Operate again → still on. Walking away also closes it.
-- [ ] With parts on the bench, the REPAIR card says **Assemble or clear the rifle on the bench first**. Clear it → REPAIR → **REPAIR WHICH RIFLE?** list → pick → the outline coloured by wear (green / yellow / orange / red), the worst box pulses and starts highlighted; the line under says e.g. **Worn · wear 42% · select to swap · 1 spare**.
-- [ ] Select the worst box → **SWAP …** list of spares → ATTACH → toast **<part> swapped - rifle X -> Y**, the box turns green; backpack gets the old part back. Works on the receiver too.
-- [ ] Draw the rifle, Operate → REPAIR → the list says **in your hands**; swapping says **Put the rifle away first**.
-- [ ] Gamepad only, keyboard only and touch (Studio device emulator) can each do all of the above.
+- [ ] Operate → the camera looks straight down at the bench; the cradle, trays and rail vanish (your screen only); **ASSEMBLE** and **REPAIR** boxes and a **LEAVE** box are chalked on the bench top. No panel over the screen; only the control line at the bottom.
+- [ ] Mouse: the Windows cursor hides, an orange chalk **+** follows the mouse on the bench; over a box it thickens and beeps. Gamepad: left stick drives the **+** (slower over a box). WASD / arrows drive it too.
+- [ ] **The chalk reads the right way round** (not mirrored, not upside down) and fills the screen.
+- [ ] ASSEMBLE → a chalk outline of the rifle lying on its side, six labelled zones. Hover a zone → the line above the front edge says what it holds.
+- [ ] Select **Barrel** → chalk cards along the front edge, **ATTACH · rarity · score · wear**. Pick one → toast **barrel on**, a barrel lies in its zone, the zone is chalked in its rarity colour, **1 / 6 ON** top right. Hover it → the barrel glows.
+- [ ] Select Barrel again → **DETACH** card first, then the other barrel. Swap works; DETACH empties the zone.
+- [ ] Any order; all six on → **ASSEMBLE RIFLE** turns green → select → the chalk goes, the rifle rises and spins, stat card. **BUILD ANOTHER** reopens.
+- [ ] ASSEMBLE RIFLE with parts missing → toast **Attach all six parts first**. **CLEAR BENCH** once → warning; again → all parts off.
+- [ ] B / Backspace / BACK: cards → gone; outline → home; home → leave. Leaving with parts on → **Parts left on the bench**; walking away also closes it.
+- [ ] REPAIR (bench empty) → rifle cards → pick → the rifle's parts lie in the outline, zones in wear colours, the worst pulses. Select it → spare cards → ATTACH → toast **swapped**, the zone turns green; old part back in the backpack. Receiver too.
+- [ ] Draw the rifle → REPAIR → its card says **in your hands**; swapping says **Put the rifle away first**.
+- [ ] Touch (device emulator): tapping a box selects it.
 - [ ] Output: no red lines from AssemblyService or AssemblyBenchController.
 
 ## Next to be written (with their code)

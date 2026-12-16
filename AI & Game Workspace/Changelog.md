@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-16 `e39ec7c` Assembly Bench view redone as a chalk board: the camera looks straight down at the bench, the rifle outline, buttons and part cards are drawn in chalk on the bench top, and a free cursor lights up whatever it is over; repair uses the same board (no 3D cradle)
 - 2026-12-16 `5cd5bd4` RW2: the Assembly Bench is now a parts form - it opens on ASSEMBLE / REPAIR cards; ASSEMBLE shows a flat rifle drawing with six spots, pick a spot, pick a part, Attach (or Detach), then Assemble Rifle; repair uses the same drawing coloured by wear until RW3; the slide-and-snap code is gone
 - 2026-12-15 `acfe494` RW1: rifles no longer get an assembly score - parts attach in any order with no snapping, and a rifle's rarity and stats come from its machined parts alone; the stat card hides old proof stamps
 - 2026-12-15 `4508636` F8c: the Assembly Bench has a REPAIR card - pick a rifle, see a wear bar over each part (worst one pulses), hold A to pull a worn part off and snap a fresh one on to swap it (receiver too)
