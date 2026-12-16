@@ -1,0 +1,74 @@
+---
+title: Launch & Growth
+date: 2026-12-15
+tags: [plan, launch, marketing, analytics]
+aliases: [Marketing, Growth plan, First five minutes, Loaner rifle, Analytics]
+---
+
+# Launch & Growth
+
+Written 2026-12-15 by Claude (Luke asked: is GRIDFALL a good, not-too-niche concept, is the roadmap right, how to market it, and how to work with Claude without the game getting sloppy). Luke approved adding it, plus the **loaner rifle** and **analytics** chunks (Roadmap O1–O3, AN1–AN2). Lines marked *proposal* wait for Luke.
+
+ELI5: a good Roblox game has to do three things — make a stranger click it, make them stay past the first two minutes, and make them come back tomorrow. GRIDFALL's machines are good at the third. This page is about the first two, plus telling people it exists.
+
+## 1. Is the concept good? Yes — with one risk
+- **Proven appetite.** The Forge (Roblox, May 2025: a crafting minigame decides weapon quality) peaked at about 870K concurrent players in Dec 2025. Weird Gun Game (build-your-gun shooter, Jan 2025) passed 100M visits. "Make it well, then use it" works on Roblox.
+- **Roblox is asking for it.** Jumpstart says shooters are underrepresented and wants deep mechanics, skill challenges and 16+/18+ players.
+- **The difference:** in The Forge the crafting is a ~30 s minigame between fights. In GRIDFALL the crafting **is** the game. That is the hook and the risk: is cutting six parts by hand still fun on the third rifle? Only real testers answer that (Gates 1–3).
+
+## 2. Roadmap check (2026-12-15)
+**Right:** publish at Act 1 scope; function → loop → feel → look; Fable plans, Opus builds one chunk per session.
+
+**Fix:**
+1. **Gate 1 never ran.** No tester words are in the Session Log, and Phase 2 was built on top. *Proposal:* run Gate 1 and Gate 2 together now (rifle, proof run and ammo exist).
+2. **Time to first shot is too long.** Roblox ranks heavily on players who leave in under 60 s and in 61–180 s ("first play bounce"). The gun is the hook, but a new player mills, drills, turns, prints and clears ~5 contracts before firing anything. **Fix (Luke, 2026-12-15): the loaner rifle**, § 3.
+3. **Scope keeps growing in "minimum" phases** (R6 lean, staged reload, custom-cut parts, opt-in PvP, drones, hotbar models for everything). *Proposal:* anything no tester asked for goes to the Parking lot or Phase 7. **Luke to decide:** does Phase 2b (custom-cut parts) stay before launch or move to the first update?
+4. **No reason to play with friends.** Roblox counts "intentional co-play days" (joins, invites, private servers). Plots sit alone today. *Proposal (one for launch, Luke picks):* visit a friend's garage, or a per-server **best proof score** board at the proving yard.
+
+## 3. First five minutes — the loaner rifle (Roadmap O1–O3)
+**Goal:** a brand-new player fires a gun **within 2 minutes of joining**, then wants to build a better one. ELI5: let them taste the cake before asking them to bake it.
+
+Locked (Luke, 2026-12-15): new players get a loaner Mk1 early in Merv's tutorial and shoot it before touching a machine.
+
+*Proposals for O1 (Luke answers):*
+- **Item:** `LoanerMk1`, "Merv's Loaner" — a Mk1 built from fixed Common parts, **Worn** durability, visibly beat-up (code-built, same `PartModel.rifle` as a real rifle).
+- **When:** right after Merv's greeting, before the first machine. Merv puts it in hotbar slot 1 with 2 magazines of Rifle Rounds (free, given once).
+- **Where:** Merv guides the player to the proving yard: shoot 3 bottles, then one proof run. The loaner's proof score becomes the **"beat this" number** shown on the stat card of every rifle the player builds later.
+- **Rules:** can't be sold, delivered to orders, repaired or taken apart. Merv takes it back when the player finishes their first own rifle ("you don't need my junk anymore") — *or* it stays as a keepsake (Luke picks).
+- **New saves only.** Existing saves skip it (they already have the loop).
+- **Act 1 (L1) keeps this opening** and maps the rest of the tutorial after it.
+
+## 4. Analytics — see where players quit (Roadmap AN1–AN2)
+Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Roblox's `AnalyticsService` has onboarding funnel, economy and custom events; results show on the Creator Dashboard. They come from **live servers** (private alpha and later), not Studio playtests.
+
+*Proposed onboarding funnel (AN1 locks it, once per player):* 1 joined · 2 first loaner shot · 3 loaner proof done · 4 first billet smelted · 5 first receiver cut · 6 first receiver drilled · 7 first barrel · 8 first printed part · 9 first own rifle · 10 first proof stamp on own rifle · 11 first work order delivered · 12 second own rifle.
+
+*Also proposed:* economy events (Cells in/out by source: orders, sales, Market buys, ammo) and a few custom events (part rarity per machine, minutes per part, rifles built per session).
+
+**Watch at alpha:** the step with the biggest drop is the next thing to fix. Step 12 (second rifle) is Gate 1's question answered by numbers.
+
+## 5. Marketing
+**How Roblox picks games (2026):** the home-page Recommended for You sort ranks on play-through rate (does the icon/thumbnail get clicks), first-play bounce, play days per user (Day 1, 2–7, 8–28) and playtime, then co-play days and spending. Since mid-2026 it measures retention over **28 days**, not 7. A sticky loop beats a loud launch.
+
+**Before launch (start now):**
+- Post 15–30 s TikTok / YouTube Shorts devlog clips: "machined this rifle by hand → shot it." The cut-then-fire contrast is the whole pitch in one clip. 2–3 a week.
+- Discord + a Roblox group; post Studio clips and ask followers into the private alpha.
+- **Jumpstart:** rolling applications. Apply with a 60 s gameplay video once Gate 2 passes.
+
+**Experience page (Phase 6):**
+- Custom thumbnail is **required** to get home-page impressions; it must match real gameplay. *Proposal:* a rifle mid-cut on the Bench Mill beside the same rifle firing at the proving yard.
+- Name GRIDFALL: WEAPONSMITH; description says in one line what you do ("Machine every part. Build your rifle. Prove it.").
+- Maturity questionnaire → Moderate. Players 9–15 only see Moderate games that pass Roblox's selection; the 16+ core isn't affected. Stay out of Restricted.
+
+**After launch:**
+- **Ads Manager** only once Day-1 and Day-7 return rates from the funnel look healthy — ads amplify a good loop, they can't fix a weak one. Small test budget first.
+- Update on a steady rhythm (raids, rooms) and post each one as a clip.
+
+**Money (Phase 7 Robux shop), *proposal*:** cosmetic finishes, extra save slots, private servers, Premium playtime payouts. **Never sell quality, stats or rarity** — it breaks the skill pillar.
+
+## 6. Working with Claude without getting sloppy
+- **Roles:** Fable designs, re-plans and audits; Opus builds one chunk per session; **Luke and real testers judge fun.** Claude can't feel fun — never let it grade the loop.
+- **Studio's built-in MCP server** (Assistant Settings › MCP Servers › quick connect for Claude Code) lets Claude read Output errors and screenshots after Luke's playtest. Code still lives in git via Script Sync.
+- **One style sheet for all art** (A+ Stencil Plate, Steel Town): Blender for models, Claude Design for UI, checked against it. Consistency is most of "not sloppy."
+
+Related: [[AI & Game Workspace/Game Design/Roadmap]] · [[Human Workspace/Current State & Next Steps]] · [[AI & Game Workspace/Game Design/Core Loop]] · [[AI & Game Workspace/Game Design/Progression & Campaign]]

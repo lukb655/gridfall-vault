@@ -2,6 +2,14 @@
 
 Quick human-readable handoffs, **newest first**. Add an entry whenever a meaningful session ends. Older detail is in git history.
 
+## 2026-12-15 — launch & growth check, loaner rifle, analytics
+- **Asked (Luke):** best way to build Roblox games with Claude; is the roadmap right; is GRIDFALL too niche; how to market it.
+- **Found (Claude):** concept has proven appetite (The Forge, Weird Gun Game; Jumpstart wants shooters); Gate 1 never ran; first shot comes too late for Roblox's bounce signals; scope creep in Phase 2; no play-with-friends reason.
+- **Decided (Luke):** add the loaner rifle (O1–O3) and analytics (AN1–AN2) to the Roadmap; marketing plan written down.
+- **Done (Claude):** new [[AI & Game Workspace/Game Design/Launch & Growth]]; Roadmap chunks O1–O3, AN1–AN2, Gate 1 + 2 proposal, Phase 4 friends decision, Phase 6 thumbnail + funnel boxes, new risk; Decisions Log, Home, Current State. No game code changed.
+- **Waiting on Luke:** testers' words (Gates 1 + 2); Phase 2b before or after launch; O1 answers.
+- **Resume here:** Claude Code: F8c, then O1 (chat, Luke present).
+
 ## 2026-11-11 — Fable design pass: loop defined, roadmap re-ordered
 - **Asked (Luke):** a Fable design brief; go through the vault and rework it; fix the roadmap being split between wants and needs; order every step so Opus never works backwards; a clear gameplay loop (testers say it lacks); highest-priority tasks first, detail after.
 - **Found (Claude, vault + game repo):** the loop was never closed (8 one-time contracts, no rifle); sell prices are flat per item so quality doesn't pay; Cells buy nothing; no repeatable orders; detail work (glyphs, look-at prompts, chip boxes) was built ahead of the Assembly Bench; rifle stats were due to be coded (D7b) before being designed (F1).

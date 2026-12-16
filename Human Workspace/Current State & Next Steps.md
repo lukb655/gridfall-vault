@@ -1,5 +1,12 @@
 # Current State & Next Steps
 
+> [!tip] Update 2026-12-15 — launch, marketing, first five minutes
+> The loop is closed and the rifle fires (proof run, ammo and repair landed today). New page: [[AI & Game Workspace/Game Design/Launch & Growth]] — concept check, marketing plan, and two new things you approved:
+> - **Loaner rifle** (Roadmap O1–O3): Merv hands new players a beat-up Mk1 so they shoot within 2 minutes, then build a better one.
+> - **Analytics** (Roadmap AN1–AN2): a funnel that shows exactly where players quit, read at the alpha.
+>
+> **Your next steps:** (1) run Gates 1 + 2 together with 3 testers and write their exact words in the Session Log; (2) decide whether custom-cut parts (Phase 2b) stay before launch; (3) start posting 15–30 s "machined it → shot it" clips and open a Discord. Claude Code order: F8c → O1 → O2 → O3 → AN1 → AN2.
+
 Updated 2026-11-11 (Claude, Fable design pass you asked for: whole vault and game repo read, roadmap re-ordered, gameplay loop defined).
 
 > [!summary] The short version

@@ -28,6 +28,7 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] — PvE combat.
 - [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] — premade rooms, crates, forklift, trucks, rebirth.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — every current decision + what changed.
+- [[AI & Game Workspace/Game Design/Launch & Growth]] — **is it a good concept, first five minutes (loaner rifle), analytics, marketing and launch** (2026-12-15).
 
 ## Plan and status
 - [[AI & Game Workspace/Game Design/Roadmap]] — phases broken into **chunks** (one per session, with the tool and model to use); the next one is the first unticked box.

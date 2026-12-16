@@ -13,7 +13,7 @@ The next task is the first unticked `- [ ]` box under the phase marked ← **now
 
 **The launch game, GRIDFALL: WEAPONSMITH:** take an order → buy stock → smelt → machine → print → assemble → proof-fire → deliver → upgrade. Goal: the best-stat Mk1 rifle you can machine. Mk1 only. Publishing after Phase 6 gives a complete game; Phase 7 is optional updates.
 
-Chunk ids: **D** = make a gun · **K** = loop spec · **E** = economy + orders · **F** = fire it · **Y** = proving yard · **U** = upgrades + rank · **L** = teach + polish · **M** = map + garage · **W** = world art · **P** = publish. Old ids are kept where the chunk survived, so earlier references still match.
+Chunk ids: **D** = make a gun · **K** = loop spec · **E** = economy + orders · **F** = fire it · **Y** = proving yard · **U** = upgrades + rank · **L** = teach + polish · **M** = map + garage · **W** = world art · **P** = publish · **O** = first five minutes (loaner rifle) · **AN** = analytics. Old ids are kept where the chunk survived, so earlier references still match.
 
 ## The order, in one table
 | Phase | Delivers | Gate question for real testers |
@@ -67,7 +67,7 @@ Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get p
 - [x] **E1** R — *done 2026-11-13.* **quality pays**: `EconomyRules` sell price and contract pay × rarity multiplier (data in `Market.luau`); pay over the bar when a delivered part beats `minRarity`. Tests. *Needs: K1.*
 - [x] **E2** R+C — *done 2026-11-13.* **work orders**: new data file `Orders.luau` (sender pool, item, count, quality bar, base pay) and a pure generator; up to 3 open with the story contract, deliver or decline → a new one; saved on the slot with a migration for existing saves; reuses the contract deliver code. Tests. *Needs: E1.*
 - [x] **E3** V — *done 2026-11-13.* Mail lists work orders (who, what, quality bar, pay, DELIVER / DECLINE); the Market's Sell side shows what each rarity you hold will pay. Existing kit, no styling. *Needs: E2.*
-- [ ] **Luke:** 🚩 **Gate 1** — two or three testers play to their first rifle and one work order. Ask: "Do you want to build a second rifle? Why?" Write their words into [[Human Workspace/Session Log]].
+- [ ] **Luke:** 🚩 **Gate 1** — two or three testers play to their first rifle and one work order. Ask: "Do you want to build a second rifle? Why?" Write their words into [[Human Workspace/Session Log]]. *Proposal 2026-12-15: run it together with Gate 2 — the rifle, proof run and ammo exist now ([[AI & Game Workspace/Game Design/Launch & Growth]] § 2).*
 
 ## Phase 2 — Fire it (minimum)
 Goal: shoot the rifle you built, feel its build quality, and bring a proof stamp back to the shop. Only what that needs. Design page: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] (F1 rewrites it).
@@ -86,6 +86,12 @@ Goal: shoot the rifle you built, feel its build quality, and bring a proof stamp
 - [x] **F8a** C — *done 2026-12-15 (split from F8).* **Rifle Rounds** (`RifleRounds`, category Ammo, 100 a backpack slot, one entry per round, holdable); Market: a box of 20 for 20 Cells, not sold back; `WeaponConfig.ammoItem` set, so reloads take rounds now; Dev kit "+100 Rifle Rounds". *Needs: F5d.*
 - [x] **F8b** R+V — *done 2026-12-15 (split from F8).* repair rules + server: `AssemblyRules.repair` now swaps the **receiver** too (no pose, the other five keep their fits); remote `RepairRifle(placedId, rifleUid, slot, newUid, offset)` does the whole swap in one step (old part back to the backpack as it is, new part in, rescore, `repair` history step); refused while that rifle is drawn. Dev robot "swap the worst part of a rifle". 1 test (343).
 - [ ] **F8c** V — bench **REPAIR** view (First Gun Spec, Repair): REPAIR card in the left tray listing rifles with durability word + colour; rifle in the cradle with a wear bar per slot, worst slot pulses; pull a part off (drawn only), snap a fresh one → calls `RepairRifle`. Existing kit, no styling. *Needs: F8b.*
+- [ ] **O1** S — loaner rifle spec in [[AI & Game Workspace/Game Design/Launch & Growth]] § 3: item, when Merv hands it over, the proving-yard steps, the "beat this" proof number, rules (no sell / deliver / repair / take apart), taken back or kept, new saves only. Goal: first shot within 2 minutes of joining. Luke present, short. *Needs: F8a.*
+- [ ] **O2** R+C — `LoanerMk1` item row (Weapon type, flags that `MarketRules` / `OrderRules` / `AssemblyRules` refuse) with fixed Common parts and Worn wear; one-time grant on new saves (with 2 magazines of Rifle Rounds) saved on the slot, so it is never given twice; the loaner's proof score kept on the slot for "beat this". Tests. *Needs: O1.*
+- [ ] **O3** V — Merv's opening: greeting → loaner in hotbar slot 1 → Merv leads to the proving yard → 3 bottles → one proof run → "build one better than this" → the existing first Bench Mill step. Stat cards of the player's own rifles show "beat this: n". Plain, existing kit. L1 later keeps this opening. *Needs: O2, F7.*
+- [ ] **Luke:** fresh save, stopwatch: join → first shot. Target under 2 minutes.
+- [ ] **AN1** S — analytics spec in [[AI & Game Workspace/Game Design/Launch & Growth]] § 4: lock the onboarding funnel steps, economy events (Cells in / out by source) and a few custom events, and which server code fires each. Short; Luke reviews the list. *Needs: O1.*
+- [ ] **AN2** R+V — `Server/Analytics` wraps `AnalyticsService` (onboarding funnel, economy and custom events); funnel steps logged once per player, the "already logged" set saved on the slot (pure helper + tests); calls added at each hook (loaner shot, proof run, E-Forge job, mill / drill / lathe / print finish, bench finish, order delivered, Market buy / sell). Safe no-op in Studio. Data shows from live servers only (private alpha on). *Needs: AN1, O3.*
 - [ ] **Luke:** 🚩 **Gate 2** — testers build two rifles (one careful, one sloppy) and shoot both. Ask: "Could you feel the difference?" and "Was shooting it worth the work?"
 
 ## Phase 2b — Custom-cut parts (Luke 2026-11-12)
@@ -115,8 +121,9 @@ Goal: the "upgrade" step exists. A player always knows what they are saving for.
 Goal: the loop is final, so the things that depend on it get built once: the tutorial, the garage size and the map layout.
 
 - [ ] **Luke:** decide which launch extras stay in the launch game and which move to Phase 7: **drones + player health + respawn (F9)**, **opt-in PvP (F10)**, **hotbar holds every item with its own model (F4b)**. All three are locked for launch today (2026-10-22); none is needed for the loop.
-- [ ] **L1** S — Act 1 = the tutorial: map Merv's steps and the story contracts onto the finished loop (first order, first proof stamp, first bought chip), ending with the player's best Mk1. Writes into [[AI & Game Workspace/Game Design/Progression & Campaign]]. Luke present. *Needs: Gate 3.*
-- [ ] **L2** C+V — tutorial and contract changes from L1.
+- [ ] **Luke:** pick one play-with-friends feature for launch (*proposal:* visit a friend's garage, or a per-server best-proof-score board at the proving yard) — [[AI & Game Workspace/Game Design/Launch & Growth]] § 2.
+- [ ] **L1** S — Act 1 = the tutorial (**keeps O3's loaner opening**): map Merv's steps and the story contracts onto the finished loop (first order, first proof stamp, first bought chip), ending with the player's best Mk1. Writes into [[AI & Game Workspace/Game Design/Progression & Campaign]]. Luke present. *Needs: Gate 3.*
+- [ ] **L2** C+V — tutorial and contract changes from L1; update the AN2 funnel steps if the order changed.
 - [ ] **M1** S — layout spec in [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]: central spawn, plot ring, where the proving yard and other shooting areas sit, paths; garage **same length, one door wide — widen only if one of each launch machine won't fit** (Generator, E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Terminal). Luke present.
 - [ ] **M2** R+V — new garage size; **placement limits come from shop size**; old saves' out-of-bounds machines carried inside (existing migration). Tests. *Needs: M1, and every launch machine's footprint final (D7c-1).*
 - [ ] **M3** V — grey-box blockout of spawn, plot ring and shooting areas; the Y1 yard moves to its final spot.
@@ -153,9 +160,10 @@ Goal: nothing looks or sounds like a placeholder. This is where everything in th
 - [ ] **Luke:** saves safe (leave, rejoin, server hop).
 - [ ] **Luke:** Game Settings › Security allows runtime mesh editing (or the carved billet breaks live).
 - [ ] **Luke:** Maturity & Compliance questionnaire (guns → Moderate expected; answer the PvP questions to match what shipped).
-- [ ] **Luke:** experience page — name GRIDFALL: WEAPONSMITH, icon, thumbnails, description.
+- [ ] **Luke:** experience page — name GRIDFALL: WEAPONSMITH, icon, **custom** thumbnails that match real gameplay (required for home-page reach), description. Ideas: [[AI & Game Workspace/Game Design/Launch & Growth]] § 5.
 - [ ] **Luke:** private alpha (5–10 players).
-- [ ] **P2** V — alpha fixes.
+- [ ] **Luke:** after the alpha, read the onboarding funnel on the Creator Dashboard; the biggest drop is the first fix.
+- [ ] **P2** V — alpha fixes (funnel drop-off first).
 - [ ] **Luke:** publish.
 
 ## Phase 7 — After launch (chunk each when it's next)
@@ -205,6 +213,7 @@ Nothing open: D1 feel, D5 lathe tune, D5d, LA2b, LA2c, chip boxes, LA3b and the 
 - **Scavenging can undercut the economy** if finds are too generous: found parts stay mostly low rarity and materials small (X1), tuned in X4.
 - **F5 is the newest kind of code** (Tools, hit checks). Split 2026-11-16: F5a (firing, server checks) is built; the WF design session then added F5b (viewmodel, aiming), F5c (flying bullets), F5d (staged reload), F5e (handling).
 - **Save data:** every new item, order and rank is a new saved field. Never rename; never reuse a retired id; migrate existing saves in the same chunk.
+- **Slow first shot:** first-play bounce (under 60 s and 1–3 min) is one of Roblox's top ranking signals; the loaner rifle (O1–O3) puts a shot in the first 2 minutes.
 - **Published-game settings:** the carved billet needs runtime mesh editing allowed — check before any public test.
 
 Related: [[AI & Game Workspace/Game Design/Core Loop]] · [[Human Workspace/GRIDFALL Roadmap]] · [[AI & Game Workspace/Game Design/First Gun Spec]] · [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Game Design/Progression & Campaign]]

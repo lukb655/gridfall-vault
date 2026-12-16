@@ -70,6 +70,8 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **CNC Mill hidden** until automation. **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
+- **Loaner rifle (2026-12-15):** new players get a beat-up loaner Mk1 from Merv early in the tutorial and shoot it at the proving yard before touching a machine; target first shot within 2 minutes. Details: [[AI & Game Workspace/Game Design/Launch & Growth]] § 3 (Roadmap O1–O3).
+- **Analytics (2026-12-15):** log an onboarding funnel plus economy and custom events with `AnalyticsService`, read at the private alpha (Roadmap AN1–AN2).
 - **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
 
 ## Machines
