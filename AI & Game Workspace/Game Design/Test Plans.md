@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RW2c — Bench highlight + building on the rifle (2026-12-16) — 5 minutes
+Setup: Dev kit **+1 of each rifle part** twice; a rifle with some wear.
+- [ ] Operate → ASSEMBLE → five chalk pills round an empty middle (stock left, barrel right, grip and magazine below, receiver in the middle), each named, **no dashed lines**. One is highlighted (thick chalk); no free cursor.
+- [ ] D-pad / left stick / WASD jump the highlight between pills and the front buttons. Mouse: pointing at a pill highlights it.
+- [ ] A on the Barrel pill → cards along the front edge, the first one outlined orange. LB / RB (Q / E) move the orange outline (wraps round). X (F) → toast **barrel on**, the barrel pill is wiped and the barrel appears where it goes on the rifle.
+- [ ] Attach the receiver → it sits in the middle with its trigger and guard; the barrel lines up with it.
+- [ ] Highlight the barrel on the rifle → it glows. X → it comes off and its pill comes back. A on it while it's on → cards say **SWAP IN**; X swaps.
+- [ ] B: cards → closed; rifle → home; home → leave.
+- [ ] All five on → ASSEMBLE RIFLE (the highlight goes there) → reveal.
+- [ ] REPAIR → LB / RB choose a rifle, A repairs it → the rifle lies on the bench, the worst part pulsing in its wear colour. A on it → spares, X swaps. X on a part without cards → **Press A on a part to swap it**.
+- [ ] Mouse: clicking a card attaches it; touch: tapping works.
+
 ## RW2b — Five-part rifle, trigger, chalk diagram (2026-12-16) — 5 minutes
 Setup: Dev kit **+1 of each rifle part** twice; an Assembly Bench.
 - [ ] The Dev kit gives five parts, no Fire-Control Module. The Market no longer sells the module; an old module in your backpack sells for **150**.
