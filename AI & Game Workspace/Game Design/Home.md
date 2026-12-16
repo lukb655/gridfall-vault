@@ -42,6 +42,7 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] — how a change flows, which tool for which job, where things live (the rules themselves are the game repo's `CLAUDE.md`).
 - [[AI & Game Workspace/Rules & Standards/Development Quality Gates]] — status labels and checklists.
 - [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]] — Blender model pipeline.
+- [[AI & Game Workspace/AI Research & Training/Video Research - Game Design]] — **six YouTube transcripts on retention, loops, UI, monetization and fun**, checked against the vault: what's confirmed, new proposals, conflicts with locked rules, how to re-run it (2026-12-16).
 - [[AI & Game Workspace/References/Reference Library]] — visual direction, palette, design canvases and their PNG exports.
 
 ## Repos

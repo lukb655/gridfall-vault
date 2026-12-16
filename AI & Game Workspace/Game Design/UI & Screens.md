@@ -194,4 +194,6 @@ The §9 rule (no floating title, name decal on the model, aim at a part → one 
 2. **Export a PNG of the picked board into `References/Assets/UI/`** — agents can't open the canvas, only files.
 3. Build from `Theme.luau`; Luke playtests on PC and controller.
 
+Polish techniques to try inside the Stencil Plate kit (depth trick, edge highlight, shine mask, SVG icons, exports just under 1024 px, shop layout with the main item first): [[AI & Game Workspace/AI Research & Training/Video Research - Game Design]] §1 UI and §2 proposal 11 (*proposal*, 2026-12-16).
+
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/References/Reference Library]] · [[AI & Game Workspace/Game Design/Roadmap]]

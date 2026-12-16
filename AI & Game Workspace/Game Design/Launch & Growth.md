@@ -2,7 +2,7 @@
 title: Launch & Growth
 date: 2026-12-15
 tags: [plan, launch, marketing, analytics]
-aliases: [Marketing, Growth plan, First five minutes, Loaner rifle, Analytics]
+aliases: [Marketing, Growth plan, First five minutes, Loaner rifle, Analytics, Video research]
 ---
 
 # Launch & Growth
@@ -70,5 +70,14 @@ Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Ro
 - **Roles:** Fable designs, re-plans and audits; Opus builds one chunk per session; **Luke and real testers judge fun.** Claude can't feel fun — never let it grade the loop.
 - **Studio's built-in MCP server** (Assistant Settings › MCP Servers › quick connect for Claude Code) lets Claude read Output errors and screenshots after Luke's playtest. Code still lives in git via Script Sync.
 - **One style sheet for all art** (A+ Stencil Plate, Steel Town): Blender for models, Claude Design for UI, checked against it. Consistency is most of "not sloppy."
+
+## 7. Video research (2026-12-16) — *proposals*
+Six YouTube transcripts (Roblox Creators, MoseyTube77, SmartyRBX, Develuper) were checked against this page. Most of it backs what's here; the new parts are on [[AI & Game Workspace/AI Research & Training/Video Research - Game Design]] §2:
+- First shot within **60 s** (not 2 min) — tightens O1.
+- Show a Legendary Mk1 in Merv's garage on day 1 (something to aim for).
+- A daily reason to return without machining timers: daily featured work order *or* daily crate respawns.
+- Plan the **week-2 update** before launch; upload a **gameplay video** to the experience page; submit the **Standout** nomination; track the under-16 Kids and Select threshold (check in Creator Hub).
+- Co-play option C: Cells bonus while a friend is in the server + invite button.
+- Robux shop: a "+" by the Cells counter, add products one at a time, keep only if session time and D7 hold. Consumable ideas that keep "never sell quality, stats or rarity": finish applications, range ammo packs, order re-rolls. Selling Cells for Robux = Luke decides.
 
 Related: [[AI & Game Workspace/Game Design/Roadmap]] · [[Human Workspace/Current State & Next Steps]] · [[AI & Game Workspace/Game Design/Core Loop]] · [[AI & Game Workspace/Game Design/Progression & Campaign]]
