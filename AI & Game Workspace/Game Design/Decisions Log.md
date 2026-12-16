@@ -35,7 +35,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - Wave defense is a **teleport** to a different area of the game, or a **separate server** if needed (2026-10-18).
 - **Proof run as built (F7, 2026-12-15):** start = hold E / Y at the stand with a full magazine on the lane floor behind the line; a timed-out run still stamps (unfired = misses); a proof right after a proof replaces it (history stays short); the pay bonus is work orders only, multiplied on top of rarity.
 - **F8 as built (2026-12-15):** F8 split into F8a ammo, F8b repair rules + server, F8c bench repair view. Rifle Rounds = one backpack entry per round, 100 a slot, not sold back. A repair is one atomic swap on the server (pull-off is drawn only); refused while the rifle is drawn.
-- **Rework (Luke, 2026-12-15):** **sprint and crouch work with nothing in hand** (same keys and numbers as with the rifle; RW6) · **the rifle fires in third person** — drawing it no longer forces first person; hip fire works over the shoulder, aiming still goes to first-person sights (*proposal*; RW7) · **proof run, proof stamp and proof pay bonus removed** — stats are set by the machined parts; the proving yard is a firing range that pays Cells and / or Shop Rank (RW4 / RW5).
+- **Rework (Luke, 2026-12-15):** **sprint and crouch work with nothing in hand** (same keys and numbers as with the rifle; RW6) · **the rifle fires in third person** — drawing it no longer forces first person; hip fire works over the shoulder, aiming still goes to first-person sights (*proposal*; RW7) · **proof run, proof stamp and proof pay bonus removed** — stats are set by the machined parts; the proving yard is a firing range for testing a rifle and **rewards nothing for now** (RW4).
 
 ## Build order (2026-11-11)
 - **Re-ordered at Luke's request (Fable design pass): function → loop → feel → look.** 1 Close the loop (Assembly Bench, rifle, pay by quality, work orders) → 2 Fire it, minimum (proving yard, proof stamp) → 3 Give Cells a job (Shop Rank, chips, order tiers) → 4 Teach it + lay out the world → 5 Character and detail → 6 Publish → 7 After launch. [[AI & Game Workspace/Game Design/Roadmap]].
@@ -224,7 +224,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Was | Now | When |
 |---|---|---|
 | Hands-on assembly: slide / turn / snap, fit per slot, assembly score nudges rarity (D7a) | Pick a part from a list → ATTACH on a 2D outline; no fits; rarity = part rank | 2026-12-15 |
-| Proof run stamps a score on the rifle; proofed rifles pay up to +25 % (F7) | No proof; stats from the parts; the range pays Cells / Shop Rank | 2026-12-15 |
+| Proof run stamps a score on the rifle; proofed rifles pay up to +25 % (F7) | No proof; stats from the parts; the range is for testing only, no reward | 2026-12-15 |
 | Rifle drawn = first person; sprint / crouch only with a rifle out (WF, F5e) | Third-person hip fire, first person only when aiming; sprint / crouch any time | 2026-12-15 |
 | Look-at prompts on every machine; name decals, no floating title (LA1) | Floating name + proximity prompts (Open X, Chips Y) | 2026-12-15 |
 | Generator Start / Stop on the control panel (LA2c) | Generator runs whenever it has gas | 2026-12-15 |
