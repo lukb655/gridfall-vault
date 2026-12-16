@@ -193,6 +193,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - D6f print shapes · Bench Mill FBX recolour · A+ restyles L7 / L8 · sprites L6.
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
 - Sell-side stat card in the Market.
+- **Assembly Bench chalk board polish** (Luke 2026-12-16, after the RW2 playtest: "works, but very sloppy"): layout, chalk look and font, card design, cursor, spacing, the rifle drawing. Function is done; the look waits for Phase 5.
 - **Assembly Bench ASSEMBLE / REPAIR card logos** matching the theme (Luke 2026-12-15; RW2 ships plain cards).
 - **Custom-styled proximity prompt plate** (Luke 2026-12-15; RW9 uses Roblox's default prompt).
 - Build's phone buttons restyle (still Roblox's default buttons).
