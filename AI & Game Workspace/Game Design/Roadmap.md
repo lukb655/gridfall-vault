@@ -197,6 +197,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
 - Sell-side stat card in the Market.
 - **Assembly Bench chalk board polish** (Luke 2026-12-16, after the RW2 playtest: "works, but very sloppy"): chalk look and font, card design, cursor, spacing. (The overlapping rifle drawing was fixed in RW2b.) Function is done; the look waits for Phase 5.
+- **Crouch rework** (Luke 2026-12-16, after the RW6 playtest; "save for later"): gamepad crouch on **B** instead of the right-stick click (B is the rifle's AUTO / SEMI switch today: that needs a new button), and crouching **lowers the character model** (pose / hip height) instead of only dropping the camera in third person.
 - **Assembly Bench ASSEMBLE / REPAIR card logos** matching the theme (Luke 2026-12-15; RW2 ships plain cards).
 - **Custom-styled proximity prompt plate** (Luke 2026-12-15; RW9 uses Roblox's default prompt).
 - Build's phone buttons restyle (still Roblox's default buttons).
