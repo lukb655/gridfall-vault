@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-18 `61e2cfe` Leaving a machine view now faces you forward instead of at the floor
 - 2026-12-18 `ef027aa` First person always: camera lock, gloved viewmodel with held gun copy, wall-clip push-back
 - 2026-12-18 `ed73da8` New garage also starts with the Terminal placed, plus a one-time tip that machines can be moved any time
 - 2026-12-18 `77d13b7` New garage starts with Mill, Lathe and Bench placed; new saves no longer get Generator/E-Forge blueprints
