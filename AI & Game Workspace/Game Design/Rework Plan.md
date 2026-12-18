@@ -26,8 +26,18 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
    - **Fixing is a short hands-on minigame** (20–40 s on the roof: swap a cracked panel, reconnect wires) with good sounds, the same feel as the cleaning idea. No purchase needed.
    - The Generator stays a later upgrade for more power.
 
+## Chat 2 — gun feel (locked, Luke 2026-12-18)
+1. **First person always**: walking, in the shop and in fights. Third person is gone for the local player; others still see your body and third-person gun. Machines keep their own close-up camera views.
+2. **Realism "in between"**: **one-press animated reload** (replaces the staged mag out → in → bolt), **jams only on worn guns**, **keep Siege-style lean**, keep flying bullets with drop, AUTO / SEMI switch stays. Not a sim, better than plain Roblox.
+3. **Arms**: fixed shop gloves, **sleeves tinted to the player's shirt colour**.
+4. **Feel features (all four in):**
+   - **Bob, sway and tilt**: bob when walking / running (stronger running, none standing), sway on turning, slight tilt on strafing. Springs, scaled by deltaTime.
+   - **Punchy recoil + sounds**: camera kick plus a separate gun kick with recovery to centre (fixed base pattern + a little randomness), layered shot sounds, shell casings, a hit tick.
+   - **Inspect + idle**: an inspect key turns the gun to show off your custom parts; small idle fidgets.
+   - **Movement**: gun-down sprint, a short slide, crouch.
+5. Tech direction (research §3): a viewmodel (arms + gun copy) under the camera, aim-down-sights as a fast lerp between idle and aim offsets (~0.15–0.25 s), wall-clip fix by sliding the viewmodel back, server keeps ammo, damage and fire rate. Gun stats (recoil, handling, sway, aim time, weight) keep driving the numbers.
+
 ## Chats still to run
-2. Gun feel — first person only, viewmodel arms, ADS, recoil, bob, sounds.
 3. Attachments — slot list, first 10–15 attachments, unlock rules.
 4. UI look — keep or replace Stencil Plate; 3–5 reference screenshots.
 5. Tutorial — Merv's first 2 minutes beat by beat (short lines, arrows, first fun < 1 min).
