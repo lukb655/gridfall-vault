@@ -51,7 +51,7 @@ Rules that keep it cheap and stop rebuilds:
 - **D1 Drill Press** (D1a–g) ✅ · **D2 Item stat cards** ✅ · **D3 Item types, chip slots, Market rework** ✅ · **D4 E-Forge Round Stock + Round Die Chip** ✅ · **G1–G3 glyphs + button kit** ✅ · **D5 Lathe + Barrel Run** (D5a–d) ✅ built · **LA1–LA3b look-at prompts + chip boxes** ✅ built · **D6 FDM Printer** (D6a–d, D6e first pass) ✅ built.
 - What each one is and how it was tested: [[AI & Game Workspace/Game Design/Project Status]].
 
-## Phase 1 — Close the loop ← **now**
+## Phase 1 — Close the loop
 Goal: a fresh save can take an order, build a Mk1 rifle from bought scrap, get paid more for doing it well, and be offered another order. Ugly is fine. Design: [[AI & Game Workspace/Game Design/Core Loop]], [[AI & Game Workspace/Game Design/First Gun Spec]].
 
 - [x] **R0** C — *done 2026-11-12.* bring the game repo's `CLAUDE.md` in line with this page (5 lines): controller glyphs are round Xbox-style (not octagon); restyling happens in "Phase 5", not "Phase 4 L chunks"; add `Core Loop.md` (loop, pay, orders, rank, proof) to the one-page list; add rules 2 and 3 above (*Needs* and the Parking lot). No code.
@@ -124,6 +124,17 @@ Goal: receiver, barrel, stock and grip keep the shape the player cut, on the ben
 - [x] **CC6b** V — *done 2026-12-18 (picker blank line, cycle with W/S · Up/Down · D-pad up/down · tap; server checks the blank is the drawing's and owned; preview weight uses the blank's shift; Studio dev robots for T-07 / T-08; repair robot and empty slot accept Fast / Extended magazines; 368 tests).* blank choice in the Bench Mill drawing picker (client sends `blank` on load; server already validates and today defaults Polymer → Hardwood); client preview weight uses the blank's shift; dev robots for T-07 / T-08; dev repair robot and the empty magazine slot label also accept Fast / Extended magazines. *Needs: CC6a.*
 - [x] **CC7** R — *done 2026-12-18 (rifle weight = `PartShape.rifleWeight` of its parts now feeds the existing recoil / handling trade in play; orders take optional `weightClass` Light / Medium / Heavy, checked on deliver, shown in Mail; no order rows use it yet (CC6); 362 tests).* weight feeds `WeaponRules` (recoil and handling trade); work orders can carry a weight class. Tests. *Needs: CC3.*
 - [ ] **Luke:** run the Custom-Cut Parts test outline. Ask testers: "Show me your rifle. Why did you cut it that way?"
+
+## Phase R — Rework: make it playable (Luke 2026-12-18) ← **now**
+Goal: simple to play, lots of content, modern look and feel. Plan and decisions: [[AI & Game Workspace/Game Design/Rework Plan]]. Research: [[AI & Game Workspace/AI Research & Training/Rework Research — Gun Feel, Building, UI (2026-12)]]. Chunk id **R**. Luke lifts "function before detail" for this phase where a chat says so.
+
+- [x] **R1** S — design chat 1, the build path: Mill → Lathe → Bench; drilling inside the receiver drawing; blanks bought ready; power, E-Forge, Printer, chips, Drill Press become later shop upgrades; starter stock + grip + magazine; machines pre-placed. *done 2026-12-18.*
+- [ ] **R2** S — design chat 2, gun feel: first person only? viewmodel arms, ADS, recoil, bob, sounds. Luke present.
+- [ ] **R3** S — design chat 3, attachments: slot list, first 10–15 attachments, unlock rules. Luke present.
+- [ ] **R4** S — design chat 4, UI look: keep or replace Stencil Plate; reference screenshots. Luke present.
+- [ ] **R5** S — design chat 5, tutorial: Merv's first 2 minutes; Terminal as a screen. Luke present.
+- [ ] **R6** S — design chat 6, cleaning / maintenance minigame: in or parked. Luke present.
+- [ ] **R7** S — design chat 7, what waits for modeling; then split the build into chunks. Luke present.
 
 ## Phase 3 — Give Cells a job
 Goal: the "upgrade" step exists. A player always knows what they are saving for.

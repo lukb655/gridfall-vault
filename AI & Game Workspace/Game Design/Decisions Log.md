@@ -17,6 +17,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
 - **Setting:** Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout** (solar storm + MERIDIAN's grid failure); survivors, shops working together (2026-10-19; the same-day retro-futurism pass was reverted).
+- 2026-12-18 R1 (Luke): rework the game, don't split it. First-gun path = Mill → Lathe → Bench (drilling inside the receiver drawing; blanks bought ready). Generator / power, E-Forge, FDM Printer, chips and Drill Press leave the first-gun path and return as shop upgrades. New players get starter stock, grip and magazine and pre-placed Mill, Lathe and Bench, so the first own gun is a cut receiver + turned barrel (~5 min). [[AI & Game Workspace/Game Design/Rework Plan]].
 
 ## Combat
 - **PvP only when both players opt in** (2026-10-22; was No PvP): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.

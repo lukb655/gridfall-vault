@@ -7,6 +7,9 @@ aliases: [Phase D spec, Phase 1 spec, Mk1 rifle, Drill Press spec, Lathe spec, P
 
 # First Gun Spec (Roadmap Phase 1)
 
+> [!warning] Superseded in part (Luke 2026-12-18, R1)
+> The first-gun path is now **Mill → Lathe → Bench** with starter stock, grip and magazine and pre-placed machines. The other machines below return later as shop upgrades. See [[AI & Game Workspace/Game Design/Rework Plan]].
+
 The design source for Roadmap Phase 1 (chunks D1–D7): which parts make the **Mk1 rifle**, which machine makes each one, the saved ids, the item types, upgrade chips and the Act 1 contract chain. **Rewritten 2026-10-22** from Luke's approved plan ([[Human Workspace/GRIDFALL Roadmap]]). Still locked from 2026-10-20: every machine makes a sellable part, every part goes into the rifle, story lives in the contracts. **Everything marked *proposal* waits for Luke**; ids are proposals until the chunk that adds them (then they're permanent).
 
 ELI5: the first gun is a kit of big parts. Each new machine teaches you one or more parts. When you have them all, the Assembly Bench puts them together. The better you made each part, the better the rifle.
