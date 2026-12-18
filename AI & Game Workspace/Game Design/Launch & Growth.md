@@ -44,7 +44,7 @@ Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Ro
 
 *Locked (AN1, Luke 2026-12-18).* All logging goes through one new server module, `Server/Analytics` (AN2): every call wrapped in `pcall`, does nothing in Studio, never fired from the client. Names stay fixed once live (like saved ids).
 
-**Onboarding funnel** (`LogOnboardingFunnelStepEvent`, once per player). New saves only: the slot gets a saved `funnelStep` (last step logged); saves without it never log, so old players don't skew step 1.
+**Onboarding funnel** (`LogOnboardingFunnelStepEvent`, once per player). New saves only: the slot gets a saved `funnelStep` (the set of steps already logged, since steps can arrive out of order); saves without it never log, so old players don't skew step 1.
 
 | # | Step | Fired in |
 |---|---|---|

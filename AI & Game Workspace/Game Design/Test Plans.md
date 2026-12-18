@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## AN2 — Analytics build (2026-12-18) — 15 minutes
+Setup: a Studio Play session on a new save slot and an existing one, with the Output window open; then a live private-alpha server for the last check.
+- [ ] Output has **no errors** on Play.
+- [ ] Play and open a slot → no errors in Output; nothing logged in Studio.
+- [ ] Fire the loaner, clear the yard, smelt, cut/drill/turn, print, build rifles, deliver an order, buy and sell at the Market → no errors from any of them.
+- [ ] Server starts normally (`Main.legacy` requires `Analytics` without error).
+- [ ] Live server (alpha) → events show in Creator Hub analytics after about a day.
+
+---
+
 ## O3 — Merv's opening tutorial (2026-12-17) — 5 minutes
 Setup: a new (or wiped) save slot, plus an existing save from before O3; a stopwatch for the first-shot check.
 - [ ] Output has **no errors** on Play.
