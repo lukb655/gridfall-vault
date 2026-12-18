@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R8b — Garage starts pre-placed (2026-12-18) — 5 minutes
+Setup: Studio Play on a new slot, then rejoin the same slot, plus one old save.
+- [ ] Output has **no errors** on Play.
+- [ ] New slot, join → Mill, Lathe and Bench already standing in a row at the back; backpack has no blueprints except the Terminal one.
+- [ ] Rejoin the same slot → no duplicate machines.
+- [ ] Load an old save → its machines and blueprints unchanged.
+- [ ] Expected for now: Mill/Lathe show NO POWER on a new save (fixed by R15).
+
+---
+
 ## CC6b — Blank picker (2026-12-18) — 10 minutes
 Setup: Studio Play, Custom Work claimed, a Bench Mill and Assembly Bench placed.
 - [ ] Output has **no errors** on Play.
