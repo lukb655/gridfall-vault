@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## CC4 — Cut shapes shown (2026-12-18) — 15 minutes
+Setup: Studio Play, a Bench Mill placed, Machined Metal in the pack, an Assembly Bench and the other Mk1 parts.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel "Bench Mill robot: clean cut T-05 Custom Receiver (unlocks it)" → the billet shows a white core line and an orange outer line; the cutter feels like T-01's.
+- [ ] Collect the part, open its stat card → "WEIGHT n · LIGHT / MEDIUM / HEAVY".
+- [ ] Build a rifle with it at the Assembly Bench → the cut receiver shows in the tray and on the rifle, not squashed, with the trigger under it.
+- [ ] Hold the rifle → the same shape in hand.
+- [ ] A normal T-01 receiver still looks and scores exactly as before.
+
+---
+
 ## AN2 — Analytics build (2026-12-18) — 15 minutes
 Setup: a Studio Play session on a new save slot and an existing one, with the Output window open; then a live private-alpha server for the last check.
 - [ ] Output has **no errors** on Play.

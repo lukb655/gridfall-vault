@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-18 `c6ba85b` Custom-cut receivers: block model, 80-block fallback, weight on stat card, orange band line, T-05 speed scaling
 - 2026-12-18 `bc3c2f9` Custom Receiver drawing T-05: band cells count in Finish, finished parts save their shape and weight, drilling keeps them
 - 2026-12-18 `0831ef9` Add PartShape rules for custom-cut parts: save format, island drop, weight, block merging
 - 2026-12-18 `245d2af` Add Analytics module: onboarding funnel, economy and part/rifle events (live servers only)

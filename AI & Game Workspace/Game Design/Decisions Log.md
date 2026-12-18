@@ -110,6 +110,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - 2026-12-18 CC1 (Luke): custom-cut numbers locked before Gate 2 — Time 0 pts (Accuracy 45, Overcuts 35, Finish 20); Polymer Block 20 Cells −15 / Hardwood Blank 30 Cells +15 weight; order weight classes 0–33 / 34–66 / 67–100; grid 64 × 40; Fast (30, reload ×0.8) and Extended (40, ×1.2) magazines, no short one; T-05 receiver band 8, overcut 20, par 150; T-06 barrel radius 4–7 between exact ends; rifle weight = mean ×3/×3/×3/×1. [[AI & Game Workspace/Game Design/Custom-Cut Parts]] § 8b.
 - 2026-12-18 (Luke, after CC2): custom drawings stay at 64 × 40, not 96 × 60 (smooth cut 17 vs 25 blocks; sloppy 141 vs 226, over the 80 cap at both; CC4 picks the fallback).
 - 2026-12-18 CC3: the saved shape shows the part as cut — overcut nicks stay cut and uncleared waste stays on (up to the 10 % the undercut rule allows), so a sloppy part looks sloppy. Custom drawings are marked `customShape` (drill drawings already use `.` as air).
+- 2026-12-18 CC4: a cut part over the 80-block cap is rebuilt on a 2 × 2 coarser grid (repeat until it fits; core never lost). Cut parts keep their proportions (uniform scale on the stock mount).
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
