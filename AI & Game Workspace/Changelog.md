@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-18 `659820f` Mag out, mag in and bolt sounds rebuilt to match measured real AR-15 recordings (no boomy low end, short bright multi-click actions)
 - 2026-12-18 `add2f7d` Our own rifle sounds: synth script and 9 clips (shot crack and thump, mag out and in, bolt, dry click, jam, casing, hit tick), wired to new sound slots
 - 2026-12-18 `fd5eefc` Gun bob is now visible when walking and sprinting (bigger bob plus a small rock and roll)
 - 2026-12-18 `8533ad3` Gun feel: spring bob/sway/tilt, recoil kick with recovery, one-press animated reload, jams on worn guns, shot sounds, casings, hit tick
