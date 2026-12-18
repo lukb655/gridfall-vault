@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R11 — Movement and show-off (2026-12-18) — 15 minutes
+Setup: Studio Play with a rifle in the backpack, a wall or open floor to sprint across, and a second player or a still camera view for the fidget check.
+- [ ] Output has **no errors** on Play.
+- [ ] Sprint with the rifle out → it swings down and across with a bob, and takes 0.25 s to raise after you stop.
+- [ ] Sprint, then press C or click the right stick (or the CROUCH button on touch) → ~0.7 s slide burst, view drops low and rolls a little, rifle tilts, you end crouched.
+- [ ] Press slide again right away → nothing (1.8 s cooldown).
+- [ ] Slide without a rifle → drop and speed only.
+- [ ] Try firing or aiming mid-slide → no firing or aiming until the slide ends.
+- [ ] Hold T or View (Select) → rifle turns to show one side, flips to the other, holds; release → eases back smoothly.
+- [ ] Sprint or reload, then hold T or View → inspect is blocked.
+- [ ] Stand still with the rifle out for 8–12 s → a small nudge plays; any input cancels it.
+
 ## R10 — Gun feel (2026-12-18) — 15 minutes
 Setup: Studio Play with a rifle in the backpack (one Pristine, one Worn or Damaged), a dummy or prop, and a wall nearby.
 - [ ] Output has **no errors** on Play.
