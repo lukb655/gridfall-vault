@@ -19,7 +19,9 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ## R8b — Garage starts pre-placed (2026-12-18) — 5 minutes
 Setup: Studio Play on a new slot, then rejoin the same slot, plus one old save.
 - [ ] Output has **no errors** on Play.
-- [ ] New slot, join → Mill, Lathe and Bench already standing in a row at the back; backpack has no blueprints except the Terminal one.
+- [ ] New slot, join → Mill, Lathe, Bench and Terminal already standing in a row at the back; backpack has no machine blueprints.
+- [ ] A few seconds after joining a new slot → tip "Your machines are set up - move them any time: Inventory > Reorganize Shop" shows once (about 8 s); not on rejoin.
+- [ ] Walk to the pre-placed Terminal → its prompt opens the Terminal.
 - [ ] Rejoin the same slot → no duplicate machines.
 - [ ] Load an old save → its machines and blueprints unchanged.
 - [ ] Expected for now: Mill/Lathe show NO POWER on a new save (fixed by R15).
