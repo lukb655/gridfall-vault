@@ -134,7 +134,26 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R4** S — design chat 4, UI look: *done 2026-12-18 (clean dark + safety orange, rounded, Montserrat; Mill / Lathe picker Format → Part → Material on big centred cards; weapon classes as data, Handgun next; Terminal tabs + big cards; HUD standard + minimap).*
 - [x] **R5** S — design chat 5, tutorial: *done 2026-12-18 (loaner bottles → Mill receiver on leftover charge → one roof solar fix → Lathe barrel → Bench reveal + first shots; Merv ≤ 8 words, instant; drone + arrow + glowing trail).*
 - [x] **R6** S — design chat 6, cleaning: *done 2026-12-18 (in for launch at the Bench: 30–60 s pull off → scrub → snap back; restores wear + shine; cleaning jobs as paid work orders).*
-- [ ] **R7** S — design chat 7, what waits for modeling; then split the build into chunks. Luke present.
+- [x] **R7** S — design chat 7: *done 2026-12-18 (code first with grey-box placeholders, Blender models after, built by Claude through the Blender connection while Luke is at the laptop; 3-station path and first-person viewmodel go first).*
+
+**Build (code first, placeholder models; each chunk may split).** Plan: [[AI & Game Workspace/Game Design/Rework Plan]].
+- [ ] **R8** R+V — 3-station path: the Mill's receiver drawing outputs the drilled receiver (Drill Press step folded in); Metal Billet and Round Stock bought ready at the Terminal; new saves get starter Mk1 stock, grip and magazine; a new garage has Mill, Lathe and Bench pre-placed; Generator, E-Forge, Printer, chips and Drill Press leave the first path (kept in code, offered later as shop upgrades). Old saves keep what they own. *Split if needed.* *Needs: R1.*
+- [ ] **R9** V — first person always: camera locked to first person outside machine views; viewmodel under the camera (grey-box gloves, sleeves tinted to shirt colour) holding a copy of the held gun built by `PartModel`; ADS as a fast lerp between idle and aim offsets; wall-clip push-back; other players see the third-person gun. Replaces the over-the-shoulder camera (RW7). *Needs: R2.*
+- [ ] **R10** V — gun feel: springs for bob / sway / tilt (deltaTime-scaled); camera kick + gun kick with recovery (base pattern + a little random); one-press animated reload (replaces the staged reload); jams only on worn guns; layered shot sounds, shell casings, hit tick. Stats keep driving the numbers. *Needs: R9.*
+- [ ] **R11** V — movement and show-off: gun-down sprint, short slide, crouch; inspect key; idle fidgets. *Needs: R10.*
+- [ ] **R12** V — UI theme kit + HUD: dark translucent panels, rounded corners, white text, safety-orange accent, Montserrat, tweened hover / press with sounds (one kit module); HUD standard (hotbar, ammo + mode, Cells, objective line, minimap). *Needs: R4.*
+- [ ] **R13** R+V — Mill / Lathe picker Format → Part → Material: weapon classes as data (Rifle now), big centred cards with a step bar, locked cards say why, one START. *Needs: R8, R12.*
+- [ ] **R14** V — Terminal: tabs (Materials, Attachments, Upgrades, Orders, Sell), big item cards with 3D preview, pinned "next step" card. *Needs: R12.*
+- [ ] **R15** R+V — power: leftover charge runs the first receiver, then dies; roof solar fix minigame (20–40 s: swap the cracked panel, reconnect wires) with placeholder panels; Generator stays a later upgrade. *Needs: R8.*
+- [ ] **R16** V — onboarding: the 9 beats (loaner bottles → Mill → solar fix → Lathe → Bench reveal + first shots); Merv lines ≤ 8 words, instant, one at a time; drone flies ahead with an arrow over it and a glowing trail; HUD objective line; just-in-time hints afterwards; AN2 funnel steps re-mapped. *Needs: R13, R15.*
+- [ ] **R17** R+C+V — attachments: data rows (slot Optic / Muzzle / Magazine / Paint / Bottom, tier, stat plus / minus, weight, price, rank, sources); fit at the Bench; Terminal Attachments tab; first set (optics, muzzles, grips, laser, flashlight, bipod, paints) with grey-box models. *Split if needed.* *Needs: R3, R14.*
+- [ ] **R18** R+V — cleaning: Bench minigame (pull 3–4 parts → scrub to 100 % → snap back) restores wear and shine; cleaning jobs as paid work orders. *Needs: R6.*
+
+**Models (Blender, built by Claude through the Blender connection; Luke at the laptop to review and import).** Each swaps a placeholder by id, no code change.
+- [ ] **R19** — first-person gloves + sleeves (viewmodel arms). *Needs: R9.*
+- [ ] **R20** — Mk1 parts and the first attachments, stylized "machined metal + anodised colour", ~100–400 triangles a part, one colour atlas, clean mount points. *Needs: R17.*
+- [ ] **R21** — roof solar panels + broken panel, and Merv's drone. *Needs: R15, R16.*
+- [ ] **Luke:** play the rework start to finish on a fresh save: first own gun in about 5 minutes, and it feels good to shoot.
 
 ## Phase 3 — Give Cells a job
 Goal: the "upgrade" step exists. A player always knows what they are saving for.

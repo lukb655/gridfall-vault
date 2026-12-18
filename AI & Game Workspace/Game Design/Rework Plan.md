@@ -85,5 +85,7 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 5. Swapping parts at the Bench stays for customising. Cleaning replaces "swap a worn part" as the normal way to fix wear.
 6. Taught with a just-in-time hint the first time a gun gets dirty or a cleaning job is taken.
 
-## Chats still to run
-7. What waits for modeling.
+## Chat 7 — build order (locked, Luke 2026-12-18)
+1. **Code first** with grey-box placeholder models; Blender models swap in afterwards by id, with no code change.
+2. **Models are built by Claude through the Blender connection** while Luke is at the laptop to review and import, one model per chunk.
+3. **First up:** the 3-station path + starter (R8), then the first-person viewmodel (R9). Full chunk list: Roadmap Phase R (R8–R21).
