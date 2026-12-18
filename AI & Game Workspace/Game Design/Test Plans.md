@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## CC6a — Custom stock and grip, blanks, magazines (2026-12-18) — 20 minutes
+Setup: Studio Play on a save that has finished Hold the Line; a Bench Mill, FDM Printer, Assembly Bench placed.
+- [ ] Output has **no errors** on Play.
+- [ ] Open Mail → "Custom Work" arrives. Claim it → 1 Polymer Block + 1 Hardwood Blank; T-05–T-08 appear in the mill's drawing list.
+- [ ] Bench Mill, load T-07 or T-08 → uses the blank you have (both → Polymer). Clean cut → a stock or grip with a weight stat and a plastic or wood look.
+- [ ] Market → Materials lists Polymer Block (20) and Hardwood Blank (30).
+- [ ] Deliver 2 Mk1 Magazines for "Bigger Mags" → both new Print Files arrive. Print a Fast or Extended magazine, fit it at the Assembly Bench → 30 or 40 rounds, faster or slower reload.
+- [ ] "Light receiver" / "Heavy stock" orders show a Weight line in Mail and only accept a part of that class.
+
+---
+
 ## CC5 — Custom barrel on the Lathe (2026-12-18) — 10 minutes
 Setup: Studio Play, a Lathe placed, the other Mk1 parts and an Assembly Bench.
 - [ ] Output has **no errors** on Play.

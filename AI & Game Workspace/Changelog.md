@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-18 `3eeb02c` Add Custom Stock and Grip drawings, plastic and wood blanks, Fast and Extended magazines, and a Custom Work contract
 - 2026-12-18 `b1fdda2` Rifle weight now changes recoil and handling in play; work orders can require a weight class
 - 2026-12-18 `0fe421a` Lathe: custom barrel drawing T-06 with minimum and maximum radius, saved radii and cylinder model
 - 2026-12-18 `c6ba85b` Custom-cut receivers: block model, 80-block fallback, weight on stat card, orange band line, T-05 speed scaling

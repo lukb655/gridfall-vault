@@ -111,6 +111,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - 2026-12-18 (Luke, after CC2): custom drawings stay at 64 × 40, not 96 × 60 (smooth cut 17 vs 25 blocks; sloppy 141 vs 226, over the 80 cap at both; CC4 picks the fallback).
 - 2026-12-18 CC3: the saved shape shows the part as cut — overcut nicks stay cut and uncleared waste stays on (up to the 10 % the undercut rule allows), so a sloppy part looks sloppy. Custom drawings are marked `customShape` (drill drawings already use `.` as air).
 - 2026-12-18 CC4: a cut part over the 80-block cap is rebuilt on a 2 × 2 coarser grid (repeat until it fits; core never lost). Cut parts keep their proportions (uniform scale on the stock mount).
+- 2026-12-18 CC6a: custom drawings T-05–T-08 unlock with a new `CustomWork` contract after Hold the Line (gives 1 Polymer + 1 Hardwood); Fast / Extended magazine Print Files come from `BiggerMags` (deliver 2 Mk1 Magazines). Blanks sell for 8 / 12. Grip and Stock Print Files stay in Act 1 (`ActOneBarrelRun`), since Printed Furniture needs them before Custom Work.
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
