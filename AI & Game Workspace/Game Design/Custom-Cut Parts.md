@@ -13,7 +13,7 @@ Design pass 2026-11-12 (Fable, chat with Luke). Design only, no code. Extends th
 > The player decides the outside shape of the part. Two lines on the stock: cut inside the inner one and you damage the part, leave metal outside the outer one and it is too big. Everything between them is yours. The shape you cut is the shape on the bench, on the rifle and in your hands.
 
 > [!warning] Status
-> **§1 is locked (Luke 2026-11-12).** §2 to §7 are the design that follows from it, with starting numbers (*TBD*). **§8: Luke answered all six proposals the same evening.** One question is left for CC1: whether Time keeps its 10 points (§3). Nothing in §9 is built until its *Needs* are met.
+> **§1 is locked (Luke 2026-11-12).** §2 to §7 are the design that follows from it, with starting numbers (*TBD*). **§8: Luke answered all six proposals the same evening.** **CC1 locked the open numbers (Luke 2026-12-18), see §8b.** Nothing in §9 is built until its *Needs* are met.
 > Not verified this session: the game code was not read, only the vault. Part counts and string sizes below are estimates until chunk CC2 measures them.
 
 ---
@@ -77,14 +77,14 @@ The mill's four scores stay. Only what they count changes.
 
 | Score | Points | Custom-cut rule | Change from today |
 |---|---|---|---|
-| Accuracy | 40 | Waste cells cleared. Under 90 % at Finish = Scrapped (the undercut rule). | None. "Cut zone cleared" already means this. |
-| Overcuts | 25 | Core cells cut. Reaching the drawing's limit ruins the part at once. | None. |
-| Finish | 25 | Clean cells ÷ **all** cells cut (waste + band). Feeding too fast = rough = chatter. | Band cells now count. |
-| Time | 10 | Par per drawing. | None. |
+| Accuracy | 45 (CC1) | Waste cells cleared. Under 90 % at Finish = Scrapped (the undercut rule). | None. "Cut zone cleared" already means this. |
+| Overcuts | 35 (CC1) | Core cells cut. Reaching the drawing's limit ruins the part at once. | None. |
+| Finish | 20 (CC1) | Clean cells ÷ **all** cells cut (waste + band). Feeding too fast = rough = chatter. | Band cells now count. |
+| Time | 0 (CC1) | Par per drawing, shown as a best time only. | Scores nothing on custom drawings (CC1). |
 
 - Rarity bands and "Legendary needs zero overcuts" stay as they are.
 - **The shape itself never moves the score (locked).** A fat part and a slim part cut equally well get the same rarity. Style is free; rarity is skill.
-- **Open for CC1: Time.** Luke named chatter, overcuts and undercuts as what defines rarity. Time still carries 10 points today. Keep it, or move its 10 points to the other three?
+- **Time (CC1, locked 2026-12-18):** Time scores nothing on custom drawings; its 10 points and 5 of Finish's go to Accuracy (+5) and Overcuts (+10). Rarity = chatter + overcuts + undercuts.
 - **Chatter shows on the part.** v1: the finished part's material follows its Finish score (bright and smooth at high, dull at low). Per-cell chatter marks on the walls are a Parking lot item.
 
 > [!caution] Known risk: the lazy fat part
@@ -187,6 +187,20 @@ ELI5: smaller graph-paper squares draw smoother curves, but every extra step in 
 | P4 | Custom drawings use the 64 × 40 grid. | **Yes, finer than today** (2026-11-12); 64 × 40 to start, 96 × 60 tested in CC2. |
 | P5 | Work orders may ask for a weight class ("light receiver"). | **Yes** (2026-11-12). One optional field on the order shape. |
 | P6 | Build order: finish Phase 1 as planned, then Phase 1b (below) **before** Phase 2, because F1 and F4a define the stats and the held rifle and should be built once. | **No** (2026-11-12): build the held rifle first, then edit it. Custom-cut is **Phase 2b**, after Gate 2. |
+
+## 8b. CC1 locked (Luke, 2026-12-18)
+Done before Gate 2 at Luke's call (the game isn't ready for testers yet).
+
+1. **Time:** 0 points on custom drawings. Accuracy 45 · Overcuts 35 · Finish 20. Par still shown as a best time.
+2. **Blanks:** **Polymer Block** `PolymerBlock`, 20 Cells, weight −15 · **Hardwood Blank** `HardwoodBlank`, 30 Cells, weight +15 · metal 0. Clamp 0–100.
+3. **Weight classes (orders):** Light 0–33 · Medium 34–66 · Heavy 67–100, checked against the delivered part's weight.
+4. **Grid:** 64 × 40 at 0.05 studs for every custom drawing. 96 × 60 only if CC2 shows typical shapes stay under the 80-block cap.
+5. **Extra magazines** (Print Files from contracts): **Mk1 Fast Magazine** 30 rounds, reload ×0.8 · **Mk1 Extended Magazine** 40 rounds, reload ×1.2. No short magazine (Luke). Each magazine row gets capacity + reload multiplier (code in CC6).
+6. **Drawings:**
+   - **T-05 Custom Receiver** (Bench Mill, Metal Billet): 64 × 40; core = T-01's outline at 2× (all mounts unchanged); band 8 cells (0.4 studs); overcut limit 20; minCleared 0.90; par 150 s. Grid generated in CC3 from T-01, not hand-drawn.
+   - **T-06 Custom Barrel** (Lathe, Round Stock): 40 slices; 1–4 exact radius 7 (seat), 37–40 exact radius 5 (muzzle); 5–36 min radius 4, max 7; overcut limit 8; minCleared 0.90; par 60 s.
+   - **T-07 stock, T-08 grip:** same band and limits, drawn in CC6.
+7. **Weight in the stat table:** rifle weight = weighted mean of parts (receiver ×3, barrel ×3, stock ×3, grip ×1); parts with no shape count as 50; ±10 Recoil / Handling at the ends (`WeaponConfig.weight = { neutral = 50, swing = 10 }`).
 
 ---
 
