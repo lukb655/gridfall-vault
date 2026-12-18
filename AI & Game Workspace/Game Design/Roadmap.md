@@ -137,14 +137,15 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R7** S — design chat 7: *done 2026-12-18 (code first with grey-box placeholders, Blender models after, built by Claude through the Blender connection while Luke is at the laptop; 3-station path and first-person viewmodel go first).*
 
 **Build (code first, placeholder models; each chunk may split).** Plan: [[AI & Game Workspace/Game Design/Rework Plan]].
-- [ ] **R8** R+V — 3-station path: the Mill's receiver drawing outputs the drilled receiver (Drill Press step folded in); Metal Billet and Round Stock bought ready at the Terminal; new saves get starter Mk1 stock, grip and magazine; a new garage has Mill, Lathe and Bench pre-placed; Generator, E-Forge, Printer, chips and Drill Press leave the first path (kept in code, offered later as shop upgrades). Old saves keep what they own. *Split if needed.* *Needs: R1.*
+- [x] **R8a** R — *done 2026-12-18.* 3-station rules + starter: the Mill's Mk1 receiver drawing outputs the drilled receiver (Drill Press step folded in; Drill Press drawing kept for later); Metal Billet and Round Stock both bought ready at the Terminal; new saves get one starter Mk1 stock, grip and magazine (once, flag saved; old saves untouched). *Split from R8 2026-12-18.* *Needs: R1.*
+- [ ] **R8b** V — new garage has Mill, Lathe and Bench pre-placed; new saves stop getting the Generator / E-Forge blueprints; Generator, E-Forge, Printer, chips and Drill Press leave the first path (kept in code, offered later as shop upgrades). Old saves keep what they own. *Needs: R8a.*
 - [ ] **R9** V — first person always: camera locked to first person outside machine views; viewmodel under the camera (grey-box gloves, sleeves tinted to shirt colour) holding a copy of the held gun built by `PartModel`; ADS as a fast lerp between idle and aim offsets; wall-clip push-back; other players see the third-person gun. Replaces the over-the-shoulder camera (RW7). *Needs: R2.*
 - [ ] **R10** V — gun feel: springs for bob / sway / tilt (deltaTime-scaled); camera kick + gun kick with recovery (base pattern + a little random); one-press animated reload (replaces the staged reload); jams only on worn guns; layered shot sounds, shell casings, hit tick. Stats keep driving the numbers. *Needs: R9.*
 - [ ] **R11** V — movement and show-off: gun-down sprint, short slide, crouch; inspect key; idle fidgets. *Needs: R10.*
 - [ ] **R12** V — UI theme kit + HUD: dark translucent panels, rounded corners, white text, safety-orange accent, Montserrat, tweened hover / press with sounds (one kit module); HUD standard (hotbar, ammo + mode, Cells, objective line, minimap). *Needs: R4.*
-- [ ] **R13** R+V — Mill / Lathe picker Format → Part → Material: weapon classes as data (Rifle now), big centred cards with a step bar, locked cards say why, one START. *Needs: R8, R12.*
+- [ ] **R13** R+V — Mill / Lathe picker Format → Part → Material: weapon classes as data (Rifle now), big centred cards with a step bar, locked cards say why, one START. *Needs: R8b, R12.*
 - [ ] **R14** V — Terminal: tabs (Materials, Attachments, Upgrades, Orders, Sell), big item cards with 3D preview, pinned "next step" card. *Needs: R12.*
-- [ ] **R15** R+V — power: leftover charge runs the first receiver, then dies; roof solar fix minigame (20–40 s: swap the cracked panel, reconnect wires) with placeholder panels; Generator stays a later upgrade. *Needs: R8.*
+- [ ] **R15** R+V — power: leftover charge runs the first receiver, then dies; roof solar fix minigame (20–40 s: swap the cracked panel, reconnect wires) with placeholder panels; Generator stays a later upgrade. *Needs: R8b.*
 - [ ] **R16** V — onboarding: the 9 beats (loaner bottles → Mill → solar fix → Lathe → Bench reveal + first shots); Merv lines ≤ 8 words, instant, one at a time; drone flies ahead with an arrow over it and a glowing trail; HUD objective line; just-in-time hints afterwards; AN2 funnel steps re-mapped. *Needs: R13, R15.*
 - [ ] **R17** R+C+V — attachments: data rows (slot Optic / Muzzle / Magazine / Paint / Bottom, tier, stat plus / minus, weight, price, rank, sources); fit at the Bench; Terminal Attachments tab; first set (optics, muzzles, grips, laser, flashlight, bipod, paints) with grey-box models. *Split if needed.* *Needs: R3, R14.*
 - [ ] **R18** R+V — cleaning: Bench minigame (pull 3–4 parts → scrub to 100 % → snap back) restores wear and shine; cleaning jobs as paid work orders. *Needs: R6.*
@@ -222,6 +223,7 @@ Goal: nothing looks or sounds like a placeholder. This is where everything in th
 
 ## Parking lot (detail waiting for Phase 5)
 Add a line here instead of building early. Luke can pull any line forward by saying "do it now".
+- Analytics funnel step 6 (FirstReceiverDrilled) only logs from the Drill Press, which is off the path since R8a — re-map in R16 with the AN2 funnel steps.
 - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
 - Real 3D models in the Market's spinning view (code-built stand-ins today).
 - Handguard part with rail types (Slim / Bottom / Side / Full) and side rail spots for side lights and canted optics (R3, parked 2026-12-18).
