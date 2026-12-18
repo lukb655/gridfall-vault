@@ -19,7 +19,12 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 3. **Starter parts:** a new player gets a ready-made stock, grip and magazine. **The first own gun needs only a cut receiver + a turned barrel (~5 min).** Cutting your own stock and grip is the next goal.
 4. **Pre-placed machines:** a new player's garage already has the Mill, Lathe and Bench. Buying and placing machines comes back with shop expansion.
 
-Still open from chat 1 (settle in chat 5 or the build chunk): the Terminal becomes a screen (phone / menu) rather than a station to walk to; whether power exists at all before the Generator upgrade (proposal: no).
+**Follow-ups (Luke 2026-12-18):**
+5. **The Terminal stays a station** you walk to for buying (Market, blanks, attachments). Its screens get reworked to be easier to use and find things (chat 4, UI).
+6. **Power stays and is part of the opening:** the garage has **solar panels on the roof**, broken at the start. One of the first things a player does is **fix them** to get a little power for the machines.
+   - Order: join → **fix the solar panels** → cut the receiver → turn the barrel → **first own gun fired** → **the power system breaks** → fix it again → cut your own stock and grip.
+   - **Fixing is a short hands-on minigame** (20–40 s on the roof: swap a cracked panel, reconnect wires) with good sounds, the same feel as the cleaning idea. No purchase needed.
+   - The Generator stays a later upgrade for more power.
 
 ## Chats still to run
 2. Gun feel — first person only, viewmodel arms, ADS, recoil, bob, sounds.

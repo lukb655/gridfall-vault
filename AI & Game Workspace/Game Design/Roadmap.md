@@ -128,11 +128,11 @@ Goal: receiver, barrel, stock and grip keep the shape the player cut, on the ben
 ## Phase R — Rework: make it playable (Luke 2026-12-18) ← **now**
 Goal: simple to play, lots of content, modern look and feel. Plan and decisions: [[AI & Game Workspace/Game Design/Rework Plan]]. Research: [[AI & Game Workspace/AI Research & Training/Rework Research — Gun Feel, Building, UI (2026-12)]]. Chunk id **R**. Luke lifts "function before detail" for this phase where a chat says so.
 
-- [x] **R1** S — design chat 1, the build path: Mill → Lathe → Bench; drilling inside the receiver drawing; blanks bought ready; power, E-Forge, Printer, chips, Drill Press become later shop upgrades; starter stock + grip + magazine; machines pre-placed. *done 2026-12-18.*
+- [x] **R1** S — design chat 1, the build path: Mill → Lathe → Bench; drilling inside the receiver drawing; blanks bought ready; power, E-Forge, Printer, chips, Drill Press become later shop upgrades; starter stock + grip + magazine; machines pre-placed; Terminal stays a station; roof solar fix at the start and again after the first gun. *done 2026-12-18.*
 - [ ] **R2** S — design chat 2, gun feel: first person only? viewmodel arms, ADS, recoil, bob, sounds. Luke present.
 - [ ] **R3** S — design chat 3, attachments: slot list, first 10–15 attachments, unlock rules. Luke present.
 - [ ] **R4** S — design chat 4, UI look: keep or replace Stencil Plate; reference screenshots. Luke present.
-- [ ] **R5** S — design chat 5, tutorial: Merv's first 2 minutes; Terminal as a screen. Luke present.
+- [ ] **R5** S — design chat 5, tutorial: Merv's first 2 minutes, including the solar fix and the power break. Luke present.
 - [ ] **R6** S — design chat 6, cleaning / maintenance minigame: in or parked. Luke present.
 - [ ] **R7** S — design chat 7, what waits for modeling; then split the build into chunks. Luke present.
 
