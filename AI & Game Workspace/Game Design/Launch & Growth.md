@@ -42,9 +42,42 @@ Locked (Luke, 2026-12-15): new players get a loaner Mk1 early in Merv's tutorial
 ## 4. Analytics — see where players quit (Roadmap AN1–AN2)
 Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Roblox's `AnalyticsService` has onboarding funnel, economy and custom events; results show on the Creator Dashboard. They come from **live servers** (private alpha and later), not Studio playtests.
 
-*Proposed onboarding funnel (AN1 locks it, once per player):* 1 joined · 2 first loaner shot · 3 loaner plate hit · 4 first billet smelted · 5 first receiver cut · 6 first receiver drilled · 7 first barrel · 8 first printed part · 9 first own rifle · 10 first own rifle that beats Common · 11 first work order delivered · 12 second own rifle.
+*AN1 draft (2026-12-18) — awaiting Luke's review.* All logging goes through one new server module, `Server/Analytics` (AN2): every call wrapped in `pcall`, does nothing in Studio, never fired from the client. Names stay fixed once live (like saved ids).
 
-*Also proposed:* economy events (Cells in/out by source: orders, sales, Market buys, ammo) and a few custom events (part rarity per machine, minutes per part, rifles built per session).
+**Onboarding funnel** (`LogOnboardingFunnelStepEvent`, once per player). New saves only: the slot gets a saved `funnelStep` (last step logged); saves without it never log, so old players don't skew step 1.
+
+| # | Step | Fired in |
+|---|---|---|
+| 1 | Joined | `Main.legacy` — after the slot loads and the starter/loaner grant runs |
+| 2 | First loaner shot | `WeaponService` `onFire` — held rifle is `LoanerMk1` |
+| 3 | Yard cleared (3 bottles + plate) | `TutorialService.noteHit` — when the yard step completes |
+| 4 | First billet smelted | `MachineService` — Furnace job unloaded |
+| 5 | First receiver cut | `MachiningService` `grant` — Mill |
+| 6 | First receiver drilled | `MachiningService` `grant` — Drill Press |
+| 7 | First barrel | `MachiningService` `grant` — Lathe |
+| 8 | First printed part | `MachineService` — Printer job unloaded |
+| 9 | First own rifle | `AssemblyService` `finish` |
+| 10 | First own rifle above Common | `AssemblyService` `finish` — rarity beats Common |
+| 11 | First work order delivered | `TerminalService` `economyAction` — deliver |
+| 12 | Second own rifle | `AssemblyService` `finish` — rifles built = 2 |
+
+Steps can arrive out of order (e.g. print before smelt); each logs the first time it happens.
+
+**Economy events** (`LogEconomyEvent`, currency `Cells`, ending balance = `data.cells`). One spot: `TerminalService` `economyAction` already sees each receipt's Cells.
+
+| Flow | Source / sink | Transaction type | Item SKU |
+|---|---|---|---|
+| In | Work order / contract delivered or claimed | Gameplay | order or contract id |
+| In | Market sale | Shop | item id |
+| In | Starter grant (`MachineService.giveStarter`) | Onboarding | `Starter` |
+| Out | Market buy (ammo, filament, stock…) | Shop | offer id |
+
+Dev-tool Cells (`DevTools`) are never logged.
+
+**Custom events** (`LogCustomEvent`, at most 3 low-variety fields each):
+- `PartMade` — value = seconds on the machine; fields: machine, rarity. Fired with steps 4–8's code, every time. Answers "part rarity per machine" and "minutes per part".
+- `PartRuined` — value 1; field: machine. Fired in `MachiningService` `endRuined`. Shows which machine beats players.
+- `RifleBuilt` — value = rifles built this session; field: rarity. Fired in `AssemblyService` `finish`.
 
 **Watch at alpha:** the step with the biggest drop is the next thing to fix. Step 12 (second rifle) is Gate 1's question answered by numbers.
 
