@@ -22,7 +22,7 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 **Follow-ups (Luke 2026-12-18):**
 5. **The Terminal stays a station** you walk to for buying (Market, blanks, attachments). Its screens get reworked to be easier to use and find things (chat 4, UI).
 6. **Power stays and is part of the opening:** the garage has **solar panels on the roof**, broken at the start. One of the first things a player does is **fix them** to get a little power for the machines.
-   - Order: join → **fix the solar panels** → cut the receiver → turn the barrel → **first own gun fired** → **the power system breaks** → fix it again → cut your own stock and grip.
+   - ~~Order: fix solar first, break again after the first gun~~ — **changed in chat 5:** one fix only, after the first receiver (see chat 5).
    - **Fixing is a short hands-on minigame** (20–40 s on the roof: swap a cracked panel, reconnect wires) with good sounds, the same feel as the cleaning idea. No purchase needed.
    - The Generator stays a later upgrade for more power.
 
@@ -54,7 +54,29 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 4. **Terminal: tabs + big item cards.** Tabs: Materials, Attachments, Upgrades, Orders, Sell. Big cards with a 3D preview, price and BUY. A **"needed for your next step"** card is pinned first.
 5. **HUD: standard.** Always-visible hotbar, ammo + fire mode, Cells, objective line, and a minimap.
 
+## Chat 5 — tutorial, Merv's first minutes (locked, Luke 2026-12-18)
+**Rules for Merv:** lines of **8 words or fewer**, appear **instantly** (type-on ≤ 0.3 s), **one line at a time**, auto-hide when the player acts. Never more than one line before the player does something.
+
+**Guidance:** **Merv's drone flies to the next spot**, a **bouncing arrow over his head**, and a **glowing orange trail** on the floor to follow him. The HUD objective line repeats the step.
+
+**Beat by beat (target: first own gun ≈ 5 min):**
+| # | Beat | Merv (example lines) |
+|---|---|---|
+| 1 | Spawn holding the **loaner**; 3 bottles right in front. Shoot them. | "Grab that. Shoot the bottles." |
+| 2 | Drone flies to the **Mill**; trail on the floor. | "Nice. Now build your own." |
+| 3 | Mill picker: Format **Rifle** → **Receiver** → **Metal Billet** → START. Machines run on **leftover charge**. | "Rifle. Receiver. Metal. Go." |
+| 4 | Cut the receiver (the cut is the fun; hints only if stuck, timed). | "Stay on the line." |
+| 5 | Receiver done → the **charge dies**, lights flicker off. Drone flies to the roof ladder. | "Out of juice. Roof. Now." |
+| 6 | **Solar fix** minigame (20–40 s: swap the cracked panel, reconnect wires). Machines hum back on. | "Swap the cracked one." |
+| 7 | Drone to the **Lathe**: Format Rifle → Barrel → Round Stock → turn it. | "Barrel next. Lathe." |
+| 8 | Drone to the **Bench**: starter stock, grip, magazine already there; attach all → ASSEMBLE. | "Put it together." |
+| 9 | **Big moment:** reveal spin, stat card "YOUR FIRST GUN", sparks + a sting; the gun lands in your hands; targets pop up; each hit flashes. Onboarding ends here. | "That's yours. Show me." |
+
+- **One power fix only** (after the receiver). No second break; the **Generator** upgrade later adds more power.
+- The **proving yard** stays as the place to test guns; the old bottles-and-plate yard step and the long Merv intro are replaced by beat 1.
+- After beat 9, contextual (just-in-time) hints teach the rest: cutting your own stock and grip, the Terminal, orders, attachments — each the first time the player meets it.
+- The AN2 funnel steps get re-mapped to these beats in the build chunk.
+
 ## Chats still to run
-5. Tutorial — Merv's first 2 minutes beat by beat (short lines, arrows, first fun < 1 min).
 6. Cleaning / maintenance minigame — in or parked.
 7. What waits for modeling.
