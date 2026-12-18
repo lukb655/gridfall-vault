@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R10 — Gun feel (2026-12-18) — 15 minutes
+Setup: Studio Play with a rifle in the backpack (one Pristine, one Worn or Damaged), a dummy or prop, and a wall nearby.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk, sprint, stand still → bob subtle walking, bigger sprinting, none standing.
+- [ ] Turn and strafe → gun lags on turns (sideways, not up/down) and rolls slightly on strafe.
+- [ ] Fire a burst → camera climbs with a side wobble, gun kicks back and settles, crack + thump, a casing flies out.
+- [ ] Press R (pad X) once with a part-empty mag → gun dips, mag + bolt sounds, mag is full; can't fire during it.
+- [ ] Pristine rifle → never jams.
+- [ ] Worn / Damaged rifle, keep firing → jams (clunk); R clears it with a short tug and loses a round.
+- [ ] Shoot a dummy or prop → hit tick; a wall → none.
+- [ ] Empty mag, pull trigger → dry click.
+
 ## R9 — First-person viewmodel (2026-12-18) — 10 minutes
 Setup: Studio Play on a slot with a rifle in the backpack; a second player for the last check.
 - [ ] Output has **no errors** on Play.
