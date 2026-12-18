@@ -77,6 +77,13 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 - After beat 9, contextual (just-in-time) hints teach the rest: cutting your own stock and grip, the Terminal, orders, attachments — each the first time the player meets it.
 - The AN2 funnel steps get re-mapped to these beats in the build chunk.
 
+## Chat 6 — cleaning (locked, Luke 2026-12-18)
+1. **In for launch, both uses:** clean **your own guns** to restore wear, and take **cleaning jobs** for Cells.
+2. **Short and tactile (30–60 s), at the Bench** (no new station): pull 3–4 big parts off in order → **scrub each** (drag, or hold on controller) until it shines, with a **% bar** → snap them back on. Strong sounds for every step.
+3. **A clean gun gives:** **wear restored** (so no jams, since jams only happen on worn guns), and **shine on the model** (worn = dull and dirty, clean = fresh).
+4. **Cleaning jobs:** customers' dirty guns arrive as **work orders** (Terminal › Orders). Clean at the Bench, deliver, get paid. A second money loop beside cutting parts.
+5. Swapping parts at the Bench stays for customising. Cleaning replaces "swap a worn part" as the normal way to fix wear.
+6. Taught with a just-in-time hint the first time a gun gets dirty or a cleaning job is taken.
+
 ## Chats still to run
-6. Cleaning / maintenance minigame — in or parked.
 7. What waits for modeling.

@@ -133,7 +133,7 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R3** S — design chat 3, attachments: *done 2026-12-18 (Optic, Muzzle, Magazine, Paint + one Bottom spot (grips, bipod, laser, light); side spots later as upgrades; no handguard for now; tiers with trade-offs; any fits any; Terminal, Printer, raid drops).*
 - [x] **R4** S — design chat 4, UI look: *done 2026-12-18 (clean dark + safety orange, rounded, Montserrat; Mill / Lathe picker Format → Part → Material on big centred cards; weapon classes as data, Handgun next; Terminal tabs + big cards; HUD standard + minimap).*
 - [x] **R5** S — design chat 5, tutorial: *done 2026-12-18 (loaner bottles → Mill receiver on leftover charge → one roof solar fix → Lathe barrel → Bench reveal + first shots; Merv ≤ 8 words, instant; drone + arrow + glowing trail).*
-- [ ] **R6** S — design chat 6, cleaning / maintenance minigame: in or parked. Luke present.
+- [x] **R6** S — design chat 6, cleaning: *done 2026-12-18 (in for launch at the Bench: 30–60 s pull off → scrub → snap back; restores wear + shine; cleaning jobs as paid work orders).*
 - [ ] **R7** S — design chat 7, what waits for modeling; then split the build into chunks. Luke present.
 
 ## Phase 3 — Give Cells a job
