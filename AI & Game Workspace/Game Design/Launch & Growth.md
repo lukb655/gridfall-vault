@@ -30,18 +30,19 @@ ELI5: a good Roblox game has to do three things — make a stranger click it, ma
 
 Locked (Luke, 2026-12-15): new players get a loaner Mk1 early in Merv's tutorial and shoot it before touching a machine.
 
-*Proposals for O1 (Luke answers):*
-- **Item:** `LoanerMk1`, "Merv's Loaner" — a Mk1 built from fixed Common parts, **Worn** durability, visibly beat-up (code-built, same `PartModel.rifle` as a real rifle).
+**O1 spec (Luke, 2026-12-17):**
+- **Item:** `LoanerMk1`, "Merv's Loaner" — a Mk1 built from fixed Common parts, **Worn** durability, visibly beat-up (code-built, same `PartModel.rifle` as a real rifle). Rifle rarity **Common**.
 - **When:** right after Merv's greeting, before the first machine. Merv puts it in hotbar slot 1 with 2 magazines of Rifle Rounds (free, given once).
-- **Where:** Merv guides the player to the proving yard: shoot 3 bottles, then one proof run. The loaner's proof score becomes the **"beat this" number** shown on the stat card of every rifle the player builds later.
-- **Rules:** can't be sold, delivered to orders, repaired or taken apart. Merv takes it back when the player finishes their first own rifle ("you don't need my junk anymore") — *or* it stays as a keepsake (Luke picks).
+- **Where:** Merv guides the player to the proving yard: shoot **3 bottles, then the steel plate**; Merv: "build one better than this" → the first Bench Mill step. No proof run (removed in RW4).
+- **"Beat this" = rarity.** The stat card of every rifle the player builds shows **"beat this: Common"**; it lights up (beaten) once that rifle is Uncommon or better.
+- **Rules:** can't be sold, delivered to orders, repaired or taken apart. **Kept as a keepsake** — Merv never takes it back; the rules stay on it forever.
 - **New saves only.** Existing saves skip it (they already have the loop).
 - **Act 1 (L1) keeps this opening** and maps the rest of the tutorial after it.
 
 ## 4. Analytics — see where players quit (Roadmap AN1–AN2)
 Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Roblox's `AnalyticsService` has onboarding funnel, economy and custom events; results show on the Creator Dashboard. They come from **live servers** (private alpha and later), not Studio playtests.
 
-*Proposed onboarding funnel (AN1 locks it, once per player):* 1 joined · 2 first loaner shot · 3 loaner proof done · 4 first billet smelted · 5 first receiver cut · 6 first receiver drilled · 7 first barrel · 8 first printed part · 9 first own rifle · 10 first proof stamp on own rifle · 11 first work order delivered · 12 second own rifle.
+*Proposed onboarding funnel (AN1 locks it, once per player):* 1 joined · 2 first loaner shot · 3 loaner plate hit · 4 first billet smelted · 5 first receiver cut · 6 first receiver drilled · 7 first barrel · 8 first printed part · 9 first own rifle · 10 first own rifle that beats Common · 11 first work order delivered · 12 second own rifle.
 
 *Also proposed:* economy events (Cells in/out by source: orders, sales, Market buys, ammo) and a few custom events (part rarity per machine, minutes per part, rifles built per session).
 
