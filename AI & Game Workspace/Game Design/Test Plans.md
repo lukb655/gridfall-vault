@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## CC5 — Custom barrel on the Lathe (2026-12-18) — 10 minutes
+Setup: Studio Play, a Lathe placed, the other Mk1 parts and an Assembly Bench.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev kit "+2 Round Stock", then "Lathe robot: clean turn T-06 Custom Barrel (unlocks it)" → the robot turns it and a Mk1 Barrel lands in the backpack.
+- [ ] Open the T-06 job by hand → an orange outer line sits above the core line; slices 1–4 and 37–40 have both lines together.
+- [ ] Turn slices 5–36 down to radius 6, Finish → no overcut. Cut any slice below 4 → OVER, counts as an overcut.
+- [ ] Inspect the finished barrel and a rifle built with it → a stack of cylinders about as thick as the stock barrel; stat card weight 0–100. A stock T-04 barrel is still the plain cylinder.
+
+---
+
 ## CC4 — Cut shapes shown (2026-12-18) — 15 minutes
 Setup: Studio Play, a Bench Mill placed, Machined Metal in the pack, an Assembly Bench and the other Mk1 parts.
 - [ ] Output has **no errors** on Play.
