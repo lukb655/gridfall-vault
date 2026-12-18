@@ -108,6 +108,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - Every machine is placed with a **blueprint** (one blueprint = one machine); moving is free; removing gives the blueprint back (2026-10-22, was: lost); machines cost only their blueprint (2026-10-15/17). Blueprints are the build menu (Inventory → Place); Reorganize Shop moves / removes (2026-10-22).
 - **Assembly Bench rework (Luke, 2026-12-15):** no hands-on assembly (no slide / turn / snap, no fits, no assembly score). Opening it shows **ASSEMBLE / REPAIR** cards; ASSEMBLE is a flat 2D outline of the rifle — select a zone → pick a part → ATTACH, any order; REPAIR keeps the 3D view with wear bars → select a part → pick a spare → ATTACH. Rifle rarity = part rank only. First Gun Spec → Assembly Bench (RW1–RW3).
 - 2026-12-18 CC1 (Luke): custom-cut numbers locked before Gate 2 — Time 0 pts (Accuracy 45, Overcuts 35, Finish 20); Polymer Block 20 Cells −15 / Hardwood Blank 30 Cells +15 weight; order weight classes 0–33 / 34–66 / 67–100; grid 64 × 40; Fast (30, reload ×0.8) and Extended (40, ×1.2) magazines, no short one; T-05 receiver band 8, overcut 20, par 150; T-06 barrel radius 4–7 between exact ends; rifle weight = mean ×3/×3/×3/×1. [[AI & Game Workspace/Game Design/Custom-Cut Parts]] § 8b.
+- 2026-12-18 (Luke, after CC2): custom drawings stay at 64 × 40, not 96 × 60 (smooth cut 17 vs 25 blocks; sloppy 141 vs 226, over the 80 cap at both; CC4 picks the fallback).
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).

@@ -194,7 +194,7 @@ Done before Gate 2 at Luke's call (the game isn't ready for testers yet).
 1. **Time:** 0 points on custom drawings. Accuracy 45 · Overcuts 35 · Finish 20. Par still shown as a best time.
 2. **Blanks:** **Polymer Block** `PolymerBlock`, 20 Cells, weight −15 · **Hardwood Blank** `HardwoodBlank`, 30 Cells, weight +15 · metal 0. Clamp 0–100.
 3. **Weight classes (orders):** Light 0–33 · Medium 34–66 · Heavy 67–100, checked against the delivered part's weight.
-4. **Grid:** 64 × 40 at 0.05 studs for every custom drawing. 96 × 60 only if CC2 shows typical shapes stay under the 80-block cap.
+4. **Grid:** 64 × 40 at 0.05 studs for every custom drawing. **Final (Luke 2026-12-18, after CC2's counts): 64 × 40 stays.**
 5. **Extra magazines** (Print Files from contracts): **Mk1 Fast Magazine** 30 rounds, reload ×0.8 · **Mk1 Extended Magazine** 40 rounds, reload ×1.2. No short magazine (Luke). Each magazine row gets capacity + reload multiplier (code in CC6).
 6. **Drawings:**
    - **T-05 Custom Receiver** (Bench Mill, Metal Billet): 64 × 40; core = T-01's outline at 2× (all mounts unchanged); band 8 cells (0.4 studs); overcut limit 20; minCleared 0.90; par 150 s. Grid generated in CC3 from T-01, not hand-drawn.
