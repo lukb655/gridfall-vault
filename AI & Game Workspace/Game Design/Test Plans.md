@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R9 — First-person viewmodel (2026-12-18) — 10 minutes
+Setup: Studio Play on a slot with a rifle in the backpack; a second player for the last check.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk around with no gun → first-person view; menus give a free mouse; no shoulder cam.
+- [ ] Draw the rifle → gun and gloves sit low right; sleeves match your torso colour.
+- [ ] Hold aim → sights lerp up and FOV narrows; lean still works.
+- [ ] Face a wall → gun slides back instead of clipping.
+- [ ] Open each machine view (Mill, Lathe, Bench, Terminal) then close → machine camera works, then first person returns.
+- [ ] Die / respawn and unequip → no leftover viewmodel.
+- [ ] Second player → sees your third-person gun.
+
 ## R8b — Garage starts pre-placed (2026-12-18) — 5 minutes
 Setup: Studio Play on a new slot, then rejoin the same slot, plus one old save.
 - [ ] Output has **no errors** on Play.
