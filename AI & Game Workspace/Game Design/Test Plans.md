@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## CC6b — Blank picker (2026-12-18) — 10 minutes
+Setup: Studio Play, Custom Work claimed, a Bench Mill and Assembly Bench placed.
+- [ ] Output has **no errors** on Play.
+- [ ] Own both blanks, open the Bench Mill picker on T-07, press W/S (or Up/Down, D-pad, or tap the blank line) → it flips Polymer / Hardwood, and loading uses that blank.
+- [ ] Own one blank → no arrows; it loads that one.
+- [ ] Cut and finish → the reveal weight matches the blank (plastic lighter, wood heavier).
+- [ ] Dev kit "Bench Mill robot T-07 / T-08" → cuts the part.
+- [ ] Repair robot with a Fast Magazine spare → swaps it; the empty slot reads "Magazine".
+
+---
+
 ## CC6a — Custom stock and grip, blanks, magazines (2026-12-18) — 20 minutes
 Setup: Studio Play on a save that has finished Hold the Line; a Bench Mill, FDM Printer, Assembly Bench placed.
 - [ ] Output has **no errors** on Play.
