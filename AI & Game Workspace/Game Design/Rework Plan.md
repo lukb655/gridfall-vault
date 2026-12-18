@@ -47,8 +47,14 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 7. **First Bottom set:** **grips** (vertical, angled, stubby: recoil control vs handling), **laser** (hip-fire spread down), **flashlight** (lights dark raids), **bipod** (big recoil cut when crouched, slower handling). Side spots and canted sights later.
 8. Data shape (proposal for the build chunk): one row per attachment — id, slot, tier, stat plus / minus, weight, model id, price, unlock rank, sources.
 
+## Chat 4 — UI look, Mill picker, weapon classes (locked, Luke 2026-12-18)
+1. **Look: clean dark + one accent** (replaces A+ "Stencil Plate"): dark translucent panels, **soft rounded corners** (UICorner allowed), white text, **safety orange** accent for actions and highlights, **Montserrat** everywhere (one family; weights for hierarchy). Round Xbox-style controller glyphs stay (`ControlTip`). Calm motion: every state change tweens (0.1–0.2 s), hover / press sounds, reward pops.
+2. **Mill picker = Format → Part → Material**: first pick the weapon format (Rifle now; Handgun, SMG, Long rifle, Shotgun later), then the part (Receiver, Grip, Stock), then the material from what you own (Metal Billet, Polymer Block, Hardwood Blank…). **Big centred cards** (3–5, icon or 3D preview), a **step bar** on top (FORMAT › PART › MATERIAL), locked cards greyed with the reason, **one big START** at the end. The Lathe uses the same picker (Format → Barrel → Material).
+3. **Weapon classes are data:** each class has its own part list (a handgun has no stock; a shotgun has a smoothbore barrel), its own drawings per part on the Mill and Lathe, and its own base stats. New classes add rows and drawings, not machines. **Rifle first, Handgun next** (planning only).
+4. **Terminal: tabs + big item cards.** Tabs: Materials, Attachments, Upgrades, Orders, Sell. Big cards with a 3D preview, price and BUY. A **"needed for your next step"** card is pinned first.
+5. **HUD: standard.** Always-visible hotbar, ammo + fire mode, Cells, objective line, and a minimap.
+
 ## Chats still to run
-4. UI look — keep or replace Stencil Plate; 3–5 reference screenshots.
 5. Tutorial — Merv's first 2 minutes beat by beat (short lines, arrows, first fun < 1 min).
 6. Cleaning / maintenance minigame — in or parked.
 7. What waits for modeling.

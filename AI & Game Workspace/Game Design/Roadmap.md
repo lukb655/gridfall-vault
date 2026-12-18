@@ -131,7 +131,7 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R1** S — design chat 1, the build path: Mill → Lathe → Bench; drilling inside the receiver drawing; blanks bought ready; power, E-Forge, Printer, chips, Drill Press become later shop upgrades; starter stock + grip + magazine; machines pre-placed; Terminal stays a station; roof solar fix at the start and again after the first gun. *done 2026-12-18.*
 - [x] **R2** S — design chat 2, gun feel: *done 2026-12-18 (first person always; one-press reload, jams only when worn, lean kept; gloves + shirt-colour sleeves; bob / sway / tilt, punchy recoil + sounds, inspect + idle, sprint / slide / crouch).*
 - [x] **R3** S — design chat 3, attachments: *done 2026-12-18 (Optic, Muzzle, Magazine, Paint + one Bottom spot (grips, bipod, laser, light); side spots later as upgrades; no handguard for now; tiers with trade-offs; any fits any; Terminal, Printer, raid drops).*
-- [ ] **R4** S — design chat 4, UI look: keep or replace Stencil Plate; reference screenshots. Luke present.
+- [x] **R4** S — design chat 4, UI look: *done 2026-12-18 (clean dark + safety orange, rounded, Montserrat; Mill / Lathe picker Format → Part → Material on big centred cards; weapon classes as data, Handgun next; Terminal tabs + big cards; HUD standard + minimap).*
 - [ ] **R5** S — design chat 5, tutorial: Merv's first 2 minutes, including the solar fix and the power break. Luke present.
 - [ ] **R6** S — design chat 6, cleaning / maintenance minigame: in or parked. Luke present.
 - [ ] **R7** S — design chat 7, what waits for modeling; then split the build into chunks. Luke present.

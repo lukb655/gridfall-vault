@@ -15,6 +15,9 @@ Every screen the player sees, and **the UI style every screen must follow**. Loc
 ![[GRIDFALL_HUD_Aplus_reference.png]]
 
 ## Look — A+ "Stencil Plate"
+
+> [!warning] Superseded (Luke 2026-12-18, R4)
+> New look: **clean dark + one accent** — dark translucent panels, soft rounded corners, white text, **safety orange** accent, **Montserrat** everywhere, calm tweens and sounds. Mill / Lathe pickers go Format → Part → Material on big centred cards; Terminal = tabs + big item cards; HUD standard with a minimap. See [[AI & Game Workspace/Game Design/Rework Plan]] chat 4. The Stencil Plate rules below stay only until each screen is restyled in Phase R.
 Luke picked direction A from three options (canvas *GRIDFALL UI Directions*) and asked for some of option C's flash on top: modern and sleek in the retro-industrial look, simple, easy to read on a TV with a controller, polished coloured buttons, big numbers.
 
 ELI5: the HUD looks like labelled steel plates bolted to a dark control panel in the same shop that built your machines. No cartoon bubbles.
