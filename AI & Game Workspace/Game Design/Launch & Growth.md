@@ -42,7 +42,7 @@ Locked (Luke, 2026-12-15): new players get a loaner Mk1 early in Merv's tutorial
 ## 4. Analytics — see where players quit (Roadmap AN1–AN2)
 Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Roblox's `AnalyticsService` has onboarding funnel, economy and custom events; results show on the Creator Dashboard. They come from **live servers** (private alpha and later), not Studio playtests.
 
-*AN1 draft (2026-12-18) — awaiting Luke's review.* All logging goes through one new server module, `Server/Analytics` (AN2): every call wrapped in `pcall`, does nothing in Studio, never fired from the client. Names stay fixed once live (like saved ids).
+*Locked (AN1, Luke 2026-12-18).* All logging goes through one new server module, `Server/Analytics` (AN2): every call wrapped in `pcall`, does nothing in Studio, never fired from the client. Names stay fixed once live (like saved ids).
 
 **Onboarding funnel** (`LogOnboardingFunnelStepEvent`, once per player). New saves only: the slot gets a saved `funnelStep` (last step logged); saves without it never log, so old players don't skew step 1.
 

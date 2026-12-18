@@ -75,6 +75,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
 - **Loaner rifle (2026-12-15):** new players get a beat-up loaner Mk1 from Merv early in the tutorial and shoot it at the proving yard before touching a machine; target first shot within 2 minutes. Details: [[AI & Game Workspace/Game Design/Launch & Growth]] § 3 (Roadmap O1–O3).
 - **Loaner spec (O1, Luke 2026-12-17):** "beat this" = rarity (loaner is Common; your rifle beats it at Uncommon+); proving-yard steps = 3 bottles + steel plate, no proof run; the loaner is kept as a keepsake (never taken back, still no sell / deliver / repair / take apart). [[AI & Game Workspace/Game Design/Launch & Growth]] § 3.
+- **Analytics spec (AN1, Luke 2026-12-18):** 12 onboarding funnel steps (joined → loaner shot → yard cleared → smelt / cut / drill / barrel / print → first rifle → beats Common → first order → second rifle), logged once each on new saves only; Cells economy events (orders, sales, starter in; Market buys out; dev tools never); custom events `PartMade`, `PartRuined`, `RifleBuilt`; all logging server-side through one `Server/Analytics` module, off in Studio. [[AI & Game Workspace/Game Design/Launch & Growth]] § 4.
 - **Analytics (2026-12-15):** log an onboarding funnel plus economy and custom events with `AnalyticsService`, read at the private alpha (Roadmap AN1–AN2).
 - **Guns wear out:** 4 durability states with simple colours — **Pristine, Worn, Damaged, Broken** (2026-10-18).
 
