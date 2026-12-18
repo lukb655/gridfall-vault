@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-17 `b8efa86` Add Merv's Loaner: a beat-up Common Mk1 rifle with 2 magazines of rounds, given once to new saves and never sellable, deliverable or repairable (O2)
 - 2026-12-17 `0f8de42` Machines show their name and status floating above them again with proximity prompts (Open, Chips, Hold to Refuel, Log in, Fix fault), and the look-at prompts and outlines are removed (RW9)
 - 2026-12-16 `761f9e7` Generators always run while they have gas: Start / Stop is removed, and old stopped saves resume running with their gas intact (RW8)
 - 2026-12-16 `aee3f02` Add subagent crew (scripter, tester, vault-keeper) and /chunk command

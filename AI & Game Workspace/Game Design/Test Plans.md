@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## O2 — Merv's loaner rifle (2026-12-17) — 4 minutes
+Setup: a new (or wiped) save slot, plus an existing save from before O2; a Terminal and the Market in reach.
+- [ ] Output has **no errors** on Play.
+- [ ] New slot or wiped save, join → backpack holds "Merv's Loaner" (Common, Worn) + 40 Rifle Rounds.
+- [ ] Rejoin the same slot → no second loaner.
+- [ ] Existing save (from before O2) → no loaner and no Rifle Rounds given.
+- [ ] Market → try to sell "Merv's Loaner" → refused.
+- [ ] Deliver "Merv's Loaner" to an order → refused.
+
+---
+
 ## RW9 — Prompts back, look-at removed (2026-12-17) — 6 minutes
 Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Generator and Terminal; a faulted Printer if you can cause one; a second player's plot if you can get one.
 - [ ] Output has **no errors** on Play.
