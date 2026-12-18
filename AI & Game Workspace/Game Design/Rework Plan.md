@@ -37,8 +37,21 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
    - **Movement**: gun-down sprint, a short slide, crouch.
 5. Tech direction (research §3): a viewmodel (arms + gun copy) under the camera, aim-down-sights as a fast lerp between idle and aim offsets (~0.15–0.25 s), wall-clip fix by sliding the viewmodel back, server keeps ammo, damage and fire rate. Gun stats (recoil, handling, sway, aim time, weight) keep driving the numbers.
 
+## Chat 3 — attachments (locked, Luke 2026-12-18)
+1. **Made parts stay made:** receiver, barrel, stock and grip are cut on the machines (the hook). Attachments are the second layer.
+2. **Slots on every gun:** **Optic** (top of the receiver), **Muzzle**, **Magazine** (Mk1 / Fast / Extended), **Paint / finish** (free cosmetic), plus **rail spots** from the handguard.
+3. **Handguard + rails** (replaces a single "underbarrel" slot):
+   - A new part, the **handguard**, slides over the barrel. **Bought at the Terminal.**
+   - It decides which rail spots exist: **Bottom, Left, Right** (top stays the optic).
+   - Types: **Slim** (no rails, lightest) · **Bottom rail** (1 spot) · **Side rails** (Left + Right) · **Full rail** (all 3, heaviest).
+   - Each rail attachment lists the spots it fits: grips **Bottom only**, bipod **Bottom only**, lasers and lights **any spot**.
+4. **Stats: tiers with trade-offs.** Every attachment has a plus and a minus; its rarity tier (Common → Legendary) makes the plus bigger, but the minus stays. No single best build.
+5. **Sources:** **bought at the Terminal** (unlocked by Shop Rank), **made yourself** (the Printer upgrade prints some, e.g. muzzles and grips), **raid drops / crates** (rare and found-only ones; tradable).
+6. **Fitting: any fits any.** If the gun has the slot or rail spot, the attachment fits. No mount sizes.
+7. **First rail set:** **grips** (vertical, angled, stubby: recoil control vs handling), **laser** (hip-fire spread down) and **flashlight** (lights dark raids), **bipod** (big recoil cut when crouched, slower handling). Canted sights later.
+8. Data shape (proposal for the build chunk): one row per attachment — id, slot, allowed rail spots, tier, stat plus / minus, weight, model id, price, unlock rank, sources.
+
 ## Chats still to run
-3. Attachments — slot list, first 10–15 attachments, unlock rules.
 4. UI look — keep or replace Stencil Plate; 3–5 reference screenshots.
 5. Tutorial — Merv's first 2 minutes beat by beat (short lines, arrows, first fun < 1 min).
 6. Cleaning / maintenance minigame — in or parked.
