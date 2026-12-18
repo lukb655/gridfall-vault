@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RW9 — Prompts back, look-at removed (2026-12-17) — 6 minutes
+Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Generator and Terminal; a faulted Printer if you can cause one; a second player's plot if you can get one.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk up to your Bench Mill, Drill Press, Lathe, Printer or E-Forge → name and status float above it.
+- [ ] Walk up to a Bench Mill, Drill Press, Lathe or E-Forge → "Open" shows with E / X; E-Forge Open loads the panel.
+- [ ] Walk up to a machine with a chip slot → "Chips" shows with F / Y.
+- [ ] Generator → "Hold to Refuel" (E / X): hold fills the bar with the glug sound and it restarts with gas; let go early → nothing.
+- [ ] Terminal → "Log in" opens it.
+- [ ] Printer fault → "Fix fault" (R / pad A) shows only while faulted.
+- [ ] Another player's plot → no prompts; no outlines or look-at plates anywhere.
+- Known: Terminal shows name only (no status line); Generator prompt shows even with a full tank (server refuses).
+
 ## RW8 — Generator always on while it has gas (2026-12-16) — 5 minutes
 Setup: a Generator with gas and one with none, a machine on the Generator's power (Printer or E-Forge), an old save with a stopped generator if you have one.
 - [ ] Output has **no errors** on Play.
