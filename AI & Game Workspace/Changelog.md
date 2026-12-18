@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-18 `0831ef9` Add PartShape rules for custom-cut parts: save format, island drop, weight, block merging
 - 2026-12-18 `245d2af` Add Analytics module: onboarding funnel, economy and part/rifle events (live servers only)
 - 2026-12-17 `ae65031` New players get Merv's opening: rifle in hotbar slot 1, shoot 3 bottles then the steel plate, "build one better", and rifle stat cards show "beat this: Common" (O3)
 - 2026-12-17 `b8efa86` Add Merv's Loaner: a beat-up Common Mk1 rifle with 2 magazines of rounds, given once to new saves and never sellable, deliverable or repairable (O2)

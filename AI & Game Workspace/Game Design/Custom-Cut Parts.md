@@ -163,7 +163,7 @@ ELI5: the game never saves a 3D model. It saves the graph paper, a short string 
 ### Finer grid (locked: finer than today)
 Today's grid is 32 × 20. Luke (2026-10-23 and 2026-11-12): it is simple and fun but too coarse for complex shapes, and now the grid is the model. Custom drawings start at **64 × 40 cells at 0.05 studs**: twice as fine each way, four times the cells, same billet size, cutter 6 cells across. `width`, `height` and `cutterRadius` are already per drawing. T-01 keeps its grid.
 
-The limit on going finer is block count, not the mill. CC2's tests report blocks per part at 64 × 40 and at 96 × 60; CC1 picks the finest grid that stays under the 80-block cap for typical shapes.
+The limit on going finer is block count, not the mill. CC2's tests report blocks per part at 64 × 40 and at 96 × 60; CC1 picks the finest grid that stays under the 80-block cap for typical shapes. **Measured (CC2, 2026-12-18):** smooth cut 17 blocks at 64 × 40, 25 at 96 × 60; a sloppy nicked cut 141 / 226, over the cap at both, so CC4 needs a fallback.
 
 ELI5: smaller graph-paper squares draw smoother curves, but every extra step in the outline is one more block the game has to carry.
 
