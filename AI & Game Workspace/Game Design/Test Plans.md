@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## O3 — Merv's opening tutorial (2026-12-17) — 5 minutes
+Setup: a new (or wiped) save slot, plus an existing save from before O3; a stopwatch for the first-shot check.
+- [ ] Output has **no errors** on Play.
+- [ ] New save, press Play, accept Merv's greeting → the loaner is in hotbar slot 1 and Merv says to press 1.
+- [ ] GOT IT → Merv flies to the bottle table; shoot 3 different bottles → the step advances (each bottle ignores hits ~3 s after one).
+- [ ] Shoot the big steel plate → "build one better" appears; its button leads to "LOOK AROUND" (the old first step).
+- [ ] Open a built Mk1 rifle's stat card → "BEAT THIS: COMMON"; at Uncommon or better "✓ BEATEN" in the rarity colour; the loaner's card has none.
+- [ ] Existing save → no opening, tutorial step unchanged.
+- [ ] Time it: first loaner shot within 2 minutes of joining.
+
+---
+
 ## O2 — Merv's loaner rifle (2026-12-17) — 4 minutes
 Setup: a new (or wiped) save slot, plus an existing save from before O2; a Terminal and the Market in reach.
 - [ ] Output has **no errors** on Play.
