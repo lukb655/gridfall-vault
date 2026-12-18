@@ -309,5 +309,6 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Vault updated at milestones only | Vault updated with every change | 2026-10-21 |
 | Order board | Terminal Mail | 2026-10-14 |
 | Robux shop: cosmetics only, never sell quality, stats or rarity, no paying to skip machining (proposals) | No Cells for Robux; Robux buys blueprints, components, part kits, machine-time reducers, automation upgrades and more | 2026-12-16 |
+| Gun sounds: built-in placeholders, or pick from the Roblox free library | Gun sounds are our own, synthesised by `assets/sounds/build_gun_sounds.py` (like the mill sounds); Luke uploads them and the ids go in `Sounds.luau` | 2026-12-18 |
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]]
