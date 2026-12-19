@@ -16,12 +16,23 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R14b — Terminal Orders tab (2026-12-19) — 5 minutes
+Setup: save with work orders open (or a fresh save) → Play, walk to the Terminal, open Market.
+- [ ] Output has **no errors** on Play.
+- [ ] Terminal > Market > ORDERS (RB) → open work orders show as cards with sender, count × item, quality bar (orange when set, "ANY QUALITY" otherwise), have / need and pay; with none: "No work orders right now".
+- [ ] Select a card (click or D-pad) → DELIVER greyed with "Not ready: need N more" until you hold enough parts at or above the bar; once you do, DELIVER pays Cells, the card goes and a new order arrives.
+- [ ] DECLINE (or X) → button reads "PRESS AGAIN TO DECLINE"; pressing again removes the order for free and a new one arrives. Changing card, changing tab or closing the Terminal resets it.
+- [ ] Pad: A on the selected card delivers, B goes back.
+- [ ] Mail still shows the same orders with its own DELIVER / DECLINE; using either place updates both.
+
+---
+
 ## R14a — Terminal Market tabs + big cards (2026-12-19) — 10 minutes
 Setup: save with an open contract that needs an item the Terminal Market sells (or a fresh save with one) → Play, walk to the Terminal.
 - [ ] Output has **no errors** on Play.
 - [ ] Open Terminal > Market → five tabs, Materials first; when an open contract needs something sold here, the first card has an orange "NEEDED FOR YOUR NEXT STEP" label.
 - [ ] Cards show a spinning 3D preview, price and a "You hold" line.
-- [ ] Attachments and Orders tabs → empty-state text ("Attachments arrive soon" / "Work orders are in Mail for now").
+- [ ] Attachments tab → empty-state text ("Attachments arrive soon"). (Orders tab: see R14b.)
 - [ ] Upgrades tab → blueprints, chips, drawings, print files; locked ones greyed with "Unlocks from: …".
 - [ ] Select a card, use − / + and press the action button → "BUY 3 FOR 30" / "SELL 2 FOR 24" works and Cells update.
 - [ ] Controller: LB / RB switch tabs, D-pad / stick moves between cards and the bar, A acts, B goes back. Mouse / touch: first click selects, second acts.
