@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `620baef` Quieter guns and new controller buttons: no casing sound, crouch on B, D-pad Down tap for fire mode and hold to inspect, hotbar on bumpers only
 - 2026-12-18 `788bf0c` Add slide, smoother crouch and sprint, flip-over inspect and idle fidgets (R11)
 - 2026-12-18 `8e73061` Rifle now plays our own uploaded sounds (shot, reload, bolt, dry click, jam, casing, hit tick)
 - 2026-12-18 `659820f` Mag out, mag in and bolt sounds rebuilt to match measured real AR-15 recordings (no boomy low end, short bright multi-click actions)
