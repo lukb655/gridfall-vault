@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R17b — Attachments in the game (2026-12-19) — 10 minutes
+Setup: Dev kit "+1 of each attachment"; a rifle in the backpack, put away.
+- [ ] Output has **no errors** on Play.
+- [ ] Operate the Assembly Bench → home shows ASSEMBLE / REPAIR / ATTACHMENTS; ATTACHMENTS → pick the rifle → it lies on the bench with Optic / Muzzle / Paint / Bottom boxes, all "empty".
+- [ ] Open Optic, choose 2x Scope (LB/RB or stick) → the top line reads like "+7 ACCURACY · -3 HANDLING · +4 WEIGHT"; A fits it → grey cylinder on the receiver, box turns green with the name, "fitted" toast; reopening offers REMOVE and SWAP IN.
+- [ ] Fit a muzzle, a grip or bipod, and a paint → grey shapes appear, the rifle tints in the paint colour.
+- [ ] Hold the rifle → attachments + tint show in first person and to a second client.
+- [ ] Try to fit / remove while holding the rifle → "Put the rifle away first".
+- [ ] B backs out: slot → rifle → screen.
+- [ ] Gamepad, keyboard/mouse and touch all work on the screen.
+- [ ] Terminal Attachments tab → each card shows e.g. "OPTIC · +7 ACCURACY · -3 HANDLING" under the price.
+- [ ] By eye: grey shapes sit in sensible spots; slot boxes don't crowd the magazine.
+
+---
+
 ## R17a — Attachments data + rules (2026-12-19) — 10 minutes
 Setup: a save with a rifle; Dev panel.
 - [ ] Output has **no errors** on Play.
