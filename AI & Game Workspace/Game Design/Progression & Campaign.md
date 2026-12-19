@@ -292,7 +292,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ```mermaid
 flowchart TD
   SP[Central spawn<br/>Merv guides you] --> T[Merv's tutorial]
-  T --> A1[E-Forge + Bench Mill<br/>First Cut: Mk1 Receiver]
+  T --> A1[E-Forge + Bench Mill<br/>First Cut: Mk1 Receiver<br/>Merv repaired]
   A1 --> DP[Drill Press<br/>drilled receiver: sell]
   DP --> LA[Lathe<br/>Mk1 Barrel: sell]
   LA --> PR[FDM Printer + Battery<br/>Merv part, grip/stock]

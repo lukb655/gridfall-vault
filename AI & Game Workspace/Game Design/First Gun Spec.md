@@ -207,7 +207,7 @@ Rewards hand you what the next step needs. Names and amounts settle in the chunk
 | # | Contract | Deliver | Reward (*proposal*) | Chunk |
 |---|---|---|---|---|
 | 1 | First Cut | 1 Mk1 Receiver | 100 Cells | built |
-| 2 | Rotor Mount | 1 Rotor Mount (repairs Merv) | Merv repaired | built |
+| 2 | ~~Rotor Mount~~ | cut 2026-12-19; First Cut repairs Merv | — | retired |
 | 3 | Mk1 Receiver | 2 Mk1 Receivers | 300 Cells | built |
 | 4 | Drill Press (Rosie Hale; arrives with the **Drill Press blueprint** attached) | 2 Drilled Mk1 Receivers | 400 Cells | built (D1d) |
 | 4b | **Upgrade Chips** (Rosie Hale; a *letter*: nothing to deliver, claiming the attachment finishes it) | — | **Round Die Chip** attached (Uncommon E-Forge chip, unlocks Round Stock) | built (Luke 2026-11-07: chips get their own letter, not bundled with the Drill Press) |

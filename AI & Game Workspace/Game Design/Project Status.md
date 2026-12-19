@@ -31,10 +31,10 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Inventory (24 slots, stack 4, rarity), Cells, starter kit (1000 Cells + Generator / Bench Mill / E-Forge blueprints + Terminal) | Studio-tested | |
 | Power: Generators (gas, hold to refuel), supply vs demand; always on while it has gas (RW8, no Start / Stop) | Offline-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). RW8 checklist in Test Plans. |
 | E-Forge: Scrap Metal → Metal Billet | Studio-tested | Simple panel. |
-| **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver, T-02 Rotor Mount. |
+| **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver (T-02 Rotor Mount retired 2026-12-19). |
 | CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checked (guard test). |
 | Rugged Terminal: Mail (contracts + history), Market (buy, blueprints, sell) | Studio-tested | |
-| Act 1 story contracts: First Cut → Rotor Mount (repairs Merv) → Mk1 Receiver | Studio-tested | Rewards TBD. |
+| Act 1 story contracts: First Cut (repairs Merv) → Mk1 Receiver (Rotor Mount cut 2026-12-19) | Studio-tested | Rewards TBD. |
 | Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
