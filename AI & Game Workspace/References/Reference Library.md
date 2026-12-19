@@ -29,6 +29,9 @@ Visual direction, colour options, design canvases and the reference files in `As
 
 Final values (Steel Town): charcoal `#2B2D2F`, dark charcoal `#1E2022`, weathered steel `#5E6B73`, dark steel `#3E474D`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`; indicators amber `#F2C230`, green `#7FD36B`. Change these here and in both code files together.
 
+## Style references
+- **2026-12-19 toon / proportion refs** (Weird Gun Game, Build an AI, icon sheets, cartoon packs): [[AI & Game Workspace/References/Style Refs 2026-12-19]] — files in `Assets/Style Refs 2026-12-19/`.
+
 ## Design canvases (Claude Design) and their exports
 Agents can't open a canvas — they read the **PNG exports** in `Assets/UI/`.
 

@@ -315,3 +315,4 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Gun sounds: built-in placeholders, or pick from the Roblox free library | Gun sounds are our own, synthesised by `assets/sounds/build_gun_sounds.py` (like the mill sounds); Luke uploads them and the ids go in `Sounds.luau` | 2026-12-18 |
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]]
+- 2026-12-19 — Custom parts keep player-cut silhouettes but use fixed part envelopes and one shared scale (R22), finished edges (R26) and fixed hardware on top (R29); the Bench becomes an in-world seat with physical parts (R27); detached waste drops off at the Mill (R23); no orange tolerance outline. Why: Luke's first rework clip showed wrong proportions and a bench / mill mismatch. Refs: [[AI & Game Workspace/References/Style Refs 2026-12-19]].

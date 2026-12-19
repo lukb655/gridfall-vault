@@ -154,6 +154,16 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [ ] **R17** R+C+V — attachments: data rows (slot Optic / Muzzle / Magazine / Paint / Bottom, tier, stat plus / minus, weight, price, rank, sources); fit at the Bench; Terminal Attachments tab; first set (optics, muzzles, grips, laser, flashlight, bipod, paints) with grey-box models. *Split if needed.* *Needs: R3, R14.*
 - [ ] **R18** R+V — cleaning: Bench minigame (pull 3–4 parts → scrub to 100 % → snap back) restores wear and shine; cleaning jobs as paid work orders. *Needs: R6.*
 
+**Playtest fixes + custom-part polish (Luke 2026-12-19, after the first rework clip).** Refs and diagnosis: [[AI & Game Workspace/References/Style Refs 2026-12-19]]. Order = R22 first (it fixes the ugliest thing and the bench / mill mismatch).
+- [ ] **R22** R+V — part proportions: each part type gets a fixed envelope in rifle space; `PartModel` maps every drawing in at **one shared studs-per-cell scale**, fitted inside the envelope (never stretched, replaces the per-part "core length = stock length" scale); the Mill reveal, bench trays, rifle on the bench and held rifle all show the same model at the same scale. Tests: receiver / stock / grip / magazine sizes stay inside their envelopes for stock, smooth and sloppy cuts. *Needs: nothing.*
+- [ ] **R23** V — Mill and Lathe cleanup: any material no longer connected to the main piece drops off the billet (short fall + fade) and counts as cut, so big waste areas don't have to be machined; remove the orange outside-tolerance outline on both machines (keep the white line). *Needs: nothing.*
+- [ ] **R24** C+V — cutting feel by material: data rows per blank (hardwood: brown curled chips, lower whine, dust; polymer: pale stringy curls, soft hiss; steel: hot sparks, high whine) for Mill and Lathe. *Needs: nothing.*
+- [ ] **R25** V — redraw the part blueprints: correct rifle proportions per R22's envelopes, clean lines, labelled mount points (trigger, mag well, barrel seat, stock seat). *Needs: R22.*
+- [ ] **R26** R+V — edge finishing at the Bench: chamfer or round all edges or picked edges of a finished part (size small / medium / large), saved as an optional `edges` field on the part's shape (no migration); `PartModel` builds the bevels. Later chunk: holes / shapes stamped anywhere. *Needs: R22, R27.*
+- [ ] **R27** V — Bench as an in-world seat (Build an AI style): walk to the bench, character sits, camera never leaves the character and tilts down at the bench top (top-down framing kept); parts lie on the bench as 3D objects, pick one up and attach it to the gun; Weird-Gun-Game-style part list + stat arrows panel beside it. Replaces the chalk-board view; cleaning (R18) reuses it. *Split if needed. Needs: R22.*
+- [ ] **R28** V+P — inspect rework: the arms stay upright and the gun twirls in the hands (roll + flip about its own axis, hands follow), never rotating the whole viewmodel over the camera; base accuracy up a little (tune the spread numbers). *Needs: nothing.*
+- [ ] **R29** — Blender: fixed rifle hardware (sights, muzzle, bolt handle, screws, mag-well lip, sling loop) that sits on custom parts at their mount points. *Needs: R22, R25.*
+
 **Models (Blender, built by Claude through the Blender connection; Luke at the laptop to review and import).** Each swaps a placeholder by id, no code change.
 - [ ] **R19** — first-person gloves + sleeves (viewmodel arms). *Needs: R9.*
 - [ ] **R20** — Mk1 parts and the first attachments, stylized "machined metal + anodised colour", ~100–400 triangles a part, one colour atlas, clean mount points. *Needs: R17.*
@@ -227,6 +237,7 @@ Goal: nothing looks or sounds like a placeholder. This is where everything in th
 
 ## Parking lot (detail waiting for Phase 5)
 Add a line here instead of building early. Luke can pull any line forward by saying "do it now".
+- **Toon look pass** (Luke 2026-12-19, refs in [[AI & Game Workspace/References/Style Refs 2026-12-19]]): outlined glossy icons for Cells / kW / parts / attachments / passes; loading screen in the Mallard Creek layout (map backdrop, GRIDFALL title, orange rule, tip line); yard dressing from the Cartoon Warehouse Pack (local only, license forbids sharing the files); outline variant to match.
 - Analytics funnel step 6 (FirstReceiverDrilled) only logs from the Drill Press, which is off the path since R8a — re-map in R16 with the AN2 funnel steps.
 - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
 - Real 3D models in the Market's spinning view (code-built stand-ins today).
