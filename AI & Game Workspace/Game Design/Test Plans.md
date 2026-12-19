@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R18a — Gun cleaning (2026-12-19) — 10 minutes
+Setup: a worn rifle in the backpack (not held).
+- [ ] Output has **no errors** on Play.
+- [ ] Open your Bench → home shows ASSEMBLE / REPAIR / CLEAN / ATTACHMENTS; CLEAN → pick the rifle → START CLEAN.
+- [ ] Pull the glowing part 4 times (A / click / tap) → each lifts off with a sound, the next one glows.
+- [ ] Hold A / RT / Enter or drag over the part → % bar fills in ~9 s per part, then the part looks fresh.
+- [ ] Snap each back in the glowing order → "Clean! Wear restored", rifle shows Pristine, no jams when firing.
+- [ ] Press a wrong part → warn toast; START twice or holding the rifle → refused.
+- [ ] Touch: tap to pull/snap, drag to scrub works.
+- [ ] By eye: pulled parts don't overlap on the bench; worn rifles look duller than clean ones.
+
+---
+
 ## R17b — Attachments in the game (2026-12-19) — 10 minutes
 Setup: Dev kit "+1 of each attachment"; a rifle in the backpack, put away.
 - [ ] Output has **no errors** on Play.
