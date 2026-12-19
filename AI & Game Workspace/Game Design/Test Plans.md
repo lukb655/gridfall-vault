@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R15a — Leftover charge power (2026-12-19) — 10 minutes
+Setup: a fresh save → Play (new save), then an old save (pre-R8b) for the old-save check. Command Bar in Studio for the fixSolar check.
+- [ ] Output has **no errors** on Play.
+- [ ] New save: run a Mill job with no Generator → it starts.
+- [ ] Collect the first Mill receiver, then start any machine → refused: "Out of power - fix the roof solar".
+- [ ] Old save → machines run as before (source "solar").
+- [ ] Command Bar: call `PowerService.fixSolar` on the player's data → power returns (R15b adds the real trigger).
+
+---
+
 ## R14b — Terminal Orders tab (2026-12-19) — 5 minutes
 Setup: save with work orders open (or a fresh save) → Play, walk to the Terminal, open Market.
 - [ ] Output has **no errors** on Play.

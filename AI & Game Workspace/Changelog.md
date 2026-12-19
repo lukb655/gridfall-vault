@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `6b8b0f0` Add power sources: leftover charge runs the first mill receiver, then dies until the roof solar is fixed
 - 2026-12-19 `cc6d3d0` Terminal Orders tab shows work orders as cards with Deliver and Decline
 - 2026-12-19 `7a3951c` Terminal Market: UiKit tabs and big item cards with a pinned "needed for your next step" offer
 - 2026-12-19 `108e436` Cut the Rotor Mount from the story: Merv is now repaired by First Cut, and the T-02 drawing is gone from the Bench Mill
