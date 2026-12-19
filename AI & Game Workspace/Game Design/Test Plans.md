@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R16c — Onboarding fixes (2026-12-19) — 10 minutes
+Setup: a fresh save → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Merv says "Loaner's on the ground. Grab it. Gently."; a grey gun with a Pick up prompt sits by the bottles table. → the prompt shows.
+- [ ] Press E / X / tap → the loaner lands in slot 1 in your hands; the ground gun disappears for you (a second player still sees theirs). → yes.
+- [ ] Scrap a receiver cut on purpose → you stay on the cut step; a good cut → "Aaand the lights died. Roof hatch. Go."
+- [ ] Roof hatch after a good cut → the repair starts (no "The roof isn't broken yet").
+- [ ] New save, skip the tutorial at the first step → you still get the loaner in slot 1.
+- [ ] Old save that already has the loaner → no pickup step.
+
+---
+
 ## R16a — Onboarding steps (2026-12-19) — 15 minutes
 Setup: a fresh save → Play; then an old save that was mid-tutorial.
 - [ ] Output has **no errors** on Play.

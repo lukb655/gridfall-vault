@@ -62,7 +62,7 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 **Beat by beat (target: first own gun ≈ 5 min):**
 | # | Beat | Merv (example lines) |
 |---|---|---|
-| 1 | Spawn holding the **loaner**; 3 bottles right in front. Shoot them. | "Grab that. Shoot the bottles." |
+| 1 | The **loaner** lies on the ground; pick it up. 3 bottles nearby. Shoot them. | "Loaner's on the ground. Grab it. Gently." |
 | 2 | Drone flies to the **Mill**; trail on the floor. | "Nice. Now build your own." |
 | 3 | Mill picker: Format **Rifle** → **Receiver** → **Metal Billet** → START. Machines run on **leftover charge**. | "Rifle. Receiver. Metal. Go." |
 | 4 | Cut the receiver (the cut is the fun; hints only if stuck, timed). | "Stay on the line." |

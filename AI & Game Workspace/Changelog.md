@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `37300c2` Fix onboarding leftovers: roof panel updates when Next drains the charge, starting magazines retry when the backpack was full
 - 2026-12-19 `bf1dd13` Onboarding fixes: cut waits for the charge to die, punchier Merv lines, loaner picked up off the yard ground
 - 2026-12-19 `a6fc52d` Re-sequence Merv's tutorial to the 9 first-gun beats with a solar fix and no generator
 - 2026-12-19 `b4304f8` Add roof solar fix minigame (swap cracked panel, reconnect wires) and show power source on HUD
