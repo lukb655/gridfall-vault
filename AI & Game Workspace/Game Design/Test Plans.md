@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R12c — Minimap (2026-12-19) — 5 minutes
+Setup: after `git pull`, open Studio (Script Sync loads the new HUD scripts) → Play, with a Studio-built Mill in the world.
+- [ ] Output has **no errors** on Play.
+- [ ] Spawn → dark rounded square at top-left above the objective pill, orange arrow in the middle.
+- [ ] Walk near a machine → a white dot appears and moves as you move.
+- [ ] Rotate the camera → dots rotate round you; arrow always points up.
+- [ ] Walk far away → the dot sticks to the edge, dimmed.
+- [ ] Open a menu → minimap hides; close it → minimap returns.
+- [ ] Check the Studio-built Mill's model name starts with "Mill" (otherwise no dot); check the ▲ arrow doesn't show as a box.
+
+---
+
 ## R12b — HUD standard (2026-12-19) — 10 minutes
 Setup: after `git pull`, open Studio (Script Sync loads the new HUD scripts) → Play, with a rifle in the backpack and at least one contract tracked.
 - [ ] Output has **no errors** on Play.

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `b82f3cf` Add corner minimap with player arrow and machine dots
 - 2026-12-19 `4cbe944` Restyle the hotbar, ammo panel and top bar in the new look; add the objective line
 - 2026-12-19 `63bc003` Add R4-look UI theme kit (UiKit, Theme.UI tokens, button-state rules)
 - 2026-12-19 `2727666` Lean only while holding a bumper and aiming; sprint and reload carry the rifle across the body
