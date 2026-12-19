@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R14a — Terminal Market tabs + big cards (2026-12-19) — 10 minutes
+Setup: save with an open contract that needs an item the Terminal Market sells (or a fresh save with one) → Play, walk to the Terminal.
+- [ ] Output has **no errors** on Play.
+- [ ] Open Terminal > Market → five tabs, Materials first; when an open contract needs something sold here, the first card has an orange "NEEDED FOR YOUR NEXT STEP" label.
+- [ ] Cards show a spinning 3D preview, price and a "You hold" line.
+- [ ] Attachments and Orders tabs → empty-state text ("Attachments arrive soon" / "Work orders are in Mail for now").
+- [ ] Upgrades tab → blueprints, chips, drawings, print files; locked ones greyed with "Unlocks from: …".
+- [ ] Select a card, use − / + and press the action button → "BUY 3 FOR 30" / "SELL 2 FOR 24" works and Cells update.
+- [ ] Controller: LB / RB switch tabs, D-pad / stick moves between cards and the bar, A acts, B goes back. Mouse / touch: first click selects, second acts.
+- [ ] Small window: card text doesn't spill.
+
+---
+
 ## R13 — Mill / Lathe picker (2026-12-19) — 10 minutes
 Setup: fresh save, near the Mill → Play.
 - [ ] Output has **no errors** on Play.

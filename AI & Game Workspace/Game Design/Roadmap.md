@@ -146,7 +146,8 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R12b** V — *done 2026-12-19.* HUD restyle in the UiKit look (hotbar tiles with an orange selected outline; ammo panel with a big count and an orange mode word; top bar with power / Cells / backpack / gear, Cells pop on gain) + objective line pill at top-left (tutorial step, else the tracked contract). *Needs: R12a.*
 - [x] **R12c** V — *done 2026-12-19.* minimap at top-left (the 180 px square reserved above the objective line). *Needs: R12b.*
 - [x] **R13** R+V — *done 2026-12-19.* Mill / Lathe picker Format → Part → Material: weapon classes as data (Rifle now), big centred cards with a step bar, locked cards say why, one START. *Needs: R8b, R12a.*
-- [ ] **R14** V — Terminal: tabs (Materials, Attachments, Upgrades, Orders, Sell), big item cards with 3D preview, pinned "next step" card. *Needs: R12a.*
+- [x] **R14a** R+V — *done 2026-12-19.* Terminal Market in the UiKit look: tabs (Materials, Attachments, Upgrades, Orders, Sell; LB / RB), big item cards with the spinning 3D preview and price + BUY / SELL, pinned "needed for your next step" card first (pure rule + tests). Attachments and Orders tabs show an empty state for now. Mail unchanged. *Split from R14 2026-12-19. Needs: R12a.*
+- [ ] **R14b** V — Terminal Orders tab lists work orders (DELIVER / DECLINE, same server calls as Mail); Attachments tab fills once attachment items exist. *Needs: R14a.*
 - [ ] **R15** R+V — power: leftover charge runs the first receiver, then dies; roof solar fix minigame (20–40 s: swap the cracked panel, reconnect wires) with placeholder panels; Generator stays a later upgrade. *Needs: R8b.*
 - [ ] **R16** V — onboarding: the 9 beats (loaner bottles → Mill → solar fix → Lathe → Bench reveal + first shots); Merv lines ≤ 8 words, instant, one at a time; drone flies ahead with an arrow over it and a glowing trail; HUD objective line; just-in-time hints afterwards; AN2 funnel steps re-mapped. *Needs: R13, R15.*
 - [ ] **R17** R+C+V — attachments: data rows (slot Optic / Muzzle / Magazine / Paint / Bottom, tier, stat plus / minus, weight, price, rank, sources); fit at the Bench; Terminal Attachments tab; first set (optics, muzzles, grips, laser, flashlight, bipod, paints) with grey-box models. *Split if needed.* *Needs: R3, R14.*
@@ -233,6 +234,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - D6f print shapes · Bench Mill FBX recolour · A+ restyles L7 / L8 · sprites L6.
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
 - Sell-side stat card in the Market.
+- Terminal pin (R14a follow-ups): use the tutorial step's needs too, and show the NEEDED card even when the item sits in Upgrades; card BUY should grey out when you can't afford it (server already refuses).
 - **Assembly Bench chalk board polish** (Luke 2026-12-16, after the RW2 playtest: "works, but very sloppy"): chalk look and font, card design, cursor, spacing. (The overlapping rifle drawing was fixed in RW2b.) Function is done; the look waits for Phase 5.
 - **Crouch rework** (Luke 2026-12-16, after the RW6 playtest; "save for later"): gamepad crouch on **B** instead of the right-stick click (B is the rifle's AUTO / SEMI switch today: that needs a new button), and crouching **lowers the character model** (pose / hip height) instead of only dropping the camera in third person.
 - **Assembly Bench ASSEMBLE / REPAIR card logos** matching the theme (Luke 2026-12-15; RW2 ships plain cards).
