@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R12b — HUD standard (2026-12-19) — 10 minutes
+Setup: after `git pull`, open Studio (Script Sync loads the new HUD scripts) → Play, with a rifle in the backpack and at least one contract tracked.
+- [ ] Output has **no errors** on Play.
+- [ ] Join and hold slot 1 → the slot gets an orange outline and the others stay dim.
+- [ ] Hold a rifle → the ammo panel shows a big white count and an orange mode word; tap / click the mode word → the fire mode switches.
+- [ ] Earn Cells → the number pops; the top bar has no cream plates or hazard stripes.
+- [ ] Start the tutorial → a pill at top-left shows the step title; open a menu → it hides; close it → it returns.
+- [ ] With no tutorial and a tracked contract → the pill shows "Title  have / need".
+
+---
+
 ## R12a — UI theme kit (2026-12-19) — 2 minutes
 Setup: after `git pull`, open Studio (Script Sync loads the new scripts) → Play. Nothing visible until R12b.
 - [ ] Output has **no errors** on Play.
