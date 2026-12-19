@@ -237,6 +237,7 @@ Goal: nothing looks or sounds like a placeholder. This is where everything in th
 
 ## Parking lot (detail waiting for Phase 5)
 Add a line here instead of building early. Luke can pull any line forward by saying "do it now".
+- **Colour script + living map** (Luke 2026-12-19; plan in [[AI & Game Workspace/AI Research & Training/Colour, Ambience & Living Map (2026-12)]]): (a) colour pass — quieter walls, orange only on usable things, warm light pool per station, rarity colours kept out of the map, per-zone ColorCorrection + hazy Atmosphere, power-back brightening at the solar fix; (b) `AmbientLife` client controller for tagged fans / flicker lights / dust shafts / spot sounds, only near the camera; (c) layered garage soundscape (bed + spot + random one-shots); (d) small reactions (lights on when you enter, machine spin-down on power loss, mill chips that fade, kickable cones, drone looks at you).
 - **Toon look pass** (Luke 2026-12-19, refs in [[AI & Game Workspace/References/Style Refs 2026-12-19]]): outlined glossy icons for Cells / kW / parts / attachments / passes; loading screen in the Mallard Creek layout (map backdrop, GRIDFALL title, orange rule, tip line); yard dressing from the Cartoon Warehouse Pack (local only, license forbids sharing the files); outline variant to match.
 - Analytics funnel step 6 (FirstReceiverDrilled) only logs from the Drill Press, which is off the path since R8a — re-map in R16 with the AN2 funnel steps.
 - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
