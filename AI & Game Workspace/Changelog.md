@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `3c22a27` Mill picker: Handgun can't be picked any more and Rotor Mount is no longer listed as a rifle part (it moves to Other)
 - 2026-12-19 `621f4f7` Fix hotbar slots and mill picker cards not showing: new-style buttons were never put on screen
 - 2026-12-19 `763fb40` Minimap now finds placed machines; hotbar re-checks itself and says in Output why it is hidden
 - 2026-12-19 `269bbe4` Fix the minimap not loading (removed a setting screens don't have)
