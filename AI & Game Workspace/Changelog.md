@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `a6fc52d` Re-sequence Merv's tutorial to the 9 first-gun beats with a solar fix and no generator
 - 2026-12-19 `b4304f8` Add roof solar fix minigame (swap cracked panel, reconnect wires) and show power source on HUD
 - 2026-12-19 `6b8b0f0` Add power sources: leftover charge runs the first mill receiver, then dies until the roof solar is fixed
 - 2026-12-19 `cc6d3d0` Terminal Orders tab shows work orders as cards with Deliver and Decline

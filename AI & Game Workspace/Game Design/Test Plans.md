@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R16a — Onboarding steps (2026-12-19) — 15 minutes
+Setup: a fresh save → Play; then an old save that was mid-tutorial.
+- [ ] Output has **no errors** on Play.
+- [ ] Shoot 3 bottles → Merv says "Nice. Now build your own." at once (no typing) and his talk animation plays.
+- [ ] Open the Mill → "Rifle. Receiver. Metal. Go."
+- [ ] Load Receiver + Metal Billet and cut it → "Out of juice. Roof. Now."
+- [ ] Use the roof hatch prompt and finish the solar fix → "Swap the cracked one." then "Barrel next. Lathe."
+- [ ] Turn a barrel, then assemble at the Bench → "That's yours. Show me."
+- [ ] Hit the steel plate → tutorial ends and contracts open.
+- [ ] No step asks you to place a Generator, E-Forge or Terminal.
+- [ ] Old save mid-tutorial → restarts at bottles, steps already done tick off, nothing is lost and no extra billets are added.
+
+---
+
 ## R15b — Roof solar fix (2026-12-19) — 10 minutes
 Setup: a fresh save → Play.
 - [ ] Output has **no errors** on Play.

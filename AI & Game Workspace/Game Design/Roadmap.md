@@ -150,7 +150,8 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [x] **R14b** V — *done 2026-12-19 (Orders tab only; the Attachments tab keeps its empty state until attachment items exist — fills with the attachment data chunk).* Terminal Orders tab lists work orders (DELIVER / DECLINE, same server calls as Mail); Attachments tab fills once attachment items exist. *Needs: R14a.*
 - [x] **R15a** R — *done 2026-12-19.* power state: leftover charge (new saves) runs machines until the first Mill receiver is collected, then dies ("Out of power - fix the roof solar"); `fixSolar` (dead → solar) on the server for R15b to call; old saves start on solar; charge / solar 12 kW each (TBD), stacking with Generators. *Split from R15 2026-12-19. Needs: R8b.*
 - [x] **R15b** V — *done 2026-12-19.* roof solar fix minigame (20–40 s: swap the cracked panel, reconnect wires) with placeholder roof panels + broken panel; remote calls `fixSolar`; HUD power pill shows the source. *Needs: R15a.*
-- [ ] **R16** V — onboarding: the 9 beats (loaner bottles → Mill → solar fix → Lathe → Bench reveal + first shots); Merv lines ≤ 8 words, instant, one at a time; drone flies ahead with an arrow over it and a glowing trail; HUD objective line; just-in-time hints afterwards; AN2 funnel steps re-mapped. *Needs: R13, R15b.*
+- [x] **R16a** V — *done 2026-12-19.* onboarding steps: Merv's tutorial re-sequenced to the 9 beats (loaner bottles → Mill receiver on charge → solar fix → Lathe barrel → Bench assemble → first shots), replacing the old generator / E-Forge / Terminal steps; starter grants so each beat can be done; Merv lines ≤ 8 words, instant, one at a time; each step completes from the server event. *Split from R16 2026-12-19. Needs: R13, R15b.*
+- [ ] **R16b** V — onboarding guidance: drone flies ahead with an arrow over it and a glowing trail; HUD objective line; just-in-time hints afterwards; AN2 funnel steps re-mapped. *Split from R16 2026-12-19. Needs: R16a.*
 - [ ] **R17** R+C+V — attachments: data rows (slot Optic / Muzzle / Magazine / Paint / Bottom, tier, stat plus / minus, weight, price, rank, sources); fit at the Bench; Terminal Attachments tab; first set (optics, muzzles, grips, laser, flashlight, bipod, paints) with grey-box models. *Split if needed.* *Needs: R3, R14.*
 - [ ] **R18** R+V — cleaning: Bench minigame (pull 3–4 parts → scrub to 100 % → snap back) restores wear and shine; cleaning jobs as paid work orders. *Needs: R6.*
 
@@ -167,7 +168,7 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 **Models (Blender, built by Claude through the Blender connection; Luke at the laptop to review and import).** Each swaps a placeholder by id, no code change.
 - [ ] **R19** — first-person gloves + sleeves (viewmodel arms). *Needs: R9.*
 - [ ] **R20** — Mk1 parts and the first attachments, stylized "machined metal + anodised colour", ~100–400 triangles a part, one colour atlas, clean mount points. *Needs: R17.*
-- [ ] **R21** — roof solar panels + broken panel, and Merv's drone. *Needs: R15b, R16.*
+- [ ] **R21** — roof solar panels + broken panel, and Merv's drone. *Needs: R15b, R16b.*
 - [ ] **Luke:** play the rework start to finish on a fresh save: first own gun in about 5 minutes, and it feels good to shoot.
 
 ## Phase 3 — Give Cells a job
@@ -243,6 +244,8 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
 - Real 3D models in the Market's spinning view (code-built stand-ins today).
 - Handguard part with rail types (Slim / Bottom / Side / Full) and side rail spots for side lights and canted optics (R3, parked 2026-12-18).
+- 2026-12-19 — Onboarding beat 1: 3 bottles right in front of spawn + loaner auto-equipped (R16a still uses the yard table bottles, loaner in slot 1).
+- 2026-12-19 — Beat 3/7 control-tip wording is placeholder (R16a).
 - Custom-cut parts (CC4 leftovers): 3D preview of the cut shape on the stat card; orange band line on the mill reveal; part material following its Finish score; per-cell chatter marks.
 - D6f print shapes · Bench Mill FBX recolour · A+ restyles L7 / L8 · sprites L6.
 - Assembly Bench mockup on Claude Design (D7a builds a plain view first).
