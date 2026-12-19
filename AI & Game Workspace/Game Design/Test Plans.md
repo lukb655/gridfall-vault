@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R15b — Roof solar fix (2026-12-19) — 10 minutes
+Setup: a fresh save → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Mill and collect the first Mk1 receiver → the middle roof panel turns dark red and the power plate reads NO POWER.
+- [ ] Walk to the blue hatch by the back wall, press E / X / tap → panel opens with "1/2 Swap the panel".
+- [ ] Hold E / X or the on-screen button 8 s (let go early → it resets).
+- [ ] Pick each wire in the listed order and hold 2.5 s; a wrong wire shows "Wrong wire" and resets the pick.
+- [ ] After the 4th wire → "Power is back", panel turns grey-blue, hatch prompt disappears, HUD shows "SOLAR KW", the Mill starts again.
+- [ ] B / Escape / Cancel closes the panel at any step.
+- [ ] Generator-only power still reads "KW FREE".
+- [ ] Old save on solar → no hatch prompt.
+
+---
+
 ## R15a — Leftover charge power (2026-12-19) — 10 minutes
 Setup: a fresh save → Play (new save), then an old save (pre-R8b) for the old-save check. Command Bar in Studio for the fixSolar check.
 - [ ] Output has **no errors** on Play.
