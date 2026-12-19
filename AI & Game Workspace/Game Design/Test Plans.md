@@ -16,6 +16,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R12a — UI theme kit (2026-12-19) — 2 minutes
+Setup: after `git pull`, open Studio (Script Sync loads the new scripts) → Play. Nothing visible until R12b.
+- [ ] Output has **no errors** on Play.
+- [ ] After pulling, open Studio and press Play → expect no new errors in Output (UiKit loads only when something requires it).
+
+---
+
 ## R11 — Movement and show-off (2026-12-18) — 15 minutes
 Setup: Studio Play with a rifle in the backpack, a wall or open floor to sprint across, and a second player or a still camera view for the fidget check.
 - [ ] Output has **no errors** on Play.

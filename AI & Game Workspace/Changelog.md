@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `63bc003` Add R4-look UI theme kit (UiKit, Theme.UI tokens, button-state rules)
 - 2026-12-19 `2727666` Lean only while holding a bumper and aiming; sprint and reload carry the rifle across the body
 - 2026-12-19 `620baef` Quieter guns and new controller buttons: no casing sound, crouch on B, D-pad Down tap for fire mode and hold to inspect, hotbar on bumpers only
 - 2026-12-18 `788bf0c` Add slide, smoother crouch and sprint, flip-over inspect and idle fidgets (R11)
