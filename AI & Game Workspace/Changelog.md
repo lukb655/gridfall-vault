@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `269bbe4` Fix the minimap not loading (removed a setting screens don't have)
 - 2026-12-19 `6606ca0` Mill and Lathe picker now walks Format, Part, Material with a step bar and one START
 - 2026-12-19 `052c501` Bring the crew agents up to date with the R4 UI rules
 - 2026-12-19 `b82f3cf` Add corner minimap with player arrow and machine dots
