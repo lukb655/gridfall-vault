@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `d8692c4` Smaller gable-roof shed with a garage door that claims the plot, roof ladder, power box and long bench counter
 - 2026-12-19 `9cc6bdb` Rules: models the player plays through are built with their chunk (new kind M)
 - 2026-12-19 `b6174f0` Fix the plot claim sign: its prompt was hidden because you don't own the plot yet
 - 2026-12-19 `46fa463` Add Bench cleaning minigame: pull, scrub, snap back to wipe gun wear (R18a)

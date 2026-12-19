@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R16e — Garage shell v2, code side (2026-12-19) — 10 minutes
+Setup: an old save with machines + a fresh save; 2-player Studio test if possible.
+- [ ] Output has **no errors** on Play.
+- [ ] Join, pick a slot, walk to a shed → small gable-roofed shed, door closed, facing the yard; press E / X at the door → "Claim plot", the door rolls up, you're inside with the Bench counter, Mill, Lathe, Terminal along the back wall.
+- [ ] Door prompt → "Close door" / "Open door" animates; a second player sees no prompt on your door; free plots show "Claim plot".
+- [ ] Every plot's door faces the centre; on each, the Bench is on the wall opposite the door.
+- [ ] Climb the side ladder → step onto the catwalk by the power box; walk the roof.
+- [ ] After the cut step → the power box prompt appears, the box door swings open, and the solar minigame isn't interrupted by E / X.
+- [ ] Build mode: the roof fades; the ghost lands exactly where the machine is placed on a side-facing plot too.
+- [ ] Old save → its machines all appear inside the smaller floor, none missing, none overlapping.
+- [ ] By eye: the gable triangles look right (if not, flip the zAxis sign in GarageParts.gable); the bench shows three marked sections.
+
+---
+
 ## R18a — Gun cleaning (2026-12-19) — 10 minutes
 Setup: a worn rifle in the backpack (not held).
 - [ ] Output has **no errors** on Play.
