@@ -239,6 +239,7 @@ Add a line here instead of building early. Luke can pull any line forward by say
 - **Custom-styled proximity prompt plate** (Luke 2026-12-15; RW9 uses Roblox's default prompt).
 - Build's phone buttons restyle (still Roblox's default buttons).
 - **Realistic gunplay art** (Luke 2026-11-16; rules locked in the WF session and built plain in F5b–F5e) — working Mk1 part models with pivots and first-person arms (Blender), animations for draw / fire / staged reload / jam clear / inspect, casings, muzzle flash, impact dust and marks, the weapon / attachment menu, sounds with L5. See [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § W5.
+- **Mill screen reference session** (Luke 2026-12-19): the mill UI still doesn't look how he wants. Before any more mill restyling, sit with Luke and collect reference images / examples of the look he wants, write them into `UI & Screens.md`, then restyle from those.
 - Printer UI (slicer panel) and the printer / print models look bad (Luke 2026-11-12) — restyle with D6f / the L chunks; works, so it waits.
 
 ## Built but not yet Studio-tested (Luke, any time — none blocks Phase 1 except the printer)
