@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-19 `ad2795b` Selling or delivering a gun now prefers one without attachments
 - 2026-12-19 `1e25cec` Add gun attachments data, tier/fit/remove rules and Bench fit/remove actions (R17a)
 - 2026-12-19 `19a6f48` Add Merv's guide arrow and floor trail, just-in-time hints, and re-map the onboarding funnel
 - 2026-12-19 `1546b03` Spawn at the proving yard and claim a plot from a sign, with a new Merv claim step

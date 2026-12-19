@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R17a — Attachments data + rules (2026-12-19) — 10 minutes
+Setup: a save with a rifle; Dev panel.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel "+1 of each attachment", stand at your Bench with a rifle → "Bench: fit an attachment" prints the new stats in Output; run again → the first one swaps back to the backpack.
+- [ ] "Bench: take an attachment off" → it returns to the backpack; with a full backpack → "Backpack full".
+- [ ] Equip the rifle with Bipod or Scope4x → recoil / spread changes; the Loaner refuses ("keepsake").
+- [ ] Terminal Market → Attachments tab lists all 16.
+- [ ] Sell a rifle with an attachment → "Take the attachments off first"; with a second clean rifle, selling takes the clean one.
+
+---
+
 ## R16b — Onboarding guidance (2026-12-19) — 10 minutes
 Setup: a fresh save → Play.
 - [ ] Output has **no errors** on Play.
