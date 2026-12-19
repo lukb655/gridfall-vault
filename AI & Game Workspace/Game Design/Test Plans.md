@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R16b — Onboarding guidance (2026-12-19) — 10 minutes
+Setup: a fresh save → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Each tutorial step → an orange arrow bounces over Merv and orange dots lead along the floor to him; they hide within about 10 studs of the target.
+- [ ] Roof and solar steps → Merv flies to the blue hatch on your plot.
+- [ ] The objective line (top-left) shows every step, including pickup, claim, roof and solar.
+- [ ] After the tutorial, open the Terminal the first time → Merv's card: "Mail, orders, shopping. Dangerous combination." for about 5 s; a second open shows nothing.
+- [ ] Make a Drill Press part → a one-time Merv tip.
+- [ ] Settings → hints off → no hint cards.
+
+---
+
 ## R16d — Spawn at the range + claim a plot (2026-12-19) — 15 minutes
 Setup: a fresh save → Play; then a second player (Studio 2-player test) for the race and full checks if possible.
 - [ ] Output has **no errors** on Play.

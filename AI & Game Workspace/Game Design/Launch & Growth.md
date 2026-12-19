@@ -48,17 +48,17 @@ Locked (Luke, 2026-12-15): log a funnel so drop-off is measured, not guessed. Ro
 
 | # | Step | Fired in |
 |---|---|---|
-| 1 | Joined | `Main.legacy` — after the slot loads and the starter/loaner grant runs |
-| 2 | First loaner shot | `WeaponService` `onFire` — held rifle is `LoanerMk1` |
-| 3 | Yard cleared (3 bottles + plate) | `TutorialService.noteHit` — when the yard step completes |
-| 4 | First billet smelted | `MachineService` — Furnace job unloaded |
+| 1 | Joined | `Main.legacy` — new save's slot loads |
+| 2 | Loaner picked up | `ProvingYard` — ground pickup |
+| 3 | Bottles cleared | `TutorialService` — 3rd bottle hit |
+| 4 | Plot claimed | `Main.legacy` `buildOnPlot` |
 | 5 | First receiver cut | `MachiningService` `grant` — Mill |
-| 6 | First receiver drilled | `MachiningService` `grant` — Drill Press |
+| 6 | Solar fixed | `SolarService` — fixSolar |
 | 7 | First barrel | `MachiningService` `grant` — Lathe |
-| 8 | First printed part | `MachineService` — Printer job unloaded |
-| 9 | First own rifle | `AssemblyService` `finish` |
-| 10 | First own rifle above Common | `AssemblyService` `finish` — rarity beats Common |
-| 11 | First work order delivered | `TerminalService` `economyAction` — deliver |
+| 8 | First own rifle | `AssemblyService` `finish` |
+| 9 | Tutorial finished | `TutorialService` — plate hit |
+| 10 | First work order delivered | `TerminalService` — deliver |
+| 11 | First own rifle above Common | `AssemblyService` `finish` — rarity beats Common |
 | 12 | Second own rifle | `AssemblyService` `finish` — rifles built = 2 |
 
 Steps can arrive out of order (e.g. print before smelt); each logs the first time it happens.
