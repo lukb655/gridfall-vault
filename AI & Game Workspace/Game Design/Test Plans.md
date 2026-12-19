@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R13 — Mill / Lathe picker (2026-12-19) — 10 minutes
+Setup: fresh save, near the Mill → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Mill → Operate with nothing loaded → centred panel with a FORMAT › PART › MATERIAL bar; Rifle card open, Handgun greyed "Coming later".
+- [ ] Rifle → Receiver → Metal Billet → START → T-01 loads and the cut view opens.
+- [ ] B (or Back) steps back one step; B on FORMAT closes the picker.
+- [ ] Stock / Grip cards greyed with a reason ("Locked: …" or "Need Polymer Block").
+- [ ] Lathe → Operate → Rifle → Barrel → Round Stock → START → T-04 loads.
+- [ ] Do it with a gamepad and with touch (Studio device emulator) → every step reachable.
+
+---
+
 ## R12c — Minimap (2026-12-19) — 5 minutes
 Setup: after `git pull`, open Studio (Script Sync loads the new HUD scripts) → Play, with a Studio-built Mill in the world.
 - [ ] Output has **no errors** on Play.
