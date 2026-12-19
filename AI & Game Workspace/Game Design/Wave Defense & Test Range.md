@@ -138,12 +138,12 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
 - **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
 
-## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built, remapped 2026-12-19: sprint Shift / left-stick click, crouch C / **B** (crouch while sprinting = slide), AUTO / SEMI V / **tap D-pad Down**, lean **LB / RB (Q / E) only while aiming** — see the Lean row; inspect hold T / **hold D-pad Down**)
+## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built, remapped 2026-12-19: sprint Shift / left-stick click, crouch C / **B** (crouch while sprinting = slide), AUTO / SEMI V / **tap D-pad Down**, lean **hold LB / RB (Q / E) while aiming** — see the Lean row; inspect hold T / **hold D-pad Down**)
 | Action | Effect (*TBD*) | Keyboard | Gamepad |
 |---|---|---|---|
 | **Sprint** | faster walk; the rifle lowers, **no firing or aiming**; 0.25 s to raise it again | hold Shift | click left stick |
 | **Crouch** | sway and recoil × 0.75; slower walk | C | B |
-| **Lean** (Luke 2026-11-16, like Rainbow Six Siege) | view and rifle tilt and shift about 1.5 studs to that side. **Changed only while aiming:** press the side's button to lean, the same button again to stand upright, the other button to swap sides. **The lean stays when you lower the sights** (hip view stays leaned) until you aim and change it. Sprinting or putting the rifle away stands you up. | Q / E while aiming (E is the machine prompt otherwise) | **LB / RB while aiming** (they switch hotbar slots otherwise) |
+| **Lean** (Luke 2026-11-16, like Rainbow Six Siege) | view and rifle tilt and shift about 1.5 studs to that side. **Hold to lean, only while aiming (Luke 2026-12-19):** hold the side's button to lean; let it go, or stop aiming, and you stand upright. Sprinting or putting the rifle away stands you up. | Q / E while aiming (E is the machine prompt otherwise) | **LB / RB while aiming** (they switch hotbar slots otherwise) |
 | **Inspect** | the rifle turns over in view so you can see the parts; later opens the weapon / attachment menu | hold T | hold D-pad Down (a tap switches AUTO / SEMI) |
 
 ## W5. Phase 5 (parked: Roadmap → Parking lot)
