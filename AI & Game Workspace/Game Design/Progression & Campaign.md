@@ -24,7 +24,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > [!success] Locked by Luke (2026-10-19, night) — Merv becomes a main part of the game (§5b)
 > - **Lore:** Merv is the **very first drone MERIDIAN built**, made to manage the power grid. After MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
 > - **You start with the Wire Jockeys.** When you change factions, **Merv is re-flashed** (new paint, voice, faction module) — never replaced; his upgrades stay.
-> - **Merv's repair (the Rotor Mount, built in B3.2) fixes his rotor; his scanner comes back in Act 2 (re-ordered 2026-10-20):** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
+> - **Merv's repair: finishing "First Cut" fixes his rotor (Deacon's pay buys the part; the Rotor Mount contract was cut 2026-12-19); his scanner comes back in Act 2 (re-ordered 2026-10-20):** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
 > - **Arrival:** players spawn at a **central spawn**; Merv flies up and guides them to their plot (refined once the map exists).
 > - **Merv's upgrades include weapons** to help fight enemies.
 
@@ -82,7 +82,7 @@ Target play time to the ending: **~15 hours** for a normal player. Times are rou
 Each machine unlocks through a Wire Jockeys story contract, makes one part you can sell, and that part goes into the first gun. Blueprints arrive as contract rewards in Terminal Mail (*proposal*).
 1. Loading screen → start screen → save slot → (once the hub map exists) **central spawn**, **Merv flies up and guides you to your plot** → **Merv's tutorial** (built: B3 + B3.1).
 2. **"First Cut"** — deliver your first Mk1 Receiver (built, B3.2).
-3. **"Rotor Mount"** — mill Merv's repair part (drawing T-02) and deliver it; he stops sputtering (built, B3.2). His scanner stays offline until after launch.
+3. ~~**"Rotor Mount"**~~ — *cut 2026-12-19 (Luke).* Merv is now repaired when "First Cut" is delivered. Contract `ActOneRotorMount`, drawing T-02 and item `RotorMount` stay in data as retired ids so old saves load. His scanner stays offline until after launch.
 4. **"Mk1 Receiver"** — 2 for Sable, first real pay (built, B3.2).
 5. **Drill Press** — the Wire Jockeys want receivers *drilled* (pin holes); a drilled receiver sells for more than a blank. Delivering them earns the first **Uncommon upgrade chip**.
 6. **E-Forge upgrade** — install the chip and smelt **Round Stock**; a contract asks for some.
@@ -211,7 +211,7 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 |---|---|---|
 | First seconds | Flies up at the **central spawn**, **guides you to your plot** | Locked; needs the hub map (Roadmap Phases 2 and 5) |
 | Tutorial | Talks, points, flies to each target | Built (B3.1) |
-| Act 1 | Arrives damaged; the **Rotor Mount** contract fixes him | Built (B3.2) |
+| Act 1 | Arrives damaged; delivering **First Cut** fixes him (Rotor Mount contract cut 2026-12-19) | Built |
 | Act 2 | **Scanner:** pings supply crates (story + random), wrecks, points of interest | Locked; after launch (2026-10-22) |
 | Act 2 | Warns before plot raids; first **weapon module** after the first raid | Locked; *proposal:* stun zap first |
 | Act 3 | **Re-flashed** when you switch faction; faction module slot | Locked |
@@ -293,8 +293,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 flowchart TD
   SP[Central spawn<br/>Merv guides you] --> T[Merv's tutorial]
   T --> A1[E-Forge + Bench Mill<br/>First Cut: Mk1 Receiver]
-  A1 --> RM[Rotor Mount<br/>Merv repaired]
-  RM --> DP[Drill Press<br/>drilled receiver: sell]
+  A1 --> DP[Drill Press<br/>drilled receiver: sell]
   DP --> LA[Lathe<br/>Mk1 Barrel: sell]
   LA --> PR[FDM Printer + Battery<br/>Merv part, grip/stock]
   PR --> AB[Assembly Bench<br/>Mk1 rifle: end of Act 1]
