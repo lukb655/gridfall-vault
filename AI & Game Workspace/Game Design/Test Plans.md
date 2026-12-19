@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R16d — Spawn at the range + claim a plot (2026-12-19) — 15 minutes
+Setup: a fresh save → Play; then a second player (Studio 2-player test) for the race and full checks if possible.
+- [ ] Output has **no errors** on Play.
+- [ ] Pick a new slot → you stand at the proving yard firing line, no garage built; empty plots show orange "Claim plot" signs.
+- [ ] Pick up the loaner, shoot 3 bottles → Merv says "Pick a plot. Any empty one. It's yours." and hovers over the nearest empty plot's sign.
+- [ ] Press E / X / tap on a sign → you teleport to your built garage with your machines; the sign reads "<name>'s Workshop", the prompt is gone; the tutorial moves to the Mill.
+- [ ] Before claiming, try to place or use a machine → "Claim a plot first".
+- [ ] Die / respawn after claiming → you respawn at your garage; before claiming → at the yard.
+- [ ] Switch to another saved slot while owning a plot → it rebuilds on the same plot.
+- [ ] Make a brand-new save while owning a plot → you start at the yard for the loaner + bottles, then the claim step ticks off at once.
+- [ ] Leave and rejoin → your old plot's sign is back to "Claim plot"; you spawn at the yard.
+- [ ] Check by eye: the yard spawn point and the claim signs don't block the garage approach.
+
+---
+
 ## R16c — Onboarding fixes (2026-12-19) — 10 minutes
 Setup: a fresh save → Play.
 - [ ] Output has **no errors** on Play.
