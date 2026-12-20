@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `05bf5bf` Merv's tutorial cards wait for the right moment: never over loading, start, machine or Terminal screens, steps after the plot claim wait for your plot, softer open and close
 - 2026-12-20 `684759c` Retire the old emails and drill, forge and printer work orders; Merv is no longer broken; work orders wait for the first faction quest
 - 2026-12-20 `f3e4f02` Emails hidden for now; lathe open from the start; free wood stock and polymer grip plus one of each blank for the second rifle
 - 2026-12-20 `6216f45` Custom drawings open from the start so the first rifle is your own shape; the mill reveal shows your real cut, mistakes included

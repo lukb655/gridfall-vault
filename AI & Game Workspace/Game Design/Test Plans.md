@@ -354,6 +354,15 @@ Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Genera
 - [ ] Custom Work email (after Hold the Line) → brings a plastic + wood blank; text no longer says it sends drawings.
 - [ ] Output has no errors.
 
+## R32 — Merv popup timing (2026-12-20) — 5 minutes
+- [ ] Load a save that already has a plot → no card over the loading / start screen; the step card slides up a moment after you're standing in the world.
+- [ ] New save → no "Go to the Mill" card before you claim a plot.
+- [ ] Open the Mill with a card up → the card hides, A / Enter work in the mill picker; step out → the current card slides back.
+- [ ] Terminal open → no card over it.
+- [ ] Merv's chirp plays when the card appears, not while it's hidden.
+- [ ] OK on a goal card → it slides away softly.
+- [ ] Output has no errors.
+
 ## CC11 — Old emails retired, Merv not broken, no work orders yet (2026-12-20) — 3 minutes
 - [ ] New save → Merv flies smoothly: no sputtering rotor, no wobble, no glitchy text.
 - [ ] Finish the tutorial → Terminal: no emails, no work orders (expected until R39).
