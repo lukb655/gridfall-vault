@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `7d83983` Add hands-on kit: pick up small parts with RT, plug into ordered sockets with X, swing lids by hand
 - 2026-12-20 `659b1d1` Tutorial: cut stock and grip on the mill, buy the magazine, no free stock/grip/mag
 - 2026-12-20 `20b71f2` Merv takes the loaner at plot claim; stand-in supply crate hands out blanks and kills the charge before the roof
 - 2026-12-20 `05bf5bf` Merv's tutorial cards wait for the right moment: never over loading, start, machine or Terminal screens, steps after the plot claim wait for your plot, softer open and close

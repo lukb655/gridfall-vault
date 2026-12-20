@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R30 — Hands-on kit (2026-12-20) — 8 minutes
+Setup: any save; Studio → Play → Dev panel open (Studio only).
+- [ ] Output has **no errors** on Play.
+- [ ] Put the rifle away (another hotbar slot) → Dev panel › "Hands-on kit test" → 2 orange fuses (A, B), a blue wire and a grey box with 2 sockets and a lid appear 8 studs ahead.
+- [ ] Aim at fuse A → tag "Fuse A / Pick up" with the RT glyph (LMB on keyboard); RT / click → it floats in front of you.
+- [ ] Holding fuse A → the sockets it fits glow orange; aim at socket 2, X / E → "Wrong part".
+- [ ] Socket 1, X → fuse snaps in; fuse B into socket 2 → both in, only in order.
+- [ ] Wire at a socket, X → nothing glows, "wrong part"; RT → it drops in front of you.
+- [ ] Lid, X → swings open; X again → closes; from more than 12 studs → refused.
+- [ ] Rifle in hand, click at a part → it fires, doesn't grab; X near the lid → reload works, the lid doesn't move.
+- [ ] Inside the Drill Press / Lathe / Bench Mill view, E / X / R2 → nothing is grabbed or opened.
+
+---
+
 ## R33b — Four cuts, buy the mag (2026-12-20) — 10 minutes
 Setup: new save for the first checks; an old save that already has a stock, grip, magazine or rifle.
 - [ ] Output has **no errors** on Play.
