@@ -270,7 +270,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ## 7. When the player gets to decide
 - **0–1 h (Act 1): no choices.** One goal at a time; learn the mill, drill press, lathe, printer and Assembly Bench, and build the first gun.
 - **~1 h:** first small choices — sell or keep, refine scrap or buy billets (exists).
-- ~~**~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch (Merv gets re-flashed).~~ **Changed 2026-12-20 (Luke):** the first faction pick comes right after the first rifle (a package with two attachments from each faction; you pick whose storyline to follow first). It only sets the order of faction submissions; every faction is completed in the end, then the ending / end of chapter 1. See Roadmap R38.
+- ~~**~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch (Merv gets re-flashed).~~ **Changed 2026-12-20 (Luke):** **Chapter 1 = Relight the Valley** (long; MERIDIAN and anything after are later chapters, room to grow). The first faction pick comes right after the first rifle (a package with two attachments from each faction; you pick whose storyline to follow first). It only sets the order of faction submissions; every faction is completed on the way to Relight. See Roadmap R38.
 - **Act 3 onward, the decisions are:**
   - Faction order and depth; when to switch.
   - Which Merv upgrades first.
