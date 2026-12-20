@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R33b — Four cuts, buy the mag (2026-12-20) — 10 minutes
+Setup: new save for the first checks; an old save that already has a stock, grip, magazine or rifle.
+- [ ] Output has **no errors** on Play.
+- [ ] New save → claim, take supplies → backpack has 2 Polymer and 2 Hardwood, no stock, grip or magazine.
+- [ ] After the barrel → Merv says "Stock time" and flies to the mill → cut the stock from either blank; the step ticks when it's in your backpack.
+- [ ] Grip step → cut the grip from either blank; ticks the same way.
+- [ ] Stock and grip cards show "shape the band: more = heavier"; check the line doesn't wrap badly on a phone.
+- [ ] "Mags aren't free" step → Merv flies to the Terminal → Market lists Magazine at 120 on Materials; buying it ticks the step.
+- [ ] Bench step → assemble the rifle with your own stock and grip → shoot step.
+- [ ] Old save that already has a stock / grip / mag / rifle → those steps tick off at once.
+
+---
+
 ## R33a — Loaner taken, supply crate, solar first (2026-12-20) — 8 minutes
 Setup: new save for the first checks; an old save on the mill step with charge; a finished-tutorial save; a second player in the same server.
 - [ ] Output has **no errors** on Play.

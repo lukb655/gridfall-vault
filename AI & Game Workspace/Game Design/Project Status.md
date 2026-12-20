@@ -35,6 +35,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checked (guard test). |
 | Rugged Terminal: Mail (contracts + history), Market (buy, blueprints, sell) | Studio-tested | |
 | Act 1 story contracts: First Cut (repairs Merv) → Mk1 Receiver (Rotor Mount cut 2026-12-19) | Studio-tested | Rewards TBD. |
+| Four cuts + buy the magazine, no free stock/grip/mag (R33b) | Offline-tested | 2026-12-20: 439 tests; mag price 120 TBD. |
 | Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |
 | Player menu: SAVES · STATS · INFO · SETTINGS · SHOP (placeholder) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
