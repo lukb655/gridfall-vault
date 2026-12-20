@@ -354,6 +354,12 @@ Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Genera
 - [ ] Custom Work email (after Hold the Line) → brings a plastic + wood blank; text no longer says it sends drawings.
 - [ ] Output has no errors.
 
+## CC11 — Old emails retired, Merv not broken, no work orders yet (2026-12-20) — 3 minutes
+- [ ] New save → Merv flies smoothly: no sputtering rotor, no wobble, no glitchy text.
+- [ ] Finish the tutorial → Terminal: no emails, no work orders (expected until R39).
+- [ ] Old save that had open work orders → they can still be delivered.
+- [ ] Output has no errors.
+
 ## CC9 — Emails hidden, lathe open, wood stock + polymer grip (2026-12-20) — 5 minutes
 - [ ] New save → Terminal Mail → no emails, no history; objective card shows tutorial steps only.
 - [ ] Lathe picker → Custom Barrel / Mk1 Barrel open, no "Locked" card.
