@@ -68,6 +68,23 @@ Each works with Merv as the guide and gives rebirth a story reason.
 
 **Locked: A + B.** (Was Claude's pick: — Relight is the goal the player chases, and when the substation comes on, MERIDIAN wakes up for the finale. Merv's twist pays off the tutorial guide. **C** is the strongest rebirth story if Luke wants trains and trucks to matter most.) C–E stay here as ideas for later sectors.
 
+## 1c. Chapter 1 opening — emails, Chatter, package (CC10, Luke 2026-12-20; locked)
+**Where things live:** factions talk to you through **Mail** (emails, packages). **Chatter** (logo CHATT3R) is the tracker: your progress and quest list per faction, and where you make the faction pick.
+
+**Order after the tutorial:**
+1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → battery + solar → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
+2. Merv: a notification in the Terminal → **Chatter opens** → each faction says they've been watching you → **pick one** (sets whose storyline you follow first; locked for a while, switchable later before finishing that faction's quest line).
+3. **Package email** from your faction → the package (a crate at your door once R39b exists) with their **two attachments** + **their receiver drawing**. The attachments go on **gun 1** — the gun you use until you build a new one or upgrade its parts.
+4. **Black Market opens** (attachments, paints, ammo, magazines) — before gun 2, so you can buy the mag for it.
+5. **Faction quest 1 = gun 2:** build a rifle with the faction's receiver and deliver it (Mail). Completing it **unlocks work orders**.
+6. The rest of that faction's quest line (about 4–5 submissions), tracked in Chatter; then the next faction; all three complete → **Relight the Valley** (chapter 1's end).
+
+**Starter attachment pairs (proposal, from Luke's examples):** Wire Jockeys = Red Dot Sight + Vertical Grip · 23rd Regiment = Suppressor + 4x Scope · Brownstone = Compensator (muzzle brake) + Extended Magazine. One new receiver drawing per faction (23rd tight / precise, Brownstone heavy, Wire Jockeys light).
+
+**Retired (ids kept in data so old saves stay valid, never shown again):** all ten old emails — First Cut, Mk1 Receiver, Drill Press, Upgrade Chips, Round Stock, Barrel Run, Printed Furniture, Hold the Line, Custom Work, Bigger Mags — and Merv's Rotor Mount job. Merv gets repaired by the solar fix instead (default; the Rotor Mount was his repair). Work-order rows that need the drill press, E-Forge or printer leave the rotation.
+
+**Still open:** Merv stays a Wire Jockeys drone whatever you pick (default, the vault's lore) or gets re-flashed to your faction — decide in R38.
+
 ## 2. The campaign in four acts
 Target play time to the ending: **~15 hours** for a normal player. Times are rough targets for tuning.
 
