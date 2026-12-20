@@ -69,7 +69,7 @@ The workpiece is a **grid of cells**; each cell stores a depth (one pass now, da
 ELI5: you steer, the server watches over your shoulder and keeps the real score. A hacked client can only send moves, and moves that are too fast get thrown out.
 
 ## The workshop → [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]]
-- Plots sit in a ring around a center spawn. Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
+- Plots sit **spread out across a large map**, Oaklands-style, with a central spawn (2026-12-20; was a ring). Each plot has a **garage workshop** (built). The base plot can be **a lot smaller**.
 - **Premade room expansions** attach at **attachment points the player picks**, Fallout Shelter style: specialized rooms (storage, display, power, assembly, paint…) and **simple empty rooms** to design yourself. **Machines can go anywhere.** **Hallways** add more attachment points so the workshop can grow past the plot square. Rooms are all one size (some special rooms bigger); hallways are room-sized too.
 - **Crates** carry goods; a **forklift** moves them; **shipping trucks** take deliveries out. Every plot has **one forklift**, in its own room slot — it **starts broken in the corner**. Fixing it comes **after the first gun** (Act 2): E-Forge + Bench Mill (cylinder head) → Drill Press (holes in the head) → Lathe (axle shaft) → glowing snap-into-place assembly, using machines the player already knows. Upgrades later use the same snap.
 - Bigger authored facilities and **voluntary rebirth** stay the long-term progression (a larger building, more power, more machine classes — never silently delete paid or valuable items).
