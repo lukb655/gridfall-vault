@@ -190,6 +190,18 @@ Goal: simple to play, lots of content, modern look and feel. Plan and decisions:
 - [ ] **R19** — first-person gloves + sleeves (viewmodel arms). *Needs: R9.*
 - [ ] **R20** — Mk1 parts and the first attachments, stylized "machined metal + anodised colour", ~100–400 triangles a part, one colour atlas, clean mount points. *Needs: R17.*
 - [ ] **R21** — roof solar panels + broken panel, and Merv's drone. *Needs: R15b, R16b.*
+**First hour: Merv, package, factions, Terminal apps, metal supplier (Luke 2026-12-20, in this order).**
+- [ ] **R33** V — **Merv takes the loaner**: the first time you open your garage, Merv takes the loaner back and asks you to show him you can make your own; he walks you through mill → solar → lathe → bench (the R16 beats reworded); explain custom cutting on the mill steps (the band, weight); a last beat points at the free blanks: cut your own stock and grip. *Needs: CC9.*
+- [ ] **R34** S+C — **magazines from the store only, limited stock** (Tarkov-style): each listing shows how many are left; restock triggers (time, story beats, Shop Rank) and a "Check the Market!" notification. Starter mag stays free. Design the numbers first, then data.
+- [ ] **R35** V — **limited stock + restock notification** in the game. *Needs: R34.*
+- [ ] **R36** S — **Terminal as a phone**: home screen of apps — Mail, Auction House (sell; **NPC buyers for now**, player trading after launch), Black Market (attachments, paints, ammo, magazines), CADstore (blueprints), Factions (completion trackers); room for more apps. Map today's Terminal tabs onto apps. Mockup with Luke.
+- [ ] **R37** V — build the phone home screen + apps from R36 (MillUiKit / R4 style). Split per app if needed. *Needs: R36.*
+- [ ] **R38** S — **the package + first faction pick** (with CC10): after the first rifle Merv says check your mail → "a package has arrived" → each faction offers two attachments and you pick the one whose storyline you follow first (e.g. #1 red dot + grip, #2 suppressor + 4× sight, #3 muzzle brake + extended mag; map onto Wire Jockeys / 23rd Regiment / Brownstone); every faction also sends a new receiver blueprint and asks for a rifle. Faction completion trackers in the Terminal; a faction's submissions lead up to its story; when every faction is complete, the ending (or the end of chapter 1) starts. *Needs: CC10.*
+- [ ] **R39** V — build R38 (package email, pick screen, faction trackers). *Needs: R38, R37.*
+- [ ] **R40** S — **metal supplier + physical stock** (Lumber Tycoon / Oaklands style): an in-person shop on the map; buy a **pack (3 billets)** carried by hand, a **bundle (6)** or a **pallet (12)** which need a vehicle (truck / forklift) to move; set a pack on the ground, take billets out one at a time, it disappears when empty; you place each billet / bar on the mill or lathe yourself. Decide the first version (pack only by hand?) and which vehicle comes first; the forklift and automation follow from bundles and pallets. *Needs: M1 (map layout).*
+- [ ] **R41** V — build the supplier, packs and placing stock on the machines from R40. Split as needed. *Needs: R40.*
+- [ ] **R42** S — **stronger economy**: make Cells and trading a bigger part of the game (sinks, prices, supply limits, auction, faction pay, vehicle / forklift costs, automation). Luke present.
+
 - [ ] **Luke:** play the rework start to finish on a fresh save: first own gun in about 5 minutes, and it feels good to shoot.
 
 ## Phase 3 — Give Cells a job
