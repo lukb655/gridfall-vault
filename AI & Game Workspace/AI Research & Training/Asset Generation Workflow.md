@@ -5,6 +5,14 @@ How GRIDFALL 3D models and icons get made. Look and palette: [[AI & Game Workspa
 ## Code-built first (since 2026-10-21)
 New machines start as **code-built models** made of plain Parts (like `Server/DrillPressModel`), so gameplay never waits on Blender. When the machine's design has passed its playtest, a Blender model with the same name (`handsOn.model`) in `ServerStorage › Models` replaces it automatically. Blender work is its own chunk, never inside a gameplay chunk.
 
+## What we model vs. what we source (Luke 2026-12-20)
+Scripted models came out blocky and took many tries (built blind from coordinates; a long Blender → FBX → importer chain). From now on:
+- **Props** (tools, shelves, chests, clutter): start from existing models (Roblox Creator Store, Poly Pizza / Sketchfab / Poly Haven CC0) or a generated mesh, cleaned up to the style rules below.
+- **Structure** (walls, roof, bench, machines — anything with gameplay sizes): scripted Blender / code, as below.
+- **Before modelling an area:** a small reference board (real workshop photos + 1–2 Roblox games Luke likes).
+- **Claude checks renders itself** before Luke sees anything.
+- **Importing:** Studio's importer may scale / turn / move a piece; the game auto-fits garage pieces to their measured Blender box (`GarageModels.AUTHORED`, re-measure when a `.fbx` changes).
+
 ## Blender pipeline (since 2026-10-17)
 1. **Spec first.** The topic page lists every object by name, what moves, pivots and the triangle budget (example: [[AI & Game Workspace/Game Design/Bench Mill Spec]] section 6). Code finds parts by name, so names are fixed before modelling.
 2. **Claude builds the model in Blender from a Python script** (through the Blender connection), saved in the game repo under `assets/blender/` (e.g. `build_bench_mill.py`). ELI5: the script is a recipe; change one number and rebuild the whole machine exactly.
