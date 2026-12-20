@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `5080c46` Smaller steeper shed (40 studs), railed roof catwalk, conduit and breaker panel, inside dressing with forklift, longer cleaner bench
 - 2026-12-19 `67fe46c` Add scripted Blender garage models (shed, roof, solar, power box, dressed bench) with hybrid import hooks
 - 2026-12-19 `d8692c4` Smaller gable-roof shed with a garage door that claims the plot, roof ladder, power box and long bench counter
 - 2026-12-19 `9cc6bdb` Rules: models the player plays through are built with their chunk (new kind M)
