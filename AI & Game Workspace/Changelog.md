@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `1f3fec8` Garage fixes from Luke's second test: hidden easy-grab ladder, power box by the railing, real lights in the Blender lamps, machine prompts only from inside, spawn facing the range, guide trail walks round the shed
 - 2026-12-20 `ef8ec9b` Imported garage models snap into place: undo the importer's scale, turn and offset using each piece's measured Blender box; window frames no longer turn to glass
 - 2026-12-20 `63f688a` Shed fixes from the Studio test: mill faces the room, roof stays on, door clears the opening, warm lamps, plain metal walls, starter machines spaced apart
 - 2026-12-20 `b4d65a6` Fix garage build crash: part helper had Size and CFrame swapped, so plots never loaded
