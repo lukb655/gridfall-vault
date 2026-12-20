@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `b4d65a6` Fix garage build crash: part helper had Size and CFrame swapped, so plots never loaded
 - 2026-12-20 `5506ad7` Bench canopy and mat, derelict 45-degree forklift, solar panels moved beside the catwalk
 - 2026-12-20 `5080c46` Smaller steeper shed (40 studs), railed roof catwalk, conduit and breaker panel, inside dressing with forklift, longer cleaner bench
 - 2026-12-19 `67fe46c` Add scripted Blender garage models (shed, roof, solar, power box, dressed bench) with hybrid import hooks
