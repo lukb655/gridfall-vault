@@ -347,6 +347,13 @@ Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Genera
 - [ ] Another player's plot → no prompts; no outlines or look-at plates anywhere.
 - Known: Terminal shows name only (no status line); Generator prompt shows even with a full tank (server refuses).
 
+## CC8 — Custom drawings from the start + honest reveal (2026-12-20) — 5 minutes
+- [ ] New save → Bench Mill picker for the receiver → the Custom Receiver (T-05) is picked, not locked; Lathe barrel → Custom Barrel (T-06).
+- [ ] Cut the receiver leaving lumps of the band and one nick into the core → Finish → the floating part keeps your lumps and the red nick (not a clean standard receiver).
+- [ ] Same part on the Assembly Bench and in hand → the same shape.
+- [ ] Custom Work email (after Hold the Line) → brings a plastic + wood blank; text no longer says it sends drawings.
+- [ ] Output has no errors.
+
 ## RW8 — Generator always on while it has gas (2026-12-16) — 5 minutes
 Setup: a Generator with gas and one with none, a machine on the Generator's power (Printer or E-Forge), an old save with a stopped generator if you have one.
 - [ ] Output has **no errors** on Play.

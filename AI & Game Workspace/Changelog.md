@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `6216f45` Custom drawings open from the start so the first rifle is your own shape; the mill reveal shows your real cut, mistakes included
 - 2026-12-20 `cf28496` Standing rules: check every suggestion against the core loop, fun and the Pillars before building; source props instead of scripting them
 - 2026-12-20 `1f3fec8` Garage fixes from Luke's second test: hidden easy-grab ladder, power box by the railing, real lights in the Blender lamps, machine prompts only from inside, spawn facing the range, guide trail walks round the shed
 - 2026-12-20 `ef8ec9b` Imported garage models snap into place: undo the importer's scale, turn and offset using each piece's measured Blender box; window frames no longer turn to glass
