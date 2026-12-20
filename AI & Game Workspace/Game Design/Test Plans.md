@@ -444,6 +444,17 @@ Setup: a working rifle with rounds, the proving yard.
 - [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
 - [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
 
+## R33f + R33g — Playtest fixes 2, falling cut-offs (2026-12-20) — 10 minutes
+1. Shed → lamps are brighter.
+2. Mill and Lathe → no orange outer boundary line round the stock; metal chips still fly; readout boxes keep their outline.
+3. Custom Receiver on the mill → feed readout shows ROUGH only when you really go fast; Finish score changes with how carefully you cut.
+4. Cut a lump free from the core → it drops off and tumbles away with a clunk and chips, and it's gone from the stock.
+5. Pause menu → Resume / Chips / Abandon / Step away (no Finish); hold X / F finishes the cut.
+6. Assemble with your custom receiver → the finished-rifle display and the rifle in hand show its cut shape, not a brown cube.
+7. Bench home → ASSEMBLE / CLEAN / ATTACHMENTS (no REPAIR); cleaning takes about 4.5 s per part.
+8. Inventory → no empty box symbol on the close buttons; rifle card says "All parts put together".
+Watch for: a falling chunk that's the wrong size or in the wrong spot; touch players can't finish a cut yet (fixed in the chip pass).
+
 ## R33c — Playtest fixes (2026-12-20) — 10 minutes
 1. Own a plot, start a new save → the plot is released, you spawn at the yard; pick up the loaner, shoot the bottles → Merv sends you to claim a plot.
 2. Claim a plot → Merv takes the loaner (gone from backpack and hand).
