@@ -444,6 +444,15 @@ Setup: a working rifle with rounds, the proving yard.
 - [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
 - [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
 
+## R33c — Playtest fixes (2026-12-20) — 10 minutes
+1. Own a plot, start a new save → the plot is released, you spawn at the yard; pick up the loaner, shoot the bottles → Merv sends you to claim a plot.
+2. Claim a plot → Merv takes the loaner (gone from backpack and hand).
+3. Take supplies at the crate → blanks + a Mk1 Grip + Mk1 Stock in the backpack; power stays on; Merv sends you straight to the mill (no roof step).
+4. Mill the receiver → feed feels faster; no orange outline round the readout boxes; Merv's card shows above the mill screen.
+5. Turn the barrel, buy a magazine, open the Bench → the plain Mk1 Receiver (also a custom-cut one) attaches; ASSEMBLE works.
+6. Hands-on kit: pick up a small part → it eases into your hand; plug it in → it eases into the socket, no snapping.
+Watch for: a part staying invisible after a drop (ghost didn't land), or the card now covering the inventory.
+
 ## Next to be written (with their code)
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
