@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R33a — Loaner taken, supply crate, solar first (2026-12-20) — 8 minutes
+Setup: new save for the first checks; an old save on the mill step with charge; a finished-tutorial save; a second player in the same server.
+- [ ] Output has **no errors** on Play.
+- [ ] New save: shoot 3 bottles, claim a plot → the loaner leaves your backpack, hotbar and hand; Merv says the crate's outside.
+- [ ] A crate appears beside your garage door; walk up, E / X "Take supplies" → 2 Metal Billets, 2 Round Stock, a Polymer Block and a Hardwood Blank land in the backpack; the crate vanishes and the lights die; Merv points at the power box.
+- [ ] Fix the solar → Merv sends you to the mill; the receiver cut runs on solar; lathe, bench and shoot steps follow.
+- [ ] Second player in the server → they don't see your crate or its prompt.
+- [ ] Finished-tutorial save → no crate, the loaner is kept.
+- [ ] Old save on the mill step with charge → Merv sends it to the power box first, then back to the mill.
+- [ ] Crate doesn't clip the door or the ground (if it does: tell Claude, the offset is in SupplyCrate.buildPlot).
+
+---
+
 ## R16e — Garage shell v2, code side (2026-12-19) — 10 minutes
 Setup: an old save with machines + a fresh save; 2-player Studio test if possible.
 - [ ] Output has **no errors** on Play.
