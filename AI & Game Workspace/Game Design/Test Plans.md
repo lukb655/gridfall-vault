@@ -354,6 +354,14 @@ Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Genera
 - [ ] Custom Work email (after Hold the Line) → brings a plastic + wood blank; text no longer says it sends drawings.
 - [ ] Output has no errors.
 
+## CC9 — Emails hidden, lathe open, wood stock + polymer grip (2026-12-20) — 5 minutes
+- [ ] New save → Terminal Mail → no emails, no history; objective card shows tutorial steps only.
+- [ ] Lathe picker → Custom Barrel / Mk1 Barrel open, no "Locked" card.
+- [ ] Backpack on a new save → stock looks like wood, grip like blue-grey plastic; plus one Polymer Block and one Hardwood Blank.
+- [ ] Build the first rifle on the Bench with them → the stock and grip keep that look in hand.
+- [ ] Second rifle: mill a Custom Stock and Custom Grip from the free blanks (pick either) → no purchase needed.
+- [ ] Output has no errors.
+
 ## RW8 — Generator always on while it has gas (2026-12-16) — 5 minutes
 Setup: a Generator with gas and one with none, a machine on the Generator's power (Printer or E-Forge), an old save with a stopped generator if you have one.
 - [ ] Output has **no errors** on Play.
