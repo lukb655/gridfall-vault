@@ -27,7 +27,7 @@ Visual direction, colour options, design canvases and the reference files in `As
 | Light / labels | Stencil `#C9C7A8` | Cream `#E8DFC8` | Ash cream `#E2D6B8` | Birch `#ECE5D2` |
 | Accent | Orange `#FF7A1A` | Orange `#FF7A1A` | Orange `#FF7A1A` | Orange `#FF7A1A` |
 
-Final values (Steel Town): charcoal `#2B2D2F`, dark charcoal `#1E2022`, weathered steel `#5E6B73`, dark steel `#3E474D`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`; indicators amber `#F2C230`, green `#7FD36B`. Change these here and in both code files together.
+Final values (Steel Town): charcoal `#2B2D2F`, dark charcoal `#1E2022`, weathered steel `#5E6B73`, dark steel `#3E474D`, rust `#7A4A30`, cream `#E8DFC8`, safety orange `#FF7A1A`; indicators amber `#F2C230`, green `#7FD36B`. Change these here and in both code files together. Garage-only extras (R31a, 2026-12-20): bench wood `#B07A45`, pegboard tan `#C9A574`, concrete `#6B6F72` — rules in [[AI & Game Workspace/Game Design/Garage Style Sheet]].
 
 ## Style references
 - **2026-12-19 toon / proportion refs** (Weird Gun Game, Build an AI, icon sheets, cartoon packs): [[AI & Game Workspace/References/Style Refs 2026-12-19]] — files in `Assets/Style Refs 2026-12-19/`.
