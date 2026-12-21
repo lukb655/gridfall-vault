@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `65a8d05` Playtest fixes: garage door no longer opens flipped into the shop, no invisible wall from the hidden supply crate, Yes to the crate always goes straight to placing it, Assembly Bench stands on the floor and the grey strip behind it is gone
 - 2026-12-21 `9250370` Rifle parts are drawn at one shared scale inside a fixed box per part, so size no longer changes with cut quality; sights sit on the receiver's real top, muzzle and bottom gear on the barrel's real end and underside
 - 2026-12-21 `eedfde6` Storage crate works by hand: stored things show as blocks, drag them out or into the open crate, Y to backpack, Inventory "Take out"
 - 2026-12-21 `e63c47f` Saying Yes to keeping the crate now always takes you straight to placing it (waits for the blueprint to arrive instead of refusing)
