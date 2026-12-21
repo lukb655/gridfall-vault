@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `2b912d1` Supply crate played by hand: X pops the latches and lifts the lid, RT grabs and carries each blank, Y stows it in the backpack (uses the Studio-generated crate)
 - 2026-12-21 `c97eb22` Lathe: hold RT/E to spin, much longer cutter bar, in/out trace dots and tick on the guide line, a readout screen on the lathe, and SPINDLE / TO LINE gone from the top row
 - 2026-12-21 `194424f` Lathe crank no longer clips into the bench, and a short grip stub keeps the cutting tip clear of the chuck
 - 2026-12-21 `1aa0fa8` Lathe can now be a Blender model in the Mill's style (Lathe.fbx), with the code-built lathe as fallback until it is imported

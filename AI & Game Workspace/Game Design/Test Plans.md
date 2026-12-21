@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Supply crate, played by hand (2026-12-21) — 8 minutes
+First **save the place**: the generated crate lives in ServerStorage › Models › Garage › SupplyCrate.
+- [ ] Fresh save → claim a plot → on TAKE YOUR SUPPLIES the steel crate (generated model) sits outside your door. Other players' crates stay invisible.
+- [ ] Aim at the lid → tag "Supply crate · X Open" → press X: the two latches flip out, then the lid tilts up on its back edge.
+- [ ] 10 blanks lie inside in two layers (grip, stock, 2 billets, 2 round stock, 2 polymer, 2 hardwood).
+- [ ] RT on a blank → it comes to your hand like any hands-on part; you can walk around, RT again sets it down; RT picks it back up.
+- [ ] Holding one with no socket nearby → tag "<name> · Y Stow in backpack" → Y (F on keyboard, tap it on touch) → it vanishes, "<name> stowed", it's in the backpack.
+- [ ] Stow 4, leave the game, rejoin → open the crate → only the 6 missing pieces are inside (no doubles).
+- [ ] Stow the last one → "Supplies in your backpack", the step moves to GO TO THE MILL, the crate hides.
+- [ ] X again → lid closes, latches flip back after it shuts.
+- [ ] With a rifle in hand, RT still fires and Y does nothing at the crate.
+
 ## R31e-2 — Garage Lathe as a Blender model (2026-12-21) — 10 minutes
 Setup: Studio with the Lathe.fbx import done (below); a new save (or reset starter) so the Lathe sits in its starter spot; Studio → Play.
 - [ ] Output has **no errors** on Play.
