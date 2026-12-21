@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31e-2 — Garage Lathe as a Blender model (2026-12-21) — 10 minutes
+Setup: Studio with the Lathe.fbx import done (below); a new save (or reset starter) so the Lathe sits in its starter spot; Studio → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Import art/machines/Lathe.fbx into ServerStorage > Models, named "Lathe" (keep the GF_Palette texture like the Mill) → the garage Lathe shows the Blender model on the same spot and footprint, steel / charcoal, orange only on the spindle switch and handwheels.
+- [ ] Load a bar and run a cut → chuck spins, carriage and cross slide travel, tool tip lands on the bar.
+- [ ] If nothing moves: check the importer kept Lathe_ChuckGroup / Lathe_Carriage / Lathe_CrossSlide as Models (groups) → all three show as Models under Lathe in the Explorer.
+- [ ] Delete Models > Lathe → the old code lathe returns.
+
+---
+
 ## R31e-1 — Terminal desk + Bench Mill colours (2026-12-20) — 10 minutes
 Setup: Studio with the re-imports done (see below); a new save (or reset starter) so the Terminal sits in its starter spot; Studio → Play.
 - [ ] Output has **no errors** on Play.
