@@ -41,6 +41,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Glowing path to the nearest free plot (R33k) | Offline-tested | 2026-12-20: 445 tests; client-only. Checklist in Test Plans (R33k). |
 | Garage style sheet (R31a) — palette, orange rule piece by piece, one sign style, indicator-bubble mock, modelling rules | Design only | 2026-12-20: [[AI & Game Workspace/Game Design/Garage Style Sheet]]; R16f folded into R31. |
 | Machine indicator bubbles replace name tags (R31b) | Offline-tested | 2026-12-20: 448 tests; placeholders: letter icon, no time left on WORKING; every placeable incl. Material Bin / Parts Shelf gets a bubble (name only). Checklist in Test Plans (R31b). |
+| Sectional garage door, rolls up into the ceiling (R31c) | Offline-tested | 2026-12-20: 5 panels, window row, opener rail + motor + hum, 2.2 s roll; jambs dark steel in code, Shell.fbx still orange until re-exported. Checklist in Test Plans (R31c). |
 | Hands-on kit: pick up, plug in, lids by hand (R30) | Offline-tested | 2026-12-20: 442 tests; nothing in the game uses it until R15c; held part has no smoothed follow yet; lids swing on Y only. |
 | Loading screen, start screen (PLAY / SETTINGS / UPDATES) | Studio-tested | Not yet restyled to A+ (Roadmap L7). |
 | Merv's tutorial (11 server-checked steps), Merv model, speech panel | Studio-tested | Only you see your Merv. |

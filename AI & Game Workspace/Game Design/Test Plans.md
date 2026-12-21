@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31c — Sectional garage door (2026-12-20) — 10 minutes
+Setup: any save with the starter garage; Studio → Play; stand at the garage door.
+- [ ] Output has **no errors** on Play.
+- [ ] Pull, press Open door → the panels roll up the tracks and lie flat under the ceiling beside the opener rail and motor in about 2.2 s, with a hum that stops when they land.
+- [ ] Close door → they come back down to exactly the shut position, with no leftover offset after several open / close cycles.
+- [ ] Press again mid-move → the door reverses from where it is.
+- [ ] Look at the closed door from outside and inside → no gap at the top or sides (edge to wall 0.1 stud or less).
+- [ ] The jambs are dark and the motor light is green; the only orange on the door is the grip (the imported Shell.fbx jambs stay orange until Blender re-exports it).
+
+---
+
 ## R31b — Machine indicator bubbles (2026-12-20) — 10 minutes
 Setup: any save with a Drill Press, a Generator and at least one storage piece (Material Bin or Parts Shelf); Studio → Play.
 - [ ] Output has **no errors** on Play.
