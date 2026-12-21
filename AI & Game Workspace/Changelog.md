@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `440cfef` Parts are dragged: hold RT to pull a part along with your aim, let go and it drops; no more ghost copy, a shut crate lid stops grabbing through it, and the crate sits on the real ground
 - 2026-12-21 `f3bd36f` Supply crate remodelled in Blender as a longer, blocky steel crate with a real inside; lid and latches now hinge from the model so they open and shut the right way
 - 2026-12-21 `a86ecd1` Loaner beat removed: a new save starts in the centre and goes straight to claiming the nearest plot, then the supply crate
 - 2026-12-21 `d741528` Crate playtest fixes: grabbing no longer freezes or pulls you to the part, the crate stands further out facing the garage, the lid swings on its hinge both ways, and the crate has an inside

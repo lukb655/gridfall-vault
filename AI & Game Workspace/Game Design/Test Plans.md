@@ -35,6 +35,10 @@ First **save the place**: the generated crate lives in ServerStorage › Models 
 - [ ] With a rifle in hand, RT still fires and Y does nothing at the crate.
 - [ ] *Playtest fixes 2026-12-21:* the crate stands ~10 studs out from the door with its latches facing the garage; grabbing never freezes you or pulls you to the part (walk and jump while holding); the lid lifts and closes on its back edge both ways; looking in shows a steel liner, wooden floor and slats, not a hollow shell.
 - [ ] *Blocky crate (Blender) 2026-12-21:* import `art/garage/SupplyCrate.fbx` (Home › Import 3D, Scale Unit = Studs), rename the model `SupplyCrate`, replace the old one in ServerStorage › Models › Garage, delete the workspace copy, **save**. Play: a longer, square-edged grey steel crate with orange latches (no curves, no blue). X → latches flip out to the front, lid lifts on its back edge and stays hinged there; X again → it shuts flush. Blanks lie on the wooden battens inside, nothing pokes through the walls or lid. Output shows no "[GarageModels] SupplyCrate" warning.
+- [ ] *Drag 2026-12-21:* **hold** RT (mouse button / touch-hold) on a blank → it's pulled to a few studs in front of where you look and trails your aim, no second copy following it. Let go → it drops and lands (in the crate on the battens, or on the ground), then stays put. Quick tap → picks up and drops at once. Holding it, Y still stows; X still plugs a fuse (power box).
+- [ ] Close the lid with blanks inside → aiming at the crate shows only "Supply crate · X Open", no blank can be grabbed. Blanks you left on the ground outside stay grabbable.
+- [ ] Crate sits on the ground on every plot (try 2–3 saves), not floating.
+- [ ] Drag a blank more than ~14 studs away (jump off something) → it drops by itself.
 
 ## R31e-2 — Garage Lathe as a Blender model (2026-12-21) — 10 minutes
 Setup: Studio with the Lathe.fbx import done (below); a new save (or reset starter) so the Lathe sits in its starter spot; Studio → Play.
