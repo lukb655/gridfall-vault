@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31d — Garage bench departments (2026-12-20) — 10 minutes
+Setup: Studio with the Blender re-import done (see below); a new save (or reset starter) plus, if you have one, an old save with a bench already placed; Studio → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Re-import art/garage/BenchCounter.fbx per tools/blender/README.md, replacing ServerStorage > Models > Garage > BenchCounter → the new bench model loads with no errors.
+- [ ] New save (or reset starter) → bench spans 6 cells (cells 2–7) on the back wall, a free cell before the Terminal.
+- [ ] Open the bench → the gun is large, clear of the pegboard, only the Assembly station framed.
+- [ ] Walk the counter → a 0.5 gap with a dark strip between stations; tools, brushes, towels flush on the pegboard; no orange on any paint item.
+- [ ] Old save → bench moved/slid only if it no longer fit; nothing deleted.
+
+---
+
 ## R31g — Garage starter layout (2026-12-20) — 10 minutes
 Setup: a new save (or a fresh plot) plus, if you have one, an old save still on the previous starter layout; Studio → Play.
 - [ ] Output has **no errors** on Play.

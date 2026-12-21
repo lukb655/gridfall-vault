@@ -43,7 +43,7 @@ One rounded pill per station, floating above it: round icon disc + name + state 
 
 ## 6. Modelling rules (lessons from R16e and Luke's 2026-12-20 photos)
 1. **Scale first:** character ≈ 5 studs, bench top 3 studs high, door opening 12 × 10 (`GarageRules`). Every model is measured against these before export.
-2. **Structure is scripted** (walls, roof, door, frame, bench, machines — exact sizes from `GarageRules`); **props are sourced** (CC0 / Creator Store / generated) then cleaned up. Never hand-script a prop.
+2. **Structure is scripted** (walls, roof, door, frame, bench, machines — exact sizes from `GarageRules`); **props are sourced** (CC0 / Creator Store / generated) then cleaned up. Never hand-script a prop. (2026-12-20 Luke: the bench's blocky scripted props stay; sourcing is optional, not required.)
 3. **No gaps:** the door fills its opening to 0.1 stud — measured in Studio, not guessed.
 4. **Nothing clips:** a gun or part on the bench sits in a holder, 0.5 stud clear of the pegboard.
 5. **One look:** only these colours; a grey-box stand-in is replaced, never left beside a finished model.

@@ -210,6 +210,8 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - No wall drawing; authored facility tiers with **voluntary rebirth** to a larger building (v0.3, Oct 2026).
 - Machine limit per character level, once leveling exists (2026-10-14).
 - 2026-12-20 — Garage starter layout: Mill + Lathe on the left wall, Bench centred-left on the back wall (length unchanged), Terminal 1x1 desk back-right; crate spots and expansion outlines removed for now (Luke).
+- 2026-12-20 (Luke) — Bench props: no sourced props for the bench — Luke likes the blocky Blender look (matches Roblox); fix fitments and readability instead. Bench 6 cells with gaps between stations.
+- 2026-12-20 (Luke) — Terminal: the desk is exactly 1×1 grid cell; the outside Terminal screen shows "GRIDFALL OS" in safety-orange code text instead of green (inside console keeps green).
 
 - **Drill Press:** the table locks while the bit is down (2026-10-21) — [[AI & Game Workspace/Game Design/Drill Press Spec]].
 - **Drill Press controls as built (D1c, 2026-10-22):** keyboard depth stop on **1 / 2 / 3** (not Q / E: E is the spindle); RT squeeze = depth (D1a feel) capped by the stop, clean plunge rate in the metal, Shift = fast — until Luke's playtest.
