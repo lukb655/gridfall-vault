@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `cf948f8` Updated assembly bench preview renders after the counter clear-out
 - 2026-12-21 `fee6c54` Assembly bench counter cleared for the gun: toolbox, masking tape, cleaner bottles and rags removed (re-exported BenchCounter.fbx)
 - 2026-12-21 `7f3e893` The Bench Mill and Lathe now walk you through your first job with glowing on-screen guides, replayable from the pause menu
 - 2026-12-21 `d200556` Blocks you let go of anywhere on your plot now stay there (on the floor, a bench or shelf), saved with your save; RT picks them back up, Y puts them in the backpack. Assembly Bench stations each have their own bubble and name: Cleaning, Assembly, Paint & Attachments
