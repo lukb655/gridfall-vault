@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `d200556` Blocks you let go of anywhere on your plot now stay there (on the floor, a bench or shelf), saved with your save; RT picks them back up, Y puts them in the backpack. Assembly Bench stations each have their own bubble and name: Cleaning, Assembly, Paint & Attachments
 - 2026-12-21 `a44cf1f` Every machine and bench prompt now uses our own tag (name, round button glyph, orange action, hold bar) instead of Roblox's grey box, and the storage crate's floating bubble is gone
 - 2026-12-21 `a9355c4` Backpack controls: Y opens and closes it (Y while holding a block still puts it away), X takes the chosen item out (or places a blueprint), RS shows its stat card, and items can no longer be destroyed
 - 2026-12-21 `8205794` Playtest fixes: smaller trigger that sits just ahead of the grip, smaller magazines that go under the receiver's magwell, finished rifle no longer sinks into the bench, bench trays and gun cradle sit on the counter again, and cleaning a rifle works

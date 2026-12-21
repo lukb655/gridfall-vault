@@ -38,6 +38,14 @@ Setup: Studio, a save with the Mill, Lathe and Bench placed; enough Metal Billet
 
 ---
 
+## R44d — blocks on the floor (2026-12-21) — 5 minutes
+1. Inventory → pick an item → X (Take out) → walk into the shop → RT to let go on the floor → expect the block to rest on the floor and stay; "Left on the floor".
+2. Let go over a bench top → expect it to sit on the top.
+3. RT on the floor block → expect it back in your hand; let go over the open crate → stored.
+4. Look at a floor block → Y → expect it in your backpack.
+5. Let go outside your plot (out the door, off the slab) → expect it to go back to the backpack.
+6. Leave a block on the floor → Save → rejoin → expect it in the same spot. Leave one, load another slot without saving → back → expect it as at the last save.
+
 ## R44c — storage crate by hand (2026-12-21) — 10 minutes
 Setup: new save or an old save past supplies, with the Storage Crate placed (R44b), some items in the backpack and the crate.
 - [ ] Output has **no errors** on Play.
