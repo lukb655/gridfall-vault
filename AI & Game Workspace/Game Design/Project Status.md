@@ -34,6 +34,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver (T-02 Rotor Mount retired 2026-12-19). |
 | CNC Mill ("Kestrel VM-1"): Metal Billet → Mk1 Receiver | Studio-tested | Hidden from players until automation (after launch); D1e checked (guard test). |
 | Rugged Terminal: Mail (contracts + history), Market (buy, blueprints, sell) | Studio-tested | |
+| **GRIDFALL OS desktop shell (R37a1)** — icon grid (top-left 2×2 kept for CHATT3R), app windows with title bar + Close, taskbar (power %, Cells, clock, tips, Log out); Mail and Market open as windows; controller / keyboard / touch | **Offline-tested** | 2026-12-21: 483 tests pass, no Studio run. Checklist in Test Plans (R37a1). CHATT3R is R37a2. |
 | Act 1 story contracts: First Cut (repairs Merv) → Mk1 Receiver (Rotor Mount cut 2026-12-19) | Studio-tested | Rewards TBD. |
 | Four cuts + buy the magazine, no free stock/grip/mag (R33b) | Offline-tested | 2026-12-20: 439 tests; mag price 120 TBD. |
 | Playtest fixes: re-claim plot, power beat parked, free grip + stock, plain receiver, faster mill, magnet pull (R33c) | Offline-tested | 2026-12-20: 443 tests. Checklist in Test Plans (R33c). |

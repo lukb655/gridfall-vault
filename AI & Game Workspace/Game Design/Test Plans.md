@@ -16,6 +16,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R37a1 — GRIDFALL OS desktop shell (2026-12-21) — 15 minutes
+Setup: Studio, a save that can log in to the Terminal, with some Cells and a generator available for the power check; phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part.
+- [ ] Output has **no errors** on Play.
+- [ ] Controller: log in → cursor on Mail; D-pad to Market, A opens, LB/RB switch tabs, X declines on Orders; B returns to that icon, B again logs out.
+- [ ] Keyboard/mouse: open Market → all 4 card columns fit; Close or Backspace returns; Backspace again logs out; a generator changes "Battery" to "Power N%".
+- [ ] Touch (portrait phone 390x844): Close, Log out and all five Market tabs tap easily with nothing overlapping; Mail INBOX/OLD tabs tap easily and the letter still fits beside the list.
+Known: in-app buttons (buy/sell, −/+, Deliver/Claim) still small on phones; portrait Market card row cramped — needs a phone layout later.
+
 ## R33m — On-screen guides, Bench Mill + Lathe (2026-12-21) — 12 minutes
 Setup: Studio, a fresh save (or one that has never seen the guides) with the Bench Mill and Lathe placed and a billet in stock; a second save that has already seen the Mill guide; phone-sized window available (Studio device emulator is fine).
 - [ ] Output has **no errors** on Play.
