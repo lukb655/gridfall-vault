@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31e-1 — Terminal desk + Bench Mill colours (2026-12-20) — 10 minutes
+Setup: Studio with the re-imports done (see below); a new save (or reset starter) so the Terminal sits in its starter spot; Studio → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Re-import art/machines/BenchMill.fbx, Mk1Receiver.fbx, MetalBillet.fbx, ScrappedPart.fbx and the new GF_Palette.png the same way as before (replace ServerStorage > Models > BenchMill etc., same names) → the models load with no errors; they share the palette, whose blue swatch is now rust.
+- [ ] Play → Terminal in the back-right corner fits one cell → small console with orange "GRIDFALL OS" text, green/amber lamps, no orange elsewhere.
+- [ ] Press E at the Terminal → camera frames the smaller screen well; logged-in UI still green.
+- [ ] Look at the Bench Mill → weathered steel, charcoal, rust trim; orange only on the head crank; red e-stop.
+
+---
+
 ## R31d — Garage bench departments (2026-12-20) — 10 minutes
 Setup: Studio with the Blender re-import done (see below); a new save (or reset starter) plus, if you have one, an old save with a bench already placed; Studio → Play.
 - [ ] Output has **no errors** on Play.
