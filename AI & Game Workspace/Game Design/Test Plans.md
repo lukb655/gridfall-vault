@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R22 — part proportions (2026-12-21) — 15 minutes
+Setup: Studio, a save with the Mill, Lathe and Bench placed; enough Metal Billet and Round Stock to cut several custom parts.
+- [ ] Output has **no errors** on Play.
+- [ ] Mill a custom receiver, stock and grip (one clean, one sloppy), lathe a barrel, build the rifle → all parts look in proportion to each other, whatever the cut quality.
+- [ ] Bench trays, the assembled rifle on the bench and the held rifle show the same part sizes.
+- [ ] Fit a red dot / scope on a custom receiver → sits on the top face, no gap or sink.
+- [ ] Fit a vertical grip and a suppressor on a thin custom barrel → grip touches the barrel's underside, suppressor flush at the muzzle.
+- [ ] Watch: cut grips and stocks are a little smaller than before (the whole cut must fit its box) → say if the envelope sizes feel off.
+
+---
+
 ## R44c — storage crate by hand (2026-12-21) — 10 minutes
 Setup: new save or an old save past supplies, with the Storage Crate placed (R44b), some items in the backpack and the crate.
 - [ ] Output has **no errors** on Play.
