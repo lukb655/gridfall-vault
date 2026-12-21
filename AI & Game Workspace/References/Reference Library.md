@@ -55,3 +55,4 @@ Mood references from 2026-10-14/15, not final assets. They are **neon / sci-fi**
 | `Industrial Sci-Fi Asset Showcase.png` | Mood; reduce detail for Roblox |
 
 The two Meshy STL drafts (23 MB, never used) were removed 2026-10-21; they're in git history. Game models come from scripted Blender builds or code-built parts — see [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]].
+- [[AI & Game Workspace/References/Bench & UI Refs 2026-12-20]] — 7 Roblox shots (2026-12-20): gun cleaning screen, minimal base HUD, button shine, breaker panel, garage door in/out, bench front view. Feeds R33d, R33h, R33i, R33j, R16f.
