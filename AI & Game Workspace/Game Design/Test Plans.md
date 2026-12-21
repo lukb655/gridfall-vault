@@ -38,6 +38,7 @@ First **save the place**: the generated crate lives in ServerStorage › Models 
 - [ ] *Drag 2026-12-21:* **hold** RT (mouse button / touch-hold) on a blank → it's pulled to a few studs in front of where you look and trails your aim, no second copy following it. Let go → it drops and lands (in the crate on the battens, or on the ground), then stays put. Quick tap → picks up and drops at once. Holding it, Y still stows; X still plugs a fuse (power box).
 - [ ] Close the lid with blanks inside → aiming at the crate shows only "Supply crate · X Open", no blank can be grabbed. Blanks you left on the ground outside stay grabbable.
 - [ ] Crate sits on the ground on every plot (try 2–3 saves), not floating.
+- [ ] Empty-handed, look at a blank (lid open) and press Y / F → it's stowed without dragging it; the tag says "Hold to drag · Y stow".
 - [ ] Drag a blank more than ~14 studs away (jump off something) → it drops by itself.
 
 ## R31e-2 — Garage Lathe as a Blender model (2026-12-21) — 10 minutes
