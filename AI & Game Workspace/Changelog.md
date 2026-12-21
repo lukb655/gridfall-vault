@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `8205794` Playtest fixes: smaller trigger that sits just ahead of the grip, smaller magazines that go under the receiver's magwell, finished rifle no longer sinks into the bench, bench trays and gun cradle sit on the counter again, and cleaning a rifle works
 - 2026-12-21 `b9bc563` Assembly bench is now three stations along the counter (Clean left, Assemble middle, Attach & Paint right), each with its own prompt and a lower front-angled camera, and no menu at the bench
 - 2026-12-21 `13b17c8` Rifle parts now snap to the receiver's real edges: barrel, stock, grip and magazine are measured against the receiver's actual blocks and tucked slightly into it, so no gaps on the bench or in your hands
 - 2026-12-21 `5d241b5` Playtest fixes: Take out has its own button (RS / T / tap) and the block stays in your hand instead of snapping back to the backpack, your placed storage crate no longer says "not your crate", and Merv waits until the crate is placed before telling you to go to the mill
