@@ -27,6 +27,7 @@ First **save the place**: the generated crate lives in ServerStorage › Models 
 - [ ] Stow the last one → "Supplies in your backpack", the step moves to GO TO THE MILL, the crate hides.
 - [ ] X again → lid closes, latches flip back after it shuts.
 - [ ] With a rifle in hand, RT still fires and Y does nothing at the crate.
+- [ ] *Playtest fixes 2026-12-21:* the crate stands ~10 studs out from the door with its latches facing the garage; grabbing never freezes you or pulls you to the part (walk and jump while holding); the lid lifts and closes on its back edge both ways; looking in shows a steel liner, wooden floor and slats, not a hollow shell.
 
 ## R31e-2 — Garage Lathe as a Blender model (2026-12-21) — 10 minutes
 Setup: Studio with the Lathe.fbx import done (below); a new save (or reset starter) so the Lathe sits in its starter spot; Studio → Play.
