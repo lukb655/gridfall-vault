@@ -27,6 +27,9 @@ Setup: any save with a Drill Press, a Generator and at least one storage piece (
 - [ ] Controller and touch: the bubble reads the same, nothing to press on it.
 
 ---
+- Terminal: bubble above the monitor, not in the screen; OPEN (green) or N NEW ORDERS (orange); deliver / decline changes it.
+- Assembly Bench: NO PARTS (grey) → PARTS READY (orange) with a part per slot → ASSEMBLING → FINISH IT; back after Finish / Abandon.
+- Each disc shows the process icon (Mill, Lathe, Wrench, Monitor, Drill, Nozzle); look close at each.
 
 ## R30 — Hands-on kit (2026-12-20) — 8 minutes
 Setup: any save; Studio → Play → Dev panel open (Studio only).
