@@ -444,6 +444,14 @@ Setup: a working rifle with rounds, the proving yard.
 - [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
 - [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
 
+## Playtest fixes 3 (2026-12-20) — 8 minutes
+1. Shed → bulbs glow and the room is brighter.
+2. Custom receiver: cut so chunks fall off → the % counts the fallen chunks; a clean cut reaches ~100%.
+3. Lathe → no "LATHE" word on the cabinet or model; the cutter reaches further (width 1.8) — does it feel right now?
+4. Mill and drill press → no machine-name stencil.
+5. Rifle with a custom receiver → the receiver is the normal size and the sight sits visibly on top.
+6. Inventory stat card → no "Beat this" text.
+
 ## Chips hidden + touch FINISH (2026-12-20) — 5 minutes
 1. Machine panel → no chip slot or Chips button; no chip boxes on the mill, lathe or drill press.
 2. Pause menu → Resume / Abandon / Step away.
