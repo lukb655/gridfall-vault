@@ -57,6 +57,14 @@ Numbers are starting values (*TBD*, tuned in the E5 playtest).
 - Only rolled rarities count (E1, 2026-11-13): a material has one fixed rarity (Round Stock is always Rare), so it sells at its listed price and is always exactly at an order's bar. An order's listed pay is split evenly across the parts it asks for, so one Legendary part in a batch of three lifts a third of the pay.
 - A Scrapped Part costs you the stock. That is the only penalty.
 
+### 4a2. Pawn pricing (R37c0, Luke 2026-12-21)
+Research: [[AI & Game Workspace/AI Research & Training/Pawn Pricing Research (2026-12)]]. Pawn is the sell-anything shop; work orders stay the main income.
+- **Offer = base × rarity (§4a) × 0.6 × demand.** 0.6 = Pawn pays about 60 % of what the same part earns on an order.
+- **Demand per part type** (receiver, barrel, stock, grip, magazine, whole gun), **per player**, saved. Starts at 1.0; each sale of that type × 0.92 (−8 %), floor 0.6; climbs back to 1.0 in about **10 real minutes** (linear).
+- **Wanted:** 2 NPC requests at a time, each one part type, sometimes a rarity bar (e.g. "Rare or better"), paying a bonus (e.g. +40 %) on top; rotate about every 20 min. A sale that fills one ignores demand's drop for that sale.
+- **No haggling** (adds steps, not fun). The Pawn screen shows each type's demand as a simple arrow/bar and the Wanted cards on top.
+- Numbers are first guesses; tune in a P chunk after playtests.
+
 ### 4b. Work orders (chunks E2–E3)
 - **Repeatable orders generated from a data table**, next to the one-time story contracts. Same Mail app, same deliver code, same `minRarity` field that already exists.
 - Up to 3 open at a time (`maxActive` already is 3). Deliver or decline one → a new one arrives. **No timers** (locked: no machining timers).
