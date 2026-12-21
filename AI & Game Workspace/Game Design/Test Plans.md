@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31b — Machine indicator bubbles (2026-12-20) — 10 minutes
+Setup: any save with a Drill Press, a Generator and at least one storage piece (Material Bin or Parts Shelf); Studio → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk up to the Drill Press from 24 studs → bubble fades in and grows as you approach; shows READY (green) or NO POWER (grey).
+- [ ] Start a job → bubble shows WORKING (amber).
+- [ ] Open the machine view → bubble hidden; leave → it returns.
+- [ ] Generator → bubble sits above the tank, "60 KW" (green) or OUT OF GAS (orange).
+- [ ] No old white text name tags left on any placeable.
+- [ ] Controller and touch: the bubble reads the same, nothing to press on it.
+
+---
+
 ## R30 — Hands-on kit (2026-12-20) — 8 minutes
 Setup: any save; Studio → Play → Dev panel open (Studio only).
 - [ ] Output has **no errors** on Play.

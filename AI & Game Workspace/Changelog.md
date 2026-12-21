@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `170b19f` Floating machine bubbles replace name tags (icon, name, coloured state, grows near, fades far, hidden in machine views)
 - 2026-12-20 `108e285` Glowing ground path to the nearest free plot for players without a plot after the tutorial
 - 2026-12-20 `acce103` Mill completion counts pieces that fall off, longer lathe cutter, no machine-name stencils, brighter glowing shed bulbs, custom receiver fits the standard size so sights show, no Beat this on stat cards
 - 2026-12-20 `83568eb` Hide upgrade chips for now (machine slot, chip menu, pause row, chip boxes, shop), Round Stock no longer needs a chip, touch FINISH button on the mill and drill press
