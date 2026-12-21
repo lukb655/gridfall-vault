@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R44c — storage crate by hand (2026-12-21) — 10 minutes
+Setup: new save or an old save past supplies, with the Storage Crate placed (R44b), some items in the backpack and the crate.
+- [ ] Output has **no errors** on Play.
+- [ ] Place the Storage Crate (blueprint → Place), look at it, press X → latches pop, lid lifts, stored items show as coloured labelled blocks (weapons are long blocks, one per column).
+- [ ] Inventory → pick an item → Take out → menu closes, a block is in your hand.
+- [ ] Hold RT, aim into the open crate, let go → "Stored in the crate", it appears as a block.
+- [ ] RT a block out, let go on the floor → "Put back in the crate".
+- [ ] Y while looking at or holding a block → it is back in the backpack (check Inventory and hotbar).
+- [ ] Fill the backpack and crate, then hold a block → "Backpack and crate full - make room, then drop or Y it"; the block stays in your hand.
+- [ ] Remove the crate and place it again → its contents are still there.
+- [ ] Watch: block length fits the crate depth; the supply crate by the door still looks and works the same.
+
+---
+
 ## R44b — storage crate offer (2026-12-21) — 6 minutes
 Setup: new save (or an old save past supplies), claim a plot, then open the supply crate.
 - [ ] Output has **no errors** on Play.
