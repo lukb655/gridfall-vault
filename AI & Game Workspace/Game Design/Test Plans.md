@@ -21,6 +21,7 @@ Setup: Studio with the Lathe.fbx import done (below); a new save (or reset start
 - [ ] Output has **no errors** on Play.
 - [ ] Import art/machines/Lathe.fbx into ServerStorage > Models, named "Lathe" (keep the GF_Palette texture like the Mill) → the garage Lathe shows the Blender model on the same spot and footprint, steel / charcoal, orange only on the spindle switch and handwheels.
 - [ ] Load a bar and run a cut → chuck spins, carriage and cross slide travel, tool tip lands on the bar.
+- [ ] Look at the lathe from the front → the carriage crank sits fully above the bench top, and a short grip stub separates the chuck from the first slice so the tool stays clear of the jaws.
 - [ ] If nothing moves: check the importer kept Lathe_ChuckGroup / Lathe_Carriage / Lathe_CrossSlide as Models (groups) → all three show as Models under Lathe in the Explorer.
 - [ ] Delete Models > Lathe → the old code lathe returns.
 

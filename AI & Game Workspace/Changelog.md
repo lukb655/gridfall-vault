@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `194424f` Lathe crank no longer clips into the bench, and a short grip stub keeps the cutting tip clear of the chuck
 - 2026-12-21 `1aa0fa8` Lathe can now be a Blender model in the Mill's style (Lathe.fbx), with the code-built lathe as fallback until it is imported
 - 2026-12-21 `d0aa744` Terminal is now a small 1960s-70s console desk in one cell with orange GRIDFALL OS screen text; Bench Mill recoloured to Steel Town
 - 2026-12-20 `2ff890d` Assembly Bench one cell longer with gaps between stations; solid drill, new tape measure, paper towels and brushes on the Clean wall, paint cans without orange, bigger gun in the bench view
