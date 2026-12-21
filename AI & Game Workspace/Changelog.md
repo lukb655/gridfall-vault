@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `391b5f1` Old saves already past the supply crate count as having said no to keeping it, so Merv never asks them
 - 2026-12-21 `c486841` Merv offers to let you keep the supply crate as a placeable storage crate (asked once, answer saved)
 - 2026-12-21 `92c5bda` Storage crate rules: same-size slots, guns take two, items stored and taken back whole and saved; Y also stows the part you're looking at
 - 2026-12-21 `440cfef` Parts are dragged: hold RT to pull a part along with your aim, let go and it drops; no more ghost copy, a shut crate lid stops grabbing through it, and the crate sits on the real ground
