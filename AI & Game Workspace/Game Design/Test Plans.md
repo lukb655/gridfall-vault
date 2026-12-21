@@ -444,6 +444,13 @@ Setup: a working rifle with rounds, the proving yard.
 - [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
 - [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
 
+## R33k — Glowing path to a free plot (2026-12-20) — 5 minutes
+1. New save, skip the tutorial → after a few seconds orange dots lead from you to the nearest free garage door, ending in a marker.
+2. Walk around → the path follows you; claim any plot (even another one) → the path vanishes.
+3. Open the inventory or a machine → the path hides.
+4. New save in the tutorial → no path before the claim step (Merv leads instead).
+Watch for: the path flashing briefly at the start of a tutorial save, or showing on the start screen.
+
 ## Playtest fixes 3 (2026-12-20) — 8 minutes
 1. Shed → bulbs glow and the room is brighter.
 2. Custom receiver: cut so chunks fall off → the % counts the fallen chunks; a clean cut reaches ~100%.

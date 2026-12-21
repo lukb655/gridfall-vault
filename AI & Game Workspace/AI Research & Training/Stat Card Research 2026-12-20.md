@@ -23,8 +23,14 @@ Luke: the inventory stat cards are "terrible" — words all over the place, a "B
 4. **One info line** in small caps: weight · source machine · condition (Pristine / Worn).
 5. **Parts list** (guns only): five rows of part · rarity colour · where it was made. It folds away by default.
 6. **Glint**: one shine sweep when the card opens; Epic and Legendary repeat it slowly. One safety-orange accent for buttons, in Montserrat.
-7. **The card is its own panel** beside the grid, never on top of it. On a phone it becomes a full-screen sheet.
+7. **The card takes over the screen**: the inventory hides, the card is big and centred over a dark vignette (Luke 2026-12-20). On a phone it's a full-screen sheet.
 
 ## Open questions for Luke
 - Should every rarity get the gloss, or only Rare and up?
 - Show ▲ / ▼ versus the held gun? It needs a held gun to compare against.
+
+## Luke's answers (2026-12-20)
+- Gloss on **every** rarity, stronger as rarity rises; the moving glint only on Epic and Legendary.
+- **Yes** to ▲ / ▼ versus the held gun.
+- Opening a card **hides the inventory**; the card is bigger, with a vignette.
+- Mark hotbar items in the inventory (orange band / outline / check).
