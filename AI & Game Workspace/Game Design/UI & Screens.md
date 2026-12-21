@@ -100,6 +100,15 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - **Top-right corner:** **one tracked contract** (pick it in Terminal Mail; story contracts always pinned): orange CONTRACT header + stripe, part name, progress, reward on a cream tag. Settings → *Contract card* hides it (Luke, 2026-10-20; was "upper right, not the corner").
 - **Bottom right:** control tips for the current context.
 
+## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)
+R4 look (dark panel, Montserrat, one orange accent). Mood images were made with ForgeGUI (not a spec, not committed).
+- **Tabs:** All · Weapons · Parts · Materials · Tools (LB / RB to switch). Capacity shown top right.
+- **Grid:** item cards with a rarity strip; Epic and Legendary get sheen + glint (matches the stat-card rule of 2026-12-20). Hotbar row below the grid.
+- **Detail card depends on the item:**
+  - **Weapons only:** a flashy rarity card (big rarity banner, gloss growing with rarity, glint on Epic / Legendary), a **durability bar**, and **Compare with held gun** (stat rows with up / down arrows).
+  - **Materials:** an info card: name, rarity tag, one line on what it's good for, then facts (weight, hardness, machinability, used for). **No quality bar, no durability, no compare.**
+- Control tips: {A} Select · {B} Back · {X} Compare (weapons) · {Y} Hotbar.
+
 ## 6. Electricity (locked: lives on the HUD)
 - In the multi-bar: a compact vertical **supply vs demand** gauge on a cream plate with the free kW (orange fill; amber when close, red when over — plus the word).
 - Select it to open a bigger panel in the same style: each generator with its gas, each machine drawing power.
