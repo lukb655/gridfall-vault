@@ -40,6 +40,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Playtest fixes 2 + falling cut-offs + brighter shed (R33f, R33g) | Offline-tested | 2026-12-20: 443 tests; surface-finish fix is a best guess. Checklist in Test Plans (R33f). |
 | Glowing path to the nearest free plot (R33k) | Offline-tested | 2026-12-20: 445 tests; client-only. Checklist in Test Plans (R33k). |
 | Storage crate slot rules + save (R44a) | Offline-tested | 2026-12-21: 453 tests; rules only, nothing in game yet (R44b offer + placing, R44c drag in/out next). |
+| Storage crate offer + placing (R44b) | Offline-tested | 2026-12-21: 454 tests; Merv asks after supplies (saved as crateOffer); Yes = Storage Crate blueprint, build mode, limit 1; No = gone; plain grey box until a model. Checklist in Test Plans (R44b). |
 | Garage style sheet (R31a) — palette, orange rule piece by piece, one sign style, indicator-bubble mock, modelling rules | Design only | 2026-12-20: [[AI & Game Workspace/Game Design/Garage Style Sheet]]; R16f folded into R31. |
 | Machine indicator bubbles replace name tags (R31b) | Offline-tested | 2026-12-20: 448 tests; placeholders: letter icon, no time left on WORKING; every placeable incl. Material Bin / Parts Shelf gets a bubble (name only). Checklist in Test Plans (R31b). |
 | Sectional garage door, rolls up into the ceiling (R31c) | Offline-tested | 2026-12-20: 5 panels, window row, opener rail + motor + hum, 2.2 s roll; jambs dark steel in code, Shell.fbx still orange until re-exported. Checklist in Test Plans (R31c). |

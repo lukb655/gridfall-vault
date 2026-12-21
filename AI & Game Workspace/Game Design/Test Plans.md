@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R44b — storage crate offer (2026-12-21) — 6 minutes
+Setup: new save (or an old save past supplies), claim a plot, then open the supply crate.
+- [ ] Output has **no errors** on Play.
+- [ ] New save, claim a plot, open the crate and stow every part → Merv asks "Keep the crate for storage?"; the crate by the door stays until you answer.
+- [ ] Yes (A / Enter / tap) → crate vanishes, build mode opens with a steel box ghost; place it in the shop; rejoin → it is still there.
+- [ ] No (B / Backspace / tap) → crate vanishes, no blueprint, never asked again.
+- [ ] After either answer Merv goes on to the mill step.
+- [ ] Yes with a full backpack → the card stays with "Backpack full - make room first".
+
+---
+
 ## Loaner beat removed (2026-12-21) — 5 minutes
 - [ ] New save → you spawn in the centre yard, no loaner on the ground, Merv's first step is CLAIM A PLOT and he flies to the nearest open one.
 - [ ] Claim it → TAKE YOUR SUPPLIES ("Supplies are in the crate outside. Unpack it.").
