@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R33m — On-screen guides, Bench Mill + Lathe (2026-12-21) — 12 minutes
+Setup: Studio, a fresh save (or one that has never seen the guides) with the Bench Mill and Lathe placed and a billet in stock; a second save that has already seen the Mill guide; phone-sized window available (Studio device emulator is fine).
+- [ ] Output has **no errors** on Play.
+- [ ] Operate the Mill on a save that hasn't seen it → outline + arrow follow Format / Part / Material, then START, then Progress, Overcuts, Surface, Feed, On Pace, the machine's screen (DRO) and a good-cut tip; A / Enter / click moves on.
+- [ ] Lathe → same steps, plus a "hold RT / E to spin" step that advances only once the bar spins.
+- [ ] Skip the guide (View / G / tap SKIP), leave and Operate again, rejoin → guide stays gone; pause → GUIDE replays it (Drill Press pause has no GUIDE row).
+- [ ] Phone-sized window + DRO step → prompt doesn't cover START or the stat tiles; highlight and arrow find the screen.
+- [ ] Watch: a stray click on the machine during a "read" step also advances it → note it if it happens.
+- [ ] Watch: if the old Merv tutorial is running at the Mill / Lathe, both show at once → note it if it happens.
+
+---
+
 ## R33h — Bench = three stations (2026-12-21) — 10 minutes
 Setup: Studio, a save with the Bench placed, two rifles' worth of parts (for the 2+ rifle clean check), one rifle to build, and a rifle with the bench empty for the REPAIR check.
 - [ ] Output has **no errors** on Play.

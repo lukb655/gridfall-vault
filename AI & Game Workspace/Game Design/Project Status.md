@@ -39,6 +39,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | Playtest fixes: re-claim plot, power beat parked, free grip + stock, plain receiver, faster mill, magnet pull (R33c) | Offline-tested | 2026-12-20: 443 tests. Checklist in Test Plans (R33c). |
 | Playtest fixes 2 + falling cut-offs + brighter shed (R33f, R33g) | Offline-tested | 2026-12-20: 443 tests; surface-finish fix is a best guess. Checklist in Test Plans (R33f). |
 | Glowing path to the nearest free plot (R33k) | Offline-tested | 2026-12-20: 445 tests; client-only. Checklist in Test Plans (R33k). |
+| On-screen guides for Bench Mill + Lathe (R33m) | Offline-tested | 2026-12-21: 483 tests pass, no Studio run. Shared GuideKit; Terminal guide is R33m2. Checklist in Test Plans (R33m). |
 | Bench = three stations: Cleaning left, Assembly middle, Attachments + Paint right; REPAIR on Assemble (R33h) | Offline-tested | 2026-12-21: 471 tests; side stations still use the 10.8-stud board (overlaps middle, fix in R33i). Checklist in Test Plans (R33h). |
 | Storage crate slot rules + save (R44a) | Offline-tested | 2026-12-21: 453 tests; rules only, nothing in game yet (R44b offer + placing, R44c drag in/out next). |
 | Storage crate offer + placing (R44b) | Offline-tested | 2026-12-21: 454 tests; Merv asks after supplies (saved as crateOffer); Yes = Storage Crate blueprint, build mode, limit 1; No = gone; plain grey box until a model. Checklist in Test Plans (R44b). |
