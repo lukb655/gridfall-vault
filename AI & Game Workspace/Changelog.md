@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `13b17c8` Rifle parts now snap to the receiver's real edges: barrel, stock, grip and magazine are measured against the receiver's actual blocks and tucked slightly into it, so no gaps on the bench or in your hands
 - 2026-12-21 `5d241b5` Playtest fixes: Take out has its own button (RS / T / tap) and the block stays in your hand instead of snapping back to the backpack, your placed storage crate no longer says "not your crate", and Merv waits until the crate is placed before telling you to go to the mill
 - 2026-12-21 `65a8d05` Playtest fixes: garage door no longer opens flipped into the shop, no invisible wall from the hidden supply crate, Yes to the crate always goes straight to placing it, Assembly Bench stands on the floor and the grey strip behind it is gone
 - 2026-12-21 `9250370` Rifle parts are drawn at one shared scale inside a fixed box per part, so size no longer changes with cut quality; sights sit on the receiver's real top, muzzle and bottom gear on the barrel's real end and underside

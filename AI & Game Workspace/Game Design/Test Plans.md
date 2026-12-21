@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R33h — Bench = three stations (2026-12-21) — 10 minutes
+Setup: Studio, a save with the Bench placed, two rifles' worth of parts (for the 2+ rifle clean check), one rifle to build, and a rifle with the bench empty for the REPAIR check.
+- [ ] Output has **no errors** on Play.
+- [ ] Stand at the left end → prompt "Clean"; middle → "Assemble"; right end → "Attach & Paint"; only the nearest shows.
+- [ ] Clean with 2+ rifles → rifle list over the left section, B leaves; with 1 rifle → straight into cleaning.
+- [ ] Assemble → build the rifle; REPAIR on the strip when the bench is empty; B from repair → back to Assemble, B again leaves.
+- [ ] Camera: from the operator side, angled, with some pegboard visible; mouse/touch hover and selection on parts land correctly.
+- [ ] STOP mid-clean leaves the bench; reopening Clean starts cleanly.
+
+---
+
 ## R22 — part proportions (2026-12-21) — 15 minutes
 Setup: Studio, a save with the Mill, Lathe and Bench placed; enough Metal Billet and Round Stock to cut several custom parts.
 - [ ] Output has **no errors** on Play.
