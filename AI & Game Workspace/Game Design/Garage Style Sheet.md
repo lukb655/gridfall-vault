@@ -9,7 +9,7 @@ One look for the whole garage: clean to see over and over, readable in 3 seconds
 |---|---|---|
 | Dark charcoal | `#1E2022` | shadows, UI panels |
 | Charcoal | `#2B2D2F` | walls, trim |
-| Dark steel | `#3E474D` | frames, rails, beams, lamp shades, sign plates |
+| Dark steel | `#3E474D` | frames, rails, beams, lamp shades |
 | Weathered steel | `#5E6B73` | machines, garage door |
 | Rust | `#7A4A30` | wear, small accents |
 | Cream | `#E8DFC8` | text, floor paint lines |
@@ -35,8 +35,8 @@ Walls charcoal Metal with vertical ribs, no rust stains · roof inside dark-stee
 | Machine hazard stripes | orange-black | yellow-black | R31e |
 | Big orange slab seen outside the garage (Luke photo 2026-12-20) | orange | find it, recolour | R31f |
 
-## 4. Signs — one style
-Station plate: dark-steel plate, weathered-steel border, cream Montserrat text, one line icon, the station's name in caps + what you do there in a few words: ASSEMBLE *Build your gun* · CLEAN *Scrub parts clean* · PAINT *Colour your gun* · MILL *Cut receivers* · LATHE *Turn barrels* · TERMINAL *Orders + shop*. No short codes (Luke 2026-12-20). **No orange on signs.** Same plate on every station, mounted at head height above it. Replaces machine-name stencils (already removed) and any other sign style.
+## 4. No signs — bubbles label the stations
+Station plates were tried and scrapped (Luke 2026-12-20). The indicator bubble (§5) is the only label a station gets; no wall signs, plates or stencils.
 
 ## 5. Indicator bubble (mock round 1 of 2 — on the board)
 One rounded pill per station, floating above it: round icon disc + name + state line, colour by state, a soft top gloss, Montserrat. States: **Ready** green · **Working 0:42** amber · **Needs you** orange · **Locked · Rank N** grey. Grows as you come close, fades with distance and inside a machine view. Replaces the floating name tags (R31b). Controller / touch read the same (no buttons in it).
