@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-21 `a86ecd1` Loaner beat removed: a new save starts in the centre and goes straight to claiming the nearest plot, then the supply crate
 - 2026-12-21 `d741528` Crate playtest fixes: grabbing no longer freezes or pulls you to the part, the crate stands further out facing the garage, the lid swings on its hinge both ways, and the crate has an inside
 - 2026-12-21 `2b912d1` Supply crate played by hand: X pops the latches and lifts the lid, RT grabs and carries each blank, Y stows it in the backpack (uses the Studio-generated crate)
 - 2026-12-21 `c97eb22` Lathe: hold RT/E to spin, much longer cutter bar, in/out trace dots and tick on the guide line, a readout screen on the lathe, and SPINDLE / TO LINE gone from the top row

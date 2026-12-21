@@ -16,6 +16,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Loaner beat removed (2026-12-21) — 5 minutes
+- [ ] New save → you spawn in the centre yard, no loaner on the ground, Merv's first step is CLAIM A PLOT and he flies to the nearest open one.
+- [ ] Claim it → TAKE YOUR SUPPLIES ("Supplies are in the crate outside. Unpack it.").
+- [ ] An old save that was on PICK UP THE LOANER or the bottles → loads on CLAIM A PLOT.
+- [ ] Skip the tutorial on a new save → no Merv's Loaner appears in the backpack.
+
 ## Supply crate, played by hand (2026-12-21) — 8 minutes
 First **save the place**: the generated crate lives in ServerStorage › Models › Garage › SupplyCrate.
 - [ ] Fresh save → claim a plot → on TAKE YOUR SUPPLIES the steel crate (generated model) sits outside your door. Other players' crates stay invisible.
