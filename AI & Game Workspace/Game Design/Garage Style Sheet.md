@@ -36,7 +36,7 @@ Walls charcoal Metal with vertical ribs, no rust stains · roof inside dark-stee
 | Big orange slab seen outside the garage (Luke photo 2026-12-20) | orange | find it, recolour | R31f |
 
 ## 4. Signs — one style
-Station plate: dark-steel plate, weathered-steel border, cream Montserrat text, one line icon, short code + one-word job: `AS-01 ASSEMBLE`, `CL-02 CLEAN`, `PT-03 PAINT`, `ML-04 MILL`, `LT-05 LATHE`, `TM-06 TERMINAL`. **No orange on signs.** Same plate on every station, mounted at head height above it. Replaces machine-name stencils (already removed) and any other sign style.
+Station plate: dark-steel plate, weathered-steel border, cream Montserrat text, one line icon, the station's name in caps + what you do there in a few words: ASSEMBLE *Build your gun* · CLEAN *Scrub parts clean* · PAINT *Colour your gun* · MILL *Cut receivers* · LATHE *Turn barrels* · TERMINAL *Orders + shop*. No short codes (Luke 2026-12-20). **No orange on signs.** Same plate on every station, mounted at head height above it. Replaces machine-name stencils (already removed) and any other sign style.
 
 ## 5. Indicator bubble (mock round 1 of 2 — on the board)
 One rounded pill per station, floating above it: round icon disc + name + state line, colour by state, a soft top gloss, Montserrat. States: **Ready** green · **Working 0:42** amber · **Needs you** orange · **Locked · Rank N** grey. Grows as you come close, fades with distance and inside a machine view. Replaces the floating name tags (R31b). Controller / touch read the same (no buttons in it).
