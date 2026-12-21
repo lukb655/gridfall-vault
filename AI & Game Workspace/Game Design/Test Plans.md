@@ -444,6 +444,13 @@ Setup: a working rifle with rounds, the proving yard.
 - [ ] Put the rifle away (hotbar) → normal camera, the mouse is free, the character turns with movement again. Open a menu / machine with the rifle out → normal cursor; close → shoulder again.
 - [ ] Other player (2-player test) sees you hold the rifle and the bullets come from it.
 
+## Chips hidden + touch FINISH (2026-12-20) — 5 minutes
+1. Machine panel → no chip slot or Chips button; no chip boxes on the mill, lathe or drill press.
+2. Pause menu → Resume / Abandon / Step away.
+3. Terminal Upgrades tab → no chips listed.
+4. Lathe → Round Stock works without a chip.
+5. Touch (Studio device emulator) → mill and drill press show a FINISH button; hold ~1 s finishes the cut.
+
 ## R33f + R33g — Playtest fixes 2, falling cut-offs (2026-12-20) — 10 minutes
 1. Shed → lamps are brighter.
 2. Mill and Lathe → no orange outer boundary line round the stock; metal chips still fly; readout boxes keep their outline.

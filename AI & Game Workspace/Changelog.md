@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `83568eb` Hide upgrade chips for now (machine slot, chip menu, pause row, chip boxes, shop), Round Stock no longer needs a chip, touch FINISH button on the mill and drill press
 - 2026-12-20 `0305b1e` Playtest fixes 2: no orange cut boundary on mill and lathe, custom receiver shows its cut shape, cut-off pieces fall away, no Repair at the bench, faster cleaning, no Finish in the pause menu, brighter shed lights
 - 2026-12-20 `ada24d3` Playtest fixes: new saves claim a plot again so Merv takes the loaner, power beat parked, free grip and stock in the crate, rifle takes the plain cut receiver, faster mill feed, no orange outline, Merv's card above machine screens, magnet-pull for hand-held parts
 - 2026-12-20 `7d83983` Add hands-on kit: pick up small parts with RT, plug into ordered sockets with X, swing lids by hand
