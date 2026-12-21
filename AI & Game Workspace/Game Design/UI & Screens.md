@@ -101,7 +101,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - **Bottom right:** control tips for the current context.
 
 ## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)
-R4 look (dark panel, Montserrat, one orange accent). Mood images were made with ForgeGUI (not a spec, not committed).
+R4 look (dark panel, Montserrat, one orange accent). Mood images were made with ForgeGUI (not a spec, not committed). **Luke liked the layout, not the art:** the generated icons and rarity card are too realistic for our simpler theme. In-game base images / templates (icons, rarity card frames, bars) get generated later in the simpler style: chunky shapes, solid colours, gentle shading, Roblox at heart.
 - **Tabs:** All · Weapons · Parts · Materials · Tools (LB / RB to switch). Capacity shown top right.
 - **Grid:** item cards with a rarity strip; Epic and Legendary get sheen + glint (matches the stat-card rule of 2026-12-20). Hotbar row below the grid.
 - **Detail card depends on the item:**
