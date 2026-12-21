@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R31g — Garage starter layout (2026-12-20) — 10 minutes
+Setup: a new save (or a fresh plot) plus, if you have one, an old save still on the previous starter layout; Studio → Play.
+- [ ] Output has **no errors** on Play.
+- [ ] New save or fresh plot → the Mill and Lathe stand on the left wall with a gap cell between them, the Bench is centred-left on the back wall, and the small Terminal desk is in the back-right corner.
+- [ ] Look at the floor inside and the ground beside the garage → no orange crate marks inside and no faint side outlines outside.
+- [ ] Terminal → Log in works, and the monitor and keyboard sit fully on the small desk.
+- [ ] Reorganize Shop → every machine can still be moved, and the old crate-spot floor and side-bench floor can be built on.
+- [ ] Load an old save that still has the previous layout → its machines move to the new spots; a save where you moved a machine stays as it was.
+
+---
+
 ## R31c — Sectional garage door (2026-12-20) — 10 minutes
 Setup: any save with the starter garage; Studio → Play; stand at the garage door.
 - [ ] Output has **no errors** on Play.

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-20 `e24f0cc` New garage starting layout: Mill beside the Lathe on the left wall, Bench centred a little left on the back wall, small 1x1 Terminal desk in the back-right corner; floor crate spots and expansion outlines removed
 - 2026-12-20 `bfc6e66` Garage door panels sit flush with a seal over each joint, windows moved down to eye level as real see-through panes, Assembly Bench bubble a little lower, spare side bench and shelving rack removed (their floor is buildable)
 - 2026-12-20 `3ab7d01` Sectional garage door: five steel panels with a window row roll up side tracks into the ceiling with a motor hum, door fills the opening, jambs now dark steel
 - 2026-12-20 `f89bb71` Machine bubbles: Assembly Bench and Terminal now show live state, bubbles sit above the whole model, process icons replace the letter
