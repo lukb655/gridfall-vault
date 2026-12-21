@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R37a2 — CHATT3R widget + Chatter app (2026-12-21) — 15 minutes
+Setup: Studio, a save that can log in to the Terminal, with a contract ready to deliver and a work order available (Dev panel can reset contracts); phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part.
+- [ ] Output has **no errors** on Play.
+- [ ] Controller: log in → D-pad left from Mail → A → CHATT3R opens; X on a work order twice → it is declined and a new one arrives; DELIVER a ready one → paid.
+- [ ] Controller: on DELIVER / DECLINE / TRACK, Up / Down do nothing → Left returns to the list; B → desktop; in Mail, LB / RB → swap tabs.
+- [ ] Mouse: CHATT3R widget → shows a count, 2 news lines and a progress bar; TRACK a work order → top-right card says WORK ORDER; UNTRACK → card reverts; Market → no Orders tab.
+- [ ] Touch (portrait phone 390x844): widget, Chatter rows, tabs and DELIVER / DECLINE / TRACK buttons are easy to tap → nothing clipped.
+- [ ] Tutorial on a new save → runs to the end (Terminal Market magazine step still completes); Terminal hint → says "Chatter, mail, shopping"; widget lists work orders.
+Known: the tracked job isn't saved (resets on rejoin); unread = jobs not opened this session; story contracts are hidden in data for now, so "STORY JOB PINNED" can't be tested yet; while the Act 1 chips letter is open, the top-right card and the widget bar can show different jobs.
+
+---
+
 ## R37a1 — GRIDFALL OS desktop shell (2026-12-21) — 15 minutes
 Setup: Studio, a save that can log in to the Terminal, with some Cells and a generator available for the power check; phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part.
 - [ ] Output has **no errors** on Play.
