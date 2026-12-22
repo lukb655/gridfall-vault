@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2c — Gun 2 without guessing (2026-12-22) — 10 minutes
+Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial); the same save for the rest. Phone emulator needs a touch device profile.
+- [ ] Output has **no errors** on Play.
+- [ ] New save, finish gun 1 and the tutorial → tracked job on top, "GUN 2 PARTS" under it, five parts each with a source: Receiver "cut on the Bench Mill from Metal Billet, sold at the Terminal"; Barrel "turn on the Lathe from Round Stock, sold at the Terminal"; Stock and Grip "cut on the Bench Mill from Polymer Block or Hardwood Blank, sold at the Terminal"; Magazine "buy it at the Black Market, on your Terminal".
+- [ ] Get a part → it moves to the ticked line. Hand over a receiver for job 2 → Receiver un-ticks. Selling or delivering gun 1 changes nothing. UNTRACK the job → the list stays.
+- [ ] Empty gun, no rounds, fire or reload → "Buy rounds at your Terminal" above the ammo panel, at most every 4 seconds and not covering anything. Buy rounds while holding the rifle → the note is gone and reload works.
+- [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
+- [ ] Phone emulator → the card sits right of the minimap and covers no other HUD or touch buttons.
+
 ## Red Dot Sight model — 5 min
 Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools/blender/README.md`), dev tools: +1 of each attachment.
 - [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock

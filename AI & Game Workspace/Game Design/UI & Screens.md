@@ -100,7 +100,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - **Left:** empty (Luke 2026-11-07). Inventory moved to the top bar; Build opens from the Inventory. Only the Studio Dev button uses the side column.
 - **Removed:** the Contracts tab (contracts live in the Terminal) and the Shop box (it's a menu tab).
 - **Top centre — the multi-bar** (flush with the top of the screen): a compact vertical power gauge + free kW, Cells, **backpack** (Inventory, I / D-pad Up, orange outline while open — flat cream icon like the gear, Luke 2026-11-07), settings gear (Luke's HUD pass, 2026-10-20). *Proposal* later: a Merv scan button, notification bell.
-- **Under the minimap (top-left):** **one tracked contract** (pick it in the Terminal's CHATT3R; story contracts always pinned) in the new UI look: dark rounded panel, small orange CONTRACT label, title, progress, orange reward, rounded bar. The separate objective pill under the map is gone (it repeated the card). Settings → *Contract card* hides it (Luke 2026-12-22; was top-right since 2026-10-20).
+- **Under the minimap (top-left):** **one tracked contract** (pick it in the Terminal's CHATT3R; story contracts always pinned) in the new UI look: dark rounded panel, small orange CONTRACT label, title, progress, orange reward, rounded bar. The separate objective pill under the map is gone (it repeated the card). After gun 1 the card also lists gun 2's five parts with their sources, and on screens under 560 px it moves beside the minimap (LP2c). Settings → *Contract card* hides it (Luke 2026-12-22; was top-right since 2026-10-20).
 - **Bottom right:** control tips for the current context.
 
 ## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)

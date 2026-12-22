@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `d100072` After your first rifle the card lists the second gun's parts and where to get each, an empty gun tells you to buy rounds, and finishing gun 2 says what it's for
 - 2026-12-22 `ed579fa` The Red Dot Sight can show its real 3D model on the gun and in the shop once it's imported in Studio
 - 2026-12-22 `9254451` Your first work order buys the rifle you just made, the next one pays in attachments, and a short guide shows the Pawn app
 - 2026-12-22 `c964047` On-screen guides for the machines and the Terminal no longer have a SKIP button
