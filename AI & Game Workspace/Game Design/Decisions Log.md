@@ -385,3 +385,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-22 (Luke) — **No SKIP on the on-screen guides** (Mill, Lathe, Terminal, CHATT3R): the button and its keys (View / G) are gone. Leaving the machine or the Terminal drops a guide and it starts over next time. The tutorial card keeps its own SKIP TUTORIAL. Replaces "skippable" in R33m / R33m2.
 - 2026-12-22 (Luke) — **The Red Dot Sight gets a real model** (made in Tripo), pulled forward from Phase 5. It replaces the grey box and keeps that box's size, so aiming doesn't change. The other attachments can use the same route; no model = grey box.
 - 2026-12-22 (Luke) — **An optic brings a Picatinny rail** on top of the receiver; take the optic off and the rail goes too. Looks only, no item and no stats. Its shape is cut to the Red Dot Sight's clamp (`PartFit.RAIL`).
+- 2026-12-22 (Luke) — **You can slide an optic along its rail at the Assembly Bench.** Roadmap LP2d2.
