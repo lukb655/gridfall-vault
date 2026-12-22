@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `3734702` Playtest fixes: the contract card shows again, shop cards stop overlapping, bench bubbles line up, a picked-up Terminal follows your view, and the tutorial asks for rounds
 - 2026-12-22 `b0226a5` Bench bubbles line up above the bench, smaller shop cards with group bars, purple CHATT3R, contract card under the map, and the Terminal can be picked up again
 - 2026-12-22 `0274bb8` The retro PC terminal stands on the floor at head height, with no desk or drawer under it
 - 2026-12-22 `91b38c2` The Terminal UI now shows on the terminal's own screen, and the terminal can use the imported retro PC model

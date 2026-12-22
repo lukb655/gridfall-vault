@@ -72,6 +72,8 @@ Each works with Merv as the guide and gives rebirth a story reason.
 **Where things live (updated 2026-12-20):** **Chatter** (logo CHATT3R) is the main app: **faction contracts, story contracts and work orders**, your progress per faction, and the faction pick. **Mail** is minor: receipts and records, an **alert when a package arrives**, and story emails. **Emails never carry attachments**; everything physical comes in a package crate. **Blueprints** in a package are scanned at the Terminal (below) into your library.
 
 **Order after the tutorial:**
+> **Changed 2026-12-22 (Luke):** between steps 1 and 2, CHATT3R's **first work order buys gun 1** (declinable); the next order pays in **attachments**, which is now their reveal. Work orders open right after gun 1 (LP1), not after faction quest 1. Steps 2–6 follow later and their package needs a new reward. Roadmap LP2b.
+
 1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → battery + solar → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
 2. Merv: a notification in the Terminal → **Chatter opens** → each faction says they've been watching you → **pick one** (sets whose storyline you follow first; locked for a while, switchable later before finishing that faction's quest line).
 3. **Package alert email** → the package (a crate at your door, R39b) with your faction's **two attachments** + **their receiver blueprint sheet** (scan it, below). The attachments go on **gun 1** — the gun you use until you build a new one or upgrade its parts.

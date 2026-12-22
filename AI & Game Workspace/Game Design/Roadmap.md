@@ -18,18 +18,28 @@ aliases: [Long-Term Roadmap, Task order]
 5. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
 ## Where we are (2026-12-22)
-The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1, built 2026-12-22, 494 tests, not yet played in Studio), but all contracts are retired, and there is no Shop Rank and nothing to fight. Prove it with testers, then widen.
+The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1); Luke's fresh-save playtest (2026-12-22) found gun 2 has no clear purpose or parts list, which LP2b–d fix, but all contracts are retired, and there is no Shop Rank and nothing to fight. Prove it with testers, then widen.
 
 ## Phase LP — Close the loop ← **now**
 Goal: after the first gun, a player has a reason to build a second, better one.
 
 - [x] **LP1** R+C *done 2026-12-22.* — **work orders open right after the first gun** (was: after faction quest 1). `Orders.off` alone is not enough: the rows in `Orders.luau` require retired contracts, so a new save would get none. Give the rows a gate a new save can pass (tutorial done), keep only rows makeable on the Mill, Lathe and Bench, keep saved ids, and check that Chatter shows, tracks and delivers them. Tests: a fresh save past the tutorial gets orders, every row is makeable, old saves keep theirs. *Needs: nothing.*
-- [ ] **Luke:** play a fresh save start to finish: gun 1, one work order delivered, gun 2. Write down only what blocked, confused or bored you.
-- [ ] **LP2** V — **fix list from that playtest**: blockers and confusion only; looks go to the Parking lot. *Needs: Luke's fresh-save playtest.*
-- [ ] **Z2a** R+V — **one scavenger drone near the proving yard** (grey box): it wanders, takes bullet damage, has a weak point, goes down, drops something small, comes back later. It doesn't shoot back, so no health system yet. No map or zones. Luke confirms what it drops before the build. Rules + tests first. *Needs: LP2.*
+- [x] **Luke:** play a fresh save start to finish: gun 1, one work order delivered, gun 2. Write down only what blocked, confused or bored you. *Done 2026-12-22: built guns 1 and 2, didn't know what gun 2 was for; split into LP2a–g below.*
+- [x] **LP2a** V *done 2026-12-22 (offline-tested, 495 tests).* — **broken in that playtest:** contract / tutorial card never showed; shop cards full size and overlapping; bench bubbles at different heights; a picked-up Terminal only moved when walking backwards; the tutorial never said to buy rounds (the magazine step now needs both).
+- [ ] **LP2b** R+V — **the first job sells gun 1:** right after the tutorial, CHATT3R's first work order asks for the rifle you just made (declinable, tracked by itself). Deliver or decline → the sender teases a **much better reward** for the next one: order 2 pays in **attachments** (the reveal). Proposal: order 2 asks for one part, not a gun, so the attachments go on gun 2, which you keep. The pay must cover all of gun 2's materials. Replaces the faction package as the attachments reveal. Rules + tests first. *Needs: LP2a.*
+- [ ] **LP2c** V — **gun 2 without guessing:** after gun 1 the card lists gun 2's parts, each with where it comes from ("Stock: cut it on the Mill from Polymer or Hardwood, sold at the Terminal"), ticked as you get them. Firing with no rounds says "Buy rounds at your Terminal". Finishing gun 2 says what it's for (fit the attachments, or sell it). *Needs: LP2b.*
+- [ ] **LP2d** V — **Assembly Bench:** the gun on the bench looks the same as the gun in the finish reveal (one builder for both), and the part list, buttons and stats move off the bench top onto the player's screen. Gamepad, keyboard/mouse and touch. *Needs: LP2a.*
+- [ ] **Z2a** R+V — **one scavenger drone near the proving yard** (grey box): it wanders, takes bullet damage, has a weak point, goes down, drops something small, comes back later. It doesn't shoot back, so no health system yet. No map or zones. Luke confirms what it drops before the build. Rules + tests first. *Needs: LP2b, LP2c, LP2d.*
 - [ ] **Luke:** 🚩 **Loop gate** (replaces Gates 1 + 2) — two or three testers, nobody helping. Ask: "Do you want to build a better gun? Why?", "Could you feel the difference?", "Was shooting it worth the work?" Their words into [[Human Workspace/Session Log]].
 
 **If the gate fails,** the next chunks fix the loop. Don't start Phase Z to cover for it.
+
+## Part finishing (Luke 2026-12-22) — after LP2d
+Goal: a part you made looks and feels like your own.
+
+- [ ] **LP2e** R+V — **finer Lathe grid:** more, thinner slices and smaller depth steps on T-04 and T-06, with tool, scoring and finish tuned so a job takes about as long as now. Barrels already saved keep their shape. *Needs: LP2d.*
+- [ ] **LP2f** R+V — **final appearance:** after a part's reveal, before it goes to your backpack, pick **None (blocky)**, **Chamfered** or **Rounded**, on the Mill **and** the Lathe. Saved on the part (optional `edges`), shown on the bench, in hand and on the gun; looks only. Replaces R26 (edges at the Bench). When it unlocks: Luke to confirm (proposal: None only at first; an **edge tool** bought at the Terminal after gun 2 opens the other two). *Needs: LP2d.*
+- [ ] **LP2g** S, then R+V — **barrel length:** choose how long the barrel is on the Lathe. Design with Luke first: how many lengths, what each trades (range and accuracy against weight and handling), Round Stock cost, and fit with muzzle attachments and the fixed part envelope (PartFit). *Needs: LP2e.*
 
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — after the Loop gate
 Goal: putting things away is quick, and you can see how full a crate is at a glance. The crate is on the Freeze list, so this waits for the gate unless Luke says "do it now". Dragging blocks in and out (R44c) stays as it is.

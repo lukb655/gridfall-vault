@@ -67,6 +67,7 @@ Research: [[AI & Game Workspace/AI Research & Training/Pawn Pricing Research (20
 
 ### 4b. Work orders (chunks E2–E3)
 - **Repeatable orders generated from a data table**, next to the one-time story contracts. Same Chatter app, same deliver code, same `minRarity` field that already exists.
+- **First two orders are fixed** (Luke 2026-12-22, Roadmap LP2b, not built yet): order 1 buys the rifle you just made (declinable); order 2 pays in attachments.
 - Up to 3 open at a time (`maxActive` already is 3). Deliver or decline one → a new one arrives. **No timers** (locked: no machining timers).
 - An order row: sender pool, item, count, quality bar by Shop Rank, base pay. Early orders ask for single parts (every machine stays useful); rifle orders pay the most.
 - Built in E2 (2026-11-13, rules + data; Mail shows them in E3): the 3 slots are shared with the story contract, so 2 orders while a story contract is open and 3 after Act 1. Orders open after the tutorial, and a row is offered only if the player's placed machines, drawings and buyable inputs can make it (LP1, 2026-12-22). Pay is per item × count and always beats the Market. Decline is free; the row you just closed doesn't come straight back. Until Shop Rank (U2) the quality bar is fixed per row.

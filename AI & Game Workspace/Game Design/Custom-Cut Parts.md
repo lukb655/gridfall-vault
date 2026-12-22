@@ -153,6 +153,8 @@ ELI5: the game never saves a 3D model. It saves the graph paper, a short string 
 - **Server authority:** the server writes `shape` from its own grid at Finish. The client never sends a shape.
 
 ### Building the model
+*Planned (Luke 2026-12-22, Roadmap LP2f): after the reveal the player picks None (blocky), Chamfered or Rounded edges, on Mill and Lathe parts.*
+
 - Pure module **`PartShape`** (Shared): encode / decode, drop islands, weight, and **merge cells into the fewest rectangles** (greedy). Barrel: radii → cylinders.
 - **The trigger is never cut** (Luke 2026-12-16): every receiver drawing has a **trigger mount**; `PartModel.build` always adds the trigger + guard there as fixed hardware, whatever the cut shape. Cutting into the metal round the mount is an overcut (core). So every rifle always has a trigger. The bench draws parts as a generic exploded diagram, so it never depends on a part's shape.
 - One builder **`PartModel.build(entry)`**: rectangles → Parts of the drawing's thickness, welded to one root that carries the mount Attachments. No `shape` → the stock model. **Every place that shows a part calls this one function**: mill reveal, bench trays, the rifle on the bench, the held rifle, the stat card preview.

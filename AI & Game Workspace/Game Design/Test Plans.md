@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2a — Fixes from the fresh-save playtest (2026-12-22) — 10 minutes
+Setup: Studio, a new save. Also try a controller and a phone-sized window for the shop and the move.
+- [ ] Output has **no errors** on Play.
+- [ ] New save → a card under the minimap shows TUTORIAL 1 / 9 and what to do.
+- [ ] Magazine step → the card says BUY A MAGAZINE + ROUNDS; buying only the magazine doesn't finish it, buying Rifle Rounds too does.
+- [ ] Tutorial done → the card says NO JOB TRACKED; TRACK an order → it shows there.
+- [ ] Terminal > Black Market → 4 cards a row, gaps between them, nothing overlaps or leaves the window; hover and controller selection still work, and the list scrolls to the selected card.
+- [ ] Stand in front of the bench, then step back and to each side → the three bubbles are the same size and sit in one line above the bench.
+- [ ] Look up and down near a machine → its bubble stays in place.
+- [ ] Reorganize → pick up the Terminal while looking straight at it → the ghost shows at once and follows your view without walking backwards.
+- [ ] Aim past a wall → the ghost stops at the wall, never outside the plot.
+
+---
+
 ## LP1 — Work orders open after gun 1, no drilled receiver (2026-12-22) — 15 minutes
 Setup: Studio, a new save (fresh garage) and one old save that owns a drilled Mk1 Receiver; the Mill, Lathe, Bench and Terminal are pre-placed on a new save.
 - [ ] Output has **no errors** on Play.
