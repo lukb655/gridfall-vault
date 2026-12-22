@@ -684,7 +684,7 @@ Watch for: the path flashing briefly at the start of a tutorial save, or showing
 
 ## Terminal on its screen + retro PC model (2026-12-22) — 10 minutes
 Setup: import the retro computer FBX (Import 3D), name the Model `TerminalModel`, put it in ServerStorage › Models, add a thin Part named `Screen` on the glass with its Front face pointing out.
-1. Place a Terminal → expect the retro PC standing on the desk, screen toward you, "GRIDFALL OS" text on its glass. No warning in Output.
+1. Place a Terminal → expect the retro PC standing on the floor about head high (no desk or drawer under it), screen toward you, "GRIDFALL OS" text on its glass. No warning in Output.
 2. Log in (keyboard/mouse) → camera zooms until the screen fills the view; the desktop draws on the glass. Click icons, Close, Log out → all work.
 3. Same on gamepad → D-pad moves the cursor between icons; A opens, B backs out.
 4. Same on touch (Studio device emulator, phone) → taps land; Close / Log out are easy to hit.
