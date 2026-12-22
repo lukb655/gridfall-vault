@@ -682,6 +682,15 @@ Watch for: the path flashing briefly at the start of a tutorial save, or showing
 4. Lathe → Round Stock works without a chip.
 5. Touch (Studio device emulator) → mill and drill press show a FINISH button; hold ~1 s finishes the cut.
 
+## Terminal on its screen + retro PC model (2026-12-22) — 10 minutes
+Setup: import the retro computer FBX (Import 3D), name the Model `TerminalModel`, put it in ServerStorage › Models, add a thin Part named `Screen` on the glass with its Front face pointing out.
+1. Place a Terminal → expect the retro PC standing on the desk, screen toward you, "GRIDFALL OS" text on its glass. No warning in Output.
+2. Log in (keyboard/mouse) → camera zooms until the screen fills the view; the desktop draws on the glass. Click icons, Close, Log out → all work.
+3. Same on gamepad → D-pad moves the cursor between icons; A opens, B backs out.
+4. Same on touch (Studio device emulator, phone) → taps land; Close / Log out are easy to hit.
+5. Log out → the "GRIDFALL OS" outside text comes back.
+6. Without the model in ServerStorage → the old grey console still appears and the UI draws on its screen.
+
 ## R33f + R33g — Playtest fixes 2, falling cut-offs (2026-12-20) — 10 minutes
 1. Shed → lamps are brighter.
 2. Mill and Lathe → no orange outer boundary line round the stock; metal chips still fly; readout boxes keep their outline.
