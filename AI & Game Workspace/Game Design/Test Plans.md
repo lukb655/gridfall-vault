@@ -16,7 +16,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## LP1 — Work orders open after gun 1, no drilled receiver (2026-12-22) — 10 minutes
+## LP1 — Work orders open after gun 1, no drilled receiver (2026-12-22) — 15 minutes
 Setup: Studio, a new save (fresh garage) and one old save that owns a drilled Mk1 Receiver; the Mill, Lathe, Bench and Terminal are pre-placed on a new save.
 - [ ] Output has **no errors** on Play.
 - [ ] New save, cut the T-01 receiver on the Mill → the item is "Mk1 Receiver", not "Drilled Mk1 Receiver".
@@ -27,7 +27,11 @@ Setup: Studio, a new save (fresh garage) and one old save that owns a drilled Mk
 - [ ] Rejoin → the same open orders.
 - [ ] Terminal > Printshop → no T-03 Drilled Mk1 Receiver drawing.
 - [ ] Old save: an owned drilled receiver still sells and still fits a rifle.
-Known: not played in Studio yet (493 tests pass offline).
+- [ ] Finish the tutorial with nothing tracked → the top-right card says "NO JOB TRACKED / Track a new job at your Terminal."
+- [ ] TRACK an order → the card shows it. Deliver it → paid, and the card asks you to track again.
+- [ ] Decline a tracked order → the same prompt.
+- [ ] Remove the Lathe, then decline several orders → no new barrel or rifle jobs (orders already open stay).
+Known: not played in Studio yet (494 tests pass offline).
 
 ---
 
