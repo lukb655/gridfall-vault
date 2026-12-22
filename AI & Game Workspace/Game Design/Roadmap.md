@@ -38,7 +38,7 @@ Goal: after the first gun, a player has a reason to build a second, better one.
 Goal: a part you made looks and feels like your own.
 
 - [ ] **LP2e** R+V — **finer Lathe grid:** more, thinner slices and smaller depth steps on T-04 and T-06, with tool, scoring and finish tuned so a job takes about as long as now. Barrels already saved keep their shape. *Needs: LP2d.*
-- [ ] **LP2f** R+V — **final appearance:** after a part's reveal, before it goes to your backpack, pick **None (blocky)**, **Chamfered** or **Rounded**, on the Mill **and** the Lathe. Saved on the part (optional `edges`), shown on the bench, in hand and on the gun; looks only. Replaces R26 (edges at the Bench). When it unlocks: Luke to confirm (proposal: None only at first; an **edge tool** bought at the Terminal after gun 2 opens the other two). *Needs: LP2d.*
+- [ ] **LP2f** R+V — **final appearance:** after a part's reveal, before it goes to your backpack, pick **None (blocky)**, **Chamfered** or **Rounded**, on the Mill **and** the Lathe. Saved on the part (optional `edges`), shown on the bench, in hand and on the gun; looks only. Replaces R26 (edges at the Bench). **Unlock (Luke 2026-12-22): after gun 2.** Until then parts stay blocky and the choice isn't shown; then an **edge tool** bought at the Terminal opens Chamfered and Rounded (price TBD). *Needs: LP2d.*
 - [ ] **LP2g** S, then R+V — **barrel length:** choose how long the barrel is on the Lathe. Design with Luke first: how many lengths, what each trades (range and accuracy against weight and handling), Round Stock cost, and fit with muzzle attachments and the fixed part envelope (PartFit). *Needs: LP2e.*
 
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — after the Loop gate
