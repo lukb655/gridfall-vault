@@ -160,7 +160,7 @@ ELI5: your gun floats over the bench. Pick a part from the row at the bottom, it
 **Asked for by Luke (locked)**
 - The gun is **3D, floating in front of you over the working area**.
 - A **fixed list along the bottom** (the slots). Selecting one **expands a list of the parts you own** for it.
-- Click a part → it **appears in the 3D space** beside the gun. Click it **again** → it **snaps on**.
+- Pick a part → **its cards go away** and it **appears in the 3D space** beside the gun. **A again snaps it on; B goes back to the cards.**
 - The snap comes **from the side with speed**, lands on the next part with a **satisfying click and effects**, and a **small, very short size pop**.
 - **No outlines and no cubes** marking empty places.
 - Do that for every part, then **finish**.
@@ -171,7 +171,7 @@ ELI5: your gun floats over the bench. Pick a part from the row at the bottom, it
 - **Bottom row on the player's screen** (UiKit look, touch targets at least 44 px): Receiver, Barrel, Grip, Stock, Magazine. Each shows its part's rarity, or "Empty". The open list sits just above it: name, rarity, and what each stat does compared with the part that's on (up / down). One list open at a time. No part owned → where to get it (`GunGuideRules`).
 - **Receiver first:** everything snaps onto it, so its list opens by itself and the others wait. Screen only; the server still takes any order.
 - **One step line at the top** always says what to do next.
-- **Beside the gun:** the hovering part waits on the side it will come from (stock left, barrel right, grip and magazine below, receiver above). Picking another part swaps it. Pressing the part itself or its card again snaps it.
+- **Beside the gun:** the hovering part waits on the side it will come from (stock left, barrel right, grip and magazine below, receiver above). While it hovers the cards are hidden and two small buttons sit in their place: **A Snap on**, **B Back** (Enter / Backspace; both can be clicked or tapped, and so can the part itself). Back sends the part away and reopens the cards with the same card selected. B on the cards closes them; B on the bottom row leaves the bench.
 - After a snap the next empty slot opens by itself. All five on → **FINISH** → the existing reveal and stat card. A part that is on can be swapped or taken off from its list.
 
 **The snap (about 0.3 s, every number TBD, one table in AssemblyConfig)**
