@@ -16,6 +16,22 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R33m2 — Terminal guide + solid screen (2026-12-22) — 15 minutes
+Setup: Studio, a **new save** on an account that has played before. Try a controller, mouse and a phone-sized window.
+- [ ] Output has **no errors** on Play.
+- [ ] Log in to the Terminal → the outside GRIDFALL OS text stays until the new screen covers it; you never see inside the model, also while it boots and when you log out.
+- [ ] Tutorial step 4 on a controller → the card's text stays inside the card.
+- [ ] New save, open the Mill → its guide plays by itself. The Lathe too.
+- [ ] Magazine step, log in → the guide points at Black Market, then the magazine, BUY, the rounds, BUY.
+- [ ] Wander off (another tab, another app) mid-guide → it points the way back.
+- [ ] After both → other tabs, Close, Printshop, Log out. A / click only goes on; it never opens what's underneath.
+- [ ] Log out halfway through buying, log in again → the guide carries on.
+- [ ] Tutorial finished, log in → the CHATT3R guide: open, read, TRACK, DELIVER.
+- [ ] Desktop > GUIDE (or Y) → a tour of all five apps. Skip works (View / G / SKIP).
+- [ ] The orange outlines sit exactly on the buttons, in a tall window too.
+
+---
+
 ## LP2a — Fixes from the fresh-save playtest (2026-12-22) — 10 minutes
 Setup: Studio, a new save. Also try a controller and a phone-sized window for the shop and the move.
 - [ ] Output has **no errors** on Play.
