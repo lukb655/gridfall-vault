@@ -31,7 +31,8 @@ Setup: Studio, a save past the tutorial with gun 1 done and at least one receive
 ## LP2c — Gun 2 without guessing (2026-12-22) — 10 minutes
 Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial); the same save for the rest. Phone emulator needs a touch device profile.
 - [ ] Output has **no errors** on Play.
-- [ ] New save, finish gun 1 and the tutorial → tracked job on top, "GUN 2 PARTS" under it, five parts each with a source: Receiver "cut on the Bench Mill from Metal Billet, sold at the Terminal"; Barrel "turn on the Lathe from Round Stock, sold at the Terminal"; Stock and Grip "cut on the Bench Mill from Polymer Block or Hardwood Blank, sold at the Terminal"; Magazine "buy it at the Black Market, on your Terminal".
+- [ ] New save, finish gun 1 and the tutorial → tracked job on top, "GUN 2 PARTS" under it: each missing part is an orange heading; no material for it in the backpack → a red line under it ("No Metal Billet: buy it at the Black Market, on your Terminal").
+- [ ] Buy the material → its red line goes, the heading stays. Load it in the machine → no red line while cutting. One Polymer Block → only one of Grip / Stock loses its red line.
 - [ ] Get a part → it moves to the ticked line. Hand over a receiver for job 2 → Receiver un-ticks. Selling or delivering gun 1 changes nothing. UNTRACK the job → the list stays.
 - [ ] Empty gun, no rounds, fire or reload → "Buy rounds at your Terminal" above the ammo panel, at most every 4 seconds and not covering anything. Buy rounds while holding the rifle → the note is gone and reload works.
 - [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
@@ -39,6 +40,8 @@ Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial
 
 ## Red Dot Sight model — 5 min
 Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools/blender/README.md`), dev tools: +1 of each attachment.
+- [ ] Delete the crooked sight from `ServerStorage > Models > Attachments`, import `art/attachments/RedDotSight.fbx`, name it `RedDotSight` → sight straight and level; no "raw download" warning in Output.
+- [ ] Cut a very lean receiver, fit the Red Dot → sight and rail both sit on the flat top, the rail ends about one tooth past the sight, nothing hangs off the gun.
 - [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock
 - [ ] Hold the gun, third and first person → same sight, nothing floating
 - [ ] Aim → the sight is just under the aim dot, not over it
