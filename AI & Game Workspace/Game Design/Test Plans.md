@@ -16,6 +16,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Red Dot Sight model — 5 min
+Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools/blender/README.md`), dev tools: +1 of each attachment.
+- [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock
+- [ ] Hold the gun, third and first person → same sight, nothing floating
+- [ ] Aim → the sight is just under the aim dot, not over it
+- [ ] Black Market > Attachments → the Red Dot spins as the real model; the others keep their stand-ins
+
 ## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
 Setup: Studio, a **new save** for the first half; a second save (old, or one you decline on) for the rest. Try a controller, keyboard and touch for the guide prompts.
 - [ ] Output has **no errors** on Play.
