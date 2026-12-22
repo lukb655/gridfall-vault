@@ -682,6 +682,15 @@ Watch for: the path flashing briefly at the start of a tutorial save, or showing
 4. Lathe → Round Stock works without a chip.
 5. Touch (Studio device emulator) → mill and drill press show a FINISH button; hold ~1 s finishes the cut.
 
+## UI fixes: bubbles, shop cards, CHATT3R, contract card, Terminal pick-up (2026-12-22) — 10 minutes
+1. Place the Assembly Bench → the three bubbles (Cleaning, Assembly, Paint & Attachments) are at the same height, above the bench, none clipping.
+2. Terminal → Black Market → Attachments → cards are smaller with wider gaps, nothing past the window edge; bars read OPTICS, MUZZLES, GRIPS, SIDE ATTACHMENTS, PAINT.
+3. Same on gamepad → D-pad up/down moves between groups; down from the last row goes to the BUY bar.
+4. Pawn → cards smaller and fit too.
+5. Desktop → the CHATT3R widget outline and all its text are purple.
+6. Out in the shop → the contract card sits under the minimap in the dark rounded style; no extra pill under the map.
+7. Build → Reorganize Shop with the mouse → point at the Terminal's screen → it outlines; click → picks up; drop it elsewhere → it moves.
+
 ## Terminal on its screen + retro PC model (2026-12-22) — 10 minutes
 Setup: import the retro computer FBX (Import 3D), name the Model `TerminalModel`, put it in ServerStorage › Models, add a thin Part named `Screen` on the glass with its Front face pointing out.
 1. Place a Terminal → expect the retro PC standing on the floor about head high (no desk or drawer under it), screen toward you, "GRIDFALL OS" text on its glass. No warning in Output.

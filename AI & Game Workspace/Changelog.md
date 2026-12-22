@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `b0226a5` Bench bubbles line up above the bench, smaller shop cards with group bars, purple CHATT3R, contract card under the map, and the Terminal can be picked up again
 - 2026-12-22 `0274bb8` The retro PC terminal stands on the floor at head height, with no desk or drawer under it
 - 2026-12-22 `91b38c2` The Terminal UI now shows on the terminal's own screen, and the terminal can use the imported retro PC model
 - 2026-12-22 `4e19de3` The HUD asks you to track a job, and work orders only ask for things your machines can make
