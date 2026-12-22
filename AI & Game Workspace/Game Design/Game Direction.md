@@ -7,10 +7,10 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 # Game Direction
 
-**The one page that says what GRIDFALL is.** Current as of 2026-10-18 (Direction v3); Merv and the UI style updated 2026-10-20; checked in the 2026-10-21 audit. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+**The one page that says what GRIDFALL is.** Direction v3 (2026-10-18), brought up to date with the 2026-12 rework on 2026-12-22. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
 
 > [!abstract] The pitch
-> **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you take what you built to the wave-defense arena or the test range and see how it performs. How well you machined and assembled it decides how good it is.
+> **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you use what you built: fill work orders with it, or take it out and shoot. (Drones and zones are planned; the wave-defense arena is after launch.) How well you machined and assembled it decides how good it is.
 
 ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFALL you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
@@ -21,11 +21,11 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFAL
 - **Tone:** practical, weathered, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
 - **Story arrives through** emails at the Terminal, **Merv**, raids and environment details — no cutscenes. Campaign: relight the Kessler Substation, then shut down MERIDIAN ([[AI & Game Workspace/Game Design/Progression & Campaign]]).
 - **Merv** (2026-10-19): MERIDIAN's very first drone, reclaimed by the **Wire Jockeys** — your starting faction. He guides you, finds supply crates with his scanner, fights beside you with weapon upgrades, and is re-flashed when you change faction.
-- **Look:** stylized industrial near-future, grounded and weathered; one house style for models, map and UI; palette Steel Town; UI style **A+ "Stencil Plate"** ([[AI & Game Workspace/Game Design/UI & Screens]]).
+- **Look:** stylized industrial near-future, grounded and weathered; one house style for models, map and UI; palette Steel Town; UI style **clean dark + safety orange** ([[AI & Game Workspace/Game Design/UI & Screens]]).
 
 ## Pillars
 1. **Hands-on machines.** Every machine is a 3D, player-operated view (RoPair-style workbench feel): you cut, drill, turn, paint and assemble yourself. This is the main difference from other games.
-2. **Skill → quality → rarity.** A part's rarity comes from how accurately it was made; a finished product's from its parts and how well it was assembled (like blade-smith games). **Machine tier decides which items a machine can make**, not the rarity cap.
+2. **Skill → quality → rarity.** A part's rarity comes from how accurately it was made; a finished product's from its parts (assembly has no score since 2026-12-15). **Machine tier decides which items a machine can make**, not the rarity cap.
 3. **A workshop that grows.** Start in a garage; add **premade rooms** (storage, display, power, assembly, paint…) and move crates around with a **forklift**.
 4. **Use what you make.** Shoot what you built **anywhere you have ammo** — props and drones in the map, later raids, a firing range room and **PvE wave defense**. **PvP only when both players opt in** (2026-10-22).
 5. **Power matters.** Generators, gas, a supply-vs-demand budget; later batteries and fuel-free sources.
@@ -34,14 +34,16 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFAL
 Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, **explosives** and more. All of it is game-defined and abstract: parts snap together and have game stats, never real-world dimensions, recipes or build steps.
 
 ## The core loop
-1. **Buy** stock at the Terminal Market (cheap Scrap Metal → refine it yourself for better margins, or pricier Metal Billet ready to cut).
-2. **Machine** parts by hand on the Bench Mill (later Drill Press, Lathe, printers…).
+1. **Buy** blanks ready to cut at the Terminal (the metal supplier takes this over later).
+2. **Machine** parts by hand: the Bench Mill cuts the receiver, stock and grip, the Lathe turns the barrel.
 3. **Assemble** them on the Assembly Bench.
 4. **Finish** them (paint, powder coat, engrave) for value and looks.
-5. **Deliver** contracts (Terminal Mail) by **shipping truck**, sell at the Market, or **test** them at the range / in wave defense.
-6. **Reinvest** Cells in machines, rooms, power and automation (the CNC).
+5. **Use or earn:** deliver work orders (Terminal → Chatter), sell at Pawn, or shoot it.
+6. **Upgrade:** spend Cells on what lets you build a better gun, then go again.
 
-**Starting a new save:** 1000 Cells, Generator + Bench Mill + E-Forge blueprints and the free Rugged Terminal. A **tutorial led by Merv**, the drone guide, teaches controls and the basic idea first; **contracts start once the tutorial is finished** (or skipped).
+**Every new idea is tested against this: does it help the player make, use, earn or upgrade?** Working today: 1–4, selling and shooting for no reward. Work orders are switched off until Roadmap LP1.
+
+**Starting a new save:** the garage already has the Mill, Lathe, Bench and Terminal. Merv leads: claim a plot → supply crate (free grip and stock) → mill the receiver → turn the barrel → buy a magazine → assemble → shoot. Work orders open after that. E-Forge, Generator, Drill Press, Printer, CNC and chips are parked and come back as shop upgrades.
 
 ## The blended machine model (locked 2026-10-17)
 - **Manual machines are hands-on:** you drive the cutter, following a drawing template. Early game, where skill shows.

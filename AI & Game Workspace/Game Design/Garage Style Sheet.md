@@ -48,4 +48,7 @@ One rounded pill per station, floating above it: round icon disc + name + state 
 4. **Nothing clips:** a gun or part on the bench sits in a holder, 0.5 stud clear of the pegboard.
 5. **One look:** only these colours; a grey-box stand-in is replaced, never left beside a finished model.
 6. **Claude checks first:** render / Studio screenshot and fix before Luke sees it.
-7. **Part sizes are a code problem, not a model problem:** wacky part sizes and odd attachment fits come from per-part scaling — fixed by R22 (shared scale + envelopes), not by re-modelling.
+7. **Before modelling an area,** make a small reference board: real photos plus 1–2 Roblox games Luke likes. Existing models can come from the Creator Store or CC0 (Poly Haven, Poly Pizza, Sketchfab).
+8. **Imported garage pieces auto-fit** through `GarageModels.AUTHORED`: re-measure it when a `.fbx` changes.
+9. **New machines are code-built first** (like `Server/DrillPressModel`); the Blender model is its own chunk.
+10. **Part sizes are a code problem, not a model problem:** wacky part sizes and odd attachment fits come from per-part scaling — fixed by R22 (shared scale + envelopes), not by re-modelling.

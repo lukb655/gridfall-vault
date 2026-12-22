@@ -9,12 +9,15 @@ aliases: [UI, HUD, Main menu, Save slots, Tutorial, Electricity screen, Multi-ba
 
 Every screen the player sees, and **the UI style every screen must follow**. Locked items are Luke's; the rest are *proposals*. UI is mocked up on the Claude Design canvas, then built in Roblox from `Client/Theme.luau`.
 
-> [!important] The UI style is A+ "Stencil Plate" (locked 2026-10-19)
-> Not "cartoony", not rounded, not Field Unit olive. Those were earlier directions and are retired. **Look at the reference image before building any UI:** `AI & Game Workspace/References/Assets/UI/GRIDFALL_HUD_Aplus_reference.png`.
+## Look — clean dark + safety orange (current, Luke 2026-12-18, R4)
+- Dark translucent panels, soft rounded corners (`UICorner` allowed), white text, **Montserrat** everywhere.
+- **One accent:** safety orange, for actions and highlights. Soft gloss on buttons, no loud colours.
+- Calm tweens (0.1–0.2 s) with hover and press sounds.
+- Round Xbox-style controller glyphs, all drawn by one module (`ControlTip`).
+- Build with `UiKit` and `Theme.UI`. A screen still on `HudKit` / `MillUiKit` keeps it until a chunk restyles that screen.
+- Every screen works on controller, keyboard / mouse and touch.
 
-![[GRIDFALL_HUD_Aplus_reference.png]]
-
-## Look — A+ "Stencil Plate"
+## Old look — A+ "Stencil Plate" (retired 2026-12-18; only for screens not restyled yet)
 
 > [!warning] Superseded (Luke 2026-12-18, R4)
 > New look: **clean dark + one accent** — dark translucent panels, soft rounded corners, white text, **safety orange** accent, **Montserrat** everywhere, calm tweens and sounds. Mill / Lathe pickers go Format → Part → Material on big centred cards; Terminal = tabs + big item cards; HUD standard with a minimap. See [[AI & Game Workspace/Game Design/Rework Plan]] chat 4. The Stencil Plate rules below stay only until each screen is restyled in Phase R.

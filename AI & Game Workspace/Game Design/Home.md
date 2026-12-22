@@ -10,7 +10,7 @@ aliases: [home, Master outline]
 The master outline. Every page in the vault is one click from here.
 
 > [!abstract] In one line
-> **Make it. Machine it. Assemble it. Fire it.** A Roblox hands-on manufacturing game: you run every machine yourself, build fictional weapons, ammo, armor, accessories and explosives in a workshop that grows room by room, then test them in PvE wave defense and on a range. No PvP.
+> **Make it. Machine it. Assemble it. Fire it.** A Roblox hands-on manufacturing game: you run every machine yourself, build fictional weapons, ammo, armor, accessories and explosives in a workshop that grows room by room, then fill work orders with them and shoot them. PvP only if both players opt in.
 
 ## Start here
 - [[Human Workspace/Current State & Next Steps]] — where things stand and what's next (short, for Luke).
@@ -24,14 +24,14 @@ The master outline. Every page in the vault is one click from here.
 - [[AI & Game Workspace/Game Design/Products Catalog]] — weapons, ammo, armor, accessories, explosives.
 - [[AI & Game Workspace/Game Design/Bench Mill Spec]] — the first hands-on machine (3D view, controls, scoring, models).
 - [[AI & Game Workspace/Game Design/Custom-Cut Parts]] — **player-shaped parts (2026-11-12):** two lines, free band, weight, saved shapes built from merged blocks; stock and grip move to the mill; built in Roadmap Phase 2b.
-- [[AI & Game Workspace/Game Design/UI & Screens]] — **the UI style (A+ "Stencil Plate") with reference image**, menus, Merv's tutorial, HUD, Electricity bar.
+- [[AI & Game Workspace/Game Design/UI & Screens]] — **the UI style (clean dark + safety orange)**, menus, Merv's tutorial, HUD, Electricity bar.
 - [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] — PvE combat.
 - [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] — premade rooms, crates, forklift, trucks, rebirth.
 - [[AI & Game Workspace/Game Design/Decisions Log]] — every current decision + what changed.
 - [[AI & Game Workspace/Game Design/Launch & Growth]] — **is it a good concept, first five minutes (loaner rifle), analytics, marketing and launch** (2026-12-15).
 
 ## Plan and status
-- [[AI & Game Workspace/Game Design/Roadmap]] — phases broken into **chunks** (one per session, with the tool and model to use); the next one is the first unticked box.
+- [[AI & Game Workspace/Game Design/Roadmap]] — the current phase in **chunks** (one per session), later phases as goals. Finished work and old detail: [[AI & Game Workspace/Game Design/Roadmap Archive]].
 - [[AI & Game Workspace/Changelog]] — every game commit, added automatically.
 - [[AI & Game Workspace/Game Design/Project Status]] — what's on `main` and how it was tested.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Luke's Studio checklists.
