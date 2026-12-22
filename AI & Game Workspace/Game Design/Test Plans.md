@@ -30,6 +30,8 @@ Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools
 - [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock
 - [ ] Hold the gun, third and first person → same sight, nothing floating
 - [ ] Aim → the sight is just under the aim dot, not over it
+- [ ] Optic on → a dark toothed rail runs along the receiver through the sight's clamp (bench, in hand, first person); optic off → rail gone
+- [ ] Same on a receiver with a bumpy custom cut → the rail stops where the flat top ends
 - [ ] Black Market > Attachments → the Red Dot spins as the real model; the others keep their stand-ins
 
 ## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
