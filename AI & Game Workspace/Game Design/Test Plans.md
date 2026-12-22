@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R37b — Terminal shops: Black Market, Printshop, Pawn stand-in (2026-12-22) — 20 minutes
+Setup: Studio, a save that can log in to the Terminal, with enough Cells and backpack space to test buying and some items to sell; phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part; a save that has not bought a magazine yet for the tutorial part.
+- [ ] Output has **no errors** on Play.
+- [ ] Controller: open Black Market, hold RT / LT on a card → amount stops at what Cells and backpack allow; total shows on the button; A buys from the card.
+- [ ] Controller: LB / RB tab order → Ammo + Mags, Attachments, Paints, Materials; B out → LT / RT work in the world again.
+- [ ] Keyboard / mouse: Q / E change the amount; Enter buys / sells once per press; clicking a card only selects it, BUY / SELL trades.
+- [ ] Keyboard / mouse: hold E, alt-tab away and back → counting has stopped; die while logged in (also while in Pawn) → logged out and Q / E free.
+- [ ] Keyboard / mouse: Enter on the desktop, CHATT3R and Mail behaves as before.
+- [ ] Touch (portrait phone 390x844): all four apps open; −/+ and BUY / SELL work; badges readable; Printshop lists blueprints and drawings.
+- [ ] Tutorial: "Buy a magazine" says Black Market, the magazine is on the first tab, and the step completes on purchase.
+- [ ] Known, please check: use the controller in a shop, switch to keyboard, press Enter → the first press may do nothing, the second should work.
+Known: Pawn shows today's Sell prices only (real pricing is R37c); Materials tab is temporary until R41; first Enter after controller → keyboard may do nothing (unconfirmed by play).
+
+---
+
 ## R37a2 — CHATT3R widget + Chatter app (2026-12-21) — 15 minutes
 Setup: Studio, a save that can log in to the Terminal, with a contract ready to deliver and a work order available (Dev panel can reset contracts); phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part.
 - [ ] Output has **no errors** on Play.
