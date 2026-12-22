@@ -31,6 +31,13 @@ Goal: after the first gun, a player has a reason to build a second, better one.
 
 **If the gate fails,** the next chunks fix the loop. Don't start Phase Z to cover for it.
 
+## Storage crate: quick store + capacity (Luke 2026-12-22) — after the Loop gate
+Goal: putting things away is quick, and you can see how full a crate is at a glance. The crate is on the Freeze list, so this waits for the gate unless Luke says "do it now". Dragging blocks in and out (R44c) stays as it is.
+
+- [ ] **R44e** R — **capacity rules**: slots used / total for a crate (a weapon counts 2), and a colour band: **green** under 3/4, **yellow** from 3/4, **red** when full. Quick store = the existing `StorageRules.store` / take with "no room" and "not in this crate" errors. Tests: empty, 3/4, full, a weapon that needs 2 slots with 1 left. *Needs: nothing.*
+- [ ] **R44f** V — **crate panel beside the Inventory**: standing at your open crate and opening the Inventory shows the crate's contents next to your backpack. One press / click / tap moves an item across (backpack → crate stores it, crate → backpack takes it out); the server checks ownership, distance, an open lid and room. Gamepad, keyboard/mouse and touch. The crate's capacity bar (R44e colours) is in the panel. *Needs: R44e.*
+- [ ] **R44g** V — **capacity bar on the crate**: replaces the white tag on the crate front, filled and coloured by R44e; the crate's **indicator bubble comes back** with the same bar under its name. Updates live as things go in or out. *Needs: R44e.*
+
 ## Later phases (goals only, in order)
 | Phase | Goal | Gate question for testers |
 |---|---|---|
@@ -57,7 +64,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > - **Toon look pass** (Luke 2026-12-19, refs in [[AI & Game Workspace/References/Style Refs 2026-12-19]]): outlined glossy icons for Cells / kW / parts / attachments / passes; loading screen in the Mallard Creek layout (map backdrop, GRIDFALL title, orange rule, tip line); yard dressing from the Cartoon Warehouse Pack (local only, license forbids sharing the files); outline variant to match.
 > - 2026-12-21 (R44c) — storage blocks: label colours as Theme tokens; a 'release to store' aim tag; a controller glyph for Inventory Take out.
 > - 2026-12-21 (R33h) — side stations still use the 10.8-stud board, which overlaps the middle section; shrink it to the 5.7-stud station in R33i.
-> - R31b follow-ups (2026-12-20): (icons done 2026-12-20 as Frame drawings: check Mill + Drill read well); server time-left for WORKING (client already reads `BubbleTimeLeft`); (bench + terminal states done 2026-12-20; PARTS READY doesn't check part compatibility); decide whether storage (Material Bin, Parts Shelf) should have a bubble at all.
+> - R31b follow-ups (2026-12-20): (icons done 2026-12-20 as Frame drawings: check Mill + Drill read well); server time-left for WORKING (client already reads `BubbleTimeLeft`); (bench + terminal states done 2026-12-20; PARTS READY doesn't check part compatibility); storage bubble: decided 2026-12-22, the crate gets one with a capacity bar (R44g).
 > - Analytics funnel step 6 (FirstReceiverDrilled) only logs from the Drill Press, which is off the path since R8a — re-map in R16 with the AN2 funnel steps.
 > - R16e follow-ups (2026-12-19): catwalk support legs; a standalone power-box door prompt before the roof breaks; GarageRules.doorAction vs the PlotService door handler (keep one owner check).
 > - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
