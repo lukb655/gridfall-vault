@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `9254451` Your first work order buys the rifle you just made, the next one pays in attachments, and a short guide shows the Pawn app
 - 2026-12-22 `c964047` On-screen guides for the machines and the Terminal no longer have a SKIP button
 - 2026-12-22 `680643d` Terminal guide outlines are drawn on the Terminal's own screen, so they sit on the buttons even though the screen leans back
 - 2026-12-22 `ced1a7a` The Terminal teaches itself during the tutorial and its screen is never see-through, Mill and Lathe guides play on every new save, and tutorial card text stays inside the card

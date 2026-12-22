@@ -380,5 +380,6 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-22 (Luke) — **Finer Lathe grid** and a **choosable barrel length** (length needs a design pass first). Roadmap LP2e, LP2g.
 - 2026-12-22 (Luke, playtest) — **The tutorial's magazine step also asks for Rifle Rounds.** Built in LP2a.
 - 2026-12-22 (Luke, playtest) — **The Terminal guide comes in pieces, with the tutorial:** buying mags and rounds plus a brief look at the other tabs during the magazine step; CHATT3R when its first jobs arrive; Pawn when gun 1 is up for sale, whether that job is taken or declined. Never all at once. R33m2, LP2b.
+- 2026-12-22 (LP2b, built) — **Job 2 asks for a Mk1 Receiver and pays Red Dot Sight + Compensator; job 1 is the only job until it is delivered or declined.** Numbers TBD (rifle 1500 Cells, receiver 160 Cells).
 - 2026-12-22 (Luke, playtest) — **On-screen guides play on every new save**, even if the player saw them on another one. **The Terminal's screen is always solid** (no fade, no see-through glass).
 - 2026-12-22 (Luke) — **No SKIP on the on-screen guides** (Mill, Lathe, Terminal, CHATT3R): the button and its keys (View / G) are gone. Leaving the machine or the Terminal drops a guide and it starts over next time. The tutorial card keeps its own SKIP TUTORIAL. Replaces "skippable" in R33m / R33m2.

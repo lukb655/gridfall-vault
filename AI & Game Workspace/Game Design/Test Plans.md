@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
+Setup: Studio, a **new save** for the first half; a second save (old, or one you decline on) for the rest. Try a controller, keyboard and touch for the guide prompts.
+- [ ] Output has **no errors** on Play.
+- [ ] New save, finish the tutorial → CHATT3R has only the rifle job, and the card under the map already tracks it; UNTRACK stays off.
+- [ ] Deliver it (and on another save, decline it) → Sable's line at the bottom of CHATT3R teases the next job, not cut off; the receiver job is first, lists both attachments and is tracked; normal jobs under it.
+- [ ] Deliver the receiver → Cells + Red Dot Sight + Compensator in the backpack.
+- [ ] Finish the CHATT3R guide, go back to the desktop → Pawn guide plays once; nothing has to be sold.
+- [ ] Old save past the tutorial → no opening jobs, no Pawn guide.
+- [ ] Mill, Lathe, Terminal guide prompts → no SKIP button and no "skip" key hint, on gamepad, keyboard and touch; leaving halfway and coming back starts the guide over.
+
 ## R33m2 — Terminal guide + solid screen (2026-12-22) — 15 minutes
 Setup: Studio, a **new save** on an account that has played before. Try a controller, mouse and a phone-sized window.
 - [ ] Output has **no errors** on Play.
