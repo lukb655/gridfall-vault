@@ -152,6 +152,54 @@ Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Gri
 - **Data shape (D6b/D6d):** each Print File row carries `bestAngle`, `angleHint`, `bestInfill`, `infillHint`, `cleanSpeed`, `pushedSpeed`, `baseTime`; recipe runs on `MachineJobs`.
 - **Server authority:** settings are validated (angle 0–359 integer, infill 0–100, speed in range, owns the Print File + filament, machine powered); the server computes score, time, fault and rarity — the client only draws.
 
+### Assembly Bench: the floating gun (Luke 2026-12-22, current; built in LP2d, LP2d2, LP2d3)
+Replaces the chalk board, pills and parts bar of the 2026-12-15 / 16 rework below. Rules, remotes, saved data and rarity maths stay as they are.
+
+ELI5: your gun floats over the bench. Pick a part from the row at the bottom, it hovers next to the gun, press it again and it slams on with a click.
+
+**Asked for by Luke (locked)**
+- The gun is **3D, floating in front of you over the working area**.
+- A **fixed list along the bottom** (the slots). Selecting one **expands a list of the parts you own** for it.
+- Click a part → it **appears in the 3D space** beside the gun. Click it **again** → it **snaps on**.
+- The snap comes **from the side with speed**, lands on the next part with a **satisfying click and effects**, and a **small, very short size pop**.
+- **No outlines and no cubes** marking empty places.
+- Do that for every part, then **finish**.
+- The bench gun and the finish reveal are built by the same code (`PartModel.rifle`). Works on gamepad, keyboard/mouse and touch.
+
+**How it works (proposal, Claude)**
+- **View:** front-on at eye level (Bench & UI Refs 2026-12-20), gun big in the middle, a slow small hover and a soft shadow on the bench top. Drag / right stick turns it a little and it eases back.
+- **Bottom row on the player's screen** (UiKit look, touch targets at least 44 px): Receiver, Barrel, Grip, Stock, Magazine. Each shows its part's rarity, or "Empty". The open list sits just above it: name, rarity, and what each stat does compared with the part that's on (up / down). One list open at a time. No part owned → where to get it (`GunGuideRules`).
+- **Receiver first:** everything snaps onto it, so its list opens by itself and the others wait. Screen only; the server still takes any order.
+- **One step line at the top** always says what to do next.
+- **Beside the gun:** the hovering part waits on the side it will come from (stock left, barrel right, grip and magazine below, receiver above). Picking another part swaps it. Pressing the part itself or its card again snaps it.
+- After a snap the next empty slot opens by itself. All five on → **FINISH** → the existing reveal and stat card. A part that is on can be swapped or taken off from its list.
+
+**The snap (about 0.3 s, every number TBD, one table in AssemblyConfig)**
+| Beat | Time | What |
+|---|---|---|
+| Wind-up | 0.07 s | the part pulls back about 20 % |
+| Dart | 0.11 s | flies in, speeding up |
+| Contact | same frame | click, 10 to 14 small sparks at the joint, the gun is knocked a few hundredths of a stud the way the part was going, controller rumble |
+| Pop | 0.1 s | the part is 1.1x size and shrinks back to 1x |
+
+- "A millisecond" can't be seen: one frame at 60 fps is about 17 ms. 0.1 s reads as instant but still shows.
+- The click starts on the contact frame, never before it: sound that comes early is noticed sooner than sound that comes late.
+- One sound per part (receiver clunk, barrel ring, grip and stock thud, magazine `GunMagIn`), pitch varied about 5 % so it doesn't wear out.
+- Press → the server is asked at once while the part winds up. Refused → the part drifts back to its hover spot with the reason in the step line, no click.
+- Pressing fast never queues up: the next part can be picked during the pop.
+
+**Same screen at every station**
+- **Attach & Paint:** slots Optic, Muzzle, Bottom, Paint; same float and snap. An optic then slides along its rail tooth by tooth with a small tick (LP2d2). Paint washes over the gun instead of snapping.
+- **Clean and Repair** move to the same floating gun and bottom row (LP2d3); the scrub, pull-off order and timings stay.
+
+**Why (research 2026-12-22)**
+- [Assemble with Care](https://weloveeverygame.com/games/1202900-assemble-with-care.html) and Gunsmith Simulator (our Rework Research page) are praised most for parts that lock in with a crisp sound.
+- Modern Warfare's gunsmith shows [one detailed gun and a handful of places to change](https://www.pcgamer.com/why-gunsmithing-is-the-future-of-call-of-dutys-gun-customisation); its sequel was criticised for scattered menus and too little stat information, so: one row, one open list, stat changes on the card.
+- Tarkov's modding is [powerful but overwhelming](https://viniciuspim.github.io/TarkovCaseStudy.html) (a student case study), so: five slots, no nested slots.
+- Small feedback works at [about 100 ms](https://www.nngroup.com/articles/animation-duration), and overlong animation is the commoner mistake.
+- Sound leading the picture is noticed from about 45 ms, lagging from about 125 ms ([ITU-R BT.1359](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf), measured on broadcast video, so a guide only).
+- Roblox has ready-made [haptic effects](https://create.roblox.com/docs/reference/engine/enums/HapticEffectType) for controllers and phones.
+
 ### Assembly Bench (D7) — specced D7a (2026-11-12, Luke)
 
 > **Rework (Luke 2026-12-15) — replaces the hands-on assembly below (pick up / slide / turn / snap, fits, assembly score, the 3D tray view).** Too much complexity for one game. Built in RW1–RW3. Kept: the bench's 3D model, the rifle storing its six parts with their history, and repair with wear bars.
