@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2d — Assembly Bench: the floating gun (2026-12-22) — 15 minutes
+Setup: Studio, a save past the tutorial with gun 1 done and at least one receiver, barrel, stock, grip and magazine owned (a second save for the empty bench). Gamepad, keyboard and mouse, and a phone emulator at 390x844 and 844x390 with a touch device profile.
+- [ ] Output has **no errors** on Play.
+- [ ] Open an empty bench → the receiver list is already open.
+- [ ] Pick a receiver, press A → it hovers; press A again → it darts in from above with a click, sparks, a small pop and rumble (controller), then the barrel list opens.
+- [ ] Hover a part, press B → cards return with the same card selected; B closes them; B again leaves the bench.
+- [ ] All five on, FINISH (or hold X) → the reveal starts from the floating gun.
+- [ ] Mouse and touch: drag turns the gun and it eases back; tapping the hovering part snaps it on.
+- [ ] Emulate 390x844 and 844x390 → no buttons overlap, all easy to tap; judge whether the gun is too small in portrait.
+- [ ] Listen to each part's snap sound (reused clips: receiver MillOvercut, barrel GunCasing, grip/stock GunThump) → say which feel wrong.
+- [ ] Attach & Paint, Repair and Clean still open and work as before.
+
 ## LP2c — Gun 2 without guessing (2026-12-22) — 10 minutes
 Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial); the same save for the rest. Phone emulator needs a touch device profile.
 - [ ] Output has **no errors** on Play.

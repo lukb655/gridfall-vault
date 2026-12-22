@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `e9346a4` The Assembly Bench now floats your gun in 3D, and parts you pick fly in and snap on
 - 2026-12-22 `58cbc15` Fitting an optic adds a Picatinny rail on top of the receiver, and taking it off removes the rail
 - 2026-12-22 `d100072` After your first rifle the card lists the second gun's parts and where to get each, an empty gun tells you to buy rounds, and finishing gun 2 says what it's for
 - 2026-12-22 `ed579fa` The Red Dot Sight can show its real 3D model on the gun and in the shop once it's imported in Studio
