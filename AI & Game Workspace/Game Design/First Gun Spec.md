@@ -30,7 +30,7 @@ Make a **Mk1 rifle with the highest stats possible**, all from how well you mach
 | Mk1 Grip | `Mk1Grip` | FDM Printer | Nylon Filament | yes |
 | Mk1 Stock | `Mk1Stock` | FDM Printer | Nylon Filament | yes |
 | ~~Fire-Control Module~~ — **retired 2026-12-16** (the receiver does its job) | `FireControlModule` (id kept for old saves) | no longer sold | — | **150** (buy-back of old ones) |
-| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | all of the above (drilled receiver, barrel, magazine, grip, stock) | 1200 (D7d; its parts go with it). Item type **Weapons** |
+| **Mk1 Rifle** (product) | `Mk1Rifle` | Assembly Bench | all of the above (Mk1 Receiver, barrel, magazine, grip, stock; an owned Drilled Mk1 Receiver is also accepted) | 1200 (D7d; its parts go with it). Item type **Weapons** |
 
 Later (after launch): mill **Part Drawings** for metal magazines, grips and stocks.
 
@@ -43,7 +43,7 @@ Later (after launch): mill **Part Drawings** for metal magazines, grips and stoc
 | Part | Machine | Drives |
 |---|---|---|
 | Barrel | Lathe | Accuracy (spread); surface finish → spread growth under sustained fire |
-| Drilled receiver | Bench Mill + Drill Press | Reliability (wear rate, jams when Damaged) |
+| Receiver | Bench Mill | Reliability (wear rate, jams when Damaged) |
 | Stock | FDM Printer | Stability (recoil) |
 | Grip | FDM Printer | Handling (aim speed, sway) |
 | Magazine | FDM Printer | Reload speed (quality); magazine size and look (which Print File; F1 2026-11-15). Never wears |
@@ -163,7 +163,7 @@ Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Gri
 > - **View built (RW2, 2026-12-16):** a SurfaceGui on a thin board lying on `Bench_Top`; zones from `PartModel.LAYOUT` / sizes. Remotes `AssemblyAttach(placedId, slot, uid)` / `AssemblyDetach(placedId, slot)`. Front-edge buttons: **CLEAR BENCH** (select twice), **ASSEMBLE RIFLE**, **BACK**.
 > - ELI5: the bench becomes a parts form. Tap a spot on the rifle drawing, pick a part, press Attach. For repairs you still see the real rifle so you can spot the tired part.
 
-Input **1 Drilled Mk1 Receiver + 1 Mk1 Barrel + 1 Mk1 Magazine + 1 Mk1 Grip + 1 Mk1 Stock** → **1 Mk1 Rifle** (five parts since 2026-12-16: the Fire-Control Module is retired, the receiver carries the fire control and **always has its trigger** — fixed hardware at the receiver's trigger mount, never cut, `PartModel` adds it). No power, no drawing. Big parts only — no hand tools, fasteners or small internals (2026-10-22). Numbers are starting values (*TBD*, tuned in the D7 playtest). Plain functional view first; the Claude Design mockup stays in the Parking lot.
+Input **1 Mk1 Receiver + 1 Mk1 Barrel + 1 Mk1 Magazine + 1 Mk1 Grip + 1 Mk1 Stock** → **1 Mk1 Rifle** (five parts since 2026-12-16: the Fire-Control Module is retired, the receiver carries the fire control and **always has its trigger** — fixed hardware at the receiver's trigger mount, never cut, `PartModel` adds it). No power, no drawing. Big parts only — no hand tools, fasteners or small internals (2026-10-22). Numbers are starting values (*TBD*, tuned in the D7 playtest). Plain functional view first; the Claude Design mockup stays in the Parking lot.
 
 **The bench view (D7c-2):**
 - **Camera:** starts on a three-quarter view over the bench top (front-left, a little above): the **receiver cradle** in the middle, a **tray** on each side. **Right stick / right-drag orbits freely** round the cradle (all the way round, pitch clamped; touch: drag the view), wheel zooms, **R3** resets. Your own character is hidden while you work (Luke 2026-11-13 playtest; was ±30° spring-back).
@@ -179,9 +179,9 @@ Input **1 Drilled Mk1 Receiver + 1 Mk1 Barrel + 1 Mk1 Magazine + 1 Mk1 Grip + 1 
 - All of this goes in one `AssemblyConfig` table (tolerances, weights, bands, `rarityWeights`) so playtests change numbers in one place, like `MachiningConfig`.
 
 **Rifle rarity and stats (locked D7a, Luke 2026-11-12; amounts TBD):**
-- Rarity ranks: Common 0 … Legendary 4. **Part rank = weighted average** of the five made parts: **barrel ×2, drilled receiver ×2**, grip / stock / magazine ×1 each (total 7), rounded to nearest, halves up. The module is bought and **not counted** (Common only at launch; its slot still stores a rarity, so tiered modules can be sold later).
+- Rarity ranks: Common 0 … Legendary 4. **Part rank = weighted average** of the five made parts: **barrel ×2, receiver ×2** (the Mk1 Receiver, or an owned Drilled Mk1 Receiver), grip / stock / magazine ×1 each (total 7), rounded to nearest, halves up. The module is bought and **not counted** (Common only at launch; its slot still stores a rarity, so tiered modules can be sold later).
 - **Assembly nudge:** assembly **Legendary → +1 rank**, assembly **Common → −1 rank**, otherwise no change; clamp 0–4. That is the rifle's rarity (sets its pay multiplier, see Pay above).
-- **Stats:** five numbers 0–100 — **accuracy** and **spread growth** from the barrel, **reliability** from the drilled receiver, **recoil** from the stock, **handling** from the grip, **reload** from the magazine (K1 table). Each starts from a per-rarity base (Common 40, Uncommon 55, Rare 70, Epic 85, Legendary 100; locked F1 2026-11-15) and the assembly scales every stat by **0.95 → 1.05** across score 0 → 100 ("scales everything a little"). `AssemblyRules.rifleStats(parts, fits) → { accuracy, spreadGrowth, reliability, recoil, handling, reload }`; F1 turns those into spread, sway and wear numbers when shooting.
+- **Stats:** five numbers 0–100 — **accuracy** and **spread growth** from the barrel, **reliability** from the receiver, **recoil** from the stock, **handling** from the grip, **reload** from the magazine (K1 table). Each starts from a per-rarity base (Common 40, Uncommon 55, Rare 70, Epic 85, Legendary 100; locked F1 2026-11-15) and the assembly scales every stat by **0.95 → 1.05** across score 0 → 100 ("scales everything a little"). `AssemblyRules.rifleStats(parts, fits) → { accuracy, spreadGrowth, reliability, recoil, handling, reload }`; F1 turns those into spread, sway and wear numbers when shooting.
 
 **How the rifle item stores its parts (locked D7a — so the stat card, proof stamp and repair need no rework):**
 - The rifle is **one inventory entry**: `{ uid, itemId = "Mk1Rifle", rarity, history, parts, fits }`. The six parts **leave the inventory list and move inside the rifle**; selling the rifle sells them with it.

@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP1 — Work orders open after gun 1, no drilled receiver (2026-12-22) — 10 minutes
+Setup: Studio, a new save (fresh garage) and one old save that owns a drilled Mk1 Receiver; the Mill, Lathe, Bench and Terminal are pre-placed on a new save.
+- [ ] Output has **no errors** on Play.
+- [ ] New save, cut the T-01 receiver on the Mill → the item is "Mk1 Receiver", not "Drilled Mk1 Receiver".
+- [ ] Fit it on the Bench → the rifle assembles.
+- [ ] Finish the tutorial, open Terminal > CHATT3R → 3 work orders.
+- [ ] TRACK one → the top-right card shows it.
+- [ ] Hold the part and deliver → Cells paid and a new order appears.
+- [ ] Rejoin → the same open orders.
+- [ ] Terminal > Printshop → no T-03 Drilled Mk1 Receiver drawing.
+- [ ] Old save: an owned drilled receiver still sells and still fits a rifle.
+Known: not played in Studio yet (493 tests pass offline).
+
+---
+
 ## R37b — Terminal shops: Black Market, Printshop, Pawn stand-in (2026-12-22) — 20 minutes
 Setup: Studio, a save that can log in to the Terminal, with enough Cells and backpack space to test buying and some items to sell; phone-sized window (Studio device emulator, portrait 390x844) for the touch part; a gamepad for the controller part; a save that has not bought a magazine yet for the tutorial part.
 - [ ] Output has **no errors** on Play.

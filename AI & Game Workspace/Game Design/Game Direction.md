@@ -41,7 +41,7 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 5. **Use or earn:** deliver work orders (Terminal → Chatter), sell at Pawn, or shoot it.
 6. **Upgrade:** spend Cells on what lets you build a better gun, then go again.
 
-**Every new idea is tested against this: does it help the player make, use, earn or upgrade?** Working today: 1–4, selling and shooting for no reward. Work orders are switched off until Roadmap LP1.
+**Every new idea is tested against this: does it help the player make, use, earn or upgrade?** Working today: 1–4, selling and shooting for no reward. Work orders open right after the first gun (LP1, built 2026-12-22).
 
 **Starting a new save:** the garage already has the Mill, Lathe, Bench and Terminal. Merv leads: claim a plot → supply crate (free grip and stock) → mill the receiver → turn the barrel → buy a magazine → assemble → shoot. Work orders open after that. E-Forge, Generator, Drill Press, Printer, CNC and chips are parked and come back as shop upgrades.
 

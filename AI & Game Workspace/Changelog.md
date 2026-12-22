@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `c3637b1` Work orders open right after the first gun, and the Bench Mill makes the plain receiver instead of the drilled one
 - 2026-12-22 `3c2b48f` Shorter Claude rules that let Claude challenge the plan, and a Roadmap re-planned around closing the loop (work orders first)
 - 2026-12-22 `8eb47ea` The Terminal's Market is now a Black Market and a Printshop, selling moved to a Pawn app, and the triggers or Q/E set how many
 - 2026-12-21 `840d559` CHATT3R is on the Terminal desktop: a live widget and one app for contracts and work orders, with a TRACK button for the top-right card; Mail now only holds letters

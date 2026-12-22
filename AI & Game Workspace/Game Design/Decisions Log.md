@@ -131,6 +131,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - 2026-12-18 CC6a: custom drawings T-05–T-08 unlock with a new `CustomWork` contract after Hold the Line (gives 1 Polymer + 1 Hardwood); Fast / Extended magazine Print Files come from `BiggerMags` (deliver 2 Mk1 Magazines). Blanks sell for 8 / 12. Grip and Stock Print Files stay in Act 1 (`ActOneBarrelRun`), since Printed Furniture needs them before Custom Work.
 
 - 2026-12-21 (Luke) — Bench Repair lives as a REPAIR card on the Assemble station (the picker is gone).
+- 2026-12-22 (Luke) — **Players can't make a drilled receiver:** there is no Drill Press in play (Freeze list). The Mill's T-01 drawing makes the plain Mk1 Receiver again. Reverses that part of R8a (2026-12-18) and finishes R33c (2026-12-20). Drilled receivers already owned still sell and fit; the Printshop hides T-03 unless a Drill Press is placed.
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
@@ -281,6 +282,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 | Phase order 1 Make a gun → 2 Map blockout + garage → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish | 1 Close the loop → 2 Fire it (minimum) → 3 Give Cells a job → 4 Teach + lay out → 5 Character and detail → 6 Publish | 2026-11-11 |
 | Phase order D First Gun → E weapon line → F logistics → G hub map + raids → H automation → … → polish → launch | 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Polish → 5 Map art → 6 Publish (WEAPONSMITH) → 7 raids, rooms, then the rest | 2026-10-22 |
 | Mk1 = drilled receiver + barrel (from billet) + one printed stock + bought Hardware Kit | Receiver, pin holes, barrel (Round Stock), printed magazine + grip + stock (Nylon Filament), bought sealed fire-control module | 2026-10-22 |
+| T-01 on the Mill makes the Drilled Mk1 Receiver (R8a, Drill Press step folded in) | T-01 makes the plain Mk1 Receiver again (no Drill Press in play); owned drilled receivers still sell and fit; Printshop hides T-03 unless a Drill Press is placed | 2026-12-22 |
 | Assembly Bench with hand tools and fasteners | Big parts only, no hand tools or fasteners | 2026-10-22 |
 | E-Forge: Scrap → Metal Billet only | E-Forge outputs Billet, Round Stock (chip), later Wire and Sheet | 2026-10-22 |
 | Machine placement limits by level (proposal) | Limits from shop size; garage one door wide | 2026-10-22 |
@@ -366,5 +368,5 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-21 (Luke) — **Market and Pawn reshaped:** Black Market sells only Ammo + Mags, Attachments, Paints (that order); LT / RT set quantity, A buys; theme and 3D previews stay. Upgrade chips move to the Printshop, work orders to Chatter, selling to Pawn. Pawn prices come from supply and demand, researched first (R37c0).
 - 2026-12-21 (Luke, R37c0) — **Pawn pricing:** offer = base × rarity × 0.6 × demand; demand per player per part type (−8 % per sale, floor 0.6, back in ~10 min); 2 rotating Wanted buyers pay a bonus, some with a rarity bar; no haggling. Core Loop §4a2.
 - 2026-12-22 (Luke) — **Roadmap re-planned around closing the loop:** work orders back on → Luke's fresh-save playtest → fix list → one drone → testers, before any map, story, screens or polish. Five open boxes at most; later phases are goals only; a freeze list protects parked and settled work. Replaces the 2026-12-21 order (finish Phase R, then Z). Old detail: [[AI & Game Workspace/Game Design/Roadmap Archive]].
-- 2026-12-22 (Luke) — **Work orders open right after the first gun** (Roadmap LP1, not built yet), no longer after faction quest 1. Replaces that part of CC10 / CC11 (2026-12-20); the faction pick itself is unchanged.
+- 2026-12-22 (Luke) — **Work orders open right after the first gun** (Roadmap LP1, built 2026-12-22), no longer after faction quest 1. Replaces that part of CC10 / CC11 (2026-12-20); the faction pick itself is unchanged.
 - 2026-12-22 (Luke) — **`CLAUDE.md` trimmed; Claude challenges the plan:** the Roadmap is a plan, not an order. Claude decides how things are built and says so when a chunk is stale; Luke decides what the game is.

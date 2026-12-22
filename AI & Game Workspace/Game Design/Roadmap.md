@@ -18,12 +18,12 @@ aliases: [Long-Term Roadmap, Task order]
 5. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
 ## Where we are (2026-12-22)
-The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is open at the end:** work orders are off, all contracts are retired, and there is no Shop Rank and nothing to fight. After gun 1 a player can only sell or shoot for no reward. Close that first, prove it with testers, then widen.
+The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1, built 2026-12-22, 493 tests, not yet played in Studio), but all contracts are retired, and there is no Shop Rank and nothing to fight. Prove it with testers, then widen.
 
 ## Phase LP — Close the loop ← **now**
 Goal: after the first gun, a player has a reason to build a second, better one.
 
-- [ ] **LP1** R+C — **work orders open right after the first gun** (was: after faction quest 1). `Orders.off` alone is not enough: the rows in `Orders.luau` require retired contracts, so a new save would get none. Give the rows a gate a new save can pass (tutorial done), keep only rows makeable on the Mill, Lathe and Bench, keep saved ids, and check that Chatter shows, tracks and delivers them. Tests: a fresh save past the tutorial gets orders, every row is makeable, old saves keep theirs. *Needs: nothing.*
+- [x] **LP1** R+C *done 2026-12-22.* — **work orders open right after the first gun** (was: after faction quest 1). `Orders.off` alone is not enough: the rows in `Orders.luau` require retired contracts, so a new save would get none. Give the rows a gate a new save can pass (tutorial done), keep only rows makeable on the Mill, Lathe and Bench, keep saved ids, and check that Chatter shows, tracks and delivers them. Tests: a fresh save past the tutorial gets orders, every row is makeable, old saves keep theirs. *Needs: nothing.*
 - [ ] **Luke:** play a fresh save start to finish: gun 1, one work order delivered, gun 2. Write down only what blocked, confused or bored you.
 - [ ] **LP2** V — **fix list from that playtest**: blockers and confusion only; looks go to the Parking lot. *Needs: Luke's fresh-save playtest.*
 - [ ] **Z2a** R+V — **one scavenger drone near the proving yard** (grey box): it wanders, takes bullet damage, has a weak point, goes down, drops something small, comes back later. It doesn't shoot back, so no health system yet. No map or zones. Luke confirms what it drops before the build. Rules + tests first. *Needs: LP2.*
