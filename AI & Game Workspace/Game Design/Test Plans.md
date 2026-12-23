@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2d2a — Attach & Paint on the same screen (2026-12-22) — 10 minutes
+Setup: Studio, a save past the tutorial with gun 1 done and Optic, Muzzle, Bottom and Paint parts owned; a second save with two rifles for check 4 and one with no optic owned. Gamepad, keyboard and mouse, and a phone emulator at 390x844 and 844x390 with a touch device profile.
+- [ ] Output has **no errors** on Play.
+- [ ] Open Attach & Paint with one rifle → the gun floats over the right-hand end with Optic, Muzzle, Bottom, Paint below, no FINISH, no chalk.
+- [ ] Optic, a card, press again → it waits above, then snaps on with its rail. Take it off → optic and rail both go. Muzzle waits to the right, Bottom below.
+- [ ] Pick a paint, Paint it → the colour sweeps back to front, no click or sparks. Take it off → it sweeps back.
+- [ ] Two rifles → rifle cards first; B on the slot row or Change rifle returns to them; B there leaves. Own nothing for a slot → None owned and a card saying to buy it at the Black Market.
+- [ ] Phone portrait and landscape fit; counter props don't poke into the gun; Assembly, Repair and Clean behave as before.
+
 ## LP2d — Assembly Bench: the floating gun (2026-12-22) — 15 minutes
 Setup: Studio, a save past the tutorial with gun 1 done and at least one receiver, barrel, stock, grip and magazine owned (a second save for the empty bench). Gamepad, keyboard and mouse, and a phone emulator at 390x844 and 844x390 with a touch device profile.
 - [ ] Output has **no errors** on Play.
