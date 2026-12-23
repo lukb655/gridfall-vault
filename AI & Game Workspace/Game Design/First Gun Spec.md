@@ -168,9 +168,10 @@ ELI5: your gun floats over the bench. Pick a part from the row at the bottom, it
 
 **How it works (proposal, Claude)**
 - **View:** front-on at eye level (Bench & UI Refs 2026-12-20), gun big in the middle, a slow small hover and a soft shadow on the bench top. Drag / right stick turns it a little and it eases back.
-- **Bottom row on the player's screen** (UiKit look, touch targets at least 44 px): Receiver, Barrel, Grip, Stock, Magazine. Each shows its part's rarity, or "Empty". The open list sits just above it: name, rarity, and what each stat does compared with the part that's on (up / down). One list open at a time. No part owned → where to get it (`GunGuideRules`).
+- **Bottom row on the player's screen** (UiKit look, touch targets at least 44 px): Receiver, Barrel, Grip, Stock, Magazine. Each shows its part's rarity, "Empty", or "None owned" when you have no part for it. The open list sits just above it: name, rarity, and what each stat does compared with the part that's on (up / down). One list open at a time. No part owned → one big card, "No receiver in your backpack", with where to get it (`GunGuideRules.source`).
 - **Receiver first:** everything snaps onto it, so its list opens by itself and the others wait. Screen only; the server still takes any order.
-- **One step line at the top** always says what to do next.
+- **One big step line at the top** always says what to do next, and pops a little when it changes.
+- **Bench guide** (`BenchGuide`, first time and on every new save's tutorial): step line → slots → pick a part → snap it on → FINISH. With no part to pick it only shows the step line and the empty card, and the full guide waits.
 - **Beside the gun:** the hovering part waits on the side it will come from (stock left, barrel right, grip and magazine below, receiver above). While it hovers the cards are hidden and two small buttons sit in their place: **A Snap on**, **B Back** (Enter / Backspace; both can be clicked or tapped, and so can the part itself). Back sends the part away and reopens the cards with the same card selected. B on the cards closes them; B on the bottom row leaves the bench.
 - After a snap the next empty slot opens by itself. All five on → **FINISH** → the existing reveal and stat card. A part that is on can be swapped or taken off from its list.
 

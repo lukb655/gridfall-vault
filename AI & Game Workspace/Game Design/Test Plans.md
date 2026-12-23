@@ -19,6 +19,9 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ## LP2d — Assembly Bench: the floating gun (2026-12-22) — 15 minutes
 Setup: Studio, a save past the tutorial with gun 1 done and at least one receiver, barrel, stock, grip and magazine owned (a second save for the empty bench). Gamepad, keyboard and mouse, and a phone emulator at 390x844 and 844x390 with a touch device profile.
 - [ ] Output has **no errors** on Play.
+- [ ] Open the bench with **no receiver** → a big "No receiver in your backpack" card says where to get one, it is highlighted, and slots you have nothing for say "None owned". Up / down still reach the slots and LEAVE.
+- [ ] The step line at the top is big, has an orange bar and pops a little when it changes; no text is cut off on a phone.
+- [ ] New save, first time at the bench with a receiver → the guide points at the step line, the slots, a part, Snap on, then FINISH. With no receiver → only the step line and the empty card; the full guide plays when you come back with one.
 - [ ] Open an empty bench → the receiver list is already open.
 - [ ] Pick a receiver, press A → it hovers; press A again → it darts in from above with a click, sparks, a small pop and rumble (controller), then the barrel list opens.
 - [ ] Hover a part, press B → cards return with the same card selected; B closes them; B again leaves the bench.
