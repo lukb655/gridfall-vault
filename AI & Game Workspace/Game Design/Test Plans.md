@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Z2a — Scavenger drone (2026-12-22) — 15 minutes
+Setup: Studio, a save with the tutorial done, a rifle and 60+ rounds; a new save for the tutorial check; a 2-player test server for the last one.
+- [ ] Output has **no errors** on Play.
+- [ ] Stand at the firing line → a rusty drone with a red eye drifts smoothly beside the lane, never through walls or props.
+- [ ] Shoot its body once → spark, white flash, flinch, hit tick, health bar. Wait 8 s → the bar goes (refilled).
+- [ ] Shoot the eye or battery 3 times, or the body 6 → it sputters, falls, breaks into blocks that fade, and a Salvage box floats there.
+- [ ] Walk to the box → "Salvaged: ...", and the backpack has the rounds, the material and any part (under Drone Parts).
+- [ ] About 90 s later it is back on the other side of the lane.
+- [ ] Full backpack → "Backpack full" and the box stays; free some slots, step away and back → collected. A box left 60 s, or a slot switch → gone.
+- [ ] New save in the tutorial → no drone, tutorial shooting as before. Finish the tutorial → the drone shows and can be aimed at and hit.
+- [ ] Two players → each sees only their own box. Is the drone worth shooting? Too easy to farm?
+
 ## LP2e — Finer Lathe grid (2026-12-22) — 10 minutes
 Setup: Studio, a save with a custom barrel made before this change, and Round Stock for two barrels. Gamepad, keyboard and mouse, and a phone (or emulator) for smoothness.
 - [ ] Output has **no errors** on Play.

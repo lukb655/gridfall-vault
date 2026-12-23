@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `c1eab28` A scavenger drone drifts beside the proving yard: shoot it down for rounds, a billet or round stock, and sometimes a motor, camera or microchip
 - 2026-12-22 `af06777` The Lathe carves twice as fine: 80 thinner slices and half-size depth steps, with the same tool feel, and old barrels unchanged
 - 2026-12-22 `1ae8db2` Finish a new part's edges (chamfered or rounded) right after the reveal, with an edge tool sold in the Printshop after your second rifle
 - 2026-12-22 `4d5ac18` Merge the hand-made sight, sliding optics and cleaning screen with aiming through the sights

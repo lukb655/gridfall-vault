@@ -43,7 +43,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 ## 2. Base Mk1 numbers (*TBD*)
 - **Replaced 2026-11-16 by § W1 (bullets fly).** *Old rule (gone since F5c):* hitscan (the shot lands at once), range 300 studs, no bullet drop.
 - Magazine size comes from the magazine part: **Mk1 Magazine = 20 rounds**. Other Print Files give other sizes (CC1 lists them, e.g. a 30-round one that reloads slower).
-- Damage 20 a hit, critical × 2. Nothing has health until drones exist, so Phase 2 only uses "hit" and "critical".
+- Damage 20 a hit, critical × 2. The scavenger drone (Z2a, 2026-12-22) is the first thing with health: 120; numbers in `DroneConfig`.
 
 ## 3. What each stat does when you shoot
 Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[AI & Game Workspace/Game Design/First Gun Spec]]). Each value below slides in a straight line from the **stat 0** end to the **stat 100** end. The per-rarity bases stay **Common 40 · Uncommon 55 · Rare 70 · Epic 85 · Legendary 100** (locked F1).
