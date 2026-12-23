@@ -45,6 +45,21 @@ Goal: a part you made looks and feels like your own.
 - [x] **LP2f** R+V *done 2026-12-22 (offline-tested, 546 tests).* — **Built:** `EdgeRules` + `EdgeConfig`; None / Chamfered / Rounded on the reveal card with a live preview, once per part, None preselected; `EdgeTool` in the Printshop for 500 Cells (TBD), shown after gun 2, can't be destroyed; before the tool, one hint line. Corners at joins 0.04 studs, free corners up to 0.08, barrel turn 0.06; at most 24 extra Parts per part. **Known:** clear on the stock and barrel, fair on the grip, faint on the receiver (its corners sit on joins or under the sight); shaping its long side edges would be a new chunk, if Luke wants it after seeing it. Item icons don't show edges. **Original spec:** **final appearance:** after a part's reveal, before it goes to your backpack, pick **None (blocky)**, **Chamfered** or **Rounded**, on the Mill **and** the Lathe. Saved on the part (optional `edges`), shown on the bench, in hand and on the gun; looks only. Replaces R26 (edges at the Bench). **Unlock (Luke 2026-12-22): after gun 2.** Until then parts stay blocky and the choice isn't shown; then an **edge tool** bought at the Terminal opens Chamfered and Rounded (price TBD). *Needs: LP2d.*
 - [ ] **LP2g** S, then R+V — **barrel length:** choose how long the barrel is on the Lathe. Design with Luke first: how many lengths, what each trades (range and accuracy against weight and handling), Round Stock cost, and fit with muzzle attachments and the fixed part envelope (PartFit). *Needs: LP2e.*
 
+## Playtest fixes (Luke 2026-12-23) — before new chunks
+
+- [x] **PF1** R+V *done 2026-12-23 (offline-tested, 579 tests).* — **A works on the bench during the tutorial:** the bench guide only points now and never takes A, Enter or a click; guides play by themselves only on their own tutorial step (`GuideRules.PLAYS`), or when asked for (new GUIDE button on the bench, Y at the Terminal, the machines' pause menu); Merv's card can't hold A inside a machine.
+- [ ] **PF2** R+V — **edges you can really see:** chamfered = flat and angular, rounded = curved, on every edge that shows, the long side edges too. Works on hardwood stock and grip (their stepped outline makes today's corners tiny). A barrel keeps its shape and only its edges change. A little blocky is fine.
+- [ ] **PF3** V — **shooting feel:** shells drop while you stand still; the red dot moves with the gun's sway, not the eye; the 2x gets its own view and reticle, based on real 2x optics (the 4x stays); a stand-in suppressor sound.
+- [ ] **PF4** C+V — **Red Dot and HoloSight are two different optics.** Every Red Dot already in a save is removed, once; new ones are bought or earned as normal. Luke renames the holographic model to `HoloSight`.
+- [ ] **PF5** R+V — **drone loot drops as pieces on the ground** that you pick up like any block, tagged to the player who earned them so nobody else can take them. Replaces the walk-up box (Z2a).
+- [ ] **PF6** R+V — **backpack:** 36 slots, a rifle takes 2, no "page 1/1" or bumper icons, A opens the stat card; the crate shows each item's rarity.
+- [ ] **PF7** V — **every station bubble's icon in the storage crate icon's style.**
+- [ ] **PF8** V, later — **item models as icons** in the backpack and crate, and a **stat card for every item**. *Needs PF6.*
+
+## Companies (Luke 2026-12-23) — future, design with Luke first
+
+- [ ] **CO1** S — **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided.
+
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — after the Loop gate
 Goal: putting things away is quick, and you can see how full a crate is at a glance. Luke 2026-12-22: OK to build before the gate, after the drone (Z2a), if usage is left. Dragging blocks in and out (R44c) stays as it is.
 

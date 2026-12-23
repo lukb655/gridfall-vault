@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-23 `2264b5a` Controller A picks parts at the Assembly Bench during the tutorial again, and on-screen guides only play in the tutorial or when you ask for one
 - 2026-12-23 `ca71468` An open Storage Crate shows beside the backpack for one-press storing and taking out, with a green/yellow/red capacity bar there, on the crate and on its bubble
 - 2026-12-22 `c1eab28` A scavenger drone drifts beside the proving yard: shoot it down for rounds, a billet or round stock, and sometimes a motor, camera or microchip
 - 2026-12-22 `af06777` The Lathe carves twice as fine: 80 thinner slices and half-size depth steps, with the same tool feel, and old barrels unchanged

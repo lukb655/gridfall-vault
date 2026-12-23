@@ -16,6 +16,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF1 — Bench and guides (2026-12-23) — 5 minutes
+Setup: the save whose tutorial got stuck at the bench, and one with the tutorial done.
+- [ ] Stuck save, bench → the guide shows, and the **first** A press on the receiver picks it; the second snaps it on.
+- [ ] Finish the tutorial with a controller; try the mouse too.
+- [ ] Tutorial done, rejoin, open the Mill, Lathe, bench and Terminal → no guide by itself.
+- [ ] Bench → GUIDE button → the guide plays and never blocks a press. On a phone the three buttons on the right fit.
+
 ## R44e–g — Storage crate: quick store and capacity bar (2026-12-22) — 15 minutes
 Setup: Studio, a save with a placed Storage Crate, several metal stacks, a rifle and a few parts. Gamepad, keyboard and mouse, and a phone emulator in portrait and landscape.
 - [ ] Output has **no errors** on Play.
