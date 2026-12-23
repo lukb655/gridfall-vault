@@ -53,7 +53,7 @@ Goal: a part you made looks and feels like your own.
 - [ ] **PF4** C+V — **Red Dot and HoloSight are two different optics.** Every Red Dot already in a save is removed, once; new ones are bought or earned as normal. Luke renames the holographic model to `HoloSight`.
 - [ ] **PF5** R+V — **drone loot drops as pieces on the ground** that you pick up like any block, tagged to the player who earned them so nobody else can take them. Replaces the walk-up box (Z2a).
 - [ ] **PF6** R+V — **backpack:** 36 slots, a rifle takes 2, no "page 1/1" or bumper icons, A opens the stat card; the crate shows each item's rarity.
-- [ ] **PF7** V — **every station bubble's icon in the storage crate icon's style.**
+- [x] **PF7** V *done 2026-12-23 (offline-tested, 580 tests).* — **Every station bubble's icon is in the storage crate icon's style:** coloured shapes, thick dark outline, an orange accent, drawn in code (`HudIcons`), no downloads. The Workbench, E-Forge, Generator, Material Bin and Parts Shelf had only a letter; they have icons now.
 - [ ] **PF8** V, later — **item models as icons** in the backpack and crate, and a **stat card for every item**. *Needs PF6.*
 
 ## Companies (Luke 2026-12-23) — future, design with Luke first

@@ -16,6 +16,10 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF7 — Station icons (2026-12-23) — 2 minutes
+- [ ] Walk round the garage → every bubble has a coloured icon with a thick dark outline, like the crate; no bubble shows just a letter.
+- [ ] Read them from far away, and in a green, amber, orange and grey state.
+
 ## PF3 — Shooting feel (2026-12-23) — 5 minutes
 Setup: a rifle, plus a Red Dot, 2x, 4x and Suppressor.
 - [ ] Stand still and fire a long burst → shells fly right, fall, bounce and lie on the floor.
