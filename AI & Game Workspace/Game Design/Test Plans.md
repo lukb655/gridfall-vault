@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF2 — Edges you can really see, ready-cut starter parts (2026-12-23) — 8 minutes
+Setup: two rifles built and the Edge Tool owned; for the last two, a new save.
+- [ ] Cut a receiver → Chamfered shows wide flat angled edges, Rounded shows curves, on both sides and in the window. No spikes, holes or flicker.
+- [ ] Same with a hardwood stock and a hardwood grip → just as clear.
+- [ ] Cut one badly on purpose → it still gets clean edges all the way round.
+- [ ] Turn a barrel → the preview keeps the shape you turned; only the steps and the muzzle change.
+- [ ] Fit them on a rifle → no gaps at the joints; a scope and its rail sit flat and slide as before.
+- [ ] Clean that rifle → dirt sits on the part, not on its edges.
+- [ ] Hold a fully edged rifle with 2 or more players → no frame drop, on a phone too.
+- [ ] New save, open the supply crate → the stock and grip look cut (dark); grab, carry and stow both.
+- [ ] Build the first gun → its stock and grip look the same as in the crate, no white blocks; an old rifle with starter parts still looks whole.
+
 ## PF5 — Drone loot (2026-12-23) — 6 minutes
 Setup: a rifle with rounds, tutorial done; two players for the tagging.
 - [ ] Shoot the drone down → one block per kind bursts out and lands near it, with your name on it.
