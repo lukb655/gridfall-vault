@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2d3 — Cleaning and Repair on the same screen (2026-12-22) — 10 minutes
+Setup: Studio, a save with one worn rifle and a spare part; a second save with two rifles. Gamepad, keyboard and mouse, and a phone emulator in portrait and landscape.
+- [ ] Output has **no errors** on Play.
+- [ ] Cleaning, one worn rifle: press four times → magazine, stock, barrel, receiver tug off and wait around the gun; "Too fast" never shows.
+- [ ] Scrub with mouse, finger, left stick, or held A / RT / Enter → the left hand holds the part, the rag follows, patches fade, the % grows only while rubbing, then it sparkles and the next part comes up.
+- [ ] Snap all four back → "Clean!" and a fresh gun. Do it again and press B halfway → you leave the bench and wear is unchanged.
+- [ ] Assembly → Repair → rifle → a worn gun has a MOST WORN slot; pick a spare, A snaps it in; B on the slot row returns to Assembly.
+- [ ] The loaner, or a rifle in your hands → the reason is shown. Phone portrait: hands, part and buttons all fit.
+
 ## LP2d2a — Attach & Paint on the same screen (2026-12-22) — 10 minutes
 Setup: Studio, a save past the tutorial with gun 1 done and Optic, Muzzle, Bottom and Paint parts owned; a second save with two rifles for check 4 and one with no optic owned. Gamepad, keyboard and mouse, and a phone emulator at 390x844 and 844x390 with a touch device profile.
 - [ ] Output has **no errors** on Play.

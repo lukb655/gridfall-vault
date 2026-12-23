@@ -191,7 +191,7 @@ ELI5: your gun floats over the bench. Pick a part from the row at the bottom, it
 
 **Same screen at every station**
 - **Attach & Paint (built, LP2d2a):** slots Optic, Muzzle, Bottom, Paint; same float and snap. Paint washes over the gun instead of snapping. An optic then slides along its rail tooth by tooth with a small tick (LP2d2b, not built yet).
-- **Clean and Repair** move to the same floating gun and bottom row (LP2d3). Clean: the parts come off the gun one at a time; your character holds each one and scrubs it with a hand and a rag that follows the mouse / finger / stick, grime comes off as you rub, then the part snaps back on. Repair: open a worn part's slot, pick a spare, it hovers and snaps on in its place. The pull-off order and server timings stay.
+- **Clean and Repair (built, LP2d3)** move to the same floating gun and bottom row (LP2d3). Clean: the parts come off the gun one at a time; your character holds each one and scrubs it with a hand and a rag that follows the mouse / finger / stick, grime comes off as you rub, then the part snaps back on. Repair: open a worn part's slot, pick a spare, it hovers and snaps on in its place. The pull-off order and server timings stay.
 
 **Why (research 2026-12-22)**
 - [Assemble with Care](https://weloveeverygame.com/games/1202900-assemble-with-care.html) and Gunsmith Simulator (our Rework Research page) are praised most for parts that lock in with a crisp sound.
