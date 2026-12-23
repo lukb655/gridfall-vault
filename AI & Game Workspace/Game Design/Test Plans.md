@@ -70,6 +70,15 @@ Setup: pull. In `ServerStorage > Models > Attachments` delete the old `RedDotSig
 - [ ] Aim → a sight may cover the aim dot (known, OK for now — Luke 2026-12-22)
 - [ ] Black Market > Attachments → all three spin as real models
 
+## Hand-made holographic sight + Suppressor (2026-12-22) — 5 min
+Setup: pull. Import `Suppressor.fbx` and `HoloSight.fbx` from `art/attachments` (Home > Import 3D, defaults), move both to `ServerStorage > Models > Attachments`. Keep the name `Suppressor`. To try the holographic sight, rename the old `RedDotSight` there to `RedDotSight_old` and name the new one `RedDotSight`. Dev tools: +1 of each attachment; buy a Suppressor at the Black Market.
+- [ ] Fit the Suppressor → blue-gray eight-sided can, ridged collar flush on the barrel's end, dark hole at the front; no gap, nothing sideways
+- [ ] Same on a custom Lathe barrel → still starts at the barrel's end
+- [ ] Fit the Red Dot Sight → wide window, red ring and dot, buttons towards you, both clamp feet on the rail
+- [ ] Look from behind → you can see through the window; first and third person show the same model
+- [ ] Black Market > Attachments → both spin as real models
+- [ ] Don't like the sight → delete it and name `RedDotSight_old` back
+
 ## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
 Setup: Studio, a **new save** for the first half; a second save (old, or one you decline on) for the rest. Try a controller, keyboard and touch for the guide prompts.
 - [ ] Output has **no errors** on Play.
