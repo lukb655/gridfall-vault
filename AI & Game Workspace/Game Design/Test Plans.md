@@ -41,11 +41,18 @@ Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial
 - [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
 - [ ] Phone emulator → the card sits right of the minimap and covers no other HUD or touch buttons.
 
+## Bigger rail and sights + 4x Scope model — 5 min
+Setup: pull; import `art/attachments/Scope4x.fbx`, name it `Scope4x`, move it to `ServerStorage > Models > Attachments`. The Red Dot and 2x need no new import for the size.
+- [ ] Fit the Red Dot, then the 2x → both twice as big as before, rail too, still standing on the receiver with the rail through the clamp
+- [ ] Fit the 4x → real scope, wide bell toward the muzzle, dark dials, light screws; both feet on the rail
+- [ ] Look from behind → you can see through the 4x
+- [ ] Same three on a very lean custom receiver → nothing floats, the rail stays on the flat top
+- [ ] Aim → the sight covers the aim dot (known, OK for now — Luke 2026-12-22)
+
 ## 2x Scope model — 5 min
 Setup: pull, import `art/attachments/Scope2x.fbx` (not the zip from Downloads), name it `Scope2x`, move it to `ServerStorage > Models > Attachments`; get a 2x Scope from the Black Market.
 - [ ] Fit the 2x Scope at the Assembly Bench → the real scope, straight and level, standing on the receiver with the rail through its clamp; same blue-gray as the Red Dot
 - [ ] Look from behind the gun → you can see through the tube, and the tube is centred on the gun
-- [ ] Hold the gun and aim → the scope stays just under the aim dot (no zoom yet, that's a later chunk)
 - [ ] Fit the Red Dot again → it sits where it did before
 - [ ] Black Market > Attachments → the 2x spins as the real model
 
@@ -55,7 +62,6 @@ Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools
 - [ ] Cut a very lean receiver, fit the Red Dot → sight and rail both sit on the flat top, the rail ends about one tooth past the sight, nothing hangs off the gun.
 - [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock
 - [ ] Hold the gun, third and first person → same sight, nothing floating
-- [ ] Aim → the sight is just under the aim dot, not over it
 - [ ] Optic on → a dark toothed rail runs along the receiver through the sight's clamp (bench, in hand, first person); optic off → rail gone
 - [ ] Same on a receiver with a bumpy custom cut → the rail stops where the flat top ends
 - [ ] Black Market > Attachments → the Red Dot spins as the real model; the others keep their stand-ins

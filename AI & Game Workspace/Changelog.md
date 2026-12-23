@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `fe0406a` Sights and their rail are twice as big, and the 4x Scope has a real see-through model with gray dials
 - 2026-12-22 `2d736ab` The Assembly Bench shows a big "No receiver in your backpack" card instead of breaking when you have no parts, the helper line is bigger, and the bench has a short guide
 - 2026-12-22 `7588720` The 2x Scope has a real see-through model that matches the red dot and sits centred on the gun
 - 2026-12-22 `e5039e0` The optic's rail no longer sticks off the gun, a raw sight import can't show crooked, and the gun 2 list has headings with red only for missing material
