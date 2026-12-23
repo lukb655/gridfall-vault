@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `44c645e` Aiming lines up with the fitted sight, the 2x and 4x get a zoomed scope view, and both scopes are rebuilt clean with solid bolts
 - 2026-12-22 `05690f2` Slide an optic along its rail at the Attach & Paint station, tooth by tooth, and the spot is saved
 - 2026-12-22 `3f8594f` The Suppressor and a new holographic sight are modelled by hand in Blender, in the same style as the other sights
 - 2026-12-22 `ee50ae2` Cleaning and Repair use the floating-gun screen: scrub each part by hand with a rag, and the chalk board is gone
