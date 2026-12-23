@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `7588720` The 2x Scope has a real see-through model that matches the red dot and sits centred on the gun
 - 2026-12-22 `e5039e0` The optic's rail no longer sticks off the gun, a raw sight import can't show crooked, and the gun 2 list has headings with red only for missing material
 - 2026-12-22 `e9346a4` The Assembly Bench now floats your gun in 3D, and parts you pick fly in and snap on
 - 2026-12-22 `58cbc15` Fitting an optic adds a Picatinny rail on top of the receiver, and taking it off removes the rail

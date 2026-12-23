@@ -81,7 +81,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > - Analytics funnel step 6 (FirstReceiverDrilled) only logs from the Drill Press, which is off the path since R8a — re-map in R16 with the AN2 funnel steps.
 > - R16e follow-ups (2026-12-19): catwalk support legs; a standalone power-box door prompt before the roof breaks; GarageRules.doorAction vs the PlotService door handler (keep one owner check).
 > - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
-> - Real 3D models in the Market's spinning view (code-built stand-ins today; an attachment with an imported model already shows it, Red Dot Sight first, 2026-12-22).
+> - Real 3D models in the Market's spinning view (code-built stand-ins today; an attachment with an imported model already shows it: Red Dot Sight and 2x Scope so far, 2026-12-22).
 > - Handguard part with rail types (Slim / Bottom / Side / Full) and side rail spots for side lights and canted optics (R3, parked 2026-12-18).
 > - 2026-12-19 — Onboarding beat 1: 3 bottles right in front of spawn + loaner auto-equipped (R16a still uses the yard table bottles, loaner in slot 1).
 > - 2026-12-19 — Beat 3/7 control-tip wording is placeholder (R16a).

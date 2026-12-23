@@ -38,6 +38,14 @@ Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial
 - [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
 - [ ] Phone emulator → the card sits right of the minimap and covers no other HUD or touch buttons.
 
+## 2x Scope model — 5 min
+Setup: pull, import `art/attachments/Scope2x.fbx` (not the zip from Downloads), name it `Scope2x`, move it to `ServerStorage > Models > Attachments`; get a 2x Scope from the Black Market.
+- [ ] Fit the 2x Scope at the Assembly Bench → the real scope, straight and level, standing on the receiver with the rail through its clamp; same blue-gray as the Red Dot
+- [ ] Look from behind the gun → you can see through the tube, and the tube is centred on the gun
+- [ ] Hold the gun and aim → the scope stays just under the aim dot (no zoom yet, that's a later chunk)
+- [ ] Fit the Red Dot again → it sits where it did before
+- [ ] Black Market > Attachments → the 2x spins as the real model
+
 ## Red Dot Sight model — 5 min
 Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools/blender/README.md`), dev tools: +1 of each attachment.
 - [ ] Delete the crooked sight from `ServerStorage > Models > Attachments`, import `art/attachments/RedDotSight.fbx`, name it `RedDotSight` → sight straight and level; no "raw download" warning in Output.
