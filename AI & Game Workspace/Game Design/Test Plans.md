@@ -41,30 +41,16 @@ Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial
 - [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
 - [ ] Phone emulator → the card sits right of the minimap and covers no other HUD or touch buttons.
 
-## Bigger rail and sights + 4x Scope model — 5 min
-Setup: pull; import `art/attachments/Scope4x.fbx`, name it `Scope4x`, move it to `ServerStorage > Models > Attachments`. The Red Dot and 2x need no new import for the size.
-- [ ] Fit the Red Dot, then the 2x → both twice as big as before, rail too, still standing on the receiver with the rail through the clamp
-- [ ] Fit the 4x → real scope, wide bell toward the muzzle, dark dials, light screws; both feet on the rail
-- [ ] Look from behind → you can see through the 4x
-- [ ] Same three on a very lean custom receiver → nothing floats, the rail stays on the flat top
-- [ ] Aim → the sight covers the aim dot (known, OK for now — Luke 2026-12-22)
-
-## 2x Scope model — 5 min
-Setup: pull, import `art/attachments/Scope2x.fbx` (not the zip from Downloads), name it `Scope2x`, move it to `ServerStorage > Models > Attachments`; get a 2x Scope from the Black Market.
-- [ ] Fit the 2x Scope at the Assembly Bench → the real scope, straight and level, standing on the receiver with the rail through its clamp; same blue-gray as the Red Dot
-- [ ] Look from behind the gun → you can see through the tube, and the tube is centred on the gun
-- [ ] Fit the Red Dot again → it sits where it did before
-- [ ] Black Market > Attachments → the 2x spins as the real model
-
-## Red Dot Sight model — 5 min
-Setup: import `art/attachments/RedDotSight.fbx` (steps in the game repo's `tools/blender/README.md`), dev tools: +1 of each attachment.
-- [ ] Delete the crooked sight from `ServerStorage > Models > Attachments`, import `art/attachments/RedDotSight.fbx`, name it `RedDotSight` → sight straight and level; no "raw download" warning in Output.
-- [ ] Cut a very lean receiver, fit the Red Dot → sight and rail both sit on the flat top, the rail ends about one tooth past the sight, nothing hangs off the gun.
-- [ ] Fit the Red Dot at the Assembly Bench → the real sight shows on the bench gun, standing on the receiver, red lens toward the stock
-- [ ] Hold the gun, third and first person → same sight, nothing floating
-- [ ] Optic on → a dark toothed rail runs along the receiver through the sight's clamp (bench, in hand, first person); optic off → rail gone
-- [ ] Same on a receiver with a bumpy custom cut → the rail stops where the flat top ends
-- [ ] Black Market > Attachments → the Red Dot spins as the real model; the others keep their stand-ins
+## Sights and rail: new Red Dot, 2x and 4x models — 10 min
+Setup: pull. In `ServerStorage > Models > Attachments` delete the old `RedDotSight`, `Scope2x` and `Scope4x`, then import all three `.fbx` files from `art/attachments` and name them the same. Dev tools: +1 of each attachment; buy a 2x at the Black Market.
+- [ ] Fit each sight at the Assembly Bench → straight, crisp blue-gray model, dark dials, light bolts, no rust; about 25% smaller than last time
+- [ ] Look at the rail from both sides → it sticks out one tooth past both ends of every sight, longest under the 4x; no tooth pokes through a clamp's side
+- [ ] 4x → every bolt touches its mount
+- [ ] Look from behind → you can see through all three; the Red Dot has a small red dot in its window
+- [ ] Same three on a very lean custom receiver → nothing hangs off, the 4x still has rail under both feet
+- [ ] Optic off → rail gone. Hold the gun, first and third person → same sight, nothing floating
+- [ ] Aim → a sight may cover the aim dot (known, OK for now — Luke 2026-12-22)
+- [ ] Black Market > Attachments → all three spin as real models
 
 ## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
 Setup: Studio, a **new save** for the first half; a second save (old, or one you decline on) for the rest. Try a controller, keyboard and touch for the guide prompts.
