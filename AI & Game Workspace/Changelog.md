@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-22 `42ed88a` Merge remote-tracking branch 'origin/main' into claude/jovial-colden-3a2878
 - 2026-12-22 `b6d2e42` Attach & Paint uses the same floating-gun screen as the Assembly station
 - 2026-12-22 `f286b0c` New Red Dot and 2x models, all sights 25% smaller, the 4x's loose bolts are fixed, and the rail is as long as each sight needs
 - 2026-12-22 `fe0406a` Sights and their rail are twice as big, and the 4x Scope has a real see-through model with gray dials

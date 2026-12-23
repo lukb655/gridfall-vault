@@ -18,7 +18,7 @@ aliases: [Long-Term Roadmap, Task order]
 5. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
 ## Where we are (2026-12-22)
-The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1); Luke's fresh-save playtest (2026-12-22) found gun 2 has no clear purpose or parts list: LP2b, LP2c and LP2d are built (LP2d2a is built (LP2d3 and LP2d2b are left)), but all contracts are retired, and there is no Shop Rank and nothing to fight. Prove it with testers, then widen.
+The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1); Luke's fresh-save playtest (2026-12-22) found gun 2 has no clear purpose or parts list: LP2b, LP2c, LP2d and LP2d2a are built (LP2d3 and LP2d2b are left), but all contracts are retired, and there is no Shop Rank and nothing to fight. Prove it with testers, then widen.
 
 ## Phase LP — Close the loop ← **now**
 Goal: after the first gun, a player has a reason to build a second, better one.
