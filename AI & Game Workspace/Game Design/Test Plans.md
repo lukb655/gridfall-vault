@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2e — Finer Lathe grid (2026-12-22) — 10 minutes
+Setup: Studio, a save with a custom barrel made before this change, and Round Stock for two barrels. Gamepad, keyboard and mouse, and a phone (or emulator) for smoothness.
+- [ ] Output has **no errors** on Play.
+- [ ] T-04: turn a barrel → smoother tapers, the gold line steps in small increments; it takes about as long as before.
+- [ ] W / S, D-pad, stick, mouse and FINE → same on-screen speed and tool width as before; the overcut limit shows 16.
+- [ ] Spindle off, push into the bar, back out, then spin → the tool stops at the metal, touching and not sunk in.
+- [ ] Inspect the old custom barrel → unchanged. Turn a wiggly T-06 → it saves, attaches and takes an edge finish.
+- [ ] On a phone the Lathe stays smooth. Does it feel too easy or too hard to ruin a barrel?
+
 ## LP2f — Part edges: chamfered or rounded (2026-12-22) — 10 minutes
 Setup: Studio, a new save with 1 rifle built, then a save with 2 rifles built and 500+ Cells. Gamepad, keyboard and mouse, and a phone emulator.
 - [ ] Output has **no errors** on Play.
