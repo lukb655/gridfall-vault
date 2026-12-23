@@ -405,3 +405,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, playtest) — **Backpack: 36 slots, rifles take 2 slots, no pages; A opens the stat card.** Roadmap PF6.
 - 2026-12-23 (Luke, playtest) — **How you cut a receiver decides how far a sight can slide.** Kept on purpose: metal left along the top gives more room.
 - 2026-12-23 (Luke, playtest) — **Made-up companies** will make the attachments and parts, each with its own look, pros and cons. Future plan, Roadmap CO1.
+- 2026-12-23 (Luke, playtest) — **The Red Dot's dot rides on the gun, not on the eye**: it sways with the gun and shots land where it points. **The 2x looks different from the 4x**, after real 2x prism sights. Roadmap PF3.

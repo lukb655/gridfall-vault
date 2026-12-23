@@ -16,6 +16,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF3 — Shooting feel (2026-12-23) — 5 minutes
+Setup: a rifle, plus a Red Dot, 2x, 4x and Suppressor.
+- [ ] Stand still and fire a long burst → shells fly right, fall, bounce and lie on the floor.
+- [ ] Red Dot, aim and stand still → the view is still, gun and dot drift together; turn fast → the dot trails with the gun; shots land on the dot.
+- [ ] 2x → thin housing with the world round it, open red ring and a dot. 4x → same as before. Swap between them.
+- [ ] Fit the Suppressor → a much quieter, duller shot; take it off → the loud one is back.
+
 ## PF1 — Bench and guides (2026-12-23) — 5 minutes
 Setup: the save whose tutorial got stuck at the bench, and one with the tutorial done.
 - [ ] Stuck save, bench → the guide shows, and the **first** A press on the receiver picks it; the second snaps it on.
