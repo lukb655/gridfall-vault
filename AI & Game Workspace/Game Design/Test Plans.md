@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF5 — Drone loot (2026-12-23) — 6 minutes
+Setup: a rifle with rounds, tutorial done; two players for the tagging.
+- [ ] Shoot the drone down → one block per kind bursts out and lands near it, with your name on it.
+- [ ] Walk over them → nothing happens. Look at one and press Y / F → "Salvaged", once, in the backpack.
+- [ ] Carry one and let go → it falls and stays yours. Let go over your open crate → it is stored.
+- [ ] Full backpack → "Backpack full", the block stays.
+- [ ] The other player sees your block but gets no grab prompt.
+- [ ] Leave one → it blinks, then goes at 90 s; one in your hand never goes.
+- [ ] Both sides of the lane → no block in a wall, under the floor or behind the fence.
+
 ## PF4 + PF6 — Two optics, backpack (2026-12-23) — 8 minutes
 Setup: an old save that owns Red Dots (one fitted on a rifle), with a rifle in the backpack; the model renamed to `HoloSight`.
 - [ ] Load it → no Red Dots anywhere; the rifle is whole with an empty optic slot; nothing else is missing.
