@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PF4 + PF6 — Two optics, backpack (2026-12-23) — 8 minutes
+Setup: an old save that owns Red Dots (one fitted on a rifle), with a rifle in the backpack; the model renamed to `HoloSight`.
+- [ ] Load it → no Red Dots anywhere; the rifle is whole with an empty optic slot; nothing else is missing.
+- [ ] Buy a Red Dot, leave, rejoin → it is still there.
+- [ ] Buy a Holo Sight, fit it, aim → it sits on the rail, slides, and the dot is in the middle of its window.
+- [ ] Backpack → 36 slots, no page arrows, the rifle is two cells wide and counts as 2.
+- [ ] Controller: A on a hand-made part opens the stat card, B closes it, the highlight never gets stuck. Mouse: the first click picks, the second opens.
+- [ ] Open crate → A still stores and takes out; every block says its rarity.
+- [ ] Phone and 720p sizes, with and without the crate → everything fits and reads.
+
 ## PF7 — Station icons (2026-12-23) — 2 minutes
 - [ ] Walk round the garage → every bubble has a coloured icon with a thick dark outline, like the crate; no bubble shows just a letter.
 - [ ] Read them from far away, and in a green, amber, orange and grey state.
