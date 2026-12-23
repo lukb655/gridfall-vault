@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## R44e–g — Storage crate: quick store and capacity bar (2026-12-22) — 15 minutes
+Setup: Studio, a save with a placed Storage Crate, several metal stacks, a rifle and a few parts. Gamepad, keyboard and mouse, and a phone emulator in portrait and landscape.
+- [ ] Output has **no errors** on Play.
+- [ ] At the crate, lid open, open the backpack → the crate panel sits beside it (above it on a tall screen).
+- [ ] Press a metal stack → the whole stack moves, blocks appear in the crate; the panel, the crate front and the bubble show the same number.
+- [ ] Store several quickly, then take them back → each moves once, the highlight stays near, nothing is lost or doubled.
+- [ ] 8 / 10 → yellow; 10 / 10 → red. At 9 / 10 store a rifle → "Needs 2 free slots side by side".
+- [ ] Store the rifle in your hands → "Put the rifle away first". Put it away and store it → it leaves the hotbar.
+- [ ] Walk away, or shut the lid → the crate panel closes and says why; the backpack stays.
+- [ ] Phone: tap stores; press and hold shows details and moves nothing on release; dragging does nothing. Hold an item, touch it with a second finger, lift both → nothing moves; the next tap works. Both panels fit, portrait and landscape.
+- [ ] The plate sits neatly over the old white tag; the bubble's bar and number don't touch.
+- [ ] No crate open → the backpack works exactly as before. Dragging blocks in and out still works.
+
 ## Z2a — Scavenger drone (2026-12-22) — 15 minutes
 Setup: Studio, a save with the tutorial done, a rifle and 60+ rounds; a new save for the tutorial check; a 2-player test server for the last one.
 - [ ] Output has **no errors** on Play.
