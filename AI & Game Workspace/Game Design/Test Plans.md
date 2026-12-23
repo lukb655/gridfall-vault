@@ -76,6 +76,7 @@ Setup: pull. In `ServerStorage > Models > Attachments` delete the old `RedDotSig
 - [ ] 2x / 4x, aim → the gun comes up, then a round scope view with fine cross lines and a red centre; 2x and 4x zoom; ammo plate and touch buttons still show on top
 - [ ] Scope view: shoot a bottle → hits the red centre. Turning is slower the more it zooms (mouse, stick and touch)
 - [ ] Let go of aim, sprint, reload, open the inventory, swap gun while scoped → scope view goes away, gun and arms are back
+- [ ] Slide a Red Dot along its rail, then aim → still lined up mid-screen
 - [ ] No optic → aiming is the same as before
 - [ ] Phone size and wide window → the circle stays round, black fills the rest
 
