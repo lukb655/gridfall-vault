@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-23 `8920a75` Merge main: optics and backpack with the shooting and icon changes
 - 2026-12-23 `09ea00b` The backpack has 36 slots on one screen, rifles take two, A opens the stat card, and items say their rarity
 - 2026-12-23 `7813640` The Holo Sight is its own optic next to the Red Dot, and Red Dots already in saves are removed once
 - 2026-12-23 `b1ef6bb` Every station bubble has a coloured icon in the same style as the storage crate's
