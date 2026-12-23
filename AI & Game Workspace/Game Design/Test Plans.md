@@ -16,6 +16,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## LP2d2b — Slide an optic along its rail (2026-12-22) — 5 minutes
+Setup: Studio, a save with a long receiver, a short one and two optics. Gamepad, keyboard and mouse, and a phone emulator.
+- [ ] Output has **no errors** on Play.
+- [ ] Attach & Paint: snap an optic on → the full rail shows with Back a tooth, Forward a tooth and Set. Each press, or holding A / D or the D-pad, moves one tooth with a tick; it stops at the ends without one.
+- [ ] Set → the rail trims to the sight and its teeth don't jump. Equip the rifle → same spot in hand, in first person and after rejoining.
+- [ ] Optic slot → Slide → drag the sight with mouse or finger (the gun must not turn) → B / Backspace puts it back on the saved spot.
+- [ ] Repair: swap to a short receiver → the sight stays on the gun; with no room, Slide says there is only one spot.
+
 ## LP2d3 — Cleaning and Repair on the same screen (2026-12-22) — 10 minutes
 Setup: Studio, a save with one worn rifle and a spare part; a second save with two rifles. Gamepad, keyboard and mouse, and a phone emulator in portrait and landscape.
 - [ ] Output has **no errors** on Play.
@@ -59,25 +67,17 @@ Setup: Studio, a **new save** for the first items (finish gun 1 and the tutorial
 - [ ] Assemble gun 2 → one message saying fit attachments or sell it; the list never comes back; nothing on gun 3.
 - [ ] Phone emulator → the card sits right of the minimap and covers no other HUD or touch buttons.
 
-## Sights and rail: new Red Dot, 2x and 4x models — 10 min
-Setup: pull. In `ServerStorage > Models > Attachments` delete the old `RedDotSight`, `Scope2x` and `Scope4x`, then import all three `.fbx` files from `art/attachments` and name them the same. Dev tools: +1 of each attachment; buy a 2x at the Black Market.
-- [ ] Fit each sight at the Assembly Bench → straight, crisp blue-gray model, dark dials, light bolts, no rust; about 25% smaller than last time
-- [ ] Look at the rail from both sides → it sticks out one tooth past both ends of every sight, longest under the 4x; no tooth pokes through a clamp's side
-- [ ] 4x → every bolt touches its mount
-- [ ] Look from behind → you can see through all three; the Red Dot has a small red dot in its window
-- [ ] Same three on a very lean custom receiver → nothing hangs off, the 4x still has rail under both feet
-- [ ] Optic off → rail gone. Hold the gun, first and third person → same sight, nothing floating
-- [ ] Aim → a sight may cover the aim dot (known, OK for now — Luke 2026-12-22)
-- [ ] Black Market > Attachments → all three spin as real models
-
-## Hand-made holographic sight + Suppressor (2026-12-22) — 5 min
-Setup: pull. Import `Suppressor.fbx` and `HoloSight.fbx` from `art/attachments` (Home > Import 3D, defaults), move both to `ServerStorage > Models > Attachments`. Keep the name `Suppressor`. To try the holographic sight, rename the old `RedDotSight` there to `RedDotSight_old` and name the new one `RedDotSight`. Dev tools: +1 of each attachment; buy a Suppressor at the Black Market.
-- [ ] Fit the Suppressor → blue-gray eight-sided can, ridged collar flush on the barrel's end, dark hole at the front; no gap, nothing sideways
-- [ ] Same on a custom Lathe barrel → still starts at the barrel's end
-- [ ] Fit the Red Dot Sight → wide window, red ring and dot, buttons towards you, both clamp feet on the rail
-- [ ] Look from behind → you can see through the window; first and third person show the same model
-- [ ] Black Market > Attachments → both spin as real models
-- [ ] Don't like the sight → delete it and name `RedDotSight_old` back
+## Sights: clean models, aiming through them, scope view — 10 min
+Setup: pull. In `ServerStorage > Models > Attachments` delete the old `RedDotSight`, `Scope2x` and `Scope4x`, then import all three `.fbx` files from `art/attachments` and name them the same. Dev tools: +1 of each attachment.
+- [ ] 4x close up at the Assembly Bench, all sides → two solid slotted bolts on each mount (one a side), two small screws on each ring, nothing floating or see-through
+- [ ] 2x close up → round smooth tube, even dials, no hole beside the left dial
+- [ ] Rail → one tooth past both ends of every sight, no tooth through a clamp's side
+- [ ] Red Dot, aim → its window sits mid-screen with a red dot in it, no white dot; shoot a bottle → hits where the dot is
+- [ ] 2x / 4x, aim → the gun comes up, then a round scope view with fine cross lines and a red centre; 2x and 4x zoom; ammo plate and touch buttons still show on top
+- [ ] Scope view: shoot a bottle → hits the red centre. Turning is slower the more it zooms (mouse, stick and touch)
+- [ ] Let go of aim, sprint, reload, open the inventory, swap gun while scoped → scope view goes away, gun and arms are back
+- [ ] No optic → aiming is the same as before
+- [ ] Phone size and wide window → the circle stays round, black fills the rest
 
 ## LP2b — First CHATT3R jobs + Pawn guide (2026-12-22) — 20 minutes
 Setup: Studio, a **new save** for the first half; a second save (old, or one you decline on) for the rest. Try a controller, keyboard and touch for the guide prompts.
