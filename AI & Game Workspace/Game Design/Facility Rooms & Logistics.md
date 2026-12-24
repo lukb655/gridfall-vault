@@ -69,24 +69,26 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 1, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 1.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 2, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 2.png]]
 
 **Locked by Luke**
-- **It feels very big and open**, like Oaklands and Lumber Tycoon. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
+- **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
 - **One small town**, Victorian mixed with modern, like **Bellefonte PA**: shops on the ground floor, apartments above, built as strips.
 - **Monuments:** a giant **datacenter**, a **factory** and a **power station**.
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
-- **Size 4,000 x 4,000 studs.** Walking is 16 studs a second, sprinting 24: centre to a garage about 30-50 s on foot, to the town about 80 s, to the datacenter about 2 minutes (80 s sprinting).
-- **The river is the edge of the safe zone.** Cross a bridge and the drones fight back. No signs needed.
+- **Size 12,000 x 14,000 studs**, a long crooked valley between two ridges. Sprinting (24 studs a second) from the centre: a garage 1.5-2 min, the town about 2.5 min, the datacenter over 5 min.
+- **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second: town under 1 min, datacenter about 2). Until the truck is built, test on the grey-box with a fast dev car.
+- **The tutorial can't start with a 2-minute walk.** *Proposal:* new players start on the road by the garage they pick, or Merv drives them there.
+- **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
 - **The datacenter is MERIDIAN's home** and the first red area with its boss; a cooling canal leads there from the river. Today the story puts its core under the substation, so this needs Luke's yes.
 - **The Kessler Substation becomes part of the power station** (the metal supplier has the centre now). Relight Night happens there.
-- **Rail depot** south-east of town (already in the story). **Hills and forest** close off the edge.
+- **Rail depot** south-east of town (already in the story). Small stops between monuments: quarry, grain elevator, airstrip, truck stop. **Hills and forest** close off the edge.
 - **Garage spots are fixed, hand-picked points** that look random, 6 for 6 players. Truly random spots could land in the river or on a road.
-- **Every 200-300 studs there is something**: barn, silo, wreck, water tower, broken-down truck, power pylon. Empty is what made the clip look unfinished.
+- **From any spot you can see something to go to**, and along roads there is something every 300-500 studs: barn, silo, wreck, water tower, broken-down truck, power pylon. Empty is what made the clip look unfinished.
 
 **Town kit (from Luke's Bellefonte photos; ours is inspired by it, no real business names)**
 - One strip module: ground-floor shopfront + awning, 1-2 floors of tall arched windows, a heavy cornice. Change width, brick colour (red, cream, tan stone) and roof to get a whole street.
@@ -96,9 +98,14 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Modern bits: cars, box signs, solar panels, cables strung between roofs after the Brownout.
 - Light in the reference: **warm low sun, hazy hills.** *Luke hasn't confirmed the time of day.*
 
-**Build rules:** StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
+**Monument looks (Luke's photos, 2026-12-24)**
+- **Power station:** two big cooling towers with steam, a hall and pipework beside them, wind turbines scattered through cornfields. Tall enough to steer by.
+- **Factory:** a dense heavy plant dropped in the middle of open fields: tall stacks (one red-and-white striped), steel frames and pipe racks, big sheds, silos, a rail siding, smoke.
+- **Farmland:** a patchwork of gold, green and yellow fields with hedgerows between them, leaning barbed-wire fences, old steel windpumps, pale dirt roads over low hills, forested ridges behind.
 
-**Open:** datacenter as MERIDIAN's home? · river as the danger line? · time of day · which monument is built first · do players get a vehicle (would allow a bigger map)?
+**Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
+
+**Open:** datacenter as MERIDIAN's home? · truck from the start, or earned? · time of day · which monument is built first?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
