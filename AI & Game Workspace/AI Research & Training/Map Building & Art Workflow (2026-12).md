@@ -12,7 +12,7 @@ Luke, after seeing renders of the first street: no more building junk and going 
 
 ## 1. What went wrong with the first street
 - It went straight to a "finished" look. Nobody walked it while changes were still cheap.
-- It was built round the old garage circle, not the map Luke approved. **Garages are 160 studs from their neighbours; on draft 8 at half size it is about 610 to 860.**
+- It was built round the old garage circle, not the map Luke approved. **Garages are 160 studs from their neighbours; on draft 8 it is about 1,230 to 1,720.**
 - The hills are plain balls, and the tests only checked that things don't overlap, not that they look right.
 
 ## 2. The five steps (every new place)
@@ -34,21 +34,21 @@ Luke, after seeing renders of the first street: no more building junk and going 
 
 **What to check on the walk:** Do I know where to go? Can I always see something worth going to? Is any walk boring? Does the truck make the hills? Do my garage and my neighbours' feel far enough apart? Does it feel big?
 
-## 3. Map size: half of draft 8 (proposal)
-Luke 2026-12-24: he likes the layout, and the stud size may be smaller.
+## 3. Map size: full draft 8 first, smaller only if we must
+Luke 2026-12-24: he likes the layout, and it may be smaller in studs **if it has to be**. No page we read gives a Roblox limit that rules out full size. Not proven either: the greybox has to show it.
 
-| | Draft 8 as drawn | **Half size** |
+| | **Full size (try first)** | Half size (fallback) |
 |---|---|---|
-| Map | 16,200 x 18,900 | **8,100 x 9,450** |
-| Garage to nearest garage | 1,230-1,720 | **610-860** (Oaklands' plots: about 550-900, our measurement) |
-| Garage to metal supplier | 1,470-2,070 | **740-1,040** (31-43 s sprinting) |
-| Supplier to town, straight line | 3,570 | **1,785** (74 s sprinting, 45 s in the starter truck) |
-| Supplier to factory, straight line | 5,270 | **2,640** (1 min 50 s sprinting) |
-| Supplier to nuclear plant, straight line | 12,000 | **6,000** (4 min 10 s sprinting) |
+| Map | **16,200 x 18,900** | 8,100 x 9,450 |
+| Garage to nearest garage | **1,230-1,720** | 610-860 (Oaklands' plots: about 550-900, our measurement) |
+| Garage to metal supplier | **1,470-2,070** (61-86 s sprinting) | 740-1,040 (31-43 s) |
+| Supplier to town, straight line | **3,570** (2.5 min sprinting, 1.5 min starter truck) | 1,785 (74 s, 45 s) |
+| Supplier to factory, straight line | **5,270** (3 min 40 s sprinting) | 2,640 (1 min 50 s) |
+| Supplier to nuclear plant, straight line | **12,000** (8 min 20 s sprinting) | 6,000 (4 min 10 s) |
 
-- **Why half:** the garage gaps land in Oaklands' range, one terrain picture covers the map at full detail (2,025 x 2,363 pixels; Roblox's limit is 4,096), and there is a quarter of the ground to fill.
-- Far from the map's centre, positions get less exact and things can jitter. Developers report this but nobody gives a trustworthy Roblox number. Half size reaches about 4,700 studs from the centre instead of 9,450.
-- **Risk:** Luke called 4,000 x 4,000 way too small and 12,000 x 14,000 still too small on paper. Half size sits between them. The greybox answers it; the scale stays one number until then.
+- **What full size costs:** four times the ground to fill, and longer trips, so an empty stretch hurts more. The truck matters much more.
+- **The terrain picture still works:** full size needs 4,725 pixels one way and Roblox's limit is 4,096, so it is stretched to about 4.6 studs per pixel (Studio only warns above 8). The same picture can be imported smaller, so changing size is cheap in the greybox.
+- **Go smaller only if** a phone can't run it, things shake near the edges, or Luke finds the trips boring. Far from the centre positions get less exact; developers report jitter but nobody gives a trustworthy Roblox number. Full size reaches 9,450 studs out, half size about 4,700.
 - **Spacing:** The Witcher 3's team wanted something to see about every 40 seconds ([TweakTown](https://www.tweaktown.com/news/59420/witcher-3s-40-second-rule-kept-players-engaged/index.html)). At our sprint (24 studs a second) that is about 950 studs, so our "every 300-500 studs along roads" is already denser.
 
 ## 4. Ground, hills and far mountains

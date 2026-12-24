@@ -465,4 +465,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **Merv is the one who connects you to the factions.** [[AI & Game Workspace/Game Design/Progression & Campaign]] § 5b.
 - 2026-12-24 (Luke) — **Greybox first, then cover it.** Every place is built from plain blocks at real size, walked, then covered with models and textures; no more straight-to-finished builds that get redone. Premade assets that fit our style are welcome. Steps and asset list (Claude's design): [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
 - 2026-12-24 (Luke) — **The built map has to match draft 8.** The first street (ART3a) is tiny and its garages are way too close. Reverses DS13's "the six garages stay where they are for now". Roadmap MAP2.
-- 2026-12-24 (Luke) — **Draft 8's layout is liked, and it may be smaller in studs.** *Proposal (Claude):* half size, 8,100 x 9,450, checked on the greybox.
+- 2026-12-24 (Luke) — **Draft 8's layout is liked, and it may be smaller in studs if it has to be.** So the greybox starts at full size, 16,200 x 18,900; half size is the fallback.
