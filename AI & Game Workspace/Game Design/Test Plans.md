@@ -16,6 +16,29 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## MAP2 — The greybox valley (2026-12-24) — build once, then 20 minutes
+> **Only in a copy of the place.** The builder refuses to run in the real one. Grey boxes are on purpose: judge the **land and the distances**, not the looks.
+
+**Build it (once)**
+1. PowerShell: `cd C:\Dev\gridfall` → `git pull`. Open the real place in Studio and let Script Sync load the new scripts.
+2. **File → Save to File As** → `valley-test.rbxl`. Close Studio, then open that file. **Never publish it over the real game.**
+3. Click **Workspace** in the Explorer. In Properties: `StreamingEnabled` on, `StreamingMinRadius` 512, `StreamingTargetRadius` 4096.
+4. Not in Play. Open the Command Bar (View → Command Bar) and run the quick look first:
+   `require(game.ServerScriptService.Server.ValleyBuilder).build(3000)`
+5. Looks right? Run the whole valley: `require(game.ServerScriptService.Server.ValleyBuilder).build()`. Leave Studio alone until Output says `[Valley] DONE`. Save the file.
+
+**Check it (Play)**
+- [ ] Output says `DONE`; note the seconds and the file size → tell Claude.
+- [ ] Press Play → you stand on a dirt track looking at a garage, not falling. (A test copy never saves your progress; that warning is normal.)
+- [ ] Claim the garage → machines, crate and door work as before, and the floor isn't sunk or floating.
+- [ ] Look around from the garage → hills close by, no other garage, no town.
+- [ ] Dev → **Speed: starter truck (40)**, follow the track to the metal supplier, then the road to the town → no trip feels empty or boring? Write down where it does.
+- [ ] Dev → **Go to Big ridge top** → does the valley feel big, with separate pockets?
+- [ ] While moving fast → does the ground appear in time, or do hills pop in? (The biggest unknown.)
+- [ ] Dev → **Go to** the Factory, Nuclear plant and Datacenter → big enough?
+- [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
+- [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
+
 ## ART3a — The first street, ground half (2026-12-24) — 12 minutes
 > **Skip the look of it** (2026-12-24): MAP2 replaces this street. Only worth checking that the game starts and nobody falls through the ground.
 Setup: Studio on a fresh save (or a new Dev reset), Play. Have a plot to claim and the Workspace attribute `HoldHour` ready to set.

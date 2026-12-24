@@ -73,14 +73,19 @@ Luke 2026-12-24: he likes the layout, and it may be smaller in studs **if it has
 | What | Use it for | Licence |
 |---|---|---|
 | **[Quaternius Stylized Nature MegaKit](https://quaternius.com/packs/stylizednaturemegakit.html)**, 40 trees, 35 plants, 27 rocks | Woods, hedges, weeds, rocks: **first pick** | CC0 |
-| **[Quaternius Farm Buildings](https://quaternius.com/packs/farmbuildings.html)**, 13 models, flat colours | Farms | CC0 |
+| **[Quaternius Farm Buildings](https://quaternius.com/packs/farmbuildings.html)**, 13 models, flat colours | Farms. **Luke 2026-12-24: try these, and the crops** | CC0 |
 | **[Quaternius Ultimate Crops](https://quaternius.com/packs/ultimatecrops.html)**, 102 models | Fields | CC0 |
 | **[Quaternius Ultimate Buildings](https://quaternius.com/packs/ultimatetexturedbuildings.html)**, 76 modular pieces | Maybe the town; must look like Bellefonte | CC0 |
-| **[Quaternius Cars](https://quaternius.com/packs/cars.html)**, 8 models | Base for wrecks: rust, dents, missing wheels added in Blender | CC0 |
+| **Our own cars, made in Blender** (Luke 2026-12-24: simple ones we fine-tune) | A sedan, a pickup and a tractor, each with a clean and a wrecked look | Ours |
+| **[Quaternius Cars](https://quaternius.com/packs/cars.html)**, 8 models | Size and shape reference for our own | CC0 |
+| **[Kenney Car Kit](https://kenney-assets.itch.io/car-kit)**, 40+ models, and **[Quaternius Pickup](https://poly.pizza/m/qn4grQgHm8)** | More car reference | CC0 |
 | **[Quaternius Survival](https://quaternius.com/packs/survival.html)** and **[Zombie Apocalypse Kit](https://quaternius.com/packs/zombieapocalypsekit.html)** | Camp and wreckage clutter | CC0 |
 | **[Kenney Survival Kit](https://kenney-assets.itch.io/survival-kit)**, 70+ models | Raider camps | CC0 |
 | **[Poly Haven](https://polyhaven.com/license)** and **[ambientCG](https://docs.ambientcg.com/license/)** | Asphalt, dirt, rust and wood pictures, repainted simpler (they look realistic) | CC0 |
 | **Cartoon Warehouse Pack** (Luke has it) | Pallets, drums, crates, barriers | Roblox use OK, never share the files |
+| **[Quaternius Skull](https://poly.pizza/m/ExZmhOIjka)**, **[KayKit Halloween Bits](https://kaylousberg.itch.io/halloween-bits)**, **[Kenney Graveyard Kit](https://kenney-assets.itch.io/graveyard-kit)** | Raider skulls and bones (Luke wants them). Animal skulls on posts and painted skull signs keep it non-gory | CC0 |
+| **[Atomic Realm Post-Apocalyptic World](https://atomicrealm.itch.io/post-apocalyptic-world)** | Best raider look found: spiked barricades, rusty pickup, tents | **No licence stated: don't use before the maker says yes** |
+| Barbed wire, cages, flags, scrap walls | No free set found | Make them in Blender |
 | **[WindShake](https://github.com/boatbomber/WindShake)** (code) | Trees that sway | MIT; new code from outside, **ask Luke first** |
 
 **Not cleared:** the [Synty Nature Pack](https://create.roblox.com/store/asset/6933438443/Synty-Nature-Pack) on the Creator Store looks like a good fit and is listed as published by Roblox, but its page wouldn't load for us; check it in Studio. The [39 free themed packs](https://devforum.roblox.com/t/free-31-themed-asset-packs-650-props/5005552) (one is a farm) state no licence in the post.
