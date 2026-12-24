@@ -70,10 +70,10 @@ flowchart LR
 *Proposals (Claude, not decided):*
 - One bot at first, more slots with Shop Rank; mechs after launch (DS9).
 - Bots support and you do most of the damage, as with Merv (DS9).
-- A special part's plain stats sit below a well-cut part: you trade stats for the ability (DS3).
+- A special part's plain stats sit below a well-cut part: you trade stats for the ability.
 
 **Left for later sessions**
-- DS3: how long you have to fetch your things; what happens if you leave or the server drops while in a red area (*proposal:* a dropped server never costs you anything); can other players take your things (*proposal:* no); do you have to confirm before entering.
+- DS3 is done: red areas, the boss, fetching your things and special parts are in [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas.
 - DS9: does a bot that follows you into a red area drop its gun there too?
 
 ELI5: guns now have a use. Raids come to you and give robot parts. Red areas are the scary places with the best parts, and the screen turns red so you know you can lose what you carry.

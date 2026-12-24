@@ -192,6 +192,44 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 ## W5. Phase 5 (parked: Roadmap → Parking lot)
 Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging handle, trigger; first-person arms — Blender), animations for every action above, casings, muzzle flash, impact dust and marks by material, sounds (L5), the weapon / attachment menu.
 
+# Red death areas and special parts (DS3, designed with Luke 2026-12-23) — not built yet
+
+**Locked by Luke: the area**
+- **One great red area before the private alpha**: one place, one boss, all four abilities. More come later.
+- **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back; past it the red vignette stays on and the rules apply.
+- **Guards:** tougher armored robots patrol it, and a **big boss robot** guards the best loot. The boss comes back after a while.
+- **Rubies:** the boss **always drops one**; a few more are hidden around the area.
+
+**Locked by Luke: going down**
+- Everything you carry drops where you fell. You have **10 minutes and one try** to fetch it, with a timer and a map marker.
+- **Only you** can pick your things up. Friends help by fighting beside you.
+- **Leaving the game:** with no enemies on you, you keep everything. Within about 30 seconds of a fight it counts as going down, and the fetch timer is waiting when you rejoin. **A server shutdown never costs you anything.**
+
+**Locked by Luke: special parts**
+- **From the boss, with a sure thing:** a chance on each win, and always one after a few wins without luck. Every win gives other good loot too.
+- **Always on, no new button**, so they work the same on gamepad, keyboard, touch and a bot's gun.
+- **They wear out for good:** a worn-out special part is gone. It can't be repaired, restored or made again.
+- **Extra copies** go in another gun, for you or a bot, or get sold.
+
+| First ability | What it does |
+|---|---|
+| **Chain shock** | Every few hits, a spark jumps to a second robot close by |
+| **Armor breaker** | Hits in the same spot slowly crack armor, so body shots work better |
+| **Magnet mag** | A weak-point hit puts a round back in the magazine |
+| **Overdrive** | The longer you hold the trigger, the faster it fires, and the faster the gun wears |
+
+*Proposals (Claude, not decided, all numbers TBD)*
+- **Special parts last about twice as long as a normal part** (around 2,000 shots against 1,000), show **shots left** on the stat card and warn you at a quarter left. Without that, players may save them and never use them.
+- Always one special part by the **fourth** boss win without one. The boss returns after about 15 minutes.
+- **Everyone who helped gets their own drop**, by the scavenger drone's rule (25 % of the damage).
+- **CELL$ never drop**, because they are never lost anywhere else.
+- Going down again on the way back: the first pile is gone, and what you carried on the second run becomes the new pile.
+- Magnet mag sits on a receiver or barrel like the others, so "one special part per gun" stays simple.
+
+**For the build:** the dropped pile is saved with its owner and an end time, so rejoining works. A special part needs a new optional ability field on the part, and the server decides every ability. Overdrive has to raise the server's fire-rate check too. A worn-out special part has to leave the gun and the save for good; today a broken part stays until you swap it.
+
+ELI5: walk past the red line and the screen turns red. Beat the big robot for a Ruby and maybe a special part. If you fall, you have ten minutes to run back for your things.
+
 # Later phases
 
 ## Wave defense (proposal)
