@@ -63,7 +63,9 @@ flowchart LR
 - **Bots support, you do most of the damage** (same rule as Merv), so shooting stays worth doing.
 - **Special parts, not whole special guns:** a found receiver or barrel with one ability goes into a gun you build the rest of, one per gun. A found gun that beats your own would make machining pointless. Its plain stats sit below a well-cut part: you trade stats for the ability.
 
-**Open for Luke:** raids and the first bot before the private alpha, or after? · special parts only, or whole guns too? · what a bot loses when it goes down?
+**Decided (Luke 2026-12-23):** raids and the first bot come **before the private alpha**.
+
+**Open for Luke:** special parts only, or whole guns too? · what a bot loses when it goes down?
 
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).

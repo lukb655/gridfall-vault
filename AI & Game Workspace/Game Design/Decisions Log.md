@@ -74,7 +74,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 
 ## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
-- **Release name: GRIDFALL: WEAPONSMITH.** It ships after Phase 6 with only the core loop: buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
+- **Release name: GRIDFALL: WEAPONSMITH.** It ships after Phase 6 with only the core loop (which includes home raids and the first bot since 2026-12-23): buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
 - **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **rooms first**, then decide (raids moved into the core loop, 2026-12-23).
 - **Player goal at launch:** the best-stat **Mk1 rifle** you can machine; Mk1 only.
 - **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
@@ -408,8 +408,9 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, playtest) — **The Red Dot's dot rides on the gun, not on the eye**: it sways with the gun and shots land where it points. **The 2x looks different from the 4x**, after real 2x prism sights. Roadmap PF3.
 - 2026-12-23 (Luke) — **The starter stock and grip look ready-cut**, like finished chamfered parts, not white blocks. Looks only. Roadmap PF2b.
 - 2026-12-23 (Luke, playtest) — **The edge choice is its own on-screen step, "Using Edge Tool"**, before the finish card, with the three options big at the top. Replaces the small row on the score card (LP2f). Rounded edges reworked, Chamfered tuned. Roadmap PF9.
-- 2026-12-23 (Luke) — **Core loop v2, a direction: guns get a job.** Home raids join the core loop after the factions unlock and get harder with Shop Rank and story completion. Replaces "raids after launch" and "first raid ends Act 2". Whether they ship before the private alpha is still open. [[AI & Game Workspace/Game Design/Core Loop]] §3b.
+- 2026-12-23 (Luke) — **Core loop v2, a direction: guns get a job.** Home raids join the core loop after the factions unlock and get harder with Shop Rank and story completion. Replaces "raids after launch" and "first raid ends Act 2". [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 - 2026-12-23 (Luke) — **Players build their own drones, bots and mechs, arm them with guns they made, and fight beside them.** How many, and which come first, is open (Roadmap DS9).
 - 2026-12-23 (Luke) — **Some really hard areas** guard the good loot (Roadmap DS3).
 - 2026-12-23 (Luke, an idea to design) — **Special game-made guns, or precut receivers / parts, with abilities**; players can't copy them. Parts only or whole guns too is open (Roadmap DS3).
 - 2026-12-23 (Luke) — **Weapon stats, progression, economy, storyline and attachments each get their own design session.** Roadmap: Design sessions.
+- 2026-12-23 (Luke) — **Home raids and the first bot come before the private alpha** (Roadmap Phase H).
