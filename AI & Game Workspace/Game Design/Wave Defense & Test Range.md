@@ -43,7 +43,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 ## 2. Base Mk1 numbers (*TBD*)
 - **Replaced 2026-11-16 by § W1 (bullets fly).** *Old rule (gone since F5c):* hitscan (the shot lands at once), range 300 studs, no bullet drop.
 - Magazine size comes from the magazine part: **Mk1 Magazine = 20 rounds**. Other Print Files give other sizes (CC1 lists them, e.g. a 30-round one that reloads slower).
-- Damage 20 a hit, critical × 2 (Power changes this, §3b). The scavenger drone (Z2a, 2026-12-22) is the first thing with health: 120; numbers in `DroneConfig`.
+- Damage 20 a hit, critical × 2 (the round size will set this, §3b). The scavenger drone (Z2a, 2026-12-22) is the first thing with health: 120; numbers in `DroneConfig`.
 
 ## 3. What each stat does when you shoot
 Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[AI & Game Workspace/Game Design/First Gun Spec]]). Each value below slides in a straight line from the **stat 0** end to the **stat 100** end. The per-rarity bases stay **Common 40 · Uncommon 55 · Rare 70 · Epic 85 · Legendary 100** (locked F1).
@@ -66,7 +66,7 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 §3 is what the game does today. This is where it goes next.
 
 **Locked by Luke**
-- **Better guns hit a bit harder.** A new stat, **Power**, comes from the **receiver**: about 20 damage a hit for Common, up to 30 for Legendary.
+- **The round sets the damage, not the gun.** Every gun firing the same round hits equally hard, Common or Legendary. A better gun wins by landing more hits, kicking less, handling and reloading faster and lasting longer. (Replaces the Power stat from earlier the same day.)
 - **A great gun clears a fight about 2 times faster** than a bad one with the same player. A good shot with a basic gun can still win.
 - **Damage drops with distance:** full up to a set distance, then slowly down to half.
 - **Barrel length is a slider**, picked **before** you cut the Round Stock, with a shortest and a longest. Longer = more accurate, more range, more weight; shorter = the opposite. (LP2g)
@@ -80,30 +80,30 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 
 | Stat | On a bot |
 |---|---|
-| Power, Accuracy, Reload, Reliability | The same as for you |
+| Accuracy, Reload, Reliability | The same as for you |
 | Spread growth + Recoil | How wide its burst gets |
 | Handling | How fast it turns to a new target and starts firing |
 
 **Starting numbers** (*proposals, all TBD until played*)
-- **The gap is too big at range today.** A rough simulation (bursts, a drone-sized target, 30 to 100 studs) puts a full Legendary rifle at about 2 to 3.5 times a full Common one. Adding Power 30 on top makes it about 2.5 to 6 times. So the **bad end has to get better** when Power goes in:
+- **The gap is a bit too big at range today.** A rough simulation (bursts, a drone-sized target, 30 to 100 studs) puts a full Legendary rifle at about 2 to 3.5 times a full Common one. Making the bad end a little better brings it to about 1.5 to 2.3 times, 1.9 on average:
 
-| At stat 0 | Spread | Growth a shot | Recoil | Reload | Damage |
-|---|---|---|---|---|---|
-| Today | 2.0° | 0.30° | 1.6° | 3.2 s | 20 |
-| New | 0.8° | 0.10° | 0.7° | 2.4 s | 13.3 (= 20 at Common) |
+| At stat 0 | Spread | Growth a shot | Recoil | Reload |
+|---|---|---|---|---|
+| Today | 2.0° | 0.30° | 1.6° | 3.2 s |
+| New | 1.4° | 0.20° | 1.2° | 2.8 s |
 
-  Stat 100 stays as it is, with damage 30. Same simulation: about 1.8 to 3 times, 2.3 on average. It ignores movement, cover and weak points, so check it in play.
+  Stat 100 stays as it is. The simulation ignores movement, cover and weak points, so check it in play.
 - **Distance:** full damage to 60 / 100 / 150 studs for the shortest / middle / longest barrel, half at twice that.
 - **Slider:** today's barrel is the middle, so barrels already saved keep their stats. It snaps to the Lathe's slices. One Round Stock at any length; a longer one just takes longer to cut.
-- **Heavy** about 2.2 × damage, one shot at a time, small magazine. **Light** about 0.75 ×.
+- **Damage a hit:** Light 15 · Standard 20 (the Mk1, as today) · Heavy 45, one shot at a time with a small magazine. Weak points still double it.
 - **Armor** halves body hits.
 
 **For the build**
-- Power is worked out from the parts a rifle already stores, so old rifles need no save change. Barrel length is a new optional field; missing = the middle.
+- Damage moves from one number in `WeaponConfig` to a row per round size, so old rifles need no save change. Barrel length is a new optional field; missing = the middle.
 - The barrel's fixed 2.4-stud space (`PartFit.ENVELOPE`) has to follow the length; muzzle attachments already sit at the barrel's end.
-- Order: (1) Power + the new gap + distance, (2) barrel slider, (3) armor with the first armored enemy, (4) round sizes with the long-range rifle.
+- Order: (1) damage per round size + the new gap + distance, (2) barrel slider, (3) armor with the first armored enemy, (4) Heavy rounds with the long-range rifle.
 
-ELI5: a better gun hits a little harder and shoots a lot straighter. Long barrels reach far but are heavy, big rounds hit hard but run out fast, and tough robots have soft spots to aim at.
+ELI5: the bullet decides how hard it hits, and the gun decides how often you land it. Long barrels reach far but are heavy, big rounds hit hard but run out fast, and tough robots have soft spots to aim at.
 
 ## 4. Durability and wear (locked: 4 states, wear only from firing)
 - **Two parts wear: barrel and drilled receiver** (was three with the fire-control module, retired 2026-12-16; the receiver took its wear). Grip, stock and magazine stay at wear 0 for ever.
