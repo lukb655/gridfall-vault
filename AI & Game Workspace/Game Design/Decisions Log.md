@@ -150,7 +150,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Machine order:** Bench Mill → Drill Press → Lathe → **FDM Printer → Assembly Bench** (2026-10-19).
 - **Weapons first (2026-10-20):** after learning the mill, Act 1 sets up the rest of the shop to make the **first gun (Mk1 rifle)**. Each new machine makes a part that sells right away and goes into that rifle; the printer's Merv part moved after launch (2026-10-22). Story lives inside the manufacturing (emails, Merv's lines, faction requests). Phase order: see **Launch plan** above (2026-10-22).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
-- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle (2026-10-19). **Raids start after the first finished faction job** and get harder with Shop Rank and story completion; fixing hit machines costs some Cells (2026-12-23; was: first raid ends Act 2).
+- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; raiders go for the Rubies in the safe, hitting power and machines on the way (2026-12-23); hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle (2026-10-19). **Raids start after the first finished faction job** and get harder with Shop Rank and story completion; raiders steal **Rubies** from the safe and fixing hit machines is free (2026-12-23; was: first raid ends Act 2).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
 - **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
@@ -188,7 +188,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Contract senders get names players half-recognise** (e.g. Rosie Hale, Wire Jockeys) (2026-10-21).
 
 ## Power
-- All machines need electricity; facility-level supply vs demand first, wiring/panels/breakers later (since v0.1).
+- All machines need electricity; facility-level supply vs demand first; **full wiring before the private alpha** (2026-12-23; was "wiring/panels/breakers later").
 - **Generators run on gas**; hold RT / mouse to refuel (glug + start sounds, timer, bar); gas is the only fuelled power — a deliberate small chore that nudges upgrades (2026-10-14/15).
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
@@ -417,9 +417,12 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke) — **Weapon stats, progression, economy, storyline and attachments each get their own design session.** Roadmap: Design sessions.
 - 2026-12-23 (Luke) — **Home raids and the first bot come before the private alpha** (Roadmap Phase H).
 - 2026-12-23 (Luke, DS1) — **Red death areas:** a red vignette warns you; go down there and you drop everything you carry, guns too, with one try to fetch it before it's gone. Everywhere else you keep everything. Replaces "always respawn with all your stuff" for those areas only.
-- 2026-12-23 (Luke, DS1) — **The first raid comes after the first finished faction job**, not right at the faction pick. **Losing a raid** = fix the hit machines by hand and pay some Cells, more at higher Shop Rank; no item is deleted.
+- 2026-12-23 (Luke, DS1) — **The first raid comes after the first finished faction job**, not right at the faction pick. ~~**Losing a raid** = fix the hit machines by hand and pay some Cells~~ *(changed the same day: free fixes, the loss is Rubies)*; no item is deleted.
 - 2026-12-23 (Luke, DS1) — **Special finds are parts only**, never whole guns; one per gun, can't be copied.
 - 2026-12-23 (Luke, DS1) — **Bots are built by hand** (frame on the Mill, drone parts, Bench, your gun) and either guard home or follow you. Knocked out = repair it, its gun wears extra, nothing deleted.
 - 2026-12-23 (Luke, DS1) — **Each fight has its own reward:** red areas = special parts, raids = bot parts and some Cells, work orders = steady Cells. [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 - 2026-12-23 (Luke) — **The game is called Apocalypse Machinist** (was GRIDFALL / GRIDFALL: WEAPONSMITH) and **the money is written CELL$** (was Cells). In the game now; the Terminal's system is MACHINIST OS (Claude's pick). Save stores, item ids, the analytics currency, the repo and the vault keep the old names on purpose. Older pages still say GRIDFALL and Cells.
-- 2026-12-23 (Luke, ideas to design) — **Faction places on the map with small stores · wiring for turrets and automation · a safe, a 5,000 CELL$ pocket limit and raiders that steal · a rare currency, maybe Rubies, that raiders want.** Nothing locked. [[AI & Game Workspace/Game Design/Core Loop]] §3c, Roadmap DS6, DS7, DS8, DS10.
+- 2026-12-23 (Luke, ideas to design) — **Faction places on the map with small stores · wiring for turrets and automation · a safe, a 5,000 CELL$ pocket limit and raiders that steal · a rare currency, maybe Rubies, that raiders want.** *(Rubies, the safe and wiring were settled the same day, below; the pocket limit was dropped.)* [[AI & Game Workspace/Game Design/Core Loop]] §3c, Roadmap DS6, DS7, DS8, DS10.
+- 2026-12-23 (Luke) — **Rubies** are a rare second currency kept in a **safe**, and the only thing raiders steal. A thief carries one off and you get it back by shooting it down. A found Ruby must be carried home; it drops in red death areas only. They pay for big shop upgrades, automation and mechs. CELL$ have no pocket limit and are never stolen. [[AI & Game Workspace/Game Design/Core Loop]] §3c.
+- 2026-12-23 (Luke) — **Losing a raid costs Rubies, not CELL$.** Replaces the CELL$ repair cost from DS1.
+- 2026-12-23 (Luke) — **The full wiring system comes before the private alpha** (cables, switches, sensors, logic), for turrets, alarms and machines. Replaces "wiring / panels / breakers later". No item belts or wired doors for now.

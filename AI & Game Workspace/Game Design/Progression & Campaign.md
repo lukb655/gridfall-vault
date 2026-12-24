@@ -276,10 +276,10 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 **How a raid works (*proposal*):**
 1. **Warning first.** Merv chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
-3. **What they go for:** your **generators/power**, then **machines**, then **crates** at the loading spot. Never the inventory.
+3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. Never the inventory.
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
 5. **If you win** (main reward = bot parts and some Cells, Luke 2026-12-23): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
-6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, **and the fix costs some Cells, more at higher Shop Rank** (Luke 2026-12-23). *Proposal:* drop the old idea that a raided crate loses value, since the repair bill replaces it. **No item is ever deleted.**
+6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is Rubies:** raiders break into your safe and carry them off one at a time; shoot the thief down and you get the Ruby back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). Raided crates no longer lose value. **No item is ever deleted.**
 
 **Defences (later, as products):** turrets (23rd Regiment), shield/jammer pylons (Wire Jockeys), reinforced doors and crate cages (Brownstone), and **Crew** can man a turret.
 

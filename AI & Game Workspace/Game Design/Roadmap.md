@@ -81,11 +81,11 @@ Luke wants each of these designed on its own before it is built. One session eac
 | DS3 | **Red death areas + loot + special parts** | What guards them, how long you have to fetch dropped things, leaving or losing connection there, the first special abilities | Phase Z |
 | DS4 | **Progression** | What each Shop Rank unlocks | Phase 3 |
 | DS5 | **Attachments** | More variety, real trade-offs, how each is unlocked, which are sold only at faction stores (with CO1) | Phase 3 |
-| DS6 | **Economy** | The safe, the 5,000 CELL$ pocket limit and Rubies ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
+| DS6 | **Economy** | How many Rubies you find and what each upgrade costs in them ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
 | DS7 | **Storyline + factions** | Each faction's story, jobs and rewards, and its place on the map with small stores | Phase S |
-| DS8 | **Home raids** | What attacks, how it scales, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
+| DS8 | **Home raids** | What attacks, how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
 | DS9 | **Bots** | Building one, arming it, orders, limits, wear | Phase H |
-| DS10 | **Wiring + turrets** | How cables work, what they power, how far automation goes ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
+| DS10 | **Wiring + turrets** | How cables, sensors, switches and logic work, what order they are built in, and whether the CNC comes back for wired machines ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
 
 ## Later phases (goals only, in order)
 | Phase | Goal | Gate question for testers |
@@ -93,7 +93,7 @@ Luke wants each of these designed on its own before it is built. One session eac
 | **Z World** | Grey-box map, metal supplier, drone zones (further out = harder and better loot), **a few red death areas with the special parts: go down there and you drop everything you carry** (Luke 2026-12-23), enemies that shoot back, health and respawn | "Did you want a better gun to go further out?" |
 | **3 Give Cells a job** | Shop Rank, upgrade chips back, order tiers, Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
 | **S Story + screens** | Faction pick and packages, power beat, cleaning jobs, Bench and backpack screens, Terminal settings | "Did you know what to do next without asking?" |
-| **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
+| **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made; **the safe and Rubies**; **the full wiring system** for turrets, alarms and machines. Too big for one phase, so DS8–DS10 split it. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, one play-with-friends feature, PvP decision | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
 | **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, private alpha | Private alpha |

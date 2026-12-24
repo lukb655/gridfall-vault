@@ -54,7 +54,7 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** | From the first finished faction job; harder with Shop Rank and story | Bot parts and some Cells | Hit machines go offline; you fix them by hand **and pay some Cells**, more at higher Shop Rank. No item is deleted |
+| **Home raids** | From the first finished faction job; harder with Shop Rank and story | Bot parts and some CELL$ | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
@@ -71,7 +71,6 @@ flowchart LR
 - One bot at first, more slots with Shop Rank; mechs after launch (DS9).
 - Bots support and you do most of the damage, as with Merv (DS9).
 - A special part's plain stats sit below a well-cut part: you trade stats for the ability (DS3).
-- A raid's repair bill never takes your last Cells, so nobody gets stuck (DS6, DS8).
 
 **Left for later sessions**
 - DS3: how long you have to fetch your things; what happens if you leave or the server drops while in a red area (*proposal:* a dropped server never costs you anything); can other players take your things (*proposal:* no); do you have to confirm before entering.
@@ -79,25 +78,33 @@ flowchart LR
 
 ELI5: guns now have a use. Raids come to you and give robot parts. Red areas are the scary places with the best parts, and the screen turns red so you know you can lose what you carry.
 
-## 3c. Faction places, wiring, the safe and Rubies (Luke 2026-12-23, ideas to design)
-**Luke wants:**
-- **Each faction has a real place on the map**, with small stores for attachments and other things.
-- **An electrical system** for wiring turrets and automation.
-- **A safe for your CELL$:** you can carry at most 5,000 in your pocket, the rest goes in the safe, and raiders can take CELL$ from it.
-- **Maybe a new rare currency** ("Rubies", name not settled). Raiders want them to make more of their AI. Simple, not used often, but very important: **finding and protecting them is the main goal.** They pay for shop upgrades and lead into automation, high-tier loot and levels.
+## 3c. Rubies, the safe, wiring and faction places (designed with Luke 2026-12-23)
+Nothing here is built yet.
 
-**Loop test:** all four pass. The rare currency is the strongest: it gives raids a reason, red areas a prize and upgrades a price.
+**Rubies — locked by Luke**
+- A **rare second currency**, not used often but very important: **finding and protecting Rubies is the main goal.** Raiders want them to make more of their AI.
+- **They live in your safe, and they are the only thing raiders steal.** CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)
+- **Chase the thief:** a raider grabs one Ruby and carries it off, glowing. Shoot it down before it leaves and you get it back. Only a few can be lost per raid.
+- **Carry it home:** a Ruby you find is only safe once it's in the safe. In a red death area it drops with everything else, with one try to fetch it. In normal areas you keep it.
+- **They pay for:** big shop upgrades, automation, and **mechs**. CELL$ pay for everyday things.
+- **Losing a raid costs Rubies, not CELL$.** You fix hit machines by hand for free. (Replaces the CELL$ repair cost decided earlier the same day.)
+
+**Wiring — locked by Luke**
+- **The full system comes before the private alpha:** cables, switches, sensors and logic.
+- **It runs turrets and alarms** (sensors spot raiders, then turrets, lights and sirens switch on) **and machines** (start and stop by signal).
+- Not chosen for now: wired doors and room lights, and belts or arms that move items.
+
+**Faction places — wanted by Luke, details in DS5 and DS7:** each faction has a real place on the map with small stores for attachments and other things.
 
 *Proposals (Claude, not decided):*
-- **Raiders steal Rubies only.** CELL$ stay as they are: no pocket limit, never stolen. One thing to protect is easier to understand, and a limit turns every sale into a walk to the safe.
-- **Keep the name Rubies:** everyone knows what one is, and red fits the red areas. Story: red crystals MERIDIAN stores robot minds in.
-- **Chase the thief:** a raider carries off one glowing Ruby; shoot it down before it leaves and you get it back. Only a few can be lost per raid.
-- **Where they come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$.
-- **Wiring in steps:** first drag a cable from a power box to a turret, light or door, inside your power limit (supply and demand is already built). Switches, sensors and timers after launch.
-- **A turret holds a gun you made**, like a bot that can't walk. It is cheaper to build than a bot that follows you, so it could come first.
+- **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
+- **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
+- **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
+- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So step 4 needs the **CNC back before the alpha**; it is parked until after launch today (DS10).
+- **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
 
-**Clashes to settle:** if raiders steal, does losing a raid still cost CELL$ for repairs (§3b)? · Do carried CELL$ and Rubies drop in a red area?
+ELI5: Rubies are your treasure. You find them in scary places, carry them home and lock them up. Robots break in to steal them, and your guns, bots and turrets stop them.
 
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).
