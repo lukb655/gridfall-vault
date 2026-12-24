@@ -175,12 +175,12 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Rank | New thing | Paid with |
 |---|---|---|
 | 1 | Mk1 rifle, normal jobs | — |
-| 2 | Barrel length slider | CELL$ |
-| 3 | **Long-range rifle + Heavy rounds** | CELL$ |
-| 4 | Upgrade chips for the Mill and Lathe | CELL$ |
-| 5 | **Your first bot** | CELL$ |
-| 6 | Cables and turrets | CELL$ |
-| 7 | Better Mill | **Rubies** |
+| 2 | Edge Tool (Chamfered and Rounded edges) | CELL$ |
+| 3 | Barrel length slider | CELL$ |
+| 4 | **Long-range rifle + Heavy rounds** | CELL$ |
+| 5 | Upgrade chips for the Mill and Lathe | CELL$ |
+| 6 | **Your first bot** | CELL$ |
+| 7 | Cables and turrets | CELL$ |
 | 8 | Sensors and alarms | CELL$ |
 | 9 | Second bot | CELL$ |
 | 10 | **CNC + full wiring** | **Rubies** |
@@ -192,8 +192,9 @@ Each part drives one or two stats, so players learn which machine to practise fo
 *Proposals (Claude, not decided, numbers TBD)*
 - **Minutes to reach each rank:** 15 · 20 · 30 · 40 · 50 · 60 · 75 · 90 · 100 (ranks 2 to 10, 8 hours together).
 - **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
-- **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
-- **Better Mill** makes harder drawings; it does not raise the best quality you can reach (a locked rule: machine tier decides what you can make).
+- **Raids before rank 6 stay small**, because you fight them with only your gun and Merv.
+- **The Edge Tool opens after gun 2 in the game today** (500 CELL$). It moves to rank 2 when Shop Rank is built; anyone who owns it keeps it.
+- **Rubies need something to buy before rank 10.** The better Mill was taken off the ladder (Luke 2026-12-24), so only the CNC and full wiring cost Rubies now. Pick smaller Ruby upgrades in DS6.
 - **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
 
 ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.
