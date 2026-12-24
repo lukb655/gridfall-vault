@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## ART2 — The gun and the hands (2026-12-24) — 10 minutes
+Setup: Studio, Play, with a rifle in hand (a painted one and a worn one for the Bench checks; a hardwood chamfered stock or grip from the Mill).
+- [ ] Output has **no errors** on Play.
+- [ ] Hold a rifle, from the hip, then aim with iron sights and with a red dot → right hand on the grip with a finger at the trigger, left hand under the barrel, clear of the magazine and the sight; no sleeve through the camera.
+- [ ] Mill a chamfered hardwood stock or grip → thin grain runs along it, none sticks out past the edge, and it looks the same on the gun.
+- [ ] Clean a worn gun at the Bench → dull before, shine back after; both gloved hands look right.
+- [ ] Hold a painted gun → the paint covers the wood grain too.
+- [ ] Watch for: a hand floating off or sunk into the gun (numbers are in Shared > GunLook).
+
 ## ART1 — Sky, light, day and night (2026-12-24) — 10 minutes
 Setup, once: Studio → Explorer → click **Lighting** → Properties → **LightingStyle = Realistic** and **PrioritizeLightingQuality = on**. (These replaced the old Technology = Future, which Studio no longer shows.) A script can't set this one. If there is an old Sky you don't like, delete it.
 - [ ] Join → late afternoon: hazy warm sky, soft clouds, long shadows, not the plain blue default.
