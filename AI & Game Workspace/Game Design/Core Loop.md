@@ -54,7 +54,7 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** | From the first finished faction job; harder with Shop Rank and story | Bot parts and some CELL$ | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | Bot parts and some CELL$ | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 

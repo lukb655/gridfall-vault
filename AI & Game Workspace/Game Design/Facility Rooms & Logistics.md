@@ -82,6 +82,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
 - **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable.
+- **There is a day and night cycle** (2026-12-24).
 - **Raiders have temporary tent camps in random places** that players can find and raid (2026-12-24).
 - **Every faction has its own spot on the map** (with small stores, 2026-12-23).
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
@@ -108,6 +109,12 @@ A hallway is a **room-sized** connector tile with attachment points on its other
   - **What they send fits who they are:** a farmer sends metal scrap and food crates to sell, a mechanic truck parts, a hunter rounds, an engineer a drawing or a chip. Harder places hold better people.
   - **They keep writing:** a few more small packages over your next sessions, then an occasional note. A reason to log back in. Capped so rescues can't be farmed.
   - Some could later turn up in the town, so it fills with people you saved.
+- **Day and night (proposal, all numbers guesses):**
+  - **A full day is about 24 minutes:** 15 day, 2 sunset, 5 night, 2 dawn. The same for everyone on the server. The Terminal's clock already reads the game's time, so it will match by itself.
+  - **Day** is for hauling metal, driving and town. **Night** is riskier and pays better: more drones, better loot, camps easy to spot by firelight. Raids like to come at night, but not only then.
+  - **Never pitch black:** blue moonlight, lit windows, headlights, the flashlight attachment, glowing datacenter and steam lit from below at the nuclear plant. Check it on a phone.
+  - **Inside the garage it stays bright,** so night never gets in the way of machining.
+  - New players start in the late afternoon, so the first thing they see is the warm sunset look from Luke's photo.
 - **Raider camps (proposal, all numbers guesses):**
   - The server picks **2-3 camps at a time** from about 12 hand-picked flat spots outside the safer area, so a tent never lands in a river or on a road. Different every time.
   - **Finding one:** campfire smoke by day, firelight by night, sometimes a tip on CHATT3R. Not on the map until you've seen it.
@@ -134,7 +141,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - One landmark: a **white clock tower on a brick courthouse**, tall enough to see from the safe zone.
 - Stone river wall with a railing, black iron street lamps, power poles. Tree-covered hills behind.
 - Modern bits: cars, box signs, solar panels, cables strung between roofs after the Brownout.
-- Light in the reference: **warm low sun, hazy hills.** *Luke hasn't confirmed the time of day.*
+- Light in the reference: **warm low sun, hazy hills.** This is the sunset part of the day and night cycle.
 
 **Monument looks (Luke's photos, 2026-12-24)**
 - **Nuclear power station (hardest, seen from almost everywhere):** two big cooling towers with steam, **two domed reactor buildings**, a long turbine hall and a switchyard on an island; wind turbines in the cornfields on the shore facing it. Tall enough to steer by.
@@ -143,7 +150,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 **Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
 
-**Open:** do human raiders also raid garages, or only guard places? · time of day · which monument is built first?
+**Open:** which monument is built first (proposal: the factory)?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
@@ -152,7 +159,7 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 
 **DS11 — look and mood**
 1. Which 5–10 real places or photos should it feel like? (Luke's own shop and Pennsylvania photos are best; ask before using any taken at work.)
-2. Time of day and weather: hazy warm evening, grey overcast, or cold morning?
+2. Weather: just haze, or rain and fog too? (Time of day is settled: a day and night cycle.)
 3. How ruined is it: recently abandoned, or years overgrown?
 4. What does a player see in the first 3 seconds?
 5. Which Roblox games have ground and buildings Luke likes?

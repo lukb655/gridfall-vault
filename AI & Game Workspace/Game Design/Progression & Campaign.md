@@ -270,7 +270,7 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 
 *Proposal:* events start in Act 2, max one at a time, and none can destroy player items.
 
-## 6b. Plot raids (Locked: drones attack your plot)
+## 6b. Plot raids (Locked: drones **and human raiders** attack your plot together, and it gets worse over time — Luke 2026-12-24)
 Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger, harder mode with better rewards; **raids** are the frequent, small fights at home.
 
 **How a raid works (*proposal*):**
@@ -280,6 +280,21 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
 5. **If you win** (main reward = bot parts and some Cells, Luke 2026-12-23): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
 6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is Rubies:** raiders break into your safe and carry them off one at a time; shoot the thief down and you get the Ruby back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). Raided crates no longer lose value. **No item is ever deleted.**
+
+**Drones + raiders together (locked: the mix, and that it gets worse; the rest is a *proposal* for DS8):**
+| Stage | Who comes | What's new |
+|---|---|---|
+| 1 | 2-3 scavenger drones | The scripted first raid |
+| 2 | Drones + 1-2 raiders | Raiders follow the drones in to loot |
+| 3 | Drones hit your power, raiders go for the safe | Two jobs at once: lights or Rubies |
+| 4 | Armored drones, raiders in a truck, from two sides | You need turrets, bots or a friend |
+| 5 | MERIDIAN's formations + a raider boss | Late game, building to Relight Night |
+
+- **Each side has its job:** drones cut the power, **humans carry off the Rubies**. Players can tell at a glance who to shoot first.
+- **Why they work together:** they don't, at first. Raiders just follow the drones and pick through what's left. Later, someone is paying them, which is a story hint about MERIDIAN.
+- **Camps matter:** clear the raider camps near you and the next raid brings fewer humans.
+- **Always fair:** it grows with Shop Rank and story, never just with time played, and eases off a little after a raid you lose. The warning, the wait while you're at a machine, and Peaceful mode all stay.
+- Raiders go down without blood, as at the camps.
 
 **Defences (later, as products):** turrets (23rd Regiment), shield/jammer pylons (Wire Jockeys), reinforced doors and crate cages (Brownstone), and **Crew** can man a turret.
 
