@@ -168,8 +168,9 @@ Setup: Studio, a save with a custom barrel made before this change, and Round St
 ## LP2f — Part edges: chamfered or rounded (2026-12-22) — 10 minutes
 Setup: Studio, a new save with 1 rifle built, then a save with 2 rifles built and 500+ Cells. Gamepad, keyboard and mouse, and a phone emulator.
 - [ ] Output has **no errors** on Play.
-- [ ] 1 rifle built, cut a part → the card is as before; the Printshop has no Edge Tool.
-- [ ] 2 rifles, no tool, cut a part → one quiet line about the edge tool, no extra press. Printshop sells the Edge Tool for 500, then shows OWNED.
+- [ ] Gun 1 built but not sold → the Printshop has no Edge Tool.
+- [ ] Sell gun 1 to the first buyer → the buyer mentions the Edge Tool and it is in the Printshop. Another save: decline the buyer, or sell gun 1 at Pawn → it is there too. (2026-12-24)
+- [ ] Gun 1 sold, no tool, cut a part → one quiet line about the edge tool, no extra press. Printshop sells the Edge Tool for 500, then shows OWNED.
 - [ ] With the tool, cut a stock and a grip → NONE is preselected and looks the same as before; D-pad, A / D, arrows or tap change the part live; Chamfered and Rounded are clearly different; corners point the right way, no gaps or spikes.
 - [ ] The look stays after DONE, on the Bench, on the gun, in hand and after rejoining. Pick a look, then "cut another" straight away → the first part kept its look.
 - [ ] Cut a receiver → only slight corner changes; the sight and rail sit as before. Is that enough, or should it stand out more?

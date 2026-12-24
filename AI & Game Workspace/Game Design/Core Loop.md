@@ -100,7 +100,7 @@ Nothing here is built yet.
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
-- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back before the alpha**, as the rank 10 unlock (§4f, Luke 2026-12-24).
+- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back before the alpha**, as the rank 9 unlock (§4f, Luke 2026-12-24).
 - **Turrets work like the drones (Luke 2026-12-24: "maybe"):** buy the print at the Printshop, make the parts, put it together. Not sold at the hardware store.
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
@@ -182,7 +182,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 *Proposals (Claude, not decided):*
 - **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
 - **The hardware store stays on the Terminal for good**, so no town shop. This would replace "a real shop in the town later" from earlier the same day.
-- **Electrical** opens at rank 7 (cables, junction boxes, breaker panel), **Automation** at rank 8 (sensors, sirens), then switches and logic with full wiring at rank 10. Locked tabs show their rank.
+- **Electrical** opens at rank 6 (cables, junction boxes, breaker panel), **Automation** at rank 7 (sensors, sirens), then switches and logic with full wiring. Locked tabs show their rank.
 - **A print is bought once and kept**, like a drawing: you can build the same drone or turret again without paying for the print.
 
 ELI5: small things come from the computer. You only drive somewhere when the trip itself is worth it.
@@ -196,16 +196,18 @@ ELI5: small things come from the computer. You only drive somewhere when the tri
 
 | Rank | New thing | Paid with |
 |---|---|---|
-| 1 | Mk1 rifle, normal jobs | — |
-| 2 | Edge Tool (Chamfered and Rounded edges) | CELL$ |
-| 3 | Barrel length slider | CELL$ |
-| 4 | **Long-range rifle + Heavy rounds** | CELL$ |
-| 5 | Upgrade chips for the Mill and Lathe | CELL$ |
-| 6 | **Your first bot** | CELL$ |
-| 7 | Cables and turrets | CELL$ |
-| 8 | Sensors and alarms | CELL$ |
-| 9 | Second bot | CELL$ |
-| 10 | **CNC + full wiring** | **Rubies** |
+| 1 *(you sell gun 1)* | **Edge Tool** (Chamfered and Rounded edges), so gun 2 is the first fancy one | CELL$ |
+| 2 | Barrel length slider (Lathe) | CELL$ |
+| 3 | **Long-range rifle + Heavy rounds** | CELL$ |
+| 4 | Upgrade chips for the Mill and Lathe | CELL$ |
+| 5 | **Your first bot** | CELL$ |
+| 6 | Cables and turrets | CELL$ |
+| 7 | Sensors and alarms | CELL$ |
+| 8 | Second bot | CELL$ |
+| 9 | **CNC + full wiring** | **Rubies** |
+| 10 | *Open.* Proposal: the CNC at 9 and full wiring at 10 | **Rubies** |
+
+*Moved up one by Luke, 2026-12-24: rank 1 starts when gun 1 is sold; everything after the Edge Tool follows in the same order.*
 
 - **The red death area is open to everyone.** Its warning sign says which rank it is meant for, about 6.
 - **Raids get harder with rank, and every step also gives better raid loot.** The game says so when you rank up.
@@ -214,9 +216,9 @@ ELI5: small things come from the computer. You only drive somewhere when the tri
 *Proposals (Claude, not decided, numbers TBD)*
 - **Minutes to reach each rank:** 15 · 20 · 30 · 40 · 50 · 60 · 75 · 90 · 100 (ranks 2 to 10, 8 hours together).
 - **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
-- **Raids before rank 6 stay small**, because you fight them with only your gun and Merv.
-- **The Edge Tool opens after gun 2 in the game today** (500 CELL$). It moves to rank 2 when Shop Rank is built; anyone who owns it keeps it.
-- **Rubies need something to buy before rank 10.** The better Mill was taken off the ladder (Luke 2026-12-24), so only the CNC and full wiring cost Rubies now. Pick smaller Ruby upgrades in DS6.
+- **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
+- **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
+- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), so only the CNC and full wiring cost Rubies now. Pick smaller Ruby upgrades in DS6.
 - **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
 
 ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.

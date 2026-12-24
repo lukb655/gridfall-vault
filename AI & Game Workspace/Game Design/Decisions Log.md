@@ -86,7 +86,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Terminal Market:** category list + item list with icons; details with a spinning 3D view for raw materials and components (not prints).
 - **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
 - **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
-- **CNC Mill hidden** until automation, which now comes **before the private alpha** as the rank 10 unlock (2026-12-24). **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
+- **CNC Mill hidden** until automation, which now comes **before the private alpha** as the rank 9 unlock (2026-12-24). **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
 - **Robux shop rules (Luke, 2026-12-16):** players can **never buy Cells** with Robux. Robux **can** buy things that help a player make Cells or better weapons: premium ("fancy") blueprints, components, **manufacturing kits that come with parts**, **machine-time reducers**, **automation upgrades** and more. Cosmetics stay in the shop too. Open details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
@@ -475,3 +475,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **One hardware store app with Storage, Electrical and Automation.** Replaces the separate furnishings store.
 - 2026-12-24 (Luke) — **Drone prints come from the Printshop**, and probably turret prints too: buy the print, then assemble it. Turrets are not sold at the hardware store.
 - 2026-12-24 (Luke) — **All shops are Terminal apps for now; only super important places become physical**, like the metal supplier. The split is in [[AI & Game Workspace/Game Design/Core Loop]] §4e2.
+- 2026-12-24 (Luke) — **The Edge Tool comes before gun 2: it is level 1, right after you sell gun 1**, and you make gun 2 with it. **Level 2 is the barrel length slider**, then the rest of the ladder in the same order, each one level earlier (CNC + full wiring at 9, 10 is open). Replaces "Edge Tool is the rank 2 unlock" and "unlocks after gun 2". The unlock is in the game; the ranks are not built yet. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
