@@ -25,6 +25,9 @@ Setup, once: Studio → Explorer → click **Lighting** → Properties → **Lig
 - [ ] HoldHour = 12 → day; nothing looks washed out, the Mill's dye and steel look right.
 - [ ] Remove HoldHour → the clock runs again. The Terminal's clock shows the same hour as the sky.
 - [ ] Two players → the same time for both. Frame rate on a phone about the same as before.
+- [ ] HoldHour = 0, door shut, walk round the outside → no patches of light on the pad. Door open → one soft glow just outside the doorway.
+- [ ] HoldHour = 0, inside → still bright enough in every corner (the lamps reach less far but are stronger).
+- [ ] Bench → three glowing strips under the shelf light the counter at all three stations; open Assembly → the gun is lit and no strip is in the way.
 
 ## Reveal, mill colours, plot signs (2026-12-24) — 6 minutes
 - [ ] Bench → build a rifle with a **Chamfered or Rounded** receiver → FINISH → it rises **right side up**, magazine down, carrying on from how it floated, and spins level. Same with an uncut-edge (None) receiver.
