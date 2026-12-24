@@ -76,7 +76,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Release name: Apocalypse Machinist** (2026-12-23; was GRIDFALL: WEAPONSMITH). It ships after Phase 6 with only the core loop (which includes home raids and the first bot since 2026-12-23): buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
 - **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **rooms first**, then decide (raids moved into the core loop, 2026-12-23).
-- **Player goal at launch:** the best-stat **Mk1 rifle** you can machine; Mk1 only.
+- **Player goal at launch:** the best-stat gun you can machine: the **Mk1 rifle**, plus the **long-range rifle** (2026-12-23; was Mk1 only).
 - **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
 - **Assembly Bench:** big parts, no hand tools or fasteners.
 - **E-Forge rework:** smelt scrap into raw materials — Billet, **Round Stock**, later Wire and Sheet — unlocked by machine upgrades.
@@ -427,3 +427,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke) — **Rubies** are a rare second currency kept in a **safe**, and the only thing raiders steal. A thief carries one off and you get it back by shooting it down. A found Ruby must be carried home; it drops in red death areas only. They pay for big shop upgrades, automation and mechs. CELL$ have no pocket limit and are never stolen. [[AI & Game Workspace/Game Design/Core Loop]] §3c.
 - 2026-12-23 (Luke) — **Losing a raid costs Rubies, not CELL$.** Replaces the CELL$ repair cost from DS1.
 - 2026-12-23 (Luke) — **The full wiring system comes before the private alpha** (cables, switches, sensors, logic), for turrets, alarms and machines. Replaces "wiring / panels / breakers later". No item belts or wired doors for now.
+- 2026-12-23 (Luke, DS2) — **Better guns hit a bit harder** (new stat Power, from the receiver, about 20 to 30 a hit) and **a great gun wins about 2 times faster** than a bad one. Damage drops to half with distance. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b.
+- 2026-12-23 (Luke, DS2) — **Barrel length is a slider**, picked before cutting: longer = more accurate, more range, heavier; shorter = the opposite. Roadmap LP2g.
+- 2026-12-23 (Luke, DS2) — **Three made-up round sizes, Light / Standard / Heavy**, set by the receiver drawing, which also sets the gun's style. Next styles: long-range rifle before the private alpha, then scatter gun and pistol.
+- 2026-12-23 (Luke, DS2) — **Armored enemies** take less from body hits, full damage on weak points. **Every gun stat counts when a bot fires it.**
