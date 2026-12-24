@@ -17,7 +17,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ---
 
 ## ART1 — Sky, light, day and night (2026-12-24) — 10 minutes
-Setup, once: Studio → Lighting → **Technology = Future** (or LightingStyle = Realistic). A script can't set this one. If there is an old Sky you don't like, delete it.
+Setup, once: Studio → Explorer → click **Lighting** → Properties → **LightingStyle = Realistic** and **PrioritizeLightingQuality = on**. (These replaced the old Technology = Future, which Studio no longer shows.) A script can't set this one. If there is an old Sky you don't like, delete it.
 - [ ] Join → late afternoon: hazy warm sky, soft clouds, long shadows, not the plain blue default.
 - [ ] Wait about 5 minutes (or add a number attribute **HoldHour** = 17.6 on Workspace) → orange sunset like your photo.
 - [ ] HoldHour = 0 → blue night outside; you can still see where you're walking, on a phone too.
