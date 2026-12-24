@@ -39,6 +39,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## DL4 — Delivery models and the crush (2026-12-24) — 8 minutes
+Setup: import `art/deliveries/Deliveries.fbx` as `ServerStorage > Models > Deliveries` (tools/blender/README.md). Also worth one look before importing: the crush works with plain boxes too.
+- [ ] Output has no "[DeliveryMeshes]" warning.
+- [ ] Order something → a white drone with two blue eyes and spinning blades lowers a taped box with a shipping label. The box does not jump or change when it lands.
+- [ ] Read the box → "FROM: ..." sits left of the label, "THIS WAY UP" under the hand hole, nothing overlaps or flickers.
+- [ ] Carry it, drop it, open it → every wall and flap moves with the box, the tape goes, nothing is left behind.
+- [ ] Flatten it (X / E) → hop, flaps slap down, sides, back and front fold in, a thump with dust and scraps, then a flat box. No blink at the end.
+- [ ] Hold to flatten several → all fold together, no stutter.
+- [ ] Carry a stack → see-through while held, normal again when dropped.
+- [ ] The bin outside the door has a rim, ribs and three arrows, with RECYCLING above them; dropping a stack in still pays.
+- [ ] The ammo can has a lid, latch and folded handle, the number reads from above; emptying it pops the whole can.
+
 ## DL5 — The ammo box (2026-12-24) — 8 minutes
 Setup: a save with a rifle. Black Market → Ammo + Mags → Ammo Box, or the dev panel "+1 Ammo box".
 - [ ] *Fix 2026-12-24 (the ground came up through the shop floor):* your shop floor is bare concrete, all of it, and the ground beside the garage is level with no hole or step. Output says "[Street] ground top ...; beside the garages: ..." (all close to 0).
