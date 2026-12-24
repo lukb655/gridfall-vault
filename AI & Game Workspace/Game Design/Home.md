@@ -1,11 +1,11 @@
 ---
-title: GRIDFALL — Project Home
+title: Apocalypse Machinist — Project Home
 date: 2026-10-21
 tags: [index]
 aliases: [home, Master outline]
 ---
 
-# GRIDFALL — Project Home
+# Apocalypse Machinist — Project Home (was GRIDFALL)
 
 The master outline. Every page in the vault is one click from here.
 

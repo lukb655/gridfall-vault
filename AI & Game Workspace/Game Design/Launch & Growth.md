@@ -91,7 +91,7 @@ Dev-tool Cells (`DevTools`) are never logged.
 
 **Experience page (Phase 6):**
 - Custom thumbnail is **required** to get home-page impressions; it must match real gameplay. *Proposal:* a rifle mid-cut on the Bench Mill beside the same rifle firing at the proving yard.
-- Name GRIDFALL: WEAPONSMITH; description says in one line what you do ("Machine every part. Build your rifle. Prove it.").
+- Name **Apocalypse Machinist** (Luke 2026-12-23; was GRIDFALL: WEAPONSMITH), once Luke has checked it's free to use; description says in one line what you do ("Machine every part. Build your rifle. Prove it.").
 - Maturity questionnaire → Moderate. Players 9–15 only see Moderate games that pass Roblox's selection; the 16+ core isn't affected. Stay out of Restricted.
 
 **After launch:**

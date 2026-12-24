@@ -16,6 +16,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## New names: Apocalypse Machinist and CELL$ (2026-12-23) — 3 minutes
+- [ ] Join → the loading screen and the main screen say **APOCALYPSE / MACHINIST** on two lines, nothing cut off or overlapping, also on a phone.
+- [ ] Load an old save → your money, items and machines are all there.
+- [ ] Top bar and player list → both say **CELL$** with the right number. Buy something → both numbers change. Switch save slot → the number follows.
+- [ ] Terminal → the start-up text, the taskbar and the monitor seen from outside say **MACHINIST OS**; shop prices and jobs say CELL$.
+
 ## PF9 + PF10 — Using Edge Tool, smooth edges (2026-12-23) — 8 minutes
 Setup: two rifles built and the Edge Tool owned.
 - [x] Finish a part on the Mill → the part rises, then **Using Edge Tool** slides in at the top with three big buttons; the part is clear below it. No score card yet. (Luke 2026-12-23)

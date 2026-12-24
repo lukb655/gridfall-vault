@@ -7,12 +7,12 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 # Game Direction
 
-**The one page that says what GRIDFALL is.** Direction v3 (2026-10-18), brought up to date with the 2026-12 rework on 2026-12-22. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
+**The one page that says what Apocalypse Machinist is** (called GRIDFALL until 2026-12-23; its money, Cells, is now written **CELL$**)**.** Direction v3 (2026-10-18), brought up to date with the 2026-12 rework on 2026-12-22. It replaces "Direction v2 — Hands-on Manufacturing" (2026-10-17) and the imported Game Systems Design Document v0.4; everything still true from both is folded in here. Lines marked *proposal* wait for Luke; everything else is his call. Every decision is also in [[AI & Game Workspace/Game Design/Decisions Log]].
 
 > [!abstract] The pitch
 > **Make it. Machine it. Assemble it. Fire it.** You run every machine yourself — no "load it and wait" timers — and build fictional firearms, ammo, armor, accessories and explosives in a workshop that grows room by room. Then you use what you built: fill work orders with it, or take it out and shoot. (Drones and zones are planned; the wave-defense arena is after launch.) How well you machined and assembled it decides how good it is.
 
-ELI5: most Roblox factory games are "click a machine, wait, collect". In GRIDFALL you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
+ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocalypse Machinist you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
 ## Setting and tone
 - **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
@@ -80,7 +80,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## Combat (PvE first) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **PvP only when both players opt in** in Settings (marker with level above the head, combat timer) — never a focus (2026-10-22; was No PvP).
-- **Launch (GRIDFALL: WEAPONSMITH):** shoot anywhere with ammo at bottles, signs, targets and drones that scan you and attack only if you're armed; score → XP → personal level (2026-10-22). Home **raids** start after the first finished faction job (2026-12-23; was after launch). After launch: a **firing range room**, then **wave defense** in an arena players **teleport** to.
+- **Launch:** shoot anywhere with ammo at bottles, signs, targets and drones that scan you and attack only if you're armed; score → XP → personal level (2026-10-22). Home **raids** start after the first finished faction job (2026-12-23; was after launch). After launch: a **firing range room**, then **wave defense** in an arena players **teleport** to.
 - **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
 - **Multiplayer co-op** wave defense.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.

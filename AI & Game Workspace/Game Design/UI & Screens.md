@@ -143,10 +143,10 @@ Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type):
 - **Controller:** LB/RB switch Buy/Sell, D-pad up/down moves in the focused column, left/right moves between columns, A = buy/sell, B = back to the Terminal home. Keyboard/mouse: click anything, scroll wheel on lists. Touch: tap, lists scroll by drag; buttons ≥ 44 px.
 - **Server:** same as today — every Buy/Sell request is checked (offer exists, unlocked, price, count bounds, Cells, backpack room, cooldown). Locks come from the server's view of finished contracts, not the client.
 
-## 7b. Terminal desktop — GRIDFALL OS (R36, locked 2026-12-20)
+## 7b. Terminal desktop — MACHINIST OS (was GRIDFALL OS; R36, locked 2026-12-20)
 > Replaces §7's two apps and the "Terminal as a phone" idea. Mocked with Luke over 6 rounds (2026-12-20).
 - **A computer desktop, not a phone.** R4 look (dark, rounded, Montserrat, orange accent). Icons on a 6-wide grid, wide spacing (~22 px gaps at 84 px tiles), **empty desktop space below the icons**; free slots show nothing (no outlines). New apps take the next free slot as they unlock. Apps open as **windows** with a title bar.
-- **Taskbar** along the bottom: GRIDFALL OS, power %, Cells, clock, control tips (A open · B close · X move icon).
+- **Taskbar** along the bottom: MACHINIST OS, power %, CELL$, clock, control tips (A open · B close · X move icon).
 - **CHATT3R widget** = 2 × 2 tiles, top-left, orange outline: the **CHATT3R** logo only (no "Chatter" subtext), unread count, the latest two faction messages, faction progress bar. Selecting it opens the Chatter app (contracts, work orders, faction progress, the R38 pick).
 - **Apps (in order):** Black Market (BUY, tabs in this order: **Ammo + Mags · Attachments · Paints** — no Orders, Sell or Upgrades; icon = a gun) · Printshop (BUY: blueprints **and upgrade chips**; icon = a half-unrolled print) · Pawn (SELL: guns and parts to NPC buyers, prices from supply and demand — spec in [[AI & Game Workspace/Game Design/Core Loop]] §4a2; player trading later; icon = money) · Mail · Power · Stats · Library (scanned blueprints, R39c) · Settings. Power / Stats / Library show only once their chunks exist.
 - **Each app has its own coloured icon tile.** Buy vs sell: a green **BUY** or blue **SELL** badge in the tile corner, and the same colour on that app's action buttons. Markets are **separate apps**, never one combined screen.

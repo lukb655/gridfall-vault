@@ -79,6 +79,26 @@ flowchart LR
 
 ELI5: guns now have a use. Raids come to you and give robot parts. Red areas are the scary places with the best parts, and the screen turns red so you know you can lose what you carry.
 
+## 3c. Faction places, wiring, the safe and Rubies (Luke 2026-12-23, ideas to design)
+**Luke wants:**
+- **Each faction has a real place on the map**, with small stores for attachments and other things.
+- **An electrical system** for wiring turrets and automation.
+- **A safe for your CELL$:** you can carry at most 5,000 in your pocket, the rest goes in the safe, and raiders can take CELL$ from it.
+- **Maybe a new rare currency** ("Rubies", name not settled). Raiders want them to make more of their AI. Simple, not used often, but very important: **finding and protecting them is the main goal.** They pay for shop upgrades and lead into automation, high-tier loot and levels.
+
+**Loop test:** all four pass. The rare currency is the strongest: it gives raids a reason, red areas a prize and upgrades a price.
+
+*Proposals (Claude, not decided):*
+- **Raiders steal Rubies only.** CELL$ stay as they are: no pocket limit, never stolen. One thing to protect is easier to understand, and a limit turns every sale into a walk to the safe.
+- **Keep the name Rubies:** everyone knows what one is, and red fits the red areas. Story: red crystals MERIDIAN stores robot minds in.
+- **Chase the thief:** a raider carries off one glowing Ruby; shoot it down before it leaves and you get it back. Only a few can be lost per raid.
+- **Where they come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$.
+- **Wiring in steps:** first drag a cable from a power box to a turret, light or door, inside your power limit (supply and demand is already built). Switches, sensors and timers after launch.
+- **A turret holds a gun you made**, like a bot that can't walk. It is cheaper to build than a bot that follows you, so it could come first.
+- **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
+
+**Clashes to settle:** if raiders steal, does losing a raid still cost CELL$ for repairs (§3b)? · Do carried CELL$ and Rubies drop in a red area?
+
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).
 
