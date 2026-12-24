@@ -21,7 +21,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 **Build it (once)**
 1. PowerShell: `cd C:\Dev\gridfall` → `git pull`. Open the real place in Studio and let Script Sync load the new scripts.
-2. **File → Save to File As** → `valley-test.rbxl`. Close Studio, then open that file. **Never publish it over the real game.**
+2. **File → Download a Copy** → `C:\Dev\gridfall-test\valley-test.rbxl` (made 2026-12-24), then **File → Open from File** opens it in its own window. **Never publish it over the real game.**
 3. Click **Workspace** in the Explorer. In Properties: `StreamingEnabled` on, `StreamingMinRadius` 512, `StreamingTargetRadius` 4096.
 4. Not in Play. Open the Command Bar (View → Command Bar) and run the quick look first:
    `require(game.ServerScriptService.Server.ValleyBuilder).build(3000)`
