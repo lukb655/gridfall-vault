@@ -39,6 +39,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## DL3 — Flatten and recycle (2026-12-24) — 8 minutes
+Setup: get two or three boxes (Black Market or the dev panel) and empty them.
+- [ ] Walk out of the garage → a blue RECYCLING bin stands just right of the door, on the ground, not floating or half buried, and nothing covers it.
+- [ ] Aim at one empty box, X / E / tap → it squashes flat with a thud. With two or more, the prompt also says "hold: all" → hold it and they all fold.
+- [ ] X / E on a box with things still in it → "Not empty".
+- [ ] Hold RT / left click on a flat box → the flat ones nearby come up as one low, see-through stack. Let go → it rests as a stack you can walk over.
+- [ ] Carry it to the bin and let go over it, or press X / E there → the stack is gone, "+N CELL$", your money goes up by 1 a box, and the garage door doesn't move.
+- [ ] Walk away from the bin → the garage door prompt works again.
+- [ ] Die with a stack in hand → one flat stack at the door. Leave with one → no error when you rejoin, and it's gone.
+
 ## DL2b — Cart and checkout (2026-12-24) — 12 minutes
 Setup: your normal save for the first part, a **new save** for the tutorial part. Try it on controller, keyboard and a phone screen.
 - [ ] Black Market → pick something, A / Enter / tap ADD TO CART → the card says how many are in the cart, CHECKOUT shows the count and total, no CELL$ spent.
