@@ -167,7 +167,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - Ammo. **No second manual machine of a type** (Luke 2026-12-24: no point), so the Generator, E-Forge and Bench Mill are off sale. (The Fire-Control Module was retired 2026-12-16.)
 
 ### 4e2. Where the shops are (Luke 2026-12-24)
-**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier. **The hardware store stays on the Terminal** (no town shop). Big purchases arrive in boxes at your door: §4e3.
+**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier. **The hardware store stays on the Terminal** (no town shop). Everything you buy there or at the Black Market arrives in a box at your door: §4e3.
 
 | Shop | Where | Sells |
 |---|---|---|
@@ -190,9 +190,10 @@ ELI5: small things come from the computer. You only drive somewhere when the tri
 Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolutely loved."
 
 **Wanted by Luke**
-- Big purchases from the **hardware store and the Black Market** come in a box to your door. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
+- **Everything from the hardware store and the Black Market comes in a box** to your door, ammo and magazines too. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
 - A **drone drops the box** in front of the garage door.
-- **Ammo and magazines can stay digital. The Printshop stays digital.**
+- **Instant ammo = an ammo box.** You buy one, set it on the floor and draw rounds out of it. It holds a set amount; when it's empty it disappears.
+- **The Printshop stays digital.**
 
 **What the clip shows (why it feels good)**
 - An empty box offers two things: **Flatten** or **Pick up**, and with more than one a single hold **flattens them all**.
@@ -200,13 +201,13 @@ Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolut
 - A **blue recycling bin by the door** under a RECYCLING sign: aim, one press, gone. Two boxes took about 7 seconds. Boxes carry a shop name and printed arrows.
 
 *Proposals (Claude, not decided):*
-- **Boxed:** attachments and everything from the hardware store. **Straight to the backpack:** ammo, magazines, paints, prints, and metal until the metal supplier exists.
+- **Ammo box numbers (TBD):** 200 rounds for about 180 CELL$ (a 20-pack is 20). One press fills your gun's magazine, a hold tops up your backpack. The rounds left show on the box. It is saved with the garage, only you can draw from it, two per garage at most. The small 20-pack stays, for a new player's first magazine.
 - **One order = one box**, so three attachments are one box, not three. Bigger orders get a bigger box.
-- **Cart only for things that ship:** those say ADD TO CART and one CHECKOUT sends the drone. Ammo and magazines keep the one-press BUY, so a reload never needs a checkout and the tutorial stays short.
+- **One cart for everything:** every item says ADD TO CART, one CHECKOUT sends the drone. No second kind of buying to learn. Metal ships too, until the metal supplier exists.
 - **The drone** has its own friendly look (blue lights, a beep), so nobody mistakes it for a raider drone, and can't be shot. It arrives about 10 seconds after checkout.
 - **Nothing can be lost:** a paid order is saved until every item is out. Leave the game and the box is back at your door. Backpack full: the item stays in the box. Only you can open yours.
 - **Never a chore:** opening takes seconds, one hold takes everything out, and empty boxes never block anything. The bin pays 1-2 CELL$ per box; it could take Scrapped Parts too.
-- **First one free:** the Red Dot and Compensator from the second work order arrive this way, so players learn it with a present.
+- **The first box is in the tutorial:** the magazine and rounds for gun 1 arrive together in one box, so buying your first magazine teaches unpacking. That drone comes in about 5 seconds.
 
 ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 
