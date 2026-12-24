@@ -54,7 +54,8 @@ Setup: import `art/deliveries/Deliveries.fbx` as `ServerStorage > Models > Deliv
 
 ## DL5 — The ammo box (2026-12-24) — 8 minutes
 Setup: a save with a rifle. Black Market → Ammo + Mags → Ammo Box, or the dev panel "+1 Ammo box".
-- [ ] *Fix 2026-12-24 (the ground came up through the shop floor):* your shop floor is bare concrete, all of it, and the ground beside the garage is level with no hole or step. Output says "[Street] ground top ...; beside the garages: ..." (all close to 0).
+- [x] Shop floor clear, ammo box and deliveries work (Luke, Studio, 2026-12-24).
+- [ ] *Fix 2 (the ground was drawn 2 studs too high):* boxes land on flat ground about 5 studs from the door; no bank or step round the garage; the road and dirt driveways sit on top of the grass; no hole beside the pad. Output "[Street] ... beside the garages:" says about 0.00, not 2.00.
 - [ ] Buy one → it comes in a delivery box. Backpack → Ammo Box → "Set down" (X / T / tap) → an olive can on your floor with a big 200 on it, readable from the front.
 - [ ] Gun in hand, aim at the can, tap X / E → the magazine fills, the number drops by the same amount, no lean and no reload animation.
 - [ ] Hands empty, tap → +20 rounds in the backpack. Hold → up to 100. Hold again → "You have 100 already".
