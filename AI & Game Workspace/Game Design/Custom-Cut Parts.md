@@ -153,7 +153,7 @@ ELI5: the game never saves a 3D model. It saves the graph paper, a short string 
 - **Server authority:** the server writes `shape` from its own grid at Finish. The client never sends a shape.
 
 ### Building the model
-*Built (Luke 2026-12-22 / 23, Roadmap LP2f, PF2, PF9): with the Edge Tool, a "Using Edge Tool" prompt comes after the reveal and before the score card: None (blocky), Chamfered or Rounded edges, on Mill and Lathe parts. PF10: the two edged looks follow a simple, smooth version of the cut (small bumps ignored); None shows it exactly.*
+*Built (Luke 2026-12-22 / 23, Roadmap LP2f, PF2, PF9): with the Edge Tool, a "Using Edge Tool" prompt comes after the reveal and before the score card: None (blocky), Chamfered or Rounded edges, on Mill and Lathe parts. PF10: the two edged looks follow a smoothed version of the cut (hand wobble ignored, real steps and grooves kept); None shows it exactly.*
 
 - Pure module **`PartShape`** (Shared): encode / decode, drop islands, weight, and **merge cells into the fewest rectangles** (greedy). Barrel: radii → cylinders.
 - **The trigger is never cut** (Luke 2026-12-16): every receiver drawing has a **trigger mount**; `PartModel.build` always adds the trigger + guard there as fixed hardware, whatever the cut shape. Cutting into the metal round the mount is an overcut (core). So every rifle always has a trigger. The bench draws parts as a generic exploded diagram, so it never depends on a part's shape.
