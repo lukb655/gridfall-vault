@@ -99,22 +99,23 @@ Goal: a part you made looks and feels like your own.
 ## Deliveries: boxes at your door (Luke 2026-12-24) — before the hardware store (*timing is Claude's proposal*)
 Design: [[AI & Game Workspace/Game Design/Core Loop]] §4e3. Replaces R39b (physical packages). Everything in the Black Market ships (Luke 2026-12-24), so it tests the boxes first; the hardware store then plugs in. It changes the tutorial's magazine step, so *proposal:* DL1-DL3 before TUT4.
 - [x] **DL1** R *done 2026-12-24 (offline-tested, 662 tests; rules only, nothing to see in the game yet).* — **orders that ship:** `CartRules` (cart), `DeliveryRules` (checkout, gift boxes, open, take, take all, by hand), saved in `deliveries`; paid items are never lost; numbers in `DeliveryConfig` (TBD: 12 cart lines, 500 items a box, 5 paid boxes waiting, 10 s).
-- [ ] **DL2** V — **drone, box, unpack:** the drone drops the box, carry it in, open it, pull the items out by hand; cart and checkout on the Terminal. Plain boxes first. The tutorial's magazine step must wait for the box instead of looking in the backpack; a box holding only an unknown item shows as stuck. *Needs: DL1 ✓.*
-- [ ] **DL3** V — **break it down:** flatten (one or all), carry the stack, recycling bin by the door. Empty boxes are cleared when you leave the game, and the oldest go past 10. *Needs: DL2.*
+- [ ] **DL2a** V — **drone, box, unpack:** the drone drops the box, carry it in, open it, pull the items out by hand; a dev panel button sends a test box. Plain boxes first; a box holding only an unknown item shows as stuck. *Needs: DL1 ✓.*
+- [ ] **DL2b** V — **cart and checkout on the Terminal:** the Black Market sells into boxes; the tutorial's magazine step waits for the box instead of looking in the backpack. *Needs: DL2a.*
+- [ ] **DL3** V — **break it down:** flatten (one or all), carry the stack, recycling bin by the door. Empty boxes are cleared when you leave the game, and the oldest go past 10. *Needs: DL2b.*
 - [ ] **DL4** M — **the looks:** box in two or three sizes with shop labels, flat box, bin and sign, delivery drone. *Needs: Luke played DL3.*
-- [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2.*
+- [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2b.*
 
 ## Faction pick (Luke 2026-12-24) — after the delivery boxes (*timing is Claude's proposal*)
 Your first attachments come from the faction you pick, right after gun 1 is sold. Replaces R38 / R39. Design: [[AI & Game Workspace/Game Design/Progression & Campaign]] §1c.
-- [ ] **FP1** S+M — **three faction logos** with Luke: 23rd Regiment, Brownstone Logistics, Wire Jockeys; also confirm each starter attachment pair. *Needs: nothing.*
+- [x] **FP1** S+M *done 2026-12-24.* — **three faction logos:** Shield patch (23rd Regiment, army green), Rail tunnel (Brownstone Logistics, brick red), Plug horseshoe (Wire Jockeys, teal and yellow). Files: `References/Assets/Faction Logos/` and `art/factions/` in the repo. *Luke: upload the three PNGs to Roblox before FP2.*
 - [ ] **FP2** R+V — **the pick:** a direct prompt that comes to you after gun 1 is sold, logos side by side, one line and the two attachments under each; saved; one press on every device. *Needs: FP1.*
-- [ ] **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2.*
+- [ ] **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2b.*
 
 ## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
 Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10. Storage first, because it helps you make and sell more; pure decoration later.
 - [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app for good**, Luke 2026-12-24, [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*
-- [ ] **FS3** V — **the store itself:** buy a piece, it comes in a box at your door (DL), place it in build mode. *Needs: FS2, DL2.*
+- [ ] **FS3** V — **the store itself:** buy a piece, it comes in a box at your door (DL), place it in build mode. *Needs: FS2, DL2b.*
 - [ ] **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
 
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — done
