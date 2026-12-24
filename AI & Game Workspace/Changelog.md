@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `27e950a` A save's first receiver can't be ruined, the tutorial Mill opens ready to start, and tests now check that every script compiles
 - 2026-12-24 `0c43a72` Merv talks in one short subtitle instead of a centre card, Skip tutorial is in the pause menu, and the storage crate moves into your garage by itself
 - 2026-12-24 `dac2654` A full-size greybox of the valley can be built in a test copy of the place, with ridges, hills between every garage and landmark, the river, lake, roads and far mountains
 - 2026-12-24 `7ee3a2b` The garages now sit on a country street with a crooked cracked road, dirt driveways, fields, fences and hills, and new players start on the road

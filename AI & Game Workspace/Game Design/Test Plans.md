@@ -39,6 +39,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## TUT3 — The first cut can't fail (2026-12-24) — 8 minutes
+Setup: a **new save** in the real place, supplies unpacked. Do the abandon test first: it only works before your first receiver.
+- [ ] Open the Mill → Rifle, Receiver and Metal Billet are already picked; **one press on START** begins (controller, keyboard, touch). Back still lets you choose something else.
+- [ ] Start, then pause menu → Abandon → "Job stopped", the billet is back in your backpack, no Scrapped Part.
+- [ ] Start, leave the game mid-cut, rejoin → the billet is back.
+- [ ] Cut badly on purpose, far off the line → it never says PART RUINED, and OVERCUTS shows a plain number. Finish early → you get a **Common** receiver with your mistakes on it.
+- [ ] Second receiver → normal rules again: too many overcuts ruin it, Abandon gives a Scrapped Part.
+- [ ] On another new save, cut carefully → the rarity is better than Common.
+
 ## TUT2 — Merv's subtitles + the free crate (2026-12-24) — 10 minutes
 Setup: a **new save** in the real place (not the valley copy). Merv's lines and the crate need a claimed garage.
 - [ ] Play → one blue **MERV** line low on the screen that fades by itself. No card in the middle, and A, B, clicks and jumping work the whole time.
