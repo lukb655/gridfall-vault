@@ -103,7 +103,7 @@ Design: [[AI & Game Workspace/Game Design/Core Loop]] §4e3. Replaces R39b (phys
 - [x] **DL2b** V *done 2026-12-24 (offline-tested, 673 tests; not seen in Studio yet).* — **cart and checkout on the Terminal:** `TerminalCart` (cart view), `Checkout` remote; `BuyOffer` only sells what doesn't ship; a lost connection can't charge twice; the tutorial's magazine step sends you to your box at the door.
 - [x] **DL3** V *done 2026-12-24 (offline-tested, 678 tests; not seen in Studio yet).* — **break it down:** flatten an empty box (hold = all nearby), carry the flat ones as one stack, drop them in the recycling bin outside, beside the garage door, for 1 CELL$ each (TBD). Empty boxes are cleared when you leave the game, and the oldest go past 10.
 - [ ] **DL4** M — **the looks:** box in two or three sizes with shop labels, flat box, bin and sign, delivery drone. *Needs: Luke played DL3.*
-- [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2b ✓.*
+- [x] **DL5** R+V *done 2026-12-24 (offline-tested, 686 tests; not seen in Studio yet).* — **the ammo box:** 200 rounds for 180 CELL$ (TBD), `AmmoBoxRules`; set it on your shop floor, a press fills your gun, a hold tops your backpack up to 100; saved, two out at most, gone when empty.
 
 ## Faction pick (Luke 2026-12-24) — after the delivery boxes (*timing is Claude's proposal*)
 Your first attachments come from the faction you pick, right after gun 1 is sold. Replaces R38 / R39. Design: [[AI & Game Workspace/Game Design/Progression & Campaign]] §1c.

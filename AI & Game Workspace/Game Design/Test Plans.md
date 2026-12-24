@@ -39,6 +39,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## DL5 — The ammo box (2026-12-24) — 8 minutes
+Setup: a save with a rifle. Black Market → Ammo + Mags → Ammo Box, or the dev panel "+1 Ammo box".
+- [ ] Buy one → it comes in a delivery box. Backpack → Ammo Box → "Set down" (X / T / tap) → an olive can on your floor with a big 200 on it, readable from the front.
+- [ ] Gun in hand, aim at the can, tap X / E → the magazine fills, the number drops by the same amount, no lean and no reload animation.
+- [ ] Hands empty, tap → +20 rounds in the backpack. Hold → up to 100. Hold again → "You have 100 already".
+- [ ] Full magazine, tap → "Magazine full" and the number stays.
+- [ ] Carry the can with RT / left click, stow it with Y / F, put it in the Storage Crate and take it out → the number is still right.
+- [ ] Set down a second can → fine. A third → "2 boxes out already" and it stays in your backpack.
+- [ ] Rejoin → the cans and their numbers are the same. Empty one → it pops and is gone, also after a rejoin.
+
 ## DL3 — Flatten and recycle (2026-12-24) — 8 minutes
 Setup: get two or three boxes (Black Market or the dev panel) and empty them.
 - [ ] Walk out of the garage → a blue RECYCLING bin stands just right of the door, on the ground, not floating or half buried, and nothing covers it.

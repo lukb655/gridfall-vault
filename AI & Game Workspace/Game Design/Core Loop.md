@@ -200,13 +200,13 @@ Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolut
 - It folds flat in under half a second. All the flat boxes are picked up **as one stack**, in your hand, and turn see-through while they block your view.
 - A **blue recycling bin by the door** under a RECYCLING sign: aim, one press, gone. Two boxes took about 7 seconds. Boxes carry a shop name and printed arrows.
 
-*Proposals (Claude, not decided):*
-- **Ammo box numbers (TBD):** 200 rounds for about 180 CELL$ (a 20-pack is 20). One press fills your gun's magazine, a hold tops up your backpack. The rounds left show on the box. It is saved with the garage, only you can draw from it, two per garage at most. The small 20-pack stays, for a new player's first magazine.
+*Built 2026-12-24 (DL1-DL3, DL5) from Claude's proposals; all numbers TBD until Luke has played it:*
+- **Ammo box:** 200 rounds for 180 CELL$ (a 20-pack is 20). One press fills your gun's magazine (no gun in hand: 20 rounds to the backpack), a hold tops the backpack up to 100. The number left shows on the can. Saved with the garage, only on your own floor, two out at most. The 20-pack stays, for a new player's first magazine.
 - **One order = one box**, so three attachments are one box, not three. Bigger orders get a bigger box.
 - **One cart for everything:** every item says ADD TO CART, one CHECKOUT sends the drone. No second kind of buying to learn. Metal ships too, until the metal supplier exists.
 - **The drone** has its own friendly look (blue lights, a beep), so nobody mistakes it for a raider drone, and can't be shot. It arrives about 10 seconds after checkout.
 - **Nothing can be lost:** a paid order is saved until every item is out. Leave the game and the box is back at your door. Backpack full: the item stays in the box. Only you can open yours.
-- **Never a chore:** opening takes seconds, one hold takes everything out, and empty boxes never block anything. The bin pays 1-2 CELL$ per box; it could take Scrapped Parts too.
+- **Never a chore:** opening takes seconds, one hold takes everything out, one hold flattens every empty box nearby, and empty boxes never block anything. The recycling bin stands **outside, beside the garage door** (no floor space used) and pays 1 CELL$ per box; it could take Scrapped Parts later.
 - **The first box is in the tutorial:** the magazine and rounds for gun 1 arrive together in one box, so buying your first magazine teaches unpacking. That drone comes in about 5 seconds.
 - **Factions use the same boxes:** the package from the faction you pick (Luke 2026-12-24) arrives this way, with its logo on the side.
 
