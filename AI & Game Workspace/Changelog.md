@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `0bcb504` Hardwood parts can wear bold walnut and polymer parts a raised diamond grip, and hands modelled in Blender take over once they are imported in Studio
 - 2026-12-24 `91d0122` Gloved hands with fingers hold the grip and barrel, the gun is dark blued steel and walnut with fine grain, and magazines and polymer are no longer pale
 - 2026-12-24 `aeeef71` The workbench has three working strip lights over it, and the garage lamps no longer throw patches of light onto the pad outside
 - 2026-12-24 `61ed75c` The valley has a real sky: warm hazy light, sunsets, and a 24-minute day and night, with garages that stay lit after dark

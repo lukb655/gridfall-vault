@@ -16,13 +16,22 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## ART2b — Modelled hands, walnut and diamond grip (2026-12-24) — 8 minutes
+Setup: import `art/hands/Hands.fbx`, and the picture ids pasted in (`tools/blender/README.md`). Have a hardwood and a polymer stock and grip, one chamfered and one plain.
+- [ ] Play → Output has **no** `[ViewArms]` warning and no "Hands not found".
+- [ ] Hold a rifle → leather gloves with dark knuckle plates, right hand on the grip, left under the barrel, sleeves in your shirt colour. Aim → no finger in the sight line.
+- [ ] Hardwood stock and grip → bold walnut that runs on from block to block, along the stock and up the grip. **Look at the top edge of a plain stock:** the grain must run along it, not across.
+- [ ] Polymer stock and grip (also the ready-made ones in the supply crate) → raised diamonds.
+- [ ] Mill reveal, Assembly Bench zoom, supply crate → the grain is the same size on the part everywhere, and nothing is left floating when a part hides.
+- [ ] Scope: aim all the way in → no grain or diamonds left hanging in the air.
+- [ ] Paint a wooden gun → the grain is gone under the paint. Clean a worn gun → it goes from dull to fresh, both gloved hands look right.
+- [ ] Watch for: grain that jumps at every block (the offsets in Shared > GunLook), black or white corner chips on a chamfered receiver (seen in Blender only so far).
+
 ## ART2 — The gun and the hands (2026-12-24) — 10 minutes
 Setup: Studio, Play, with a rifle in hand (a painted one and a worn one for the Bench checks; a hardwood chamfered stock or grip from the Mill).
 - [ ] Output has **no errors** on Play.
 - [ ] Hold a rifle, from the hip, then aim with iron sights and with a red dot → right hand on the grip with a finger at the trigger, left hand under the barrel, clear of the magazine and the sight; no sleeve through the camera.
-- [ ] Mill a chamfered hardwood stock or grip → thin grain runs along it, none sticks out past the edge, and it looks the same on the gun.
 - [ ] Clean a worn gun at the Bench → dull before, shine back after; both gloved hands look right.
-- [ ] Hold a painted gun → the paint covers the wood grain too.
 - [ ] Watch for: a hand floating off or sunk into the gun (numbers are in Shared > GunLook).
 
 ## ART1 — Sky, light, day and night (2026-12-24) — 10 minutes
