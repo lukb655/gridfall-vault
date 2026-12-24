@@ -826,7 +826,7 @@ Setup: your plot with a Bench Mill, Drill Press, Lathe, Printer, E-Forge, Genera
 ## CC9 — Emails hidden, lathe open, wood stock + polymer grip (2026-12-20) — 5 minutes
 - [ ] New save → Terminal Mail → no emails, no history; objective card shows tutorial steps only.
 - [ ] Lathe picker → Custom Barrel / Mk1 Barrel open, no "Locked" card.
-- [ ] Backpack on a new save → stock looks like wood, grip like blue-grey plastic; plus one Polymer Block and one Hardwood Blank.
+- [ ] Backpack on a new save → stock looks like wood, grip like dark gray plastic; plus one Polymer Block and one Hardwood Blank.
 - [ ] Build the first rifle on the Bench with them → the stock and grip keep that look in hand.
 - [ ] Second rifle: mill a Custom Stock and Custom Grip from the free blanks (pick either) → no purchase needed.
 - [ ] Output has no errors.
