@@ -69,8 +69,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 6, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 6.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 7, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 7.png]]
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
@@ -81,6 +81,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
+- **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier** on the map sells better ones.
+- **Every faction has its own spot on the map** (with small stores, 2026-12-23).
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
@@ -95,7 +97,11 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
-- **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second). Test the grey-box with a fast dev car until then.
+- **The beat-up truck (numbers are guesses):** about 40 studs a second against 24 sprinting, slower uphill; better trucks 65-100 (Oaklands' range). Town about 1 min 45 s, nuclear plant about 6 min. The truck times elsewhere on this page are for a **better truck (70)**.
+- **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck.
+- **You machine your own truck parts** at the Mill and Lathe to make it faster and more reliable. That ties the truck to make, use, earn, upgrade.
+- **Vehicle supplier:** on the main road between the metal supplier and the town, at the edge of the safer area, so everyone passes it early. Sells trucks, trailers for metal, and paint.
+- **Test the grey-box with a fast dev car** until the truck is built.
 - **The tutorial can't start with a 2-minute walk.** *Proposal:* new players start on the road by the garage they pick, or Merv drives them there.
 - **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
 - **Harder means farther:** the factory is just outside the safer area, the nuclear plant is out in the reservoir.
@@ -103,6 +109,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Build one red area first: the factory.** It becomes the "one great red area before the private alpha" (DS3); the datacenter and power station follow.
 - **Candidates for the next monuments:** quarry, rail depot, airstrip (already on the map as small stops), to fill the gap between easy and hard.
 - **Human raiders:** same guns, rounds and damage rules as players, so the gun code is reused. The new work is their behaviour: finding a path, using cover, aiming fairly, reacting to being hit. Start with one simple type at the factory. No blood: they drop their gear and go down or run.
+- **Faction places:** **Wire Jockeys** inside the safer area, west side, in shacks round a dead radio mast (starting faction, so close and friendly) · **Brownstone Logistics** at the rail depot south of the river · **the 23rd Regiment** in a walled armory in the north-east, past the quarry, on the road up from the factory. The farther two are a reason to drive.
 - **Rail depot** south-east of town (already in the story). Small stops between monuments: quarry, grain elevator, airstrip, truck stop. **Hills and forest** close off the edge.
 - **Garage spots are fixed, hand-picked points** that look random, 6 for 6 players. Truly random spots could land in the river or on a road.
 - **From any spot you can see something to go to**, and along roads there is something every 300-500 studs: barn, silo, wreck, water tower, broken-down truck, power pylon. Empty is what made the clip look unfinished.
@@ -122,7 +129,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 **Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
 
-**Open:** are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · truck from the start, or earned? · time of day · which monument is built first?
+**Open:** are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · do the human raiders get their own camps, like a hostile faction? · time of day · which monument is built first?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
