@@ -407,3 +407,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, playtest) — **Made-up companies** will make the attachments and parts, each with its own look, pros and cons. Future plan, Roadmap CO1.
 - 2026-12-23 (Luke, playtest) — **The Red Dot's dot rides on the gun, not on the eye**: it sways with the gun and shots land where it points. **The 2x looks different from the 4x**, after real 2x prism sights. Roadmap PF3.
 - 2026-12-23 (Luke) — **The starter stock and grip look ready-cut**, like finished chamfered parts, not white blocks. Looks only. Roadmap PF2b.
+- 2026-12-23 (Luke, playtest) — **The edge choice is its own on-screen step, "Using Edge Tool"**, before the finish card, with the three options big at the top. Replaces the small row on the score card (LP2f). Rounded edges reworked, Chamfered tuned. Roadmap PF9.

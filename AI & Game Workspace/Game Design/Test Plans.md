@@ -16,55 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## PF2 — Edges you can really see, ready-cut starter parts (2026-12-23) — 8 minutes
-Setup: two rifles built and the Edge Tool owned; for the last two, a new save.
-- [ ] Cut a receiver → Chamfered shows wide flat angled edges, Rounded shows curves, on both sides and in the window. No spikes, holes or flicker.
-- [ ] Same with a hardwood stock and a hardwood grip → just as clear.
-- [ ] Cut one badly on purpose → it still gets clean edges all the way round.
-- [ ] Turn a barrel → the preview keeps the shape you turned; only the steps and the muzzle change.
-- [ ] Fit them on a rifle → no gaps at the joints; a scope and its rail sit flat and slide as before.
-- [ ] Clean that rifle → dirt sits on the part, not on its edges.
-- [ ] Hold a fully edged rifle with 2 or more players → no frame drop, on a phone too.
-- [ ] New save, open the supply crate → the stock and grip look cut (dark); grab, carry and stow both.
-- [ ] Build the first gun → its stock and grip look the same as in the crate, no white blocks; an old rifle with starter parts still looks whole.
-
-## PF5 — Drone loot (2026-12-23) — 6 minutes
-Setup: a rifle with rounds, tutorial done; two players for the tagging.
-- [ ] Shoot the drone down → one block per kind bursts out and lands near it, with your name on it.
-- [ ] Walk over them → nothing happens. Look at one and press Y / F → "Salvaged", once, in the backpack.
-- [ ] Carry one and let go → it falls and stays yours. Let go over your open crate → it is stored.
-- [ ] Full backpack → "Backpack full", the block stays.
-- [ ] The other player sees your block but gets no grab prompt.
-- [ ] Leave one → it blinks, then goes at 90 s; one in your hand never goes.
-- [ ] Both sides of the lane → no block in a wall, under the floor or behind the fence.
-
-## PF4 + PF6 — Two optics, backpack (2026-12-23) — 8 minutes
-Setup: an old save that owns Red Dots (one fitted on a rifle), with a rifle in the backpack; the model renamed to `HoloSight`.
-- [ ] Load it → no Red Dots anywhere; the rifle is whole with an empty optic slot; nothing else is missing.
-- [ ] Buy a Red Dot, leave, rejoin → it is still there.
-- [ ] Buy a Holo Sight, fit it, aim → it sits on the rail, slides, and the dot is in the middle of its window.
-- [ ] Backpack → 36 slots, no page arrows, the rifle is two cells wide and counts as 2.
-- [ ] Controller: A on a hand-made part opens the stat card, B closes it, the highlight never gets stuck. Mouse: the first click picks, the second opens.
-- [ ] Open crate → A still stores and takes out; every block says its rarity.
-- [ ] Phone and 720p sizes, with and without the crate → everything fits and reads.
-
-## PF7 — Station icons (2026-12-23) — 2 minutes
-- [ ] Walk round the garage → every bubble has a coloured icon with a thick dark outline, like the crate; no bubble shows just a letter.
-- [ ] Read them from far away, and in a green, amber, orange and grey state.
-
-## PF3 — Shooting feel (2026-12-23) — 5 minutes
-Setup: a rifle, plus a Red Dot, 2x, 4x and Suppressor.
-- [ ] Stand still and fire a long burst → shells fly right, fall, bounce and lie on the floor.
-- [ ] Red Dot, aim and stand still → the view is still, gun and dot drift together; turn fast → the dot trails with the gun; shots land on the dot.
-- [ ] 2x → thin housing with the world round it, open red ring and a dot. 4x → same as before. Swap between them.
-- [ ] Fit the Suppressor → a much quieter, duller shot; take it off → the loud one is back.
-
-## PF1 — Bench and guides (2026-12-23) — 5 minutes
-Setup: the save whose tutorial got stuck at the bench, and one with the tutorial done.
-- [ ] Stuck save, bench → the guide shows, and the **first** A press on the receiver picks it; the second snaps it on.
-- [ ] Finish the tutorial with a controller; try the mouse too.
-- [ ] Tutorial done, rejoin, open the Mill, Lathe, bench and Terminal → no guide by itself.
-- [ ] Bench → GUIDE button → the guide plays and never blocks a press. On a phone the three buttons on the right fit.
+## PF9 — Using Edge Tool, better edges (2026-12-23) — 8 minutes
+Setup: two rifles built and the Edge Tool owned.
+- [ ] Finish a part on the Mill → the part rises, then **Using Edge Tool** slides in at the top with three big buttons; the part is clear below it. No score card yet.
+- [ ] D-pad, A / D, arrows, click and tap → the picked button gets the orange outline and the part changes live.
+- [ ] A / Enter or the orange button → the prompt goes and the score card comes. The part in the backpack has the look you picked.
+- [ ] Pick NONE → same steps, the part stays square. Keep pressing A as the part finishes → the prompt doesn't vanish at once.
+- [ ] Rounded receiver, stock and grip → soft curves all round, clean window corners, nothing sticking out at the ends.
+- [ ] Chamfered → even, flat edges; corners match on both sides.
+- [ ] Turn a barrel → the same prompt; Rounded is a smooth curve at the steps and muzzle.
+- [ ] Fit them on a rifle with a scope → no gaps, the rail sits flat.
+- [ ] A phone in landscape → the prompt fits and the part still shows. Any hitch when you switch looks?
+- [ ] Without the Edge Tool, or on a scrapped part → no prompt, the card as before.
 
 ## R44e–g — Storage crate: quick store and capacity bar (2026-12-22) — 15 minutes
 Setup: Studio, a save with a placed Storage Crate, several metal stacks, a rifle and a few parts. Gamepad, keyboard and mouse, and a phone emulator in portrait and landscape.
@@ -922,6 +885,7 @@ Watch for: a part staying invisible after a drop (ghost didn't land), or the car
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 
 ## Passed (checklists in git history)
+- PF1, PF2 + PF2b, PF3, PF4 + PF6, PF5, PF7 — Playtest fixes (2026-12-23) — passed 2026-12-23 (Luke; edge looks and the edge choice → Roadmap PF9)
 - RW6 — sprint / crouch with nothing in hand (2026-12-16) — passed (crouch button + model crouch parked)
 - RW2 / RW2b / RW2c / RW2d — Assembly Bench chalk board, five-part rifle, bench controls (2026-12-16) — passed
 - F8c — Bench REPAIR view (2026-12-15) — replaced by RW2 before it was tested
