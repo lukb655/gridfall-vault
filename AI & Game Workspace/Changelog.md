@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `61ed75c` The valley has a real sky: warm hazy light, sunsets, and a 24-minute day and night, with garages that stay lit after dark
 - 2026-12-24 `1070d9c` The finished rifle rises the right way up at the bench, reveals lose their flat glowing oval, the Mill and Lathe show real steel instead of yellow glow, and empty plot signs are small and only show up close
 - 2026-12-23 `5f260dd` Receivers, stocks and grips on the gun are now exactly as thick as the block they were cut from, so the Mill and the gun show the same part and guns look slimmer
 - 2026-12-23 `8629680` The Mill's finish now shows the real part from the moment it lifts off: its true thickness and colour, no blue dye or leftover stock, before you pick an edge too
