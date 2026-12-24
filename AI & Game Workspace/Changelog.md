@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-23 `e76bf37` Chamfered and Rounded edges now follow a simple, smooth version of the part and ignore small bumps, barrels too, and the edge prompt takes the left stick, bumpers or D-pad
 - 2026-12-23 `4943961` The Using Edge Tool prompt now really shows up: it was stuck above the screen after an error in its button
 - 2026-12-23 `1bcedf6` Using Edge Tool: a big prompt at the top with three picture buttons now comes before the score card, rounded edges are properly round and chamfered edges are more even
 - 2026-12-23 `dd27949` Chamfered and Rounded edges are now big, clean and go all the way round a part, even on a bumpy cut, and the starter stock and grip look ready-cut instead of white blocks

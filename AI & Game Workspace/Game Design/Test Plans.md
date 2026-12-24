@@ -16,15 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## PF9 — Using Edge Tool, better edges (2026-12-23) — 8 minutes
+## PF9 + PF10 — Using Edge Tool, smooth edges (2026-12-23) — 8 minutes
 Setup: two rifles built and the Edge Tool owned.
-- [ ] Finish a part on the Mill → the part rises, then **Using Edge Tool** slides in at the top with three big buttons; the part is clear below it. No score card yet.
-- [ ] D-pad, A / D, arrows, click and tap → the picked button gets the orange outline and the part changes live.
+- [x] Finish a part on the Mill → the part rises, then **Using Edge Tool** slides in at the top with three big buttons; the part is clear below it. No score card yet. (Luke 2026-12-23)
+- [ ] Left stick, LB / RB, D-pad, A / D, arrows, click and tap → the picked button gets the orange outline and the part changes live. One stick push = one step. Same on the Lathe.
 - [ ] A / Enter or the orange button → the prompt goes and the score card comes. The part in the backpack has the look you picked.
 - [ ] Pick NONE → same steps, the part stays square. Keep pressing A as the part finishes → the prompt doesn't vanish at once.
-- [ ] Rounded receiver, stock and grip → soft curves all round, clean window corners, nothing sticking out at the ends.
-- [ ] Chamfered → even, flat edges; corners match on both sides.
-- [ ] Turn a barrel → the same prompt; Rounded is a smooth curve at the steps and muzzle.
+- [ ] Cut a receiver, stock and grip a bit rough on purpose → Rounded: a smooth, simple shape with soft curves all round, the little bumps gone.
+- [ ] Chamfered → the same shape with one even flat edge all the way round.
+- [ ] Turn a bumpy barrel → a few clean steps, not lots of thin rings.
 - [ ] Fit them on a rifle with a scope → no gaps, the rail sits flat.
 - [ ] A phone in landscape → the prompt fits and the part still shows. Any hitch when you switch looks?
 - [ ] Without the Edge Tool, or on a scrapped part → no prompt, the card as before.
