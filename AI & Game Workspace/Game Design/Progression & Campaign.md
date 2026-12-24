@@ -227,6 +227,8 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 ## 5b. Merv (locked 2026-10-19 unless marked *proposal*)
 ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever built. The Wire Jockeys took him back and taught him to help people. He shows you around, finds hidden crates, fights beside you, and wears the colours of whoever you work for.
 
+**Merv connects you to the factions (Luke 2026-12-24).** He is your link to them. He talks in small subtitles you can ignore, much less than today. *Proposal:* he brings the first contact after gun 1 is sold, shows a faction's mark on his screen and leads the way to its people; the faction speaks for itself in CHATT3R. Details in DS7.
+
 **Who he is.** **MERIDIAN's very first drone**, built to manage the power grid. After the takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors "until they decide to change factions." His plate reads **MER-1** — players think it's a nickname; Act 4 shows it's his unit number. A sleeping link to MERIDIAN causes his glitches, which grow near the substation.
 
 | When | Ability | Status |

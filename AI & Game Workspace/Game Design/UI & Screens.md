@@ -88,7 +88,12 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
 ## 4b. Tutorial rework — teach through play (Luke 2026-12-24)
-**Locked by Luke:** less invasive and annoying, more fun and rewarding. Focus on interaction, not instructions. Teach through gameplay.
+**Locked by Luke (2026-12-24)**
+- Less invasive and annoying, more fun and rewarding. Focus on interaction, not instructions. Teach through gameplay.
+- **The first cut can't fail.**
+- **No shooting before gun 1.** You build it, shoot it, **sell it, then build another from scratch**.
+- **Merv talks much less, in small subtitles you can ignore.** He should still feel helpful.
+- **Merv is the one who connects you to the factions** ([[AI & Game Workspace/Game Design/Progression & Campaign]] § 5b).
 
 **What's wrong today (counted in the code):** before gun 1 a new player must press OK on **9 cards in the centre of the screen**, then read **7 stat explanations in a row at the Mill** (PROGRESS, OVERCUTS, SURFACE, FEED, ON PACE, DRO, a tip) and **the same 7 again at the Lathe**, plus a few at the Terminal and the Bench. That is about 28 presses that only close text. The guides can't be skipped, and leaving a machine starts its guide over.
 
@@ -98,17 +103,17 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - **Get to the fun fast and end on a moment of joy:** https://create.roblox.com/docs/production/game-design/onboarding
 - **Don't delete teaching altogether.** In a test with 45,000+ players, tutorials raised play time by up to 29 % in the most complex of three games and did nothing clear in the two simpler ones. Our machines are the complex part, so help belongs there: https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
 
-**Draft design (Claude's proposal, not decided)**
-1. **No centre cards.** Merv says one short line in a small bubble by himself while you keep moving; nothing to press. The goal stays on the small HUD card.
+**How it works (Claude's design from Luke's answers; numbers TBD)**
+1. **Merv = subtitles.** One short line (8 words at most) low on the screen that fades by itself: no box, no button, never pauses or blocks anything. Only at the start of a step, when you're stuck, and when you did something good. The goal stays on the small HUD card. He helps by **doing**: flies ahead, lights the thing up, waits for you.
 2. **The world points the way:** Merv flies ahead, the next machine's lamp comes on, the crate rattles. Orange outline only when needed.
-3. **The first cut can't fail.** The Mill opens with the drawing and metal already picked: just cut. Overcuts don't scrap the first receiver.
+3. **The first cut can't fail.** The Mill opens with the receiver drawing and metal already picked: just cut. The first receiver of a save is never scrapped, not by overcuts and not by finishing early. Mistakes still show on the part and in its rarity, so a good cut still feels good. Everything after it follows the normal rules.
 4. **Numbers appear when they matter.** Start with only PROGRESS. SURFACE shows up the first time you rush, OVERCUTS the first time you touch the part, each with one short line. The Lathe adds only what is new (spin first).
 5. **Help only when stuck.** No useful action for about 10 s: outline the next thing. About 10 s more: one line of text. Each hint once per task.
 6. **A reward every step:** sparks, a stamp on the part, a few CELL$, Merv being impressed. Biggest one for the finished rifle.
-7. **End on shooting:** scarecrows and bottles right outside your door burst and pay CELL$, then CHATT3R pings with the first buyer.
+7. **End on shooting, then selling:** scarecrows and bottles outside your door burst and pay CELL$, CHATT3R pings with the first buyer, you sell gun 1 and start gun 2 from nothing. Then Merv introduces the factions.
 8. **Help stays available** in the pause menu for anyone who wants the full guide.
 
-**Open for Luke:** does the first cut being unfailable feel right? · should the player shoot something before building (a loaner was removed 2026-12-21)? · how much should Merv talk?
+**Build order:** Roadmap TUT2 to TUT5.
 
 **How we know it worked:** the funnel, before and after: share of new saves reaching the receiver, gun 1 and gun 2, and time to gun 1.
 
