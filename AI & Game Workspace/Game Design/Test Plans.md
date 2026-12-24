@@ -39,6 +39,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## DL2a — The drone and the box (2026-12-24) — 10 minutes
+Setup: your normal save with a garage. Dev panel → the kit list, near the bottom.
+- [ ] "Drop a test box" → after about 3 s a white drone with blue lights lowers a box beside the garage door, "Delivery at your door" shows, and the drone flies off without bumping you.
+- [ ] Aim at the box, X / E / tap → the flaps open and four labelled blocks lie inside. The garage door doesn't move.
+- [ ] Hold RT / left click on the box → carry it inside and let go → it settles flat, nothing flies out.
+- [ ] Drag a block out and let go over the box → it goes back in. Tap Y / F on a block → it's in your backpack.
+- [ ] Hold Y / F on the box (touch: Take all) → everything that fits moves over; the empty box stays.
+- [ ] "Drop a full box", hold Y / F → the backpack fills, a message says how many stayed, and they're still in the box.
+- [ ] Hold a block and leave the game, then rejoin → the box is at the door, open, with that item back in it once. Same after dying and after switching slots.
+- [ ] Drop a block from a box over your Storage Crate → it's stored. Put a block down on the floor → it stays there.
+- [ ] The supply crate, Storage Crate and machine parts still grab, open and stow as before.
+
 ## TUT3 — The first cut can't fail (2026-12-24) — 8 minutes
 Setup: a **new save** in the real place, supplies unpacked. Do the abandon test first: it only works before your first receiver.
 - [ ] Open the Mill → Rifle, Receiver and Metal Billet are already picked; **one press on START** begins (controller, keyboard, touch). Back still lets you choose something else.
