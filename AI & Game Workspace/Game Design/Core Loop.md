@@ -187,7 +187,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 ELI5: small things come from the computer. You only drive somewhere when the trip itself is worth it.
 
 ### 4e3. Deliveries: boxes at your door (Luke 2026-12-24)
-Reference: Luke's Build an AI clip (https://www.xbox.com/play/media/4tGh9i672D, seconds 2-10). "A feature I absolutely loved."
+Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolutely loved."
 
 **Wanted by Luke**
 - Big purchases from the **hardware store and the Black Market** come in a box to your door. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
