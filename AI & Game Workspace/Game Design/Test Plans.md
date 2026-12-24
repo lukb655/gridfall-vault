@@ -41,6 +41,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ## DL5 — The ammo box (2026-12-24) — 8 minutes
 Setup: a save with a rifle. Black Market → Ammo + Mags → Ammo Box, or the dev panel "+1 Ammo box".
+- [ ] *Fix 2026-12-24 (the ground came up through the shop floor):* your shop floor is bare concrete, all of it, and the ground beside the garage is level with no hole or step. Output says "[Street] ground top ...; beside the garages: ..." (all close to 0).
 - [ ] Buy one → it comes in a delivery box. Backpack → Ammo Box → "Set down" (X / T / tap) → an olive can on your floor with a big 200 on it, readable from the front.
 - [ ] Gun in hand, aim at the can, tap X / E → the magazine fills, the number drops by the same amount, no lean and no reload animation.
 - [ ] Hands empty, tap → +20 rounds in the backpack. Hold → up to 100. Hold again → "You have 100 already".
