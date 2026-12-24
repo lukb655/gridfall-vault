@@ -69,27 +69,34 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 4, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 4.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 5, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 5.png]]
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
 - **One small town**, Victorian mixed with modern, like **Bellefonte PA**: shops on the ground floor, apartments above, built as strips.
-- **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **power station** (the hardest). A couple more come later.
+- **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **nuclear power station** (the hardest), **farther out than everything else**. A couple more come later.
 - **Every monument has a boss, a red area and survivors.**
 - **Human raiders** fight you too, not only drones and robots.
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
+- **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
 - **Size 16,200 x 18,900 studs** (Luke 2026-12-24: draft 3's 12,000 x 14,000 was still too small; start from Oaklands' size).
 - **Oaklands, measured, not official:** its wiki map image (v118) shows 8 square plots; if each pad is the 200-stud maximum plot, all its islands together span about **15,000 x 19,500 studs**, the home island is about **7,100 x 6,400**, and only about 28 % of the picture is land (roughly 95 million square studs). Error maybe 10 %, more if the pads aren't 200. Its trucks do roughly 65-100 studs a second.
-- **Ours is all land, so about 3 times Oaklands' land to fill.** Build it in pieces: the safer area, the town and the factory first (about one Oaklands home island), with ridges and fog hiding the rest.
-- **Garages sit about 1,800-2,400 studs from the metal supplier** (75-100 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3.5 min sprinting, 75 s in a truck. Power station: about 7 min sprinting, 2.5 min in a truck.
+- **Draft 5 has the same outer size with a big lake in it:** about 256 million square studs of land, 2.7 times Oaklands'. Much of it is ridge and forest, which is cheap to fill. Build it in pieces: the safer area, the town and the factory first (about one Oaklands home island), with ridges and fog hiding the rest.
+- **Kessler Reservoir instead of an ocean:** a huge flooded lake fits an Appalachian valley, and a nuclear plant needs the cooling water. The river runs into it, so following the river still leads to the end goal.
+- **The nuclear plant sits on its own island** at the end of a long causeway: one way in, easy to guard, and it can be loaded separately if it gets heavy.
+- **Heights (first guess, tune on the grey-box):** ridges 400-600 studs, hills in the valley 60-200, cliffs 40-150, the safer area gently rolling (under 60). Roads stay gentle enough for a truck.
+- **What the hills are for:** you never see the whole map at once, each crest shows the next landmark, cliffs give cover and high spots to shoot from. The towers and stacks still show over the hills.
+- **Caves (5 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills. Loot, ore, robots hiding from the light; one can be a shortcut through a ridge.
+- **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
+- **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
 - **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second). Test the grey-box with a fast dev car until then.
 - **The tutorial can't start with a 2-minute walk.** *Proposal:* new players start on the road by the garage they pick, or Merv drives them there.
 - **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
-- **Harder means farther:** the factory is just outside the safer area, the power station is in the far corner. A cooling canal leads to it from the river.
+- **Harder means farther:** the factory is just outside the safer area, the nuclear plant is out in the reservoir.
 - **MERIDIAN stays where the story has it, under the Kessler Substation, which is now part of the power station:** the hardest place is the finale (Relight Night). *(The earlier idea of putting it in the datacenter is dropped.)*
 - **Build one red area first: the factory.** It becomes the "one great red area before the private alpha" (DS3); the datacenter and power station follow.
 - **Candidates for the next monuments:** quarry, rail depot, airstrip (already on the map as small stops), to fill the gap between easy and hard.
@@ -107,13 +114,13 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Light in the reference: **warm low sun, hazy hills.** *Luke hasn't confirmed the time of day.*
 
 **Monument looks (Luke's photos, 2026-12-24)**
-- **Power station (hardest, seen from almost everywhere):** two big cooling towers with steam, a hall and pipework beside them, wind turbines scattered through cornfields. Tall enough to steer by.
+- **Nuclear power station (hardest, seen from almost everywhere):** two big cooling towers with steam, **two domed reactor buildings**, a long turbine hall and a switchyard on an island; wind turbines in the cornfields on the shore facing it. Tall enough to steer by.
 - **Factory:** a dense heavy plant dropped in the middle of open fields: tall stacks (one red-and-white striped), steel frames and pipe racks, big sheds, silos, a rail siding, smoke.
 - **Farmland:** a patchwork of gold, green and yellow fields with hedgerows between them, leaning barbed-wire fences, old steel windpumps, pale dirt roads over low hills, forested ridges behind.
 
 **Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
 
-**Open:** datacenter as MERIDIAN's home? · are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · truck from the start, or earned? · time of day · which monument is built first?
+**Open:** are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · truck from the start, or earned? · time of day · which monument is built first?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
