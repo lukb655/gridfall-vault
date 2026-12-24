@@ -96,6 +96,13 @@ Goal: a part you made looks and feels like your own.
 
 - [ ] **CO1** S — **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided.
 
+## Furnishings store (Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
+Luke: a store for buying furnishing pieces like storage. Storage first, because it helps you make and sell more; pure decoration later.
+- [ ] **FS1** S — **decide with Luke:** where the store is (*proposal: a Terminal app now, a real shop in the town once the map is in*), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
+- [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*
+- [ ] **FS3** V — **the store itself:** buy a piece, it goes to your backpack, place it in build mode. *Needs: FS2.*
+- [ ] **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
+
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — done
 Goal: putting things away is quick, and you can see how full a crate is at a glance. Luke 2026-12-22: OK to build before the gate, after the drone (Z2a), if usage is left. Dragging blocks in and out (R44c) stays as it is.
 
