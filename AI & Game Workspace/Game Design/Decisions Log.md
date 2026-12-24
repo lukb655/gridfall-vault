@@ -67,7 +67,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Quality pays:** sell price and order pay scale with rarity (starting multipliers Common ×1, Uncommon ×1.25, Rare ×1.6, Epic ×2.2, Legendary ×3; TBD). Built in E1 (2026-11-13): only rolled rarities count — fixed-rarity materials sell at their listed price and never earn an order bonus; an order's listed pay is split evenly across its parts, each paid at its own rarity over the bar.
 - **Repeatable work orders** with quality bars arrive in Mail next to the story contracts; up to 3 open; deliver or decline → a new one; no timers. Built in E2 (2026-11-13): the 3 slots include the open story contract (2 orders beside it, 3 after Act 1); a row unlocks with its story contract; pay is per item × count, above the Market's price; decline is free and the row just closed doesn't come straight back; an open order keeps its saved numbers when the data is retuned.
 - **Part → stat:** barrel = accuracy and spread growth · drilled receiver = reliability · stock = stability · grip = handling · magazine = reload · assembly scales all and sets rarity with the parts.
-- **Shop Rank** (1–10 at launch) from delivered work weighted by quality, plus proof stamps; unlocks order tiers, chips and drawings. Replaces the personal level from shooting XP.
+- **Shop Rank** (1–10 at launch) from delivered work weighted by quality, plus one-time boosts for big firsts (2026-12-24; was plus proof stamps); one new thing per rank, ladder in [[AI & Game Workspace/Game Design/Core Loop]] §4f. Replaces the personal level from shooting XP.
 - **Proof stamp:** one magazine at the proving yard's proof plate stamps a score on the rifle; proofed rifles pay a bonus on rifle orders.
 - **Chips are sold in the Market by rank and found in the world**; some are found-only.
 - **Scavenging:** wreckage and supply crates sit randomly around the map and hold **chips, materials and parts**. Buying stays the dependable source; finds are the extra. Built in Phase 4 (X1–X4), no scanner needed.
@@ -86,7 +86,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Terminal Market:** category list + item list with icons; details with a spinning 3D view for raw materials and components (not prints).
 - **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
 - **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
-- **CNC Mill hidden** until automation. **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
+- **CNC Mill hidden** until automation, which now comes **before the private alpha** as the rank 10 unlock (2026-12-24). **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
 - **Robux shop rules (Luke, 2026-12-16):** players can **never buy Cells** with Robux. Robux **can** buy things that help a player make Cells or better weapons: premium ("fancy") blueprints, components, **manufacturing kits that come with parts**, **machine-time reducers**, **automation upgrades** and more. Cosmetics stay in the shop too. Open details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
@@ -135,7 +135,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 
 ## Progression (2026-10-19)
 - **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19), plus **bots you build and arm** (2026-12-23).
-- **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
+- **Skill trees:** four Trades; players can eventually max them all (2026-10-19). **After launch** (2026-12-24).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
 - **Drone guide is named Merv**, from the "MER-1" label on its chassis (2026-10-19).
@@ -451,3 +451,5 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **Home raids are drones and human raiders together, and get worse over time.** [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b. **The game has a day and night cycle.** [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - 2026-12-24 (Luke) — **Looks come first now.** He can't get testers; people in Discords like the idea but say it depends on how well it's built and not sloppy. New **Phase ART** (sky and light, gun and hands, first street, machines, screens) goes before everything else, and public players' numbers replace the Loop gate. Replaces "testers before polish" (2026-12-22). [[AI & Game Workspace/Game Design/Roadmap]].
 - 2026-12-24 (Claude's proposal, Luke to check in Studio) — **Darker default gun:** dark blue-gray steel, walnut wood, charcoal magazines (were white), dark gray polymer (was light blue), brown leather gloves so the hands stand out from the black grip; the printer's glass bed is lighter so dark prints show. Roadmap ART2.
+- 2026-12-24 (Luke, DS4) — **Shop Rank ladder, guns first:** 2 barrel slider · 3 long-range rifle + Heavy rounds · 4 chips · 5 first bot · 6 cables and turrets · 7 better Mill (Rubies) · 8 sensors and alarms · 9 second bot · 10 CNC + full wiring (Rubies). About 8 hours. Rank opens things, CELL$ and Rubies buy them. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
+- 2026-12-24 (Luke, DS4) — **The red area is open to everyone** with a sign for the rank it's meant for. **Harder raids always give better loot. Skill trees wait until after launch.**

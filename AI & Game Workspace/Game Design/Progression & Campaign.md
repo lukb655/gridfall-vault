@@ -217,7 +217,7 @@ Ranked by how much they make GRIDFALL stand out vs. how hard they are.
 3. **Spec contracts.** Late-game contracts ask for stats, so the player designs the build instead of following a recipe.
 4. **Crew (companions) — Locked.** Hire survivors at Level 15. Each has a trade and a trait (e.g. "careful: +quality, slower"). Assign them to: run a CNC program, haul crates with the forklift, refuel generators, or tend the E-Forge. They never do the hands-on manual work — that stays yours. Max crew grows with facility tier.
 5. **Merv, the drone guide — Locked, and a main part of the game.** Full section: §5b.
-6. **Skill trees ("Trades") — Locked: maxable.** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
+6. **Skill trees ("Trades") — Locked: maxable. After launch (Luke 2026-12-24).** Four trees — Machinist, Assembler, Finisher, Engineer, ~10 perks each (~40 total). 1 point per level from Lv 2, so a player maxes everything around **Lv 41** — just after the campaign ending (Lv 40). The choice is **which tree first**, which shapes how your first 10 hours feel. No respec needed. Perks make you *better or faster*, never auto-play.
    - Machinist: steadier cutter, wider tolerance warning, second cutter size, extra CNC program slot.
    - Assembler: snap assist, fastener speed, better assembly quality bonus.
    - Finisher: smoother paint, cheaper powder coat, engraver patterns.

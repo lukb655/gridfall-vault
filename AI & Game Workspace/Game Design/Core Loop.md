@@ -100,7 +100,7 @@ Nothing here is built yet.
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
-- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So step 4 needs the **CNC back before the alpha**; it is parked until after launch today (DS10).
+- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back before the alpha**, as the rank 10 unlock (§4f, Luke 2026-12-24).
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
 
@@ -165,9 +165,38 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - **Harder Part Drawings** for the same part (a second receiver style with a higher stat ceiling) — the start of Luke's modular-parts idea (2026-10-23), as data rows.
 - A second machine of a type; ammo. (The Fire-Control Module was retired 2026-12-16.)
 
-### 4f. Shop Rank (chunk U2)
-- One number, 1–10 at launch, earned from delivered work weighted by quality (and proof stamps). It unlocks order tiers, chips and drawings in the Market.
-- It gives the planned "personal level" a job from day one.
+### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
+**Locked by Luke**
+- **One number, 1–10**, saved per slot. About **8 hours** from rank 1 to 10 for a normal player.
+- **Earned from delivered jobs**, more for better quality, **plus one-time boosts** for big firsts: first raid won, first boss beaten, first bot built.
+- **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies buy the few big ones.
+- **One clear new thing per rank**, shown on the rank bar so you can look forward to it, plus better jobs.
+
+| Rank | New thing | Paid with |
+|---|---|---|
+| 1 | Mk1 rifle, normal jobs | — |
+| 2 | Barrel length slider | CELL$ |
+| 3 | **Long-range rifle + Heavy rounds** | CELL$ |
+| 4 | Upgrade chips for the Mill and Lathe | CELL$ |
+| 5 | **Your first bot** | CELL$ |
+| 6 | Cables and turrets | CELL$ |
+| 7 | Better Mill | **Rubies** |
+| 8 | Sensors and alarms | CELL$ |
+| 9 | Second bot | CELL$ |
+| 10 | **CNC + full wiring** | **Rubies** |
+
+- **The red death area is open to everyone.** Its warning sign says which rank it is meant for, about 6.
+- **Raids get harder with rank, and every step also gives better raid loot.** The game says so when you rank up.
+- **Skill trees wait until after launch.**
+
+*Proposals (Claude, not decided, numbers TBD)*
+- **Minutes to reach each rank:** 15 · 20 · 30 · 40 · 50 · 60 · 75 · 90 · 100 (ranks 2 to 10, 8 hours together).
+- **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
+- **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
+- **Better Mill** makes harder drawings; it does not raise the best quality you can reach (a locked rule: machine tier decides what you can make).
+- **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
+
+ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.
 
 ### 4g. Scavenging: wrecks and supply crates (Luke 2026-11-11; chunks X1–X4)
 - **Wreckage and supply crates sit randomly around the map.** Search one → a find: **Upgrade Chips**, **materials**, **parts**, sometimes Cells.
