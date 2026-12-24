@@ -171,11 +171,20 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 4. What blocks the edge of the map: hills, river, rail line?
 5. How much space is kept for faction places (DS7) and bigger garages?
 
-**DS13 — first street in detail**
-1. What does the road outside a garage have on it?
-2. Prop list: model, source or skip, and what Luke photographs.
-3. Which props react when shot?
-4. Part and light budget for a phone.
+**DS13 — first street in detail** ✓ *decided 2026-12-24, ART3 builds it*
+**Locked by Luke**
+- **One main road, garages on dirt roads off it.** Cracked, two lanes, crooked, running out between the hills at both ends. The six garages stay where they are for now.
+- **Worn but lived in:** weeds in the cracks, patched fences, rusty wrecks pushed to the side, farmed fields, working lamps near the garages.
+- **First view (first 3 seconds, clips, thumbnail):** standing on the road looking down the street at sunset, garages lit up, hazy hills behind.
+- **Wrecks and main props are Blender models** (car, pickup, tractor, power pole). Nothing blocky stands in for them.
+- **Shootable:** mailboxes and road signs clang and swing · wrecks spark and clang, windows break, a hubcap falls off, a tyre goes flat · bottles and cans on fences · street lamps pop with sparks · scarecrows pop with a puff. Everything resets.
+
+**Proposals (Claude, not decided)**
+- Shot lamps come back on by themselves after a short while, so nobody can keep the street dark for others.
+- What one garage has outside it (dirt road, mailbox, pole, lamp, fence) is one reusable set, so it can move with the garage to its spot on the big map.
+- Haze only for now, no rain.
+
+**Open:** what scarecrows and bottles pay. Luke asked for XP, but XP was replaced by Shop Rank (2026-11-11); being settled in the ART3 chat.
 
 ## Open questions
 - What does each specialized room add (bonus, fixtures, or just looks)?
