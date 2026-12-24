@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `dac2654` A full-size greybox of the valley can be built in a test copy of the place, with ridges, hills between every garage and landmark, the river, lake, roads and far mountains
 - 2026-12-24 `7ee3a2b` The garages now sit on a country street with a crooked cracked road, dirt driveways, fields, fences and hills, and new players start on the road
 - 2026-12-24 `0bcb504` Hardwood parts can wear bold walnut and polymer parts a raised diamond grip, and hands modelled in Blender take over once they are imported in Studio
 - 2026-12-24 `91d0122` Gloved hands with fingers hold the grip and barrel, the gun is dark blued steel and walnut with fine grain, and magazines and polymer are no longer pale
