@@ -25,6 +25,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ## PF9 + PF10 — Using Edge Tool, smooth edges (2026-12-23) — 8 minutes
 Setup: two rifles built and the Edge Tool owned.
 - [x] Finish a part on the Mill → the part rises, then **Using Edge Tool** slides in at the top with three big buttons; the part is clear below it. No score card yet. (Luke 2026-12-23)
+- [ ] Finish a receiver, stock and grip on the Mill → what rises is the real part straight away: grey steel (or the blank's polymer / wood), its real thickness, the trigger on a receiver, no blue dye, no leftover bits. It doesn't start sunk into the chuck. NONE looks the same before and after trying the other looks, and matches the part in your hand.
 - [ ] Left stick, LB / RB, D-pad, A / D, arrows, click and tap → the picked button gets the orange outline and the part changes live. One stick push = one step. Same on the Lathe.
 - [ ] A / Enter or the orange button → the prompt goes and the score card comes. The part in the backpack has the look you picked.
 - [ ] Pick NONE → same steps, the part stays square. Keep pressing A as the part finishes → the prompt doesn't vanish at once.

@@ -24,7 +24,7 @@ Written 2026-10-17 (Claude) for task 1 of the hands-on direction ([[AI & Game Wo
 - A real 3D block on a **magnetic chuck** (a glowing plate that holds it from below — a vise would have nothing left to grip once the block is cleared): **3.2 × 2.0 studs, 0.6 thick** (0.1 stud per grid cell, see below).
 - **Blue layout dye** on top with the **part outline scribed in bright white**. That's how machinists mark up stock: paint it, scratch the lines, cut to them.
 - Cutting removes the dye: **clean cuts show bright, smooth metal walls**; **rough cuts show dull, ragged walls**; **overcuts glow red** where the cutter bit into the part.
-- One pass = **through-cut** for now, and **the whole block outside the part is cleared**. At Finish the **part lifts off the chuck** (the reveal), turns slowly, lit from below in its rarity colour.
+- One pass = **through-cut** for now, and **the whole block outside the part is cleared**. At Finish the **part lifts off the chuck** (the reveal; since 2026-12-23 a custom drawing shows the real part here, not the billet), turns slowly, lit from below in its rarity colour.
 - Later depth levels (no code now): each level is a third of the thickness (0.2 studs), so steps, pockets and slots show as real ledges.
 
 ### Under the hood it's still graph paper
