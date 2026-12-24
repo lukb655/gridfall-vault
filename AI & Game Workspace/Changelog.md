@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `a994e30` Hardwood stocks and grips now show bold walnut grain and polymer ones raised diamonds, using Luke's uploaded pictures
 - 2026-12-24 `6a75e9d` Grass no longer grows through your shop floor, ammo boxes can be set down again, and hovering a sight at the bench no longer errors
 - 2026-12-24 `f1253b7` You can now buy an ammo box, set it on your shop floor and draw rounds from it until it's empty
 - 2026-12-24 `4762bac` Empty delivery boxes now fold flat, carry as a stack and go in a recycling bin beside your garage door for CELL$

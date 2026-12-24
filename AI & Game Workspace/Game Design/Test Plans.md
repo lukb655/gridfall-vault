@@ -118,7 +118,7 @@ Setup: Studio on a fresh save (or a new Dev reset), Play. Have a plot to claim a
 - [ ] On a phone → still smooth when you turn around on the road.
 
 ## ART2b — Modelled hands, walnut and diamond grip (2026-12-24) — 8 minutes
-Setup: import `art/hands/Hands.fbx`, and the picture ids pasted in (`tools/blender/README.md`). Have a hardwood and a polymer stock and grip, one chamfered and one plain.
+Setup: import `art/hands/Hands.fbx` (`tools/blender/README.md`); the picture ids are in. Have a hardwood and a polymer stock and grip, one chamfered and one plain.
 - [ ] Play → Output has **no** `[ViewArms]` warning and no "Hands not found".
 - [ ] Hold a rifle → leather gloves with dark knuckle plates, right hand on the grip, left under the barrel, sleeves in your shirt colour. Aim → no finger in the sight line.
 - [ ] Hardwood stock and grip → bold walnut that runs on from block to block, along the stock and up the grip. **Look at the top edge of a plain stock:** the grain must run along it, not across.
