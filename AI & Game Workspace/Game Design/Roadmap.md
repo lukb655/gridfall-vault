@@ -100,10 +100,10 @@ Goal: a part you made looks and feels like your own.
 Design: [[AI & Game Workspace/Game Design/Core Loop]] §4e3. Replaces R39b (physical packages). Everything in the Black Market ships (Luke 2026-12-24), so it tests the boxes first; the hardware store then plugs in. It changes the tutorial's magazine step, so *proposal:* DL1-DL3 before TUT4.
 - [x] **DL1** R *done 2026-12-24 (offline-tested, 662 tests; rules only, nothing to see in the game yet).* — **orders that ship:** `CartRules` (cart), `DeliveryRules` (checkout, gift boxes, open, take, take all, by hand), saved in `deliveries`; paid items are never lost; numbers in `DeliveryConfig` (TBD: 12 cart lines, 500 items a box, 5 paid boxes waiting, 10 s).
 - [x] **DL2a** V *done 2026-12-24 (offline-tested, 664 tests; not seen in Studio yet).* — **drone, box, unpack:** `DeliveryService` (boxes at the door), `DeliveryView` (the drone), `DropRules` (spots, sizes, timing); open, drag out, stow, take all; two dev panel buttons send test boxes. The shop still sells straight to the backpack until DL2b.
-- [ ] **DL2b** V — **cart and checkout on the Terminal:** the Black Market sells into boxes; the tutorial's magazine step waits for the box instead of looking in the backpack. *Needs: DL2a ✓.*
-- [ ] **DL3** V — **break it down:** flatten (one or all), carry the stack, recycling bin by the door. Empty boxes are cleared when you leave the game, and the oldest go past 10. *Needs: DL2b.*
+- [x] **DL2b** V *done 2026-12-24 (offline-tested, 673 tests; not seen in Studio yet).* — **cart and checkout on the Terminal:** `TerminalCart` (cart view), `Checkout` remote; `BuyOffer` only sells what doesn't ship; a lost connection can't charge twice; the tutorial's magazine step sends you to your box at the door.
+- [ ] **DL3** V — **break it down:** flatten (one or all), carry the stack, recycling bin by the door. Empty boxes are cleared when you leave the game, and the oldest go past 10. *Needs: DL2b ✓.*
 - [ ] **DL4** M — **the looks:** box in two or three sizes with shop labels, flat box, bin and sign, delivery drone. *Needs: Luke played DL3.*
-- [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2b.*
+- [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2b ✓.*
 
 ## Faction pick (Luke 2026-12-24) — after the delivery boxes (*timing is Claude's proposal*)
 Your first attachments come from the faction you pick, right after gun 1 is sold. Replaces R38 / R39. Design: [[AI & Game Workspace/Game Design/Progression & Campaign]] §1c.

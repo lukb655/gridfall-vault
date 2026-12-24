@@ -39,6 +39,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## DL2b — Cart and checkout (2026-12-24) — 12 minutes
+Setup: your normal save for the first part, a **new save** for the tutorial part. Try it on controller, keyboard and a phone screen.
+- [ ] Black Market → pick something, A / Enter / tap ADD TO CART → the card says how many are in the cart, CHECKOUT shows the count and total, no CELL$ spent.
+- [ ] LT / RT (Q / E) changes how many. Close the Terminal and open it again → the cart is still full.
+- [ ] X / C / tap CHECKOUT → the cart opens. Change an amount, remove a line, B / Backspace → back at the shelves, cart as you left it.
+- [ ] PAY, pressed twice fast → CELL$ drop once, "On the way: 1 box", then "At your door: 1 box"; one box lands with everything in it.
+- [ ] Too few CELL$, or 5 boxes waiting → PAY is off and says why.
+- [ ] Printshop → still one-press BUY, straight to the backpack. Pawn still sells.
+- [ ] New save, magazine step → the guide points at each press; after PAY it only says to log out and open your box; the box lands in about 5 s and the marker is on it; take both → on to the Assembly Bench.
+- [ ] New save, quit right after PAY, rejoin → the box is at the door and the card says to open it.
+- [ ] Tap Y / F on a thing in the box → only that goes in your backpack. Hold it → everything does.
+
 ## DL2a — The drone and the box (2026-12-24) — 10 minutes
 Setup: your normal save with a garage. Dev panel → the kit list, near the bottom.
 - [ ] "Drop a test box" → after about 3 s a white drone with blue lights lowers a box beside the garage door, "Delivery at your door" shows, and the drone flies off without bumping you.
