@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## ART3a — The first street, ground half (2026-12-24) — 12 minutes
+Setup: Studio on a fresh save (or a new Dev reset), Play. Have a plot to claim and the Workspace attribute `HoldHour` ready to set.
+- [ ] Output has **no errors** on Play.
+- [ ] Join on a fresh save, press Play → you stand on the road looking down the street, a garage and a fenced field in view, hills at the road's end.
+- [ ] Walk the road, all 6 dirt driveways and the proving yard → no grey grid anywhere, nothing trips you, no gaps at the road's bends, no grass through garage floors or the yard lane, no flickering surfaces.
+- [ ] Claim a plot, then reset your character → you are back at your garage, and the supply crate sits on the ground.
+- [ ] Walk to where the old grey floor ended → still ground, you can't fall through.
+- [ ] Set the Workspace attribute `HoldHour` to 17.6 → the sun goes down ahead of you, along the road (if it sets behind you, tell Claude).
+- [ ] Output → `[Street] 646 parts` with a build time, and no `[Street]` or `[Main]` warnings.
+- [ ] On a phone → still smooth when you turn around on the road.
+
 ## ART2b — Modelled hands, walnut and diamond grip (2026-12-24) — 8 minutes
 Setup: import `art/hands/Hands.fbx`, and the picture ids pasted in (`tools/blender/README.md`). Have a hardwood and a polymer stock and grip, one chamfered and one plain.
 - [ ] Play → Output has **no** `[ViewArms]` warning and no "Hands not found".

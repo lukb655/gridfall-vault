@@ -184,7 +184,7 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 - What one garage has outside it (dirt road, mailbox, pole, lamp, fence) is one reusable set, so it can move with the garage to its spot on the big map.
 - Haze only for now, no rain.
 
-**Open:** what scarecrows and bottles pay. Luke asked for XP, but XP was replaced by Shop Rank (2026-11-11); being settled in the ART3 chat.
+**Decided after (Luke 2026-12-24):** scarecrows and bottles pay a few CELL$, capped, no XP. The shooting range moves to the 23rd Regiment's base; the yard in the centre goes when ART3c is built.
 
 ## Open questions
 - What does each specialized room add (bonus, fixtures, or just looks)?

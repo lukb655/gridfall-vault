@@ -87,6 +87,31 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 - Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
 - **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
+## 4b. Tutorial rework — teach through play (Luke 2026-12-24)
+**Locked by Luke:** less invasive and annoying, more fun and rewarding. Focus on interaction, not instructions. Teach through gameplay.
+
+**What's wrong today (counted in the code):** before gun 1 a new player must press OK on **9 cards in the centre of the screen**, then read **7 stat explanations in a row at the Mill** (PROGRESS, OVERCUTS, SURFACE, FEED, ON PACE, DRO, a tip) and **the same 7 again at the Lathe**, plus a few at the Terminal and the Bench. That is about 28 presses that only close text. The guides can't be skipped, and leaving a machine starts its guide over.
+
+**What the sources say**
+- **Do, don't read.** At most about 8 words on screen, never pause play, and only show a tip to someone doing it wrong (George Fan, Plants vs. Zombies; experience, not data): https://gamedeveloper.com/design/gdc-2012-10-tutorial-tips-from-i-plants-vs-zombies-i-creator-george-fan
+- **Point with the world, teach a thing when it is first met, and give timed hints only to players who are stuck.** Roblox's example: most players press the button within 10 s, so highlight it at 11 s: https://create.roblox.com/docs/production/game-design/onboarding-techniques
+- **Get to the fun fast and end on a moment of joy:** https://create.roblox.com/docs/production/game-design/onboarding
+- **Don't delete teaching altogether.** In a test with 45,000+ players, tutorials raised play time by up to 29 % in the most complex of three games and did nothing clear in the two simpler ones. Our machines are the complex part, so help belongs there: https://grail.cs.washington.edu/projects/game-abtesting/chi2012/
+
+**Draft design (Claude's proposal, not decided)**
+1. **No centre cards.** Merv says one short line in a small bubble by himself while you keep moving; nothing to press. The goal stays on the small HUD card.
+2. **The world points the way:** Merv flies ahead, the next machine's lamp comes on, the crate rattles. Orange outline only when needed.
+3. **The first cut can't fail.** The Mill opens with the drawing and metal already picked: just cut. Overcuts don't scrap the first receiver.
+4. **Numbers appear when they matter.** Start with only PROGRESS. SURFACE shows up the first time you rush, OVERCUTS the first time you touch the part, each with one short line. The Lathe adds only what is new (spin first).
+5. **Help only when stuck.** No useful action for about 10 s: outline the next thing. About 10 s more: one line of text. Each hint once per task.
+6. **A reward every step:** sparks, a stamp on the part, a few CELL$, Merv being impressed. Biggest one for the finished rifle.
+7. **End on shooting:** scarecrows and bottles right outside your door burst and pay CELL$, then CHATT3R pings with the first buyer.
+8. **Help stays available** in the pause menu for anyone who wants the full guide.
+
+**Open for Luke:** does the first cut being unfailable feel right? · should the player shoot something before building (a loaner was removed 2026-12-21)? · how much should Merv talk?
+
+**How we know it worked:** the funnel, before and after: share of new saves reaching the receiver, gun 1 and gun 2, and time to gun 1.
+
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```
 +----------------------------------------------------------+

@@ -130,6 +130,8 @@ ELI5: the bullet decides how hard it hits, and the gun decides how often you lan
 
 ## 6. The proof run
 
+> **The range moves (Luke 2026-12-24):** the proving yard leaves the map centre and becomes the shooting range at the 23rd Regiment's base (Phase Z). At home you test a gun on scarecrows, bottles or the air (Roadmap ART3c). The yard stays until then. The scavenger drone flies beside the yard's lane today, so it needs a new spot in the same chunk.
+
 > **Removed (Luke 2026-12-15) — RW4.** No proof plate run, no proof stamp, no proof pay bonus. A rifle's stats are set by its machined parts the moment it is assembled. Saved PROOF history steps stay in the save but have no effect and are hidden on the stat card. The plate stays as a target.
 > **Range rewards (Luke 2026-12-15): none for now.** The proving yard is only a place to test a rifle; its targets keep reacting to hits. Rewards may come back later.
 
