@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-23 `5f260dd` Receivers, stocks and grips on the gun are now exactly as thick as the block they were cut from, so the Mill and the gun show the same part and guns look slimmer
 - 2026-12-23 `8629680` The Mill's finish now shows the real part from the moment it lifts off: its true thickness and colour, no blue dye or leftover stock, before you pick an edge too
 - 2026-12-23 `23394d5` Chamfered and Rounded parts keep the detail of your cut: steps, grooves and barrel rings stay, only hand wobble is smoothed, and the edge is narrower
 - 2026-12-23 `80db1b4` Edge smoothing turned back about 40%: Chamfered and Rounded parts keep more of their real shape, and the edge is a little narrower

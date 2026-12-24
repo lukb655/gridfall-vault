@@ -412,6 +412,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, playtest) — **The smoothing is turned back about 40%:** same idea, but the part keeps more of its real shape and the edge is a bit narrower. Numbers in `EdgeConfig`.
 - 2026-12-23 (Luke, playtest) — **Edged parts show the cut's detail:** still too strong after the 40%. Only hand wobble is smoothed away now; real steps, grooves and barrel rings stay, with a narrower edge. Roadmap PF10.
 - 2026-12-23 (Luke, playtest) — **The Mill's finish shows the real part:** what rises off the chuck is the part you will hold (thickness, colour, no leftover stock), for None too, not the carved billet. Roadmap PF10.
+- 2026-12-23 (Luke, playtest) — **Mill parts are as thick as their block:** the receiver on the gun was 0.35 thick, its block works out to 0.21. Receiver 0.21, stock 0.18, grip 0.1875 (`PartFit`), so the Mill and the gun show the exact same part. Roadmap PF10.
 - 2026-12-23 (Luke) — **Core loop v2, a direction: guns get a job.** Home raids join the core loop after the factions unlock and get harder with Shop Rank and story completion. Replaces "raids after launch" and "first raid ends Act 2". [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 - 2026-12-23 (Luke) — **Players build their own drones, bots and mechs, arm them with guns they made, and fight beside them.** How many, and which come first, is open (Roadmap DS9).
 - 2026-12-23 (Luke) — **Some really hard areas** guard the good loot (Roadmap DS3).
