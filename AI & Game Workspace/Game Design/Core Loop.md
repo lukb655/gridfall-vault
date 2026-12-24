@@ -48,6 +48,23 @@ flowchart LR
   U --> O
 ```
 
+## 3b. Core loop v2 — guns get a job (Luke 2026-12-23; details in Roadmap DS1)
+**Luke's direction:** the player needs something to use their guns for.
+- **Home raids** start after the factions unlock and slowly get harder with **Shop Rank and story completion**. Rules: [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b.
+- **Your own bots:** build drones, bots and mechs, **give them guns you made**, and they fight beside you.
+- **Really hard areas** to fight through for good loot.
+- **Special game-made guns or precut receivers / parts** with abilities. They **can't be copied** by the player.
+
+**Loop test:** all four pass. Bots are the strongest: every bot needs a gun, so the player has a reason to keep making them.
+
+*Proposals (Claude, not decided):*
+- **The new loop:** make a gun → use it in a zone or a raid → win loot (bot parts, special parts) → build and arm a bot, or a better gun → go further.
+- **Bots start small:** one drone type that holds one gun, one bot at a time, more slots with Shop Rank. Motor, Camera and Microchip from the scavenger drone (Z2a) are its parts. Its gun wears like yours. Mechs come after launch.
+- **Bots support, you do most of the damage** (same rule as Merv), so shooting stays worth doing.
+- **Special parts, not whole special guns:** a found receiver or barrel with one ability goes into a gun you build the rest of, one per gun. A found gun that beats your own would make machining pointless. Its plain stats sit below a well-cut part: you trade stats for the ability.
+
+**Open for Luke:** raids and the first bot before the private alpha, or after? · special parts only, or whole guns too? · what a bot loses when it goes down?
+
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).
 

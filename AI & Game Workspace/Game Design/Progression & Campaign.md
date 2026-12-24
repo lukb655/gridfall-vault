@@ -19,7 +19,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > - **Drone attacks hit your plot** — plot raids (§6b).
 > - **Factions: the 23rd Regiment, Brownstone Logistics, the Wire Jockeys** (§4), with the machining focuses in §4.
 > - **Launch with 9 machines** (the set in §3).
-> - **Plot-raid rules** as written in §6b, first raid at the end of Act 2.
+> - **Plot-raid rules** as written in §6b. *(Changed 2026-12-23, Luke: raids start after the factions unlock; was the end of Act 2.)*
 
 > [!success] Locked by Luke (2026-10-19, night) — Merv becomes a main part of the game (§5b)
 > - **Lore:** Merv is the **very first drone MERIDIAN built**, made to manage the power grid. After MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
@@ -115,13 +115,14 @@ Each machine unlocks through a Wire Jockeys story contract, makes one part you c
 The broken forklift sits in its bay the whole time; Merv mentions it once ("We'll get that running when you're moving real volume").
 
 ### Act 2 — First Iron (light guidance)
-> [!note] After launch (2026-10-22): **raids come first**, then rooms (with a firing range room); the rest of this act's order is redecided then. Shooting, ammo and durability moved into Act 1.
+> [!note] Changed 2026-12-23 (Luke): **raids are part of the core loop and start after the factions unlock** (§6b).
+> After launch (2026-10-22): rooms (with a firing range room); the rest of this act's order is redecided then. Shooting, ammo and durability moved into Act 1.
 
 1. **Weapon line:** new parts and variants beyond the Mk1 (shooting, ammo with Cells and durability are in Act 1 now).
 2. Side contracts start arriving from all three factions; their first ranks bring the **Finish Booth** (paint) and **Round Press** (ammo crafting) (*proposal*).
 3. **Forklift:** the repair is now a quick "use what you know" job — cylinder head (Bench Mill), holes (Drill Press), axle shaft (Lathe), glowing snap-in → first crate to the first **shipping truck**; batch contracts begin.
 4. **Hub map + Merv's scanner:** central spawn, supply crates (story + random).
-5. **First plot raid:** a small, scripted drone attack on your garage, beaten with the guns you built. This is the Act 2 climax. The co-op arena unlocks right after.
+5. **First plot raid** (after the factions unlock, 2026-12-23): a small, scripted drone attack on your garage, beaten with the guns you built. The co-op arena unlocks right after.
 6. The player **stays with the Wire Jockeys or switches** (§4). This is the first big decision.
 
 ### Act 3 — Open Valley (the player decides)
@@ -282,7 +283,9 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 
 **Defences (later, as products):** turrets (23rd Regiment), shield/jammer pylons (Wire Jockeys), reinforced doors and crate cages (Brownstone), and **Crew** can man a turret.
 
-**Pacing:** first raid is scripted (Act 2 climax). After that, roughly one raid per 20–30 minutes of play, scaling with level and Relight progress; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
+**Pacing:** raids start **after the factions unlock** and slowly get harder with **Shop Rank and story completion** (Luke 2026-12-23; was the Act 2 climax, scaling with level). *Proposal:* the first one is scripted, then roughly one raid per 20–30 minutes of play; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
+
+**Your bots** (Luke 2026-12-23): drones, bots and mechs you build and arm with guns you made fight beside you. Details: [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 
 **Story link:** early raids are scavenger drones; mid-game they target power on purpose; after the substation powers up, MERIDIAN's drones arrive in formation — Relight Night is the biggest raid of all.
 

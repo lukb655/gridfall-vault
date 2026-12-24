@@ -41,6 +41,8 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 5. **Use or earn:** deliver work orders (Terminal → Chatter), sell at Pawn, or shoot it.
 6. **Upgrade:** spend Cells on what lets you build a better gun, then go again.
 
+**Direction from 2026-12-23 (Luke):** "use" grows into home raids after the factions unlock, really hard areas with good loot, bots you build and arm with your own guns, and special found parts that can't be copied. Not built; details in [[AI & Game Workspace/Game Design/Core Loop]] §3b.
+
 **Every new idea is tested against this: does it help the player make, use, earn or upgrade?** Working today: 1–4, selling and shooting for no reward. Work orders open right after the first gun (LP1, built 2026-12-22).
 
 **Starting a new save:** the garage already has the Mill, Lathe, Bench and Terminal. Merv leads: claim a plot → supply crate (free grip and stock) → mill the receiver → turn the barrel → buy a magazine → assemble → shoot. Work orders open after that. E-Forge, Generator, Drill Press, Printer, CNC and chips are parked and come back as shop upgrades.
@@ -78,7 +80,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## Combat (PvE first) → [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]
 - **PvP only when both players opt in** in Settings (marker with level above the head, combat timer) — never a focus (2026-10-22; was No PvP).
-- **Launch (GRIDFALL: WEAPONSMITH):** shoot anywhere with ammo at bottles, signs, targets and drones that scan you and attack only if you're armed; score → XP → personal level (2026-10-22). After launch: **raids** first, a **firing range room**, then **wave defense** in an arena players **teleport** to.
+- **Launch (GRIDFALL: WEAPONSMITH):** shoot anywhere with ammo at bottles, signs, targets and drones that scan you and attack only if you're armed; score → XP → personal level (2026-10-22). Home **raids** start after the factions unlock (2026-12-23; was after launch). After launch: a **firing range room**, then **wave defense** in an arena players **teleport** to.
 - **Ammo is buyable with Cells** from the first gun; ammo crafting follows soon after.
 - **Multiplayer co-op** wave defense.
 - You bring guns, ammo and armor you built; their stats come from their parts and rarity. **Guns wear out:** Pristine → Worn → Damaged → Broken.

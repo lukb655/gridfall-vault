@@ -75,7 +75,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 ## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
 - **Release name: GRIDFALL: WEAPONSMITH.** It ships after Phase 6 with only the core loop: buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
-- **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **raids first, then rooms**, then decide.
+- **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **rooms first**, then decide (raids moved into the core loop, 2026-12-23).
 - **Player goal at launch:** the best-stat **Mk1 rifle** you can machine; Mk1 only.
 - **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
 - **Assembly Bench:** big parts, no hand tools or fasteners.
@@ -134,7 +134,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - 2026-12-22 (Luke) — **Players can't make a drilled receiver:** there is no Drill Press in play (Freeze list). The Mill's T-01 drawing makes the plain Mk1 Receiver again. Reverses that part of R8a (2026-12-18) and finishes R33c (2026-12-20). Drilled receivers already owned still sell and fit; the Printshop hides T-03 unless a Drill Press is placed.
 
 ## Progression (2026-10-19)
-- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19).
+- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19), plus **bots you build and arm** (2026-12-23).
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
@@ -150,7 +150,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Machine order:** Bench Mill → Drill Press → Lathe → **FDM Printer → Assembly Bench** (2026-10-19).
 - **Weapons first (2026-10-20):** after learning the mill, Act 1 sets up the rest of the shop to make the **first gun (Mk1 rifle)**. Each new machine makes a part that sells right away and goes into that rifle; the printer's Merv part moved after launch (2026-10-22). Story lives inside the manufacturing (emails, Merv's lines, faction requests). Phase order: see **Launch plan** above (2026-10-22).
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
-- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle; first raid ends Act 2 (2026-10-19; still true after the 2026-10-20 re-order).
+- **Plot-raid rules:** warning first and the raid waits while you're in a machine view; drones target power → machines → crates; hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle (2026-10-19). **Raids start after the factions unlock** and get harder with Shop Rank and story completion (2026-12-23; was: first raid ends Act 2).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
 - **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
@@ -408,3 +408,8 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, playtest) — **The Red Dot's dot rides on the gun, not on the eye**: it sways with the gun and shots land where it points. **The 2x looks different from the 4x**, after real 2x prism sights. Roadmap PF3.
 - 2026-12-23 (Luke) — **The starter stock and grip look ready-cut**, like finished chamfered parts, not white blocks. Looks only. Roadmap PF2b.
 - 2026-12-23 (Luke, playtest) — **The edge choice is its own on-screen step, "Using Edge Tool"**, before the finish card, with the three options big at the top. Replaces the small row on the score card (LP2f). Rounded edges reworked, Chamfered tuned. Roadmap PF9.
+- 2026-12-23 (Luke) — **Core loop v2, a direction: guns get a job.** Home raids join the core loop after the factions unlock and get harder with Shop Rank and story completion. Replaces "raids after launch" and "first raid ends Act 2". Whether they ship before the private alpha is still open. [[AI & Game Workspace/Game Design/Core Loop]] §3b.
+- 2026-12-23 (Luke) — **Players build their own drones, bots and mechs, arm them with guns they made, and fight beside them.** How many, and which come first, is open (Roadmap DS9).
+- 2026-12-23 (Luke) — **Some really hard areas** guard the good loot (Roadmap DS3).
+- 2026-12-23 (Luke, an idea to design) — **Special game-made guns, or precut receivers / parts, with abilities**; players can't copy them. Parts only or whole guns too is open (Roadmap DS3).
+- 2026-12-23 (Luke) — **Weapon stats, progression, economy, storyline and attachments each get their own design session.** Roadmap: Design sessions.

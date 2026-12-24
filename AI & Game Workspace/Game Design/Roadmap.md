@@ -70,16 +70,32 @@ Goal: putting things away is quick, and you can see how full a crate is at a gla
 - [x] **R44f** V *done 2026-12-22 (offline-tested, 578 tests).* — **Built:** `CratePanel`; at your open crate A / click / tap stores or takes a whole stack; T or X puts an item in your hand; right-click, or press and hold on touch, shows details; the backpack is unchanged with no crate open. **Original spec:** **crate panel beside the Inventory**: standing at your open crate and opening the Inventory shows the crate's contents next to your backpack. One press / click / tap moves an item across (backpack → crate stores it, crate → backpack takes it out); the server checks ownership, distance, an open lid and room. Gamepad, keyboard/mouse and touch. The crate's capacity bar (R44e colours) is in the panel. *Needs: R44e.*
 - [x] **R44g** V *done 2026-12-22 (offline-tested, 578 tests).* — **Built:** a bar plate over the crate front and the same bar on its bubble. **Known:** the white tag is part of the crate's Blender mesh, so the plate covers it; remove it from `tools/blender/garage_models.py` when the crate is next exported. **Original spec:** **capacity bar on the crate**: replaces the white tag on the crate front, filled and coloured by R44e; the crate's **indicator bubble comes back** with the same bar under its name. Updates live as things go in or out. *Needs: R44e.*
 
+## Design sessions with Luke (2026-12-23)
+Luke wants each of these designed on its own before it is built. One session each, answers go on the topic page, no code. A list, not boxes: one becomes an **S** box in "now" when its phase is next. *The order is Claude's proposal.*
+
+| # | Session | Decides | Before |
+|---|---|---|---|
+| DS1 | **Core loop v2** | How raids, hard zones, your own bots and special parts fit together ([[AI & Game Workspace/Game Design/Core Loop]] §3b) | Phase Z |
+| DS2 | **Weapon stats** | What each stat does in a real fight, how far apart a bad and a great gun feel (LP2g barrel length feeds this) | Phase Z |
+| DS3 | **Hard zones + loot + special parts** | What guards them, what only drops there, the first special abilities | Phase Z |
+| DS4 | **Progression** | What each Shop Rank unlocks | Phase 3 |
+| DS5 | **Attachments** | More variety, real trade-offs, how each is unlocked (with CO1) | Phase 3 |
+| DS6 | **Economy** | Prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
+| DS7 | **Storyline + factions** | Each faction's story, jobs and rewards | Phase S |
+| DS8 | **Home raids** | What attacks, how it scales, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
+| DS9 | **Bots** | Building one, arming it, orders, limits, wear | Phase H |
+
 ## Later phases (goals only, in order)
 | Phase | Goal | Gate question for testers |
 |---|---|---|
-| **Z World** | Grey-box map, metal supplier, drone zones (further out = harder and better loot), health and respawn | "Did you want a better gun to go further out?" |
+| **Z World** | Grey-box map, metal supplier, drone zones (further out = harder and better loot), **a few really hard areas to fight through for the best loot** (Luke 2026-12-23), enemies that shoot back, health and respawn | "Did you want a better gun to go further out?" |
 | **3 Give Cells a job** | Shop Rank, upgrade chips back, order tiers, Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
 | **S Story + screens** | Faction pick and packages, power beat, cleaning jobs, Bench and backpack screens, Terminal settings | "Did you know what to do next without asking?" |
+| **H Home raids + your bots** (new, Luke 2026-12-23; its place before publishing is a *proposal*) | Raids on your garage, starting after the factions unlock and getting harder with Shop Rank and story; bots you build and arm with guns you made. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, one play-with-friends feature, PvP decision | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
 | **6 🚩 Publish** | GRIDFALL: WEAPONSMITH: saves safe, Roblox questionnaire, experience page, private alpha | Private alpha |
-| **7 After launch** | Raids, rooms, more guns, automation, co-op arena | — |
+| **7 After launch** | Rooms, more guns, automation, co-op arena, a bigger bot army and mechs (*proposal*) | — |
 
 ## Freeze list
 - **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, CNC, upgrade chips, roof solar fix, E-Forge, Generator. Fix only a crash or a save problem. Each returns with the phase that needs it.
@@ -154,7 +170,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > 7. **Something to shoot before the screens** (2026-12-21): one drone (Z2a), then the map, drones and loot (Phase Z), come before the UI rework (Phase S), because a gun with nothing to shoot breaks the loop; Phase Z is grey-box only so a later layout change costs little.
 
 > [!info]- Chunk ids
-> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22). Old ids are kept where the chunk survived; retired ids are never reused.
+> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22) · **DS** design sessions with Luke, **H** home raids + bots (new 2026-12-23). Old ids are kept where the chunk survived; retired ids are never reused.
 
 > [!warning]- Risks
 > - **Custom-cut parts raise the part count** (a rifle becomes roughly 100–150 welded blocks, estimate): cap blocks per part in CC2 and measure held rifles on a full server in W3.
