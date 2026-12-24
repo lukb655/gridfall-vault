@@ -83,7 +83,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 5. **Faction quest 1 = gun 2** (a Chatter contract): build a rifle with the faction's receiver and deliver it. Completing it **unlocks work orders** (also in Chatter).
 6. The rest of that faction's quest line (about 4–5 submissions), tracked in Chatter; then the next faction; all three complete → **Relight the Valley** (chapter 1's end).
 
-**Starter attachment pairs (proposal, from Luke's examples):** Wire Jockeys = Red Dot Sight + Vertical Grip · 23rd Regiment = Suppressor + 4x Scope · Brownstone = Compensator (muzzle brake) + Extended Magazine. One new receiver drawing per faction (23rd tight / precise, Brownstone heavy, Wire Jockeys light).
+**Starter attachment pairs (proposal, from Luke's examples):** Wire Jockeys = Red Dot Sight + Vertical Grip · 23rd Regiment = **2x Scope + Flash Hider** (Luke 2026-12-24; was Suppressor + 4x Scope, worth far more than the others) · Brownstone = Compensator (muzzle brake) + Extended Magazine. One new receiver drawing per faction (23rd tight / precise, Brownstone heavy, Wire Jockeys light).
 
 **Retired (ids kept in data so old saves stay valid, never shown again):** all ten old emails — First Cut, Mk1 Receiver, Drill Press, Upgrade Chips, Round Stock, Barrel Run, Printed Furniture, Hold the Line, Custom Work, Bigger Mags — and Merv's Rotor Mount job. **Merv is not broken** (Luke 2026-12-20): no repair step at all. Work-order rows that need the drill press, E-Forge or printer leave the rotation.
 
