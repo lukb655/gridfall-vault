@@ -39,6 +39,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Walk to the map's edge → an invisible wall stops you, and hazy ridges stand behind it.
 - [ ] On a phone (needs a **private** test place) → smooth? Far ridges visible?
 
+## TUT2 — Merv's subtitles + the free crate (2026-12-24) — 10 minutes
+Setup: a **new save** in the real place (not the valley copy). Merv's lines and the crate need a claimed garage.
+- [ ] Play → one blue **MERV** line low on the screen that fades by itself. No card in the middle, and A, B, clicks and jumping work the whole time.
+- [ ] The goal is still on the small HUD card.
+- [ ] Unpack the last supply part → the crate outside goes, a **Storage Crate stands on the right wall as you walk in** (a little nearer the door than halfway), it opens, and Merv says "Crate's yours". No question, no build mode.
+- [ ] Build mode → the crate can be moved. Leave and rejoin → still exactly one crate.
+- [ ] At the Mill → no Merv line covers the cut.
+- [ ] Pause menu during the tutorial → **SKIP TUTORIAL** next to Back on every tab (controller Y, keyboard X, tap) → red CONFIRM → contracts open, you get the crate, and Merv flies to the Terminal as he says his line. After that the button is gone.
+- [ ] An old save that said No to the crate → it gets one, once.
+- [ ] Phone (Studio's device emulator), with and without a rifle in hand → the line clears the hotbar, thumbstick and buttons.
+- [ ] Is he still **helpful**, or too quiet now? Any line you'd change?
+
 ## ART3a — The first street, ground half (2026-12-24) — 12 minutes
 > **Skip the look of it** (2026-12-24): MAP2 replaces this street. Only worth checking that the game starts and nobody falls through the ground.
 Setup: Studio on a fresh save (or a new Dev reset), Play. Have a plot to claim and the Workspace attribute `HoldHour` ready to set.
@@ -369,6 +381,7 @@ Setup: new save or an old save past supplies, with the Storage Crate placed (R44
 ---
 
 ## R44b — storage crate offer (2026-12-21) — 6 minutes
+> **Skip this one (2026-12-24):** TUT2 replaced the question; the crate is given without asking.
 Setup: new save (or an old save past supplies), claim a plot, then open the supply crate.
 - [ ] Output has **no errors** on Play.
 - [ ] New save, claim a plot, open the crate and stow every part → Merv asks "Keep the crate for storage?"; the crate by the door stays until you answer.
