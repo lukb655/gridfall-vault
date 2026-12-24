@@ -69,8 +69,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 3, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 3.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 4, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 4.png]]
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
@@ -82,8 +82,11 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
-- **Size 12,000 x 14,000 studs**, a long crooked valley between two ridges. Sprinting (24 studs a second) from the centre: a garage 1.5-2 min, the town about 2.5 min, the datacenter over 5 min.
-- **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second: town under 1 min, datacenter about 2). Until the truck is built, test on the grey-box with a fast dev car.
+- **Size 16,200 x 18,900 studs** (Luke 2026-12-24: draft 3's 12,000 x 14,000 was still too small; start from Oaklands' size).
+- **Oaklands, measured, not official:** its wiki map image (v118) shows 8 square plots; if each pad is the 200-stud maximum plot, all its islands together span about **15,000 x 19,500 studs**, the home island is about **7,100 x 6,400**, and only about 28 % of the picture is land (roughly 95 million square studs). Error maybe 10 %, more if the pads aren't 200. Its trucks do roughly 65-100 studs a second.
+- **Ours is all land, so about 3 times Oaklands' land to fill.** Build it in pieces: the safer area, the town and the factory first (about one Oaklands home island), with ridges and fog hiding the rest.
+- **Garages sit about 1,800-2,400 studs from the metal supplier** (75-100 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3.5 min sprinting, 75 s in a truck. Power station: about 7 min sprinting, 2.5 min in a truck.
+- **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second). Test the grey-box with a fast dev car until then.
 - **The tutorial can't start with a 2-minute walk.** *Proposal:* new players start on the road by the garage they pick, or Merv drives them there.
 - **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
 - **Harder means farther:** the factory is just outside the safer area, the power station is in the far corner. A cooling canal leads to it from the river.
