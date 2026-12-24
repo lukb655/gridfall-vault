@@ -69,10 +69,41 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 1, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 1.png]]
+
+**Locked by Luke**
+- **It feels very big and open**, like Oaklands and Lumber Tycoon. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
+- **One small town**, Victorian mixed with modern, like **Bellefonte PA**: shops on the ground floor, apartments above, built as strips.
+- **Monuments:** a giant **datacenter**, a **factory** and a **power station**.
+- **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
+- **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
+
+**Proposals (Claude, not decided)**
+- **Size 4,000 x 4,000 studs.** Walking is 16 studs a second, sprinting 24: centre to a garage about 30-50 s on foot, to the town about 80 s, to the datacenter about 2 minutes (80 s sprinting).
+- **The river is the edge of the safe zone.** Cross a bridge and the drones fight back. No signs needed.
+- **The datacenter is MERIDIAN's home** and the first red area with its boss; a cooling canal leads there from the river. Today the story puts its core under the substation, so this needs Luke's yes.
+- **The Kessler Substation becomes part of the power station** (the metal supplier has the centre now). Relight Night happens there.
+- **Rail depot** south-east of town (already in the story). **Hills and forest** close off the edge.
+- **Garage spots are fixed, hand-picked points** that look random, 6 for 6 players. Truly random spots could land in the river or on a road.
+- **Every 200-300 studs there is something**: barn, silo, wreck, water tower, broken-down truck, power pylon. Empty is what made the clip look unfinished.
+
+**Town kit (from Luke's Bellefonte photos; ours is inspired by it, no real business names)**
+- One strip module: ground-floor shopfront + awning, 1-2 floors of tall arched windows, a heavy cornice. Change width, brick colour (red, cream, tan stone) and roof to get a whole street.
+- Roofs: flat with cornice, or dark slate mansard with dormers. Corner buildings get a round or pointed turret.
+- One landmark: a **white clock tower on a brick courthouse**, tall enough to see from the safe zone.
+- Stone river wall with a railing, black iron street lamps, power poles. Tree-covered hills behind.
+- Modern bits: cars, box signs, solar panels, cables strung between roofs after the Brownout.
+- Light in the reference: **warm low sun, hazy hills.** *Luke hasn't confirmed the time of day.*
+
+**Build rules:** StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
+
+**Open:** datacenter as MERIDIAN's home? · river as the danger line? · time of day · which monument is built first · do players get a vehicle (would allow a bigger map)?
+
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
 
-**Already decided:** plots spread out across a large map, Oaklands-style, with a central spawn (2026-12-20) · Kessler Valley, Appalachia, after the 2079 Brownout · the dark Kessler Substation is the centre landmark · one great red area before the private alpha (DS3) · drones get harder and loot better further out · orange only on usable things, quiet walls, rarity colours never on the map.
+**Already decided:** plots spread out across a large map, Oaklands-style, with a central spawn (2026-12-20) · Kessler Valley, Appalachia, after the 2079 Brownout · ~~the dark Kessler Substation is the centre landmark~~ the metal supplier is in the centre (2026-12-24) · one great red area before the private alpha (DS3) · drones get harder and loot better further out · orange only on usable things, quiet walls, rarity colours never on the map.
 
 **DS11 — look and mood**
 1. Which 5–10 real places or photos should it feel like? (Luke's own shop and Pennsylvania photos are best; ask before using any taken at work.)

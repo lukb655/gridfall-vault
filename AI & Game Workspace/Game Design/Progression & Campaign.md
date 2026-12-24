@@ -45,7 +45,7 @@ This page builds on locked decisions (starter kit, forklift repair chain, wave d
 ELI5: right now the game is "unlock things until there's nothing left." This page gives it a story with a finish line. Every machine you unlock is a step toward turning the lights back on in the valley.
 
 ## 1. The end goal — Relight, then MERIDIAN (Locked: A + B)
-- The **Kessler Substation** sits dark in the map centre (the centre was left open for a new map — this is its landmark).
+- The **Kessler Substation** sits dark, away from the centre. *Changed 2026-12-24: Luke put the metal supplier in the map centre; proposal: the substation joins the power station ([[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map).*
 - The **AI-run grid** that caused the Brownout still sends **grid drones** — these are the wave-defense enemies, so combat has a reason to exist.
 - The final campaign chain asks for **one masterwork from each product family + grid components** (transformer core, breaker gantry, perimeter defence kits), delivered by truck.
 - **The twist:** powering the substation wakes **MERIDIAN**, the AI that ran the grid and has been sending the drones all along. Merv turns out to be **MERIDIAN's very first drone** (MER-1 = unit one), built to manage the grid before MERIDIAN turned on people. The Wire Jockeys reclaimed him and rewired him to guide survivors, but a sleeping link to MERIDIAN was never fully cut — his glitches. He's been helping you because he remembers what the grid was *for*.
@@ -257,7 +257,7 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 **What we deliberately skip:** idle "wait for it" timers on machines, selling Cells for Robux, random loot boxes. *(Changed 2026-12-16, Luke: Robux may buy blueprints, components, part kits, process-time reducers and automation upgrades — see [[AI & Game Workspace/Game Design/Launch & Growth]] §5.)*
 
 ## 6. Reactive events and map features
-**Map centre (new map):** the dark **Kessler Substation**, the **Rail Depot** (where trucks and convoys arrive), a **Scav Bazaar** trader, and gates to the **Arena** and **Test Range**.
+**Map (centre is the metal supplier since 2026-12-24):** the dark **Kessler Substation**, the **Rail Depot** (where trucks and convoys arrive), a **Scav Bazaar** trader, and gates to the **Arena** and **Test Range**.
 
 | Event | What happens | Why it matters |
 |---|---|---|
