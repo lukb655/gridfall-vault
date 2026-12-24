@@ -73,6 +73,8 @@ Each works with Merv as the guide and gives rebirth a story reason.
 
 **Order after the tutorial:**
 > **Changed 2026-12-22 (Luke):** between steps 1 and 2, CHATT3R's **first work order buys gun 1** (declinable); the next order pays in **attachments**, which is now their reveal. Work orders open right after gun 1 (LP1), not after faction quest 1. Steps 2–6 follow later and their package needs a new reward. Roadmap LP2b.
+>
+> **Changed 2026-12-24 (Luke):** **your first attachments come from the faction you pick**, again. The faction's package replaces the Red Dot + Compensator that the second work order pays today; that reward stays only until the pick is built. The pick is a **more direct prompt**: it comes to you, with **each faction's logo** shown side by side, once the logos are made. The package is a delivery box ([[AI & Game Workspace/Game Design/Core Loop]] §4e3). Roadmap FP1-FP3.
 
 1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → battery + solar → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
 2. Merv: a notification in the Terminal → **Chatter opens** → each faction says they've been watching you → **pick one** (sets whose storyline you follow first; locked for a while, switchable later before finishing that faction's quest line).

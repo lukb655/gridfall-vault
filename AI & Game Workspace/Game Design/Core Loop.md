@@ -208,6 +208,7 @@ Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolut
 - **Nothing can be lost:** a paid order is saved until every item is out. Leave the game and the box is back at your door. Backpack full: the item stays in the box. Only you can open yours.
 - **Never a chore:** opening takes seconds, one hold takes everything out, and empty boxes never block anything. The bin pays 1-2 CELL$ per box; it could take Scrapped Parts too.
 - **The first box is in the tutorial:** the magazine and rounds for gun 1 arrive together in one box, so buying your first magazine teaches unpacking. That drone comes in about 5 seconds.
+- **Factions use the same boxes:** the package from the faction you pick (Luke 2026-12-24) arrives this way, with its logo on the side.
 
 ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 

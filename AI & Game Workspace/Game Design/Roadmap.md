@@ -104,6 +104,12 @@ Design: [[AI & Game Workspace/Game Design/Core Loop]] §4e3. Replaces R39b (phys
 - [ ] **DL4** M — **the looks:** box in two or three sizes with shop labels, flat box, bin and sign, delivery drone. *Needs: Luke played DL3.*
 - [ ] **DL5** R+V — **the ammo box:** arrives in a delivery, set it on the floor, draw rounds, shows what is left, saved, gone when empty. *Needs: DL2.*
 
+## Faction pick (Luke 2026-12-24) — after the delivery boxes (*timing is Claude's proposal*)
+Your first attachments come from the faction you pick, right after gun 1 is sold. Replaces R38 / R39. Design: [[AI & Game Workspace/Game Design/Progression & Campaign]] §1c.
+- [ ] **FP1** S+M — **three faction logos** with Luke: 23rd Regiment, Brownstone Logistics, Wire Jockeys; also confirm each starter attachment pair. *Needs: nothing.*
+- [ ] **FP2** R+V — **the pick:** a direct prompt that comes to you after gun 1 is sold, logos side by side, one line and the two attachments under each; saved; one press on every device. *Needs: FP1.*
+- [ ] **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2.*
+
 ## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
 Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10. Storage first, because it helps you make and sell more; pure decoration later.
 - [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app for good**, Luke 2026-12-24, [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
