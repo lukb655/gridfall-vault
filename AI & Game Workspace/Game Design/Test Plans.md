@@ -44,6 +44,7 @@ Setup: import `art/deliveries/Deliveries.fbx` as `ServerStorage > Models > Deliv
 - [ ] Output has no "[DeliveryMeshes]" warning.
 - [ ] Order something → a white drone with two blue eyes and spinning blades lowers a taped box with a shipping label. The box does not jump or change when it lands.
 - [ ] Read the box → "FROM: ..." sits left of the label, "THIS WAY UP" under the hand hole, nothing overlaps or flickers.
+- [ ] All printed text still shows once the models are in: the box, RECYCLING on the bin, the number on the can.
 - [ ] Carry it, drop it, open it → every wall and flap moves with the box, the tape goes, nothing is left behind.
 - [ ] Flatten it (X / E) → hop, flaps slap down, sides, back and front fold in, a thump with dust and scraps, then a flat box. No blink at the end.
 - [ ] Hold to flatten several → all fold together, no stutter.
