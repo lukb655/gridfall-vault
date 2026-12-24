@@ -33,7 +33,7 @@ Three loops, one inside the next. Each must work before the next is built.
 |---|---|---|---|---|
 | **The cut** | 1–3 min | Run one machine by hand; score → rarity | The finish reveal | Built, fun (Luke 2026-10-18) |
 | **The order** | 10–20 min | Read a work order in Mail (who, what, quality bar, pay) → buy stock → make the parts → assemble → **proof-fire** → deliver | Cells that **scale with quality**, bonus for beating the bar | Missing: assembly, pay rules, repeatable orders, proof |
-| **The shop** | a session | Spend Cells on things that change how your hands work (chips, harder drawings, a second machine); scavenge wrecks and crates for the ones money can't buy; rank up; better orders appear | Higher bars become reachable → better pay → next upgrade | Missing: sinks, rank |
+| **The shop** | a session | Spend Cells on things that change how your hands work (chips, harder drawings, prints for drones and turrets); scavenge wrecks and crates for the ones money can't buy; rank up; better orders appear | Higher bars become reachable → better pay → next upgrade | Missing: sinks, rank |
 
 Long goal (unchanged, Luke 2026-10-22): **the best Mk1 rifle you can machine.** A personal-best plate in the garage shows your best rifle's stats.
 
@@ -62,7 +62,7 @@ flowchart LR
 - **First raid:** small and scripted, after you pick a faction **and finish one job for it**.
 - **Red death areas:** a **red vignette** (like Destiny) warns you that you're in one. Go down there and everything you carry drops where you fell. You get **one try to fetch it**: go down again first, or run out of time, and it's gone. Everywhere else you keep everything.
 - **Special finds are parts only, never whole guns:** a precut part with an ability, one per gun; you make the rest. Players can't copy them.
-- **Bots are built by hand:** cut the frame on the Mill, add a Motor, Camera and Microchip from drones, put it together at the Bench, give it a gun you made.
+- **Bots are built by hand, from a print you buy at the Printshop** (print added by Luke 2026-12-24)**:** cut the frame on the Mill, add a Motor, Camera and Microchip from drones, put it together at the Bench, give it a gun you made.
 - **Each bot either guards the garage or follows you.** Mechs and bigger bots are part of the plan too.
 - **A knocked-out bot is never deleted:** it goes home broken, needs a part or some Cells to fix, and its gun takes extra wear.
 - **Raids and the first bot come before the private alpha.**
@@ -101,6 +101,7 @@ Nothing here is built yet.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
 - **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back before the alpha**, as the rank 10 unlock (§4f, Luke 2026-12-24).
+- **Turrets work like the drones (Luke 2026-12-24: "maybe"):** buy the print at the Printshop, make the parts, put it together. Not sold at the hardware store.
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
 
@@ -163,7 +164,28 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Economiser | Generator | A tank lasts longer |
 
 - **Harder Part Drawings** for the same part (a second receiver style with a higher stat ceiling) — the start of Luke's modular-parts idea (2026-10-23), as data rows.
-- A second machine of a type; ammo. (The Fire-Control Module was retired 2026-12-16.)
+- Ammo. **No second manual machine of a type** (Luke 2026-12-24: no point), so the Generator, E-Forge and Bench Mill are off sale. (The Fire-Control Module was retired 2026-12-16.)
+
+### 4e2. Where the shops are (Luke 2026-12-24)
+**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier.
+
+| Shop | Where | Sells |
+|---|---|---|
+| Black Market | Terminal | Ammo, magazines, attachments, paints |
+| Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool. No machines you already have, no drawings you already own |
+| Hardware store (new) | Terminal | Tabs: **Storage, Electrical, Automation**. No turrets |
+| Pawn | Terminal | Buys your parts and guns |
+| Metal supplier | **Physical**, map centre | Metal and other stock; an app tab until the map is in |
+| Vehicle supplier | **Physical**, south-west of the rail depot | Vehicles and upgrades |
+| Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
+
+*Proposals (Claude, not decided):*
+- **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
+- **The hardware store stays on the Terminal for good**, so no town shop. This would replace "a real shop in the town later" from earlier the same day.
+- **Electrical** opens at rank 7 (cables, junction boxes, breaker panel), **Automation** at rank 8 (sensors, sirens), then switches and logic with full wiring at rank 10. Locked tabs show their rank.
+- **A print is bought once and kept**, like a drawing: you can build the same drone or turret again without paying for the print.
+
+ELI5: small things come from the computer. You only drive somewhere when the trip itself is worth it.
 
 ### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
 **Locked by Luke**

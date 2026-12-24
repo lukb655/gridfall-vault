@@ -88,7 +88,7 @@ Other types the Market sorts by: Raw Materials (`Material`), Weapon Parts (`Comp
 - Machine upgrades are **floppy-disk-style chips with a rarity**. The first is **Uncommon** and unlocks Round Stock at the E-Forge.
 - **One chip slot per machine** (Luke, D3a). More slots may come with later machine tiers — not in Phase 1.
 - **Each chip names the machine type it fits** (an E-Forge chip only goes in an E-Forge). Wrong machine → the slot greys it out with "Fits: E-Forge".
-- **No stacking:** a chip's effect counts once. A spare copy can go in a **second machine of the same type**.
+- **No stacking:** a chip's effect counts once. ~~A spare copy can go in a second machine of the same type.~~ (No second manual machines, Luke 2026-12-24.)
 - **Put in / take out at the machine** (Luke, D3a): the machine's prompt gets a **Chips** option → small panel with the slot + your backpack's chips that fit. Pick one → installed; slot full → it **swaps** (old chip back to the backpack). **Take out** → back to the backpack; backpack full → refused with "Backpack full". Controller-first: one button opens the panel, D-pad picks, A installs, X takes out.
 - **Chips are never used up** and stay installed when the machine is moved (Reorganize Shop). Removing the machine returns its chip to the backpack along with the blueprint.
 - **What a chip does is data** on the chip row: `fitsMachine`, plus `unlocks` (outputs or recipes the machine can now make) and later stat boosts. The server checks the installed chip every time the machine starts a job.

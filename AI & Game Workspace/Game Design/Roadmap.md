@@ -96,9 +96,9 @@ Goal: a part you made looks and feels like your own.
 
 - [ ] **CO1** S — **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided.
 
-## Furnishings store (Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
-Luke: a store for buying furnishing pieces like storage. Storage first, because it helps you make and sell more; pure decoration later.
-- [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**Terminal app first, a real shop in the town later**, Luke 2026-12-24), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
+## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
+Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10. Storage first, because it helps you make and sell more; pure decoration later.
+- [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app**, Luke 2026-12-24; open: does a town shop ever follow? [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*
 - [ ] **FS3** V — **the store itself:** buy a piece, it goes to your backpack, place it in build mode. *Needs: FS2.*
 - [ ] **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
@@ -126,8 +126,8 @@ Luke wants each of these designed on its own before it is built. One session eac
 | DS6 | **Economy** | How many Rubies you find, what they buy before rank 10 and what each upgrade costs in them ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
 | DS7 | **Storyline + factions** | Each faction's story, jobs and rewards, and its place on the map with small stores, and how **Merv connects you to them** (Luke 2026-12-24) | Phase S |
 | DS8 | **Home raids** | What attacks (drones **and** human raiders, worse over time: Luke 2026-12-24), how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
-| DS9 | **Bots** | Building one, arming it, orders, limits, wear | Phase H |
-| DS10 | **Wiring + turrets** | How cables, sensors, switches and logic work, what order they are built in, and how the CNC, back as the rank 10 unlock, runs by signal ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
+| DS9 | **Bots** | Building one **from a Printshop print** (Luke 2026-12-24), arming it, orders, limits, wear | Phase H |
+| DS10 | **Wiring + turrets** | Turrets built **from a Printshop print, like the drones**; cables and automation sold at the hardware store (Luke 2026-12-24); how cables, sensors, switches and logic work, what order they are built in, and how the CNC, back as the rank 10 unlock, runs by signal ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
 
 ## Later phases (goals only, in order)
 | Phase | Goal | Gate question for testers |

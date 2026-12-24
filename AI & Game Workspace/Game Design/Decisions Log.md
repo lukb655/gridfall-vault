@@ -471,3 +471,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **There will be a store for furnishing pieces like storage.** What it sells first and the prices are still open: Roadmap FS1.
 - 2026-12-24 (Claude, with TUT3; Luke can change it) — **Stopping the first receiver early gives the metal back** (Abandon, leaving the game, server closing), so a new player can't lose their only billet and get stuck. Every later job still becomes a Scrapped Part.
 - 2026-12-24 (Luke) — **The furnishings store starts as a Terminal app; a real shop in the town comes later**, once the map is in.
+- 2026-12-24 (Luke) — **The Generator, E-Forge and Bench Mill are not sold for now**: two manual machines of the same type have no point. **The Printshop doesn't list the current drawings either.** Done the same day; machine blueprints can no longer be destroyed, because no shop could replace them.
+- 2026-12-24 (Luke) — **One hardware store app with Storage, Electrical and Automation.** Replaces the separate furnishings store.
+- 2026-12-24 (Luke) — **Drone prints come from the Printshop**, and probably turret prints too: buy the print, then assemble it. Turrets are not sold at the hardware store.
+- 2026-12-24 (Luke) — **All shops are Terminal apps for now; only super important places become physical**, like the metal supplier. The split is in [[AI & Game Workspace/Game Design/Core Loop]] §4e2.
