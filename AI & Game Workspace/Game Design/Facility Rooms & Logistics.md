@@ -88,21 +88,21 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
-- **Size 16,200 x 18,900 studs** (Luke 2026-12-24: draft 3's 12,000 x 14,000 was still too small; start from Oaklands' size).
+- **Size: half of the drawing, 8,100 x 9,450 studs** (Luke 2026-12-24: he likes draft 8's layout and the size may be smaller; the exact size is Claude's proposal). Why, and the full table: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]] § 3. The scale bar and studs printed on the picture are the old full size. The greybox decides the final number.
 - **Oaklands, measured, not official:** its wiki map image (v118) shows 8 square plots; if each pad is the 200-stud maximum plot, all its islands together span about **15,000 x 19,500 studs**, the home island is about **7,100 x 6,400**, and only about 28 % of the picture is land (roughly 95 million square studs). Error maybe 10 %, more if the pads aren't 200. Its trucks do roughly 65-100 studs a second.
-- **Draft 5 has the same outer size with a big lake in it:** about 256 million square studs of land, 2.7 times Oaklands'. Much of it is ridge and forest, which is cheap to fill. Build it in pieces: the safer area, the town and the factory first (about one Oaklands home island), with ridges and fog hiding the rest.
+- **At half size** the map is about 77 million square studs, water included, a bit under Oaklands' land area. Much of it is ridge and forest, which is cheap to fill. The whole valley is greyboxed at once; art goes in piece by piece, starting with one corner of the safer area.
 - **Kessler Reservoir instead of an ocean:** a huge flooded lake fits an Appalachian valley, and a nuclear plant needs the cooling water. The river runs into it, so following the river still leads to the end goal.
 - **The nuclear plant sits on its own island** at the end of a long causeway: one way in, easy to guard, and it can be loaded separately if it gets heavy.
-- **Heights (first guess, tune on the grey-box):** ridges 400-600 studs, hills in the valley 60-200, cliffs 40-150, the safer area gently rolling (under 60). Roads stay gentle enough for a truck.
+- **Heights (first guess for half size, tune on the greybox):** ridges 250-350 studs, hills in the valley 30-100, cliffs 30-100, the safer area gently rolling (under 40). Long ridges, never domes. Roads stay gentle enough for a truck.
 - **What the hills are for:** you never see the whole map at once, each crest shows the next landmark, cliffs give cover and high spots to shoot from. The towers and stacks still show over the hills.
-- **The road to the datacenter goes round the east end of the big ridge:** about 9,000 studs from the metal supplier instead of 5,700 (6 min sprinting, 2 min in a truck). You see its glow over the ridge before you ever get there.
+- **The road to the datacenter goes round the east end of the big ridge:** about 4,500 studs from the metal supplier instead of 2,850 straight (3 min sprinting, 1 min in a better truck). You see its glow over the ridge before you ever get there.
 - **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
-- **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
-- **The beat-up truck (numbers are guesses):** about 40 studs a second against 24 sprinting, slower uphill; better trucks 65-100 (Oaklands' range). Town about 1 min 45 s, nuclear plant about 6 min. The truck times elsewhere on this page are for a **better truck (70)**.
+- **Garages sit about 740-1,040 studs from the metal supplier** (31-43 s sprinting) **and 610-860 from their nearest neighbour.** Oaklands' plots are 550-900 studs from theirs. Town: about 1.5 min sprinting, 30 s in a better truck. Nuclear plant: about 5 min sprinting, 1 min 45 s in a better truck.
+- **The beat-up truck (numbers are guesses):** about 40 studs a second against 24 sprinting, slower uphill; better trucks 65-100 (Oaklands' range). Town about 50 s, nuclear plant about 3 min. The truck times elsewhere on this page are for a **better truck (70)**.
 - **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck.
 - **Who does what:** parts you **machine** fix reliability (*proposal:* water pump housing, axle shaft, brake drum: each one stops one kind of breakdown). What you **buy** adds speed, cargo and looks, or a whole new vehicle.
-- **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies.
+- **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 5,500 studs by road from the metal supplier, so a bit over 2 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies.
 - **Rescued survivors (proposal, all numbers guesses):**
   - **The rescue:** find them locked up in a red area, sometimes in a raider camp. Free them (cut a lock, open a cage), then they run for it on their own. No escort: walking a slow helper out of a fight is rarely fun.
   - **The thank-you:** a letter in **Mail** now, and a **package at your garage** a while later. This keeps the 2026-12-20 rule that emails never carry items: the letter says a package is coming, the crate has the goods.
@@ -148,12 +148,12 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Factory:** a dense heavy plant dropped in the middle of open fields: tall stacks (one red-and-white striped), steel frames and pipe racks, big sheds, silos, a rail siding, smoke.
 - **Farmland:** a patchwork of gold, green and yellow fields with hedgerows between them, leaning barbed-wire fences, old steel windpumps, pale dirt roads over low hills, forested ridges behind.
 
-**Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
+**Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Greybox first (Roadmap MAP2, moved forward 2026-12-24): walk it before any art. How we build places: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
 
 **Open:** which monument is built first (proposal: the factory)?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
-Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
+Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. The greybox was moved forward to MAP2 (2026-12-24); covering the whole map with art still waits for Phase Z.
 
 **Already decided:** plots spread out across a large map, Oaklands-style, with a central spawn (2026-12-20) · Kessler Valley, Appalachia, after the 2079 Brownout · ~~the dark Kessler Substation is the centre landmark~~ the metal supplier is in the centre (2026-12-24) · one great red area before the private alpha (DS3) · drones get harder and loot better further out · orange only on usable things, quiet walls, rarity colours never on the map.
 
@@ -173,7 +173,7 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 
 **DS13 — first street in detail** ✓ *decided 2026-12-24, ART3 builds it*
 **Locked by Luke**
-- **One main road, garages on dirt roads off it.** Cracked, two lanes, crooked, running out between the hills at both ends. The six garages stay where they are for now.
+- **One main road, garages on dirt roads off it.** Cracked, two lanes, crooked, running out between the hills at both ends. ~~The six garages stay where they are for now.~~ **They move to their spots on draft 8** (Luke 2026-12-24: the built map is tiny and the garages are way too close).
 - **Worn but lived in:** weeds in the cracks, patched fences, rusty wrecks pushed to the side, farmed fields, working lamps near the garages.
 - **First view (first 3 seconds, clips, thumbnail):** standing on the road looking down the street at sunset, garages lit up, hazy hills behind.
 - **Wrecks and main props are Blender models** (car, pickup, tractor, power pole). Nothing blocky stands in for them.

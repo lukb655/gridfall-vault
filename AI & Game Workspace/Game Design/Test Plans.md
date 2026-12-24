@@ -17,6 +17,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ---
 
 ## ART3a — The first street, ground half (2026-12-24) — 12 minutes
+> **Skip the look of it** (2026-12-24): MAP2 replaces this street. Only worth checking that the game starts and nobody falls through the ground.
 Setup: Studio on a fresh save (or a new Dev reset), Play. Have a plot to claim and the Workspace attribute `HoldHour` ready to set.
 - [ ] Output has **no errors** on Play.
 - [ ] Join on a fresh save, press Play → you stand on the road looking down the street, a garage and a fenced field in view, hills at the road's end.
