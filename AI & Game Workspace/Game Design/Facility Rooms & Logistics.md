@@ -76,7 +76,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
 - **One small town**, Victorian mixed with modern, like **Bellefonte PA**: shops on the ground floor, apartments above, built as strips.
 - **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **nuclear power station** (the hardest), **farther out than everything else**. A couple more come later.
-- **Every monument has a boss, a red area and survivors.**
+- **Every monument has a boss, a red area and survivors.** You **rescue the survivors, and they send you stuff in the mail** afterwards (2026-12-24).
 - **Human raiders** fight you too, not only drones and robots.
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
@@ -102,6 +102,12 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck.
 - **Who does what:** parts you **machine** fix reliability (*proposal:* water pump housing, axle shaft, brake drum: each one stops one kind of breakdown). What you **buy** adds speed, cargo and looks, or a whole new vehicle.
 - **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies.
+- **Rescued survivors (proposal, all numbers guesses):**
+  - **The rescue:** find them locked up in a red area, sometimes in a raider camp. Free them (cut a lock, open a cage), then they run for it on their own. No escort: walking a slow helper out of a fight is rarely fun.
+  - **The thank-you:** a letter in **Mail** now, and a **package at your garage** a while later. This keeps the 2026-12-20 rule that emails never carry items: the letter says a package is coming, the crate has the goods.
+  - **What they send fits who they are:** a farmer sends metal scrap and food crates to sell, a mechanic truck parts, a hunter rounds, an engineer a drawing or a chip. Harder places hold better people.
+  - **They keep writing:** a few more small packages over your next sessions, then an occasional note. A reason to log back in. Capped so rescues can't be farmed.
+  - Some could later turn up in the town, so it fills with people you saved.
 - **Raider camps (proposal, all numbers guesses):**
   - The server picks **2-3 camps at a time** from about 12 hand-picked flat spots outside the safer area, so a tent never lands in a river or on a road. Different every time.
   - **Finding one:** campfire smoke by day, firelight by night, sometimes a tip on CHATT3R. Not on the map until you've seen it.
@@ -137,7 +143,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 **Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
 
-**Open:** are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · time of day · which monument is built first?
+**Open:** do human raiders also raid garages, or only guard places? · time of day · which monument is built first?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
