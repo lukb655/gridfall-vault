@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-23 `80db1b4` Edge smoothing turned back about 40%: Chamfered and Rounded parts keep more of their real shape, and the edge is a little narrower
 - 2026-12-23 `24b985b` The game is now called Apocalypse Machinist and Cells are now CELL$, everywhere players see them
 - 2026-12-23 `e76bf37` Chamfered and Rounded edges now follow a simple, smooth version of the part and ignore small bumps, barrels too, and the edge prompt takes the left stick, bumpers or D-pad
 - 2026-12-23 `4943961` The Using Edge Tool prompt now really shows up: it was stuck above the screen after an error in its button

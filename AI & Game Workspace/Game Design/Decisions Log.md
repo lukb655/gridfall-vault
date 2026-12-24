@@ -409,6 +409,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke) — **The starter stock and grip look ready-cut**, like finished chamfered parts, not white blocks. Looks only. Roadmap PF2b.
 - 2026-12-23 (Luke, playtest) — **The edge choice is its own on-screen step, "Using Edge Tool"**, before the finish card, with the three options big at the top. Replaces the small row on the score card (LP2f). Rounded edges reworked, Chamfered tuned. Roadmap PF9.
 - 2026-12-23 (Luke, playtest) — **Edges are general, not exact:** chamfered and rounded parts follow a simple, smooth version of the cut and ignore small bumps, instead of edging every little step. None still shows the cut exactly. Left stick, bumpers or D-pad pick the look. Roadmap PF10.
+- 2026-12-23 (Luke, playtest) — **The smoothing is turned back about 40%:** same idea, but the part keeps more of its real shape and the edge is a bit narrower. Numbers in `EdgeConfig`.
 - 2026-12-23 (Luke) — **Core loop v2, a direction: guns get a job.** Home raids join the core loop after the factions unlock and get harder with Shop Rank and story completion. Replaces "raids after launch" and "first raid ends Act 2". [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 - 2026-12-23 (Luke) — **Players build their own drones, bots and mechs, arm them with guns they made, and fight beside them.** How many, and which come first, is open (Roadmap DS9).
 - 2026-12-23 (Luke) — **Some really hard areas** guard the good loot (Roadmap DS3).

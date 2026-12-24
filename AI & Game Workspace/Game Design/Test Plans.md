@@ -28,7 +28,7 @@ Setup: two rifles built and the Edge Tool owned.
 - [ ] Left stick, LB / RB, D-pad, A / D, arrows, click and tap → the picked button gets the orange outline and the part changes live. One stick push = one step. Same on the Lathe.
 - [ ] A / Enter or the orange button → the prompt goes and the score card comes. The part in the backpack has the look you picked.
 - [ ] Pick NONE → same steps, the part stays square. Keep pressing A as the part finishes → the prompt doesn't vanish at once.
-- [ ] Cut a receiver, stock and grip a bit rough on purpose → Rounded: a smooth, simple shape with soft curves all round, the little bumps gone.
+- [ ] Cut a receiver, stock and grip a bit rough on purpose → Rounded: soft curves all round and the little bumps gone, but you can still tell it's your cut (magwell, steps, butt end).
 - [ ] Chamfered → the same shape with one even flat edge all the way round.
 - [ ] Turn a bumpy barrel → a few clean steps, not lots of thin rings.
 - [ ] Fit them on a rifle with a scope → no gaps, the rail sits flat.
