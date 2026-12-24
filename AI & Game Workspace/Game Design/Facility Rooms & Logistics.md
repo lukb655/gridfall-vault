@@ -69,13 +69,15 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 2, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 2.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 3, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 3.png]]
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
 - **One small town**, Victorian mixed with modern, like **Bellefonte PA**: shops on the ground floor, apartments above, built as strips.
-- **Monuments:** a giant **datacenter**, a **factory** and a **power station**.
+- **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **power station** (the hardest). A couple more come later.
+- **Every monument has a boss, a red area and survivors.**
+- **Human raiders** fight you too, not only drones and robots.
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
@@ -84,8 +86,11 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second: town under 1 min, datacenter about 2). Until the truck is built, test on the grey-box with a fast dev car.
 - **The tutorial can't start with a 2-minute walk.** *Proposal:* new players start on the road by the garage they pick, or Merv drives them there.
 - **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
-- **The datacenter is MERIDIAN's home** and the first red area with its boss; a cooling canal leads there from the river. Today the story puts its core under the substation, so this needs Luke's yes.
-- **The Kessler Substation becomes part of the power station** (the metal supplier has the centre now). Relight Night happens there.
+- **Harder means farther:** the factory is just outside the safer area, the power station is in the far corner. A cooling canal leads to it from the river.
+- **MERIDIAN stays where the story has it, under the Kessler Substation, which is now part of the power station:** the hardest place is the finale (Relight Night). *(The earlier idea of putting it in the datacenter is dropped.)*
+- **Build one red area first: the factory.** It becomes the "one great red area before the private alpha" (DS3); the datacenter and power station follow.
+- **Candidates for the next monuments:** quarry, rail depot, airstrip (already on the map as small stops), to fill the gap between easy and hard.
+- **Human raiders:** same guns, rounds and damage rules as players, so the gun code is reused. The new work is their behaviour: finding a path, using cover, aiming fairly, reacting to being hit. Start with one simple type at the factory. No blood: they drop their gear and go down or run.
 - **Rail depot** south-east of town (already in the story). Small stops between monuments: quarry, grain elevator, airstrip, truck stop. **Hills and forest** close off the edge.
 - **Garage spots are fixed, hand-picked points** that look random, 6 for 6 players. Truly random spots could land in the river or on a road.
 - **From any spot you can see something to go to**, and along roads there is something every 300-500 studs: barn, silo, wreck, water tower, broken-down truck, power pylon. Empty is what made the clip look unfinished.
@@ -99,13 +104,13 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Light in the reference: **warm low sun, hazy hills.** *Luke hasn't confirmed the time of day.*
 
 **Monument looks (Luke's photos, 2026-12-24)**
-- **Power station:** two big cooling towers with steam, a hall and pipework beside them, wind turbines scattered through cornfields. Tall enough to steer by.
+- **Power station (hardest, seen from almost everywhere):** two big cooling towers with steam, a hall and pipework beside them, wind turbines scattered through cornfields. Tall enough to steer by.
 - **Factory:** a dense heavy plant dropped in the middle of open fields: tall stacks (one red-and-white striped), steel frames and pipe racks, big sheds, silos, a rail siding, smoke.
 - **Farmland:** a patchwork of gold, green and yellow fields with hedgerows between them, leaning barbed-wire fences, old steel windpumps, pale dirt roads over low hills, forested ridges behind.
 
 **Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Grey-box first in Phase Z: walk it before any art.
 
-**Open:** datacenter as MERIDIAN's home? · truck from the start, or earned? · time of day · which monument is built first?
+**Open:** datacenter as MERIDIAN's home? · are survivors people you rescue, traders, or both? · do human raiders also raid garages, or only guard places? · truck from the start, or earned? · time of day · which monument is built first?
 
 ## Map design sessions (moved forward, Luke 2026-12-24)
 Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.

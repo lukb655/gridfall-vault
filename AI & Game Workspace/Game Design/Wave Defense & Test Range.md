@@ -195,6 +195,7 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 # Red death areas and special parts (DS3, designed with Luke 2026-12-23) — not built yet
 
 **Locked by Luke: the area**
+- **Every monument gets a red area with a boss and survivors** (2026-12-24): factory first and easiest, datacenter among the hardest, power station hardest. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - **One great red area before the private alpha**: one place, one boss, all four abilities. More come later.
 - **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back; past it the red vignette stays on and the rules apply.
 - **Guards:** tougher armored robots patrol it, and a **big boss robot** guards the best loot. The boss comes back after a while.
@@ -234,7 +235,7 @@ ELI5: walk past the red line and the screen turns red. Beat the big robot for a 
 
 ## Wave defense (proposal)
 - **Where (locked):** players teleport to an arena — first a walled-off area of the same map (simplest; inventory and saves just work); move it to a **separate place** with `TeleportService` if performance or enemy counts need it. Either way nobody's workshop can be damaged. ELI5: like stepping through a door to the shooting arena; if the arena gets too busy for one server, it becomes its own server you're sent to.
-- **Enemies:** MERIDIAN's grid drones and scavenger bots — machines, not people (the same drones raid plots). Fits the Brownout setting, keeps it non-gory and 16+ friendly. They break into parts and sparks.
+- **Enemies:** MERIDIAN's grid drones and scavenger bots — machines first; **human raiders too since 2026-12-24 (Luke)** (the same drones raid plots). Fits the Brownout setting, keeps it non-gory and 16+ friendly. They break into parts and sparks.
 - **Format:** waves get harder; every few waves a short break to reload and swap gear. **Multiplayer co-op** (locked): *proposal* — party of up to 4 from the same server joins the arena together, enemy count and health scale with party size, solo still allowed.
 - **Merv comes along** (locked 2026-10-19: his upgrades include weapons). *Proposal:* he supports (stun zap, light gun, shield pulse); your guns do the main damage. Knocked down, never destroyed.
 - **Loadout:** pick from guns in your inventory (and later armor, explosives). Stats come from parts + rarity. Ammo: **buy it with Cells** from the start, or make your own once the ammo line exists (soon after the first gun); *proposal:* crafted ammo is better.
