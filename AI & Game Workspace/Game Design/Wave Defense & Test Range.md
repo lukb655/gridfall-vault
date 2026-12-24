@@ -12,7 +12,7 @@ aliases: [Wave defense, Test range, PvE]
 
 ## Locked (Luke)
 - PvE first; PvP only when both players opt in (2026-10-22). Until then bullets pass through other players.
-- Shoot anywhere you have ammo; home raids after the factions unlock (2026-12-23), then a firing range room, then wave defense (2026-10-22).
+- Shoot anywhere you have ammo; home raids after the first finished faction job (2026-12-23), then a firing range room, then wave defense (2026-10-22).
 - Players use the guns (and later ammo, armor, explosives) they manufactured.
 - **Guns wear out** with 4 durability states: **Pristine → Worn → Damaged → Broken**, colour **plus** the word (2026-10-18). Wear comes **only from firing**.
 - **Ammo is bought with Cells** first; ammo crafting comes later (2026-10-18).

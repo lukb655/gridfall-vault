@@ -48,24 +48,36 @@ flowchart LR
   U --> O
 ```
 
-## 3b. Core loop v2 — guns get a job (Luke 2026-12-23; details in Roadmap DS1)
-**Luke's direction:** the player needs something to use their guns for.
-- **Home raids** start after the factions unlock and slowly get harder with **Shop Rank and story completion**. Rules: [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b.
-- **Your own bots:** build drones, bots and mechs, **give them guns you made**, and they fight beside you.
-- **Really hard areas** to fight through for good loot.
-- **Special game-made guns or precut receivers / parts** with abilities. They **can't be copied** by the player.
+## 3b. Core loop v2 — guns get a job (DS1, designed with Luke 2026-12-23)
+**The loop:** make a gun → take it into a fight → win loot → build a bot, or a better gun → go further. Work orders stay the steady income beside it. Nothing here is built yet.
 
-**Loop test:** all four pass. Bots are the strongest: every bot needs a gun, so the player has a reason to keep making them.
+| Fight | When | Main reward | If you lose |
+|---|---|---|---|
+| **Work orders** (no fight) | Right after gun 1 | Cells | — |
+| **Home raids** | From the first finished faction job; harder with Shop Rank and story | Bot parts and some Cells | Hit machines go offline; you fix them by hand **and pay some Cells**, more at higher Shop Rank. No item is deleted |
+| **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
+| **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
+
+**Locked by Luke (2026-12-23)**
+- **First raid:** small and scripted, after you pick a faction **and finish one job for it**.
+- **Red death areas:** a **red vignette** (like Destiny) warns you that you're in one. Go down there and everything you carry drops where you fell. You get **one try to fetch it**: go down again first, or run out of time, and it's gone. Everywhere else you keep everything.
+- **Special finds are parts only, never whole guns:** a precut part with an ability, one per gun; you make the rest. Players can't copy them.
+- **Bots are built by hand:** cut the frame on the Mill, add a Motor, Camera and Microchip from drones, put it together at the Bench, give it a gun you made.
+- **Each bot either guards the garage or follows you.** Mechs and bigger bots are part of the plan too.
+- **A knocked-out bot is never deleted:** it goes home broken, needs a part or some Cells to fix, and its gun takes extra wear.
+- **Raids and the first bot come before the private alpha.**
 
 *Proposals (Claude, not decided):*
-- **The new loop:** make a gun → use it in a zone or a raid → win loot (bot parts, special parts) → build and arm a bot, or a better gun → go further.
-- **Bots start small:** one drone type that holds one gun, one bot at a time, more slots with Shop Rank. Motor, Camera and Microchip from the scavenger drone (Z2a) are its parts. Its gun wears like yours. Mechs come after launch.
-- **Bots support, you do most of the damage** (same rule as Merv), so shooting stays worth doing.
-- **Special parts, not whole special guns:** a found receiver or barrel with one ability goes into a gun you build the rest of, one per gun. A found gun that beats your own would make machining pointless. Its plain stats sit below a well-cut part: you trade stats for the ability.
+- One bot at first, more slots with Shop Rank; mechs after launch (DS9).
+- Bots support and you do most of the damage, as with Merv (DS9).
+- A special part's plain stats sit below a well-cut part: you trade stats for the ability (DS3).
+- A raid's repair bill never takes your last Cells, so nobody gets stuck (DS6, DS8).
 
-**Decided (Luke 2026-12-23):** raids and the first bot come **before the private alpha**.
+**Left for later sessions**
+- DS3: how long you have to fetch your things; what happens if you leave or the server drops while in a red area (*proposal:* a dropped server never costs you anything); can other players take your things (*proposal:* no); do you have to confirm before entering.
+- DS9: does a bot that follows you into a red area drop its gun there too?
 
-**Open for Luke:** special parts only, or whole guns too? · what a bot loses when it goes down?
+ELI5: guns now have a use. Raids come to you and give robot parts. Red areas are the scary places with the best parts, and the screen turns red so you know you can lose what you carry.
 
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).

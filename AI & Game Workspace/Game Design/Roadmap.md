@@ -75,9 +75,9 @@ Luke wants each of these designed on its own before it is built. One session eac
 
 | # | Session | Decides | Before |
 |---|---|---|---|
-| DS1 | **Core loop v2** | How raids, hard zones, your own bots and special parts fit together ([[AI & Game Workspace/Game Design/Core Loop]] §3b) | Phase Z |
+| DS1 ✓ | **Core loop v2** *(done 2026-12-23)* | How raids, hard zones, your own bots and special parts fit together ([[AI & Game Workspace/Game Design/Core Loop]] §3b) | Phase Z |
 | DS2 | **Weapon stats** | What each stat does in a real fight, how far apart a bad and a great gun feel (LP2g barrel length feeds this) | Phase Z |
-| DS3 | **Hard zones + loot + special parts** | What guards them, what only drops there, the first special abilities | Phase Z |
+| DS3 | **Red death areas + loot + special parts** | What guards them, how long you have to fetch dropped things, leaving or losing connection there, the first special abilities | Phase Z |
 | DS4 | **Progression** | What each Shop Rank unlocks | Phase 3 |
 | DS5 | **Attachments** | More variety, real trade-offs, how each is unlocked (with CO1) | Phase 3 |
 | DS6 | **Economy** | Prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
@@ -88,10 +88,10 @@ Luke wants each of these designed on its own before it is built. One session eac
 ## Later phases (goals only, in order)
 | Phase | Goal | Gate question for testers |
 |---|---|---|
-| **Z World** | Grey-box map, metal supplier, drone zones (further out = harder and better loot), **a few really hard areas to fight through for the best loot** (Luke 2026-12-23), enemies that shoot back, health and respawn | "Did you want a better gun to go further out?" |
+| **Z World** | Grey-box map, metal supplier, drone zones (further out = harder and better loot), **a few red death areas with the special parts: go down there and you drop everything you carry** (Luke 2026-12-23), enemies that shoot back, health and respawn | "Did you want a better gun to go further out?" |
 | **3 Give Cells a job** | Shop Rank, upgrade chips back, order tiers, Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
 | **S Story + screens** | Faction pick and packages, power beat, cleaning jobs, Bench and backpack screens, Terminal settings | "Did you know what to do next without asking?" |
-| **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the factions unlock and getting harder with Shop Rank and story; bots you build and arm with guns you made. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
+| **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, one play-with-friends feature, PvP decision | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
 | **6 🚩 Publish** | GRIDFALL: WEAPONSMITH: saves safe, Roblox questionnaire, experience page, private alpha | Private alpha |
