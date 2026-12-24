@@ -69,8 +69,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 5, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 5.png]]
+## Map (DS11 + DS12, Luke 2026-12-24) — draft 6, not built
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 6.png]]
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
@@ -80,6 +80,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Human raiders** fight you too, not only drones and robots.
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
+- **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
 - **One river** loops round, passes near almost every monument, and runs through the town, so following it finds them.
 
 **Proposals (Claude, not decided)**
@@ -90,7 +91,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **The nuclear plant sits on its own island** at the end of a long causeway: one way in, easy to guard, and it can be loaded separately if it gets heavy.
 - **Heights (first guess, tune on the grey-box):** ridges 400-600 studs, hills in the valley 60-200, cliffs 40-150, the safer area gently rolling (under 60). Roads stay gentle enough for a truck.
 - **What the hills are for:** you never see the whole map at once, each crest shows the next landmark, cliffs give cover and high spots to shoot from. The towers and stacks still show over the hills.
-- **Caves (5 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills. Loot, ore, robots hiding from the light; one can be a shortcut through a ridge.
+- **The road to the datacenter goes round the east end of the big ridge:** about 9,000 studs from the metal supplier instead of 5,700 (6 min sprinting, 2 min in a truck). You see its glow over the ridge before you ever get there.
+- **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
 - **This size needs a vehicle early.** *Proposal:* every player gets a beat-up truck (about 70 studs a second). Test the grey-box with a fast dev car until then.
