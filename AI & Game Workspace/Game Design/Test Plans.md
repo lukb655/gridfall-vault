@@ -16,6 +16,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Reveal, mill colours, plot signs (2026-12-24) — 6 minutes
+- [ ] Bench → build a rifle with a **Chamfered or Rounded** receiver → FINISH → it rises **right side up**, magazine down, carrying on from how it floated, and spins level. Same with an uncut-edge (None) receiver.
+- [ ] Same with a long grip or magazine → nothing goes through the counter.
+- [ ] Reveal on the Bench, Mill and Lathe → a soft rarity-coloured light, **no flat glowing oval**.
+- [ ] Mill with stock loaded → deep ink-blue top, steel-grey cuts, plate under it is steel, not yellow. White outline and red overcuts are still easy to see.
+- [ ] Lathe with a bar loaded → the bar looks like steel, not brown and cream. Can you still see what you're cutting?
+- [ ] Proving yard → no big "Open Plot" text in the distance; walk up to an empty plot → a small cream sign. The glowing path still leads you to one.
+
 ## New names: Apocalypse Machinist and CELL$ (2026-12-23) — 3 minutes
 - [ ] Join → the loading screen and the main screen say **APOCALYPSE / MACHINIST** on two lines, nothing cut off or overlapping, also on a phone.
 - [ ] Load an old save → your money, items and machines are all there.

@@ -36,6 +36,8 @@ Goal: after the first gun, a player has a reason to build a second, better one.
 - [x] **Z2a** R+V *done 2026-12-22 (offline-tested, 569 tests).* — **Built:** `DroneRules`, `DroneConfig`, `DroneService`, `DroneView`; 120 health (6 body or 3 weak-point hits; red eye or orange battery), refills after 8 s, back after 90 s on the other side of the lane; everyone with 25 % of the damage gets their own walk-up drop for 60 s: 12 rounds + 1 Metal Billet or 1 Round Stock, and a Motor / Camera / Microchip 25 % of the time (stack 10, can't be sold or destroyed). Hidden and unhittable until the tutorial is done. About 200 Cells of goods per 10 minutes alone. **TBD:** every number, icons for the three parts, its flight space against the real map. **Next for Luke:** the first thing players build from drone parts. **Original spec:** **one scavenger drone near the proving yard** (grey box): it wanders, takes bullet damage, has a weak point, goes down, drops something small, comes back later. It doesn't shoot back, so no health system yet. No map or zones. **Drops (Luke 2026-12-22):** a few rounds plus one Billet or one Round Stock (amounts TBD). **Sometimes also one drone part: a Motor, a Camera or a Microchip** (chance TBD). Players collect them from the start; what they build comes later, so for now they are items to keep. Rules + tests first. *Needs: LP2b, LP2c, LP2d.*
 - [ ] **Luke:** 🚩 **Loop gate** (replaces Gates 1 + 2) — two or three testers, nobody helping. Ask: "Do you want to build a better gun? Why?", "Could you feel the difference?", "Was shooting it worth the work?" Their words into [[Human Workspace/Session Log]].
 
+- [ ] **DS11** S — **map design 1: look and mood** (moved forward, Luke 2026-12-24). Design with Luke, no code, so it can run before or beside the Loop gate. Questions: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map design sessions. DS12 and DS13 follow. *Needs: nothing.*
+
 **If the gate fails,** the next chunks fix the loop. Don't start Phase Z to cover for it.
 
 ## Part finishing (Luke 2026-12-22) — after LP2d
@@ -72,13 +74,16 @@ Goal: putting things away is quick, and you can see how full a crate is at a gla
 - [x] **R44g** V *done 2026-12-22 (offline-tested, 578 tests).* — **Built:** a bar plate over the crate front and the same bar on its bubble. **Known:** the white tag is part of the crate's Blender mesh, so the plate covers it; remove it from `tools/blender/garage_models.py` when the crate is next exported. **Original spec:** **capacity bar on the crate**: replaces the white tag on the crate front, filled and coloured by R44e; the crate's **indicator bubble comes back** with the same bar under its name. Updates live as things go in or out. *Needs: R44e.*
 
 ## Design sessions with Luke (2026-12-23)
-Luke wants each of these designed on its own before it is built. One session each, answers go on the topic page, no code. A list, not boxes: one becomes an **S** box in "now" when its phase is next. *The order is Claude's proposal.*
+Luke wants each of these designed on its own before it is built. One session each, answers go on the topic page, no code. A list, not boxes: one becomes an **S** box in "now" when its phase is next. *The order is Claude's proposal.* **Map sessions DS11–DS13 come first (Luke 2026-12-24)**, before DS4; building the map still waits for Phase Z.
 
 | # | Session | Decides | Before |
 |---|---|---|---|
 | DS1 ✓ | **Core loop v2** *(done 2026-12-23)* | How raids, hard zones, your own bots and special parts fit together ([[AI & Game Workspace/Game Design/Core Loop]] §3b) | Phase Z |
 | DS2 ✓ | **Weapon stats** *(done 2026-12-23)* | What each stat does in a real fight, barrel length, round sizes, new gun styles, armor ([[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b) | Phase Z |
 | DS3 ✓ | **Red death areas + loot + special parts** *(done 2026-12-23)* | Guards and boss, fetching dropped things, leaving the game there, the first four abilities ([[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas) | Phase Z |
+| DS11 ← next | **Map 1: look and mood** | Sky, light, ground, building style, reference photos, and the one view a new player sees first | Phase Z |
+| DS12 | **Map 2: layout** | Spawn and proving yard, where the plots sit, roads, landmarks, map size, the metal supplier, drone zones, the red area; space kept for faction places (DS7) | Phase Z |
+| DS13 | **Map 3: first street in detail** | One garage and the street outside it, prop by prop, with a list of what to model, source or skip, and a part budget for phones | Phase Z |
 | DS4 | **Progression** | What each Shop Rank unlocks | Phase 3 |
 | DS5 | **Attachments** | More variety, real trade-offs, how each is unlocked, which are sold only at faction stores (with CO1) | Phase 3 |
 | DS6 | **Economy** | How many Rubies you find and what each upgrade costs in them ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |

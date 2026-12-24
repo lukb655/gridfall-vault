@@ -69,6 +69,31 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
+## Map design sessions (moved forward, Luke 2026-12-24)
+Why now: a TikTok viewer called the game "Claude slop". The clip opens on a default-looking sky and an empty grey floor. One session each, answers go here, no code. Building the map still waits for Phase Z.
+
+**Already decided:** plots spread out across a large map, Oaklands-style, with a central spawn (2026-12-20) · Kessler Valley, Appalachia, after the 2079 Brownout · the dark Kessler Substation is the centre landmark · one great red area before the private alpha (DS3) · drones get harder and loot better further out · orange only on usable things, quiet walls, rarity colours never on the map.
+
+**DS11 — look and mood**
+1. Which 5–10 real places or photos should it feel like? (Luke's own shop and Pennsylvania photos are best; ask before using any taken at work.)
+2. Time of day and weather: hazy warm evening, grey overcast, or cold morning?
+3. How ruined is it: recently abandoned, or years overgrown?
+4. What does a player see in the first 3 seconds?
+5. Which Roblox games have ground and buildings Luke likes?
+
+**DS12 — layout**
+1. How long is the walk from spawn to a plot, and from a plot to the first drones?
+2. Which landmarks can you see from anywhere (substation, water tower, rail bridge)?
+3. Where do the metal supplier, the proving yard and the red area go?
+4. What blocks the edge of the map: hills, river, rail line?
+5. How much space is kept for faction places (DS7) and bigger garages?
+
+**DS13 — first street in detail**
+1. What does the road outside a garage have on it?
+2. Prop list: model, source or skip, and what Luke photographs.
+3. Which props react when shot?
+4. Part and light budget for a phone.
+
 ## Open questions
 - What does each specialized room add (bonus, fixtures, or just looks)?
 - How big are special rooms (2 slots? 4?), and which rooms are special?

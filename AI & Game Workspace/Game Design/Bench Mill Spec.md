@@ -256,7 +256,7 @@ On its own steel bench / cabinet so it reads at plot scale. Footprint **2 × 1 c
 | `Mill_Head` | **Y** slide (depth, later) | benchtop mills move the head, not a knee; motor housing on top |
 | `Mill_Saddle` | **Z** slide | on the base ways, bellows covers front/back |
 | `Mill_Table` | **X** slide | on the saddle; T-slots as grooves; **the camera parents here** |
-| `Mill_MagChuck` | rides with table | magnetic chuck plate; top face named `ChuckFace` (grid pattern, glows orange when on) |
+| `Mill_MagChuck` | rides with table | magnetic chuck plate; top face named `ChuckFace` (grid pattern; plain steel since 2026-12-24, the Lamp shows the state) |
 | `Mill_Quill` | **Y** slide | dips 0.2 studs on spin-up |
 | `Mill_Spindle` | **rotate Y** | spins while cutting |
 | `Mill_Cutter` | rotate with spindle | separate so tools can swap later; end-mill look; **diameter must match the tool table** (see below) |
