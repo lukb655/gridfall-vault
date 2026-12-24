@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-24 `756633f` Scrap Metal is off sale until the E-Forge comes back
 - 2026-12-24 `c231a5a` The Edge Tool goes on sale as soon as gun 1 is sold, so you can make gun 2 with it
 - 2026-12-24 `2f98fec` The Printshop no longer sells machines you already have or lists drawings you own, and machine blueprints can't be thrown away
 - 2026-12-24 `27e950a` A save's first receiver can't be ruined, the tutorial Mill opens ready to start, and tests now check that every script compiles

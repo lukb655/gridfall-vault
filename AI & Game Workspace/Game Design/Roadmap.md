@@ -96,11 +96,18 @@ Goal: a part you made looks and feels like your own.
 
 - [ ] **CO1** S — **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided.
 
+## Deliveries: boxes at your door (Luke 2026-12-24) — after the tutorial chunks, before the hardware store (*timing is Claude's proposal*)
+Design: [[AI & Game Workspace/Game Design/Core Loop]] §4e3. Replaces R39b (physical packages). Attachments exist today, so they test it first; the hardware store then plugs in.
+- [ ] **DL1** R — **orders that ship:** cart, checkout, a saved order per box, take items out one by one, full backpack, leaving mid-way. *Needs: Luke OKs the proposals in §4e3.*
+- [ ] **DL2** V — **drone, box, unpack:** the drone drops the box, carry it in, open it, pull the items out by hand; cart and checkout on the Terminal. Plain boxes first. *Needs: DL1.*
+- [ ] **DL3** V — **break it down:** flatten (one or all), carry the stack, recycling bin by the door. *Needs: DL2.*
+- [ ] **DL4** M — **the looks:** box in two or three sizes with shop labels, flat box, bin and sign, delivery drone. *Needs: Luke played DL3.*
+
 ## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
 Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10. Storage first, because it helps you make and sell more; pure decoration later.
-- [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app**, Luke 2026-12-24; open: does a town shop ever follow? [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
+- [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app for good**, Luke 2026-12-24, [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*
-- [ ] **FS3** V — **the store itself:** buy a piece, it goes to your backpack, place it in build mode. *Needs: FS2.*
+- [ ] **FS3** V — **the store itself:** buy a piece, it comes in a box at your door (DL), place it in build mode. *Needs: FS2, DL2.*
 - [ ] **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
 
 ## Storage crate: quick store + capacity (Luke 2026-12-22) — done

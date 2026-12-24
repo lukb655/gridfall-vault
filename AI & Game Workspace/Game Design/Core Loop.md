@@ -167,7 +167,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - Ammo. **No second manual machine of a type** (Luke 2026-12-24: no point), so the Generator, E-Forge and Bench Mill are off sale. (The Fire-Control Module was retired 2026-12-16.)
 
 ### 4e2. Where the shops are (Luke 2026-12-24)
-**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier.
+**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier. **The hardware store stays on the Terminal** (no town shop). Big purchases arrive in boxes at your door: §4e3.
 
 | Shop | Where | Sells |
 |---|---|---|
@@ -181,11 +181,34 @@ Each part drives one or two stats, so players learn which machine to practise fo
 
 *Proposals (Claude, not decided):*
 - **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
-- **The hardware store stays on the Terminal for good**, so no town shop. This would replace "a real shop in the town later" from earlier the same day.
 - **Electrical** opens at rank 6 (cables, junction boxes, breaker panel), **Automation** at rank 7 (sensors, sirens), then switches and logic with full wiring. Locked tabs show their rank.
 - **A print is bought once and kept**, like a drawing: you can build the same drone or turret again without paying for the print.
 
 ELI5: small things come from the computer. You only drive somewhere when the trip itself is worth it.
+
+### 4e3. Deliveries: boxes at your door (Luke 2026-12-24)
+Reference: Luke's Build an AI clip (https://www.xbox.com/play/media/4tGh9i672D, seconds 2-10). "A feature I absolutely loved."
+
+**Wanted by Luke**
+- Big purchases from the **hardware store and the Black Market** come in a box to your door. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
+- A **drone drops the box** in front of the garage door.
+- **Ammo and magazines can stay digital. The Printshop stays digital.**
+
+**What the clip shows (why it feels good)**
+- An empty box offers two things: **Flatten** or **Pick up**, and with more than one a single hold **flattens them all**.
+- It folds flat in under half a second. All the flat boxes are picked up **as one stack**, in your hand, and turn see-through while they block your view.
+- A **blue recycling bin by the door** under a RECYCLING sign: aim, one press, gone. Two boxes took about 7 seconds. Boxes carry a shop name and printed arrows.
+
+*Proposals (Claude, not decided):*
+- **Boxed:** attachments and everything from the hardware store. **Straight to the backpack:** ammo, magazines, paints, prints, and metal until the metal supplier exists.
+- **One order = one box**, so three attachments are one box, not three. Bigger orders get a bigger box.
+- **Cart only for things that ship:** those say ADD TO CART and one CHECKOUT sends the drone. Ammo and magazines keep the one-press BUY, so a reload never needs a checkout and the tutorial stays short.
+- **The drone** has its own friendly look (blue lights, a beep), so nobody mistakes it for a raider drone, and can't be shot. It arrives about 10 seconds after checkout.
+- **Nothing can be lost:** a paid order is saved until every item is out. Leave the game and the box is back at your door. Backpack full: the item stays in the box. Only you can open yours.
+- **Never a chore:** opening takes seconds, one hold takes everything out, and empty boxes never block anything. The bin pays 1-2 CELL$ per box; it could take Scrapped Parts too.
+- **First one free:** the Red Dot and Compensator from the second work order arrive this way, so players learn it with a present.
+
+ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 
 ### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
 **Locked by Luke**
