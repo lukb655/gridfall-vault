@@ -113,6 +113,25 @@ Nothing here is built yet.
 
 ELI5: Rubies are your treasure. You find them in scary places, carry them home and lock them up. Raiders break in to steal them, and your guns stop them.
 
+## 3d. Playing with friends (Luke 2026-12-25) — not built yet
+**At launch: a crew of up to 4.**
+
+| | |
+|---|---|
+| **Crew** | Invite someone, see each other on the map and through walls |
+| **Raids** | Your crew gets the warning too and can come and defend your garage |
+| **Camps, missions, boss** | Done together, with more enemies for bigger crews |
+| **Loot** | Everyone gets their own drop |
+| **Driving** | Friends ride in your truck |
+| **Try my gun** | Hand a friend your gun to shoot. It stays yours and comes back when they're done |
+
+- **"Try my gun" leads the marketing** (Luke).
+- **No trading at launch.** Maybe later.
+- **PvP comes after launch,** still only for players who both switch it on.
+- *Proposals (Claude):* a lent gun can't be sold, stored, taken apart or lost, and comes back if either player leaves. Its wear counts as normal.
+
+ELI5: team up, defend each other's shops and try each other's guns.
+
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).
 

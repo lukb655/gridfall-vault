@@ -21,7 +21,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - 2026-12-18 R1 follow-up (Luke): the Terminal stays a walk-up station for buying; its screens get easier (chat 4). Power stays: broken roof solar panels are fixed with a 20–40 s hands-on minigame at the start, then the power breaks after the first own gun is fired and must be fixed again before cutting your own stock and grip. Generator remains a later upgrade.
 
 ## Combat
-- **PvP only when both players opt in** (2026-10-22; was No PvP): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.
+- **PvP only when both players opt in** (2026-10-22; was No PvP), **and only after launch** (2026-12-25): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.
 - **Shoot anywhere you have ammo** (2026-10-22): the map has bottles, signs, targets, drones and more to shoot; a **firing range room** comes with the rooms expansion (replaces the test lane at the workshop).
 - **Score** = hits on targets, with **multipliers for consecutive hits and criticals** (2026-10-22). It no longer feeds a personal level: progression is **Shop Rank** (2026-11-11, see Core loop).
 - **Criticals** come from **weak points**; the rifle's **rarity sets round accuracy**, especially under sustained fire; a Common rifle can still crit (2026-10-22).
@@ -60,7 +60,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - **Detail waits for Phase 5.** Early requests for models, icons, prompts, decals or restyles go to the Roadmap's Parking lot unless Luke says "do it now".
 - **A chunk with an unmet *Needs:* stops** and tells Luke.
 - **The part → stat table is locked before `AssemblyRules`** (K1 before D7b; was F1). Repair-by-swap is designed with the Assembly Bench (D7a).
-- **Drones + health, opt-in PvP and the every-item hotbar** stay locked for launch but are built in Phase 4, after the loop gates; Luke decides there whether each ships at launch or first update.
+- **Drones + health** come first now (Phase FIGHT) and **opt-in PvP comes after launch** (2026-12-25). The every-item hotbar is still open (was: all three in Phase 4).
 
 ## Core loop (Luke, 2026-11-11) — [[AI & Game Workspace/Game Design/Core Loop]]
 - **The loop:** take an order → buy stock → machine and print → assemble → proof-fire → deliver → upgrade → better orders.
@@ -501,3 +501,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-25 (Luke, grilling Q10) — **The Shop Rank ladder gets longer, with more space between new pieces.** Replaces 10 ranks in about 8 hours (2026-12-24); now 20, below. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
 - 2026-12-25 (Luke, grilling Q10) — **20 Shop Ranks in about 20 hours, and everything you do earns rank.** A big new thing about every second rank, small rewards in between; upgrade chips are some of the small ones. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
 - 2026-12-25 (Luke, grilling Q11) — **The launch story is "take the factory":** five missions per faction (15), each using a different part of the game, ending with the factory boss. Relight the Valley moves to a later update. Replaces 4-5 deliveries per faction. **Merv stays, but his colours change to your faction's.** [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d.
+- 2026-12-25 (Luke, grilling Q12) — **Friends crew up at launch, up to 4:** they get each other's raid warnings, do camps, missions and the boss together with their own loot, ride in one truck, and can **try each other's guns** (it stays yours). **"Try my gun" leads the marketing. No trading at launch, and PvP comes after launch.** [[AI & Game Workspace/Game Design/Core Loop]] §3d.

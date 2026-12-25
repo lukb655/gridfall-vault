@@ -23,7 +23,7 @@ ELI5: a good Roblox game has to do three things — make a stranger click it, ma
 1. **Gate 1 never ran.** No tester words are in the Session Log, and Phase 2 was built on top. *Proposal:* run Gate 1 and Gate 2 together now (rifle, proof run and ammo exist).
 2. **Time to first shot is too long.** Roblox ranks heavily on players who leave in under 60 s and in 61–180 s ("first play bounce"). The gun is the hook, but a new player mills, drills, turns, prints and clears ~5 contracts before firing anything. **Fix (Luke, 2026-12-15): the loaner rifle**, § 3.
 3. **Scope keeps growing in "minimum" phases** (R6 lean, staged reload, custom-cut parts, opt-in PvP, drones, hotbar models for everything). *Proposal:* anything no tester asked for goes to the Parking lot or Phase 7. **Luke to decide:** does Phase 2b (custom-cut parts) stay before launch or move to the first update?
-4. **No reason to play with friends.** Roblox counts "intentional co-play days" (joins, invites, private servers). Plots sit alone today. *Proposal (one for launch, Luke picks):* visit a friend's garage, or a per-server **best proof score** board at the proving yard.
+4. **No reason to play with friends.** Roblox counts "intentional co-play days" (joins, invites, private servers). Plots sit alone today. **Decided 2026-12-25 (Luke): crews of up to 4 with "Try my gun"** ([[AI & Game Workspace/Game Design/Core Loop]] §3d).
 
 ## 3. First five minutes — the loaner rifle (Roadmap O1–O3)
 **Goal:** a brand-new player fires a gun **within 2 minutes of joining**, then wants to build a better one. ELI5: let them taste the cake before asking them to bake it.
@@ -83,6 +83,8 @@ Dev-tool Cells (`DevTools`) are never logged.
 
 ## 5. Marketing
 **How Roblox picks games (2026):** the home-page Recommended for You sort ranks on play-through rate (does the icon/thumbnail get clicks), first-play bounce, play days per user (Day 1, 2–7, 8–28) and playtime, then co-play days and spending. Since mid-2026 it measures retention over **28 days**, not 7. A sticky loop beats a loud launch.
+
+**Lead with "Try my gun" (Luke 2026-12-25):** a friend picks up a gun you made. *Proposal, the clip:* your hands cutting it → handing it over → the friend firing it: "You MADE this?" Film it only once it really works in the game.
 
 **Before launch (start now):**
 - Post 15–30 s TikTok / YouTube Shorts devlog clips: "machined this rifle by hand → shot it." The cut-then-fire contrast is the whole pitch in one clip. 2–3 a week.
