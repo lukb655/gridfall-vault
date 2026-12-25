@@ -14,6 +14,8 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocalypse Machinist you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
+**The player picks what to do (Luke 2026-12-25).** Many things to do, like GTA: about half making, half using what you made, with some base building. Machining is how you customize a gun and make it yours, never a chore to repeat. Fighting and progression are must-haves. Launch needs good quality and enough content to entertain a random player.
+
 ## Setting and tone
 - **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
 - **Kessler Valley, ~20 years later:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.

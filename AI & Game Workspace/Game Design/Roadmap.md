@@ -155,7 +155,7 @@ Luke wants each of these designed on its own before it is built. One session eac
 | **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made; **the safe and Rubies**; **the full wiring system** for turrets, alarms and machines. Too big for one phase, so DS8–DS10 split it. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, one play-with-friends feature, PvP decision | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
-| **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, private alpha | Private alpha |
+| **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |
 | **7 After launch** | Skill trees, rooms, more guns (scatter gun, pistol), automation, co-op arena, a bigger bot army and mechs (*proposal*) | — |
 
 ## Freeze list

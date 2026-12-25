@@ -11,7 +11,7 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit it here (and the topic page), and add one line to *Superseded*. Never silently drop a locked decision.
 
 ## Identity
-- GRIDFALL is a Roblox **hands-on manufacturing** game: the player operates every machine and assembles the products; that is its identity (2026-10-17).
+- GRIDFALL is a Roblox **hands-on manufacturing** game: the player operates every machine and assembles the products (2026-10-17). **Making and using what you made share the game about 50/50, and the player picks what to do** (2026-12-25; was: making is the identity).
 - Players make fictional **firearms/weapons, ammunition, armor, accessories, explosives and more** (2026-10-18).
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
@@ -485,3 +485,5 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **Faction logos picked:** Shield patch for the 23rd Regiment, Rail tunnel for Brownstone Logistics, Plug horseshoe for the Wire Jockeys. Colours: army green, brick red, teal and yellow.
 - 2026-12-25 (Luke) — **The whole top left of the map slowly rises into one big mountain with a new rare area at the top.** Roads and height lines look natural and never run through mountains, and intersections make sense. Drawn in map draft 9 (exact routes and heights are proposals; what the rare area is stays open). [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - 2026-12-25 (Luke) — **Map draft 9 is approved and replaces draft 8;** the greybox is rebuilt to match (MAP3). What the Summit's rare area is stays open. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
+- 2026-12-25 (Luke, grilling Q1) — **Players choose their own fun out of many things to do, like GTA.** About half making, half using what you made, with some base building. Machining is there so players can customize and make their guns their own, not to be repeated over and over. **Fighting and progression must stay.** Base building is something he loves but the first to go if something has to; nothing is cut yet. [[AI & Game Workspace/Game Design/Game Direction]].
+- 2026-12-25 (Luke, grilling Q1) — **No gathering players before launch.** The game launches as a good-quality game with enough content to entertain random people. Older lines that say "before the private alpha" now mean "before launch".
