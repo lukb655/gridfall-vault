@@ -194,6 +194,31 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 ## W5. Phase 5 (parked: Roadmap → Parking lot)
 Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging handle, trigger; first-person arms — Blender), animations for every action above, casings, muzzle flash, impact dust and marks by material, sounds (L5), the weapon / attachment menu.
 
+# The first fight (FT1, designed with Luke 2026-12-25) — not built yet
+
+**Locked by Luke**
+- **Feel:** Phantom Forces and Rivals.
+- **You are tougher than a raider.** Raiders drop fast; you get time to react.
+- **Armor helps you survive.** How you get it is open.
+- **Health comes back by itself, and healing items exist too.**
+
+**Starting numbers** (Claude's, Luke picked this option; all TBD until played)
+
+| | |
+|---|---|
+| Raider | 100 health: 5 body hits or 3 headshots with Standard rounds, about half a second if all land |
+| You, no armor | About 2-3 seconds in the open under fire |
+| Health coming back | Starts after about 5 seconds without being hit |
+| Moving | Raiders miss more while you sprint or slide |
+| Group | 3-5 raiders: one pins you while another comes round the side |
+
+*Proposals (Claude, not decided)*
+- Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
+- **Healing items work during a fight, the free healing only after it.** So an item buys you a second chance, and nobody has to carry one.
+- The first grey yard (FT4) is tested without armor, then armor is added on top.
+
+ELI5: your gun drops bad guys fast, you last a bit longer, and they win by ganging up on you, not by perfect aim.
+
 # Red death areas and special parts (DS3, designed with Luke 2026-12-23) — not built yet
 
 **Locked by Luke: the area**

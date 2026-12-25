@@ -24,8 +24,8 @@ The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first 
 Goal: one small, plain, grey fight you want to play again. **Why now:** half the game is using what you made, but nothing can hurt the player and the only enemy never shoots back. The factory, home raids and raider camps all need these same pieces. Feel: **Phantom Forces and Rivals** (Luke). Phase ART waits for this.
 
 **Passes if** Luke wants to go again, and a great rifle clearly feels better than a bad one. *The split into chunks is Claude's proposal.*
-- [ ] **FT1** S — **the fight's rules**, decided with Luke: how fast you and a raider go down, healing, how raiders move and aim. Answers go in [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
-- [ ] **FT2** R+V — **player health:** getting hit, healing, going down, back at your garage with everything. *Needs: FT1.*
+- [ ] **FT1** S — **the fight's rules**, decided with Luke: ~~how fast you and a raider go down, healing~~ (decided 2026-12-25); still open: how you get armor. Answers go in [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
+- [ ] **FT2** R+V — **player health:** getting hit, health that comes back by itself, going down, back at your garage with everything. *Needs: FT1.*
 - [ ] **FT3** R+V — **one raider** that moves, takes cover and shoots back with the same rounds and damage rules as players. No blood. *Needs: FT2.*
 - [ ] **FT4** V — **one grey yard** with a few walls, about the size of a raider camp, hidden from public players until it passes. *Needs: FT3.*
 - [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference?
