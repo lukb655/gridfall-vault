@@ -81,7 +81,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 3. **Package alert email** → the package (a crate at your door, R39b) with your faction's **two attachments** + **their receiver blueprint sheet** (scan it, below). The attachments go on **gun 1** — the gun you use until you build a new one or upgrade its parts.
 4. **Black Market opens** (attachments, paints, ammo, magazines) — before gun 2, so you can buy the mag for it.
 5. **Faction quest 1 = gun 2** (a Chatter contract): build a rifle with the faction's receiver and deliver it. Completing it **unlocks work orders** (also in Chatter).
-6. The rest of that faction's quest line (about 4–5 submissions), tracked in Chatter; then the next faction; all three complete → **Relight the Valley** (chapter 1's end).
+6. The rest of that faction's quest line (**five mixed missions, §1d**, Luke 2026-12-25; was 4–5 submissions), tracked in Chatter; then the next faction; all three complete → **Relight the Valley** (after launch, 2026-12-25).
 
 **Starter attachment pairs (proposal, from Luke's examples):** Wire Jockeys = Red Dot Sight + Vertical Grip · 23rd Regiment = **2x Scope + Flash Hider** (Luke 2026-12-24; was Suppressor + 4x Scope, worth far more than the others) · Brownstone = Compensator (muzzle brake) + Extended Magazine. One new receiver drawing per faction (23rd tight / precise, Brownstone heavy, Wire Jockeys light).
 
@@ -89,9 +89,31 @@ Each works with Merv as the guide and gives rebirth a story reason.
 
 **Blueprint scanning (future, R39c):** pull the sheet out of the crate, slide it into the slot on the Terminal; the Terminal opens straight to a **scanner screen** (no app of its own) — a short, easy minigame; when it's done the sheet disappears and the blueprint is in your **library**.
 
-**Still open:** Merv stays a Wire Jockeys drone whatever you pick (default, the vault's lore) or gets re-flashed to your faction — decide in R38.
+**Settled 2026-12-25 (Luke):** Merv stays the Wire Jockeys' drone, and his colours change to the faction you pick.
+
+## 1d. The launch chapter — Take the factory (Luke 2026-12-25)
+**Locked by Luke:** five missions per faction, 15 in all, each using a different part of the game. The launch story **ends at the factory boss**; Relight the Valley comes in a later update, because the power station is closed at launch. Replaces "4-5 submissions per faction" (§1c step 6).
+
+| Mission | What you do | What it teaches |
+|---|---|---|
+| 1 | Build a gun with your faction's receiver | Making; pays your **first Ruby** |
+| *Then* | *Raiders come for that Ruby* | *Your first home raid* |
+| 2 | Clear a raider camp that causes them trouble | Fighting |
+| 3 | Drive something across the valley and get ambushed | Exploring |
+| 4 | Build something special for the big push, like armor | Customizing |
+| 5 | Take the factory and beat the boss | Everything at once |
+
+- **The ending:** the factory's lights come back on and MERIDIAN notices you. Far away, the nuclear plant flickers.
+- **You pick one faction first** and can play the other two afterwards.
+- **Merv stays the same drone, but his colours change** to your faction's (Luke 2026-12-25).
+
+*Proposals (Claude, details in DS7):* the 23rd fights head on with precise guns, Brownstone hauls and runs convoys, the Wire Jockeys use gadgets and sneak. If 15 gets too big, share missions 1 and 5 (11 to build).
+
+ELI5: each faction gives you a five-part adventure that uses the whole game, and it ends with you beating the factory boss.
 
 ## 2. The campaign in four acts
+> **Launch builds §1d, not all four acts** (Luke 2026-12-25). This is the long plan.
+
 Target play time to the ending: **~15 hours** for a normal player. Times are rough targets for tuning.
 
 | Act | Name | Levels | Time | How guided | Ends with |

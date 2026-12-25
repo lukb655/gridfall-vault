@@ -141,7 +141,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Drone guide is named Merv**, from the "MER-1" label on its chassis (2026-10-19).
 - **Merv is a main part of the game** (2026-10-19, night) — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b:
   - **Lore:** the **very first drone MERIDIAN built**, made to manage the grid; after the takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
-  - **Players start with the Wire Jockeys.** Changing faction **re-flashes Merv** (paint, voice, faction module) instead of a new drone; his upgrades stay.
+  - **Players pick their first faction right after gun 1** (2026-12-20; was: start with the Wire Jockeys). **Merv stays the same drone and his colours change to your faction's** (2026-12-25; was a full re-flash); his upgrades stay.
   - **Central spawn:** Merv flies up and guides new players to their plot (details after the map).
   - His **scanner** (after launch, with Merv's Sensor Housing after the first loop — 2026-10-22; the Rotor Mount only fixes his rotor, 2026-10-20) → **supply crates**, both **random** and **specific** (story), plus wrecks / points of interest. **No resource nodes.**
   - **Merv's upgrades include weapons.**
@@ -152,7 +152,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Drone attacks happen on your plot** (plot raids), alongside the co-op arena (2026-10-19).
 - **Plot-raid rules:** warning first and the raid waits while you're in a machine view; raiders go for the Rubies in the safe, hitting power and machines on the way (2026-12-23); hit things are knocked offline, never deleted; neighbours can help; Peaceful toggle (2026-10-19). **Raids start after the first finished faction job** and get harder with Shop Rank and story completion; raiders steal **Rubies** from the safe and, since 2026-12-25, **one thing each from the ground or open crates**; fixing hit machines is free (2026-12-23; was: first raid ends Act 2).
 - **Launch with 9 machines:** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench, Round Press, Finish Booth (2026-10-19).
-- **Factions:** everyone **starts with the Wire Jockeys** and can switch later (2026-10-19); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
+- **Factions:** you pick one right after gun 1 and can play the others afterwards (2026-12-20 / 25; was: everyone starts with the Wire Jockeys); the **23rd Regiment** (retired military unit, numbered-unit style; precision metal), **Brownstone Logistics** (finishes, batches, delivery), the **Wire Jockeys** (printing, wiring, power) (2026-10-19).
 
 ## Materials and items
 - 2026-12-20 R33b (Luke) — No free starter stock, grip or magazine any more (replaces CC9's free wood stock / polymer grip): gun 1 is four cuts and the magazine is bought (120, TBD). The stand-in supply crate gives 2 Polymer + 2 Hardwood so each part's material is a free pick.
@@ -500,3 +500,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-25 (Luke, grilling Q9) — **The whole valley is there at launch, but the far places are closed** (datacenter, nuclear plant, Summit) and open later as updates. Not everything has to be finished, just enough to make it good. **Closer raider camps added** to the greybox. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - 2026-12-25 (Luke, grilling Q10) — **The Shop Rank ladder gets longer, with more space between new pieces.** Replaces 10 ranks in about 8 hours (2026-12-24); now 20, below. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
 - 2026-12-25 (Luke, grilling Q10) — **20 Shop Ranks in about 20 hours, and everything you do earns rank.** A big new thing about every second rank, small rewards in between; upgrade chips are some of the small ones. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
+- 2026-12-25 (Luke, grilling Q11) — **The launch story is "take the factory":** five missions per faction (15), each using a different part of the game, ending with the factory boss. Relight the Valley moves to a later update. Replaces 4-5 deliveries per faction. **Merv stays, but his colours change to your faction's.** [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d.
