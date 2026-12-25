@@ -179,6 +179,9 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Vehicle supplier | **Physical**, south-west of the rail depot | Vehicles and upgrades |
 | Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
 
+**Luke's idea (2026-12-25), details open:** stop selling most attachments, so you find them in certain areas, wrecks and so on. It pushes players into the "use it" half.
+*Proposals (Claude, not decided):* the Black Market keeps one Common basic per slot; everything better is found, Uncommon to Legendary (attachments already support rarity, the shop only sells Common); each place has its own known list; spare ones sell at Pawn or fit another gun; raiders drop them, which gives home raids their missing reward. **Only switch the shop off once there are places to find them:** today nothing in the world drops one.
+
 *Proposals (Claude, not decided):*
 - **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
 - **Electrical** and **Automation** come after launch with wiring (Luke 2026-12-25), so the tabs stay hidden until then.

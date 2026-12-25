@@ -199,7 +199,10 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 **Locked by Luke**
 - **Feel:** Phantom Forces and Rivals.
 - **You are tougher than a raider.** Raiders drop fast; you get time to react.
-- **Armor helps you survive.** How you get it is open.
+- **Armor helps you survive.** You make a piece once and keep it; it protects you for as long as you wear it.
+- **Armor varies wildly:** how well you cut it, its rarity, its weight and its material all count.
+- **Restoring armor** happens at the Bench with the cleaning feature.
+- **Vests come in tiers** and do two things only: let you wear armor, and give you more hotbar slots. **No vest = 1 hotbar slot.**
 - **Health comes back by itself, and healing items exist too.**
 
 **Starting numbers** (Claude's, Luke picked this option; all TBD until played)
@@ -216,6 +219,10 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
 - **Healing items work during a fight, the free healing only after it.** So an item buys you a second chance, and nobody has to carry one.
 - The first grey yard (FT4) is tested without armor, then armor is added on top.
+- Armor is a plate cut on the Mill (no new machine). Hits wear it down, it never breaks for good, and cleaning brings it back.
+- Heavy metal soaks up more but slows you; light material is the opposite.
+- **Vest tiers:** basic 2 slots, middle 3, top 4 (4 is today's hotbar). The basic one comes early and free, right after gun 1, so nobody is stuck choosing between a gun and a healing item. Better ones are Shop Rank unlocks.
+- **Old saves** get the basic vest, and items in slots they lose stay in the backpack.
 
 ELI5: your gun drops bad guys fast, you last a bit longer, and they win by ganging up on you, not by perfect aim.
 

@@ -138,7 +138,9 @@ The story chain returns: build the substation parts, unlock the late machines, p
 
 **Full roster target (was "Launch 9"; GRIDFALL: WEAPONSMITH launches with only Generator, E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, 2026-10-22):** E-Forge, Bench Mill, Drill Press, Lathe, FDM Printer, Assembly Bench, Wiring Bench (Wire Jockeys), Round Press (23rd Regiment), Finish Booth (Brownstone). The current CNC Mill stays as it is until its rework (§5 #1), which now comes before launch (Roadmap Phase H).
 
-**Update order (proposal):** 1) Band Saw + armor · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (CNC rework + Crew moved before launch, Roadmap Phase H, 2026-10-20.)
+**Armor comes with the first fights, before launch** (Luke 2026-12-25), so it can't wait for the Band Saw; *proposal:* cut it on the Mill.
+
+**Update order (proposal):** 1) Band Saw · 2) Laser Engraver + Maker's Mark · 3) Media Blaster, Recycler, Injection Molder · 4) Metal Printer + Charge Bench with the next campaign chapter. (CNC rework + Crew moved before launch, Roadmap Phase H, 2026-10-20.)
 
 At launch the Relight chain only asks for things the 9 machines can make (guns, ammo, electrical parts, finishes); armor and charges join it when their machines ship.
 
