@@ -71,7 +71,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 ## Map (DS11 + DS12, Luke 2026-12-24; draft 9, 2026-12-25)
 ![[AI & Game Workspace/References/Map/Kessler Valley layout draft 9.png]]
-Draft 9 waits for Luke's yes. **The greybox code still builds draft 8** ([[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|picture]]) until Roadmap MAP3.
+**Approved by Luke 2026-12-25, and the greybox code builds it (MAP3).** Not seen in Studio yet. Older picture: [[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|draft 8]].
 
 **New in draft 9 (2026-12-25)**
 - **Luke:** the whole top left slowly climbs into one big mountain, with a **new rare area at the top**. Roads and height lines must look natural, never erratic or through mountains, and intersections must make sense.
@@ -80,8 +80,8 @@ Draft 9 waits for Luke's yes. **The greybox code still builds draft 8** ([[AI & 
 - **Roads redrawn** (measured with the greybox's own ground code). Deepest cut or fill: 26 studs on the main roads, dirt roads and railway, 38 on the Summit road. Draft 8 had 199 (Datacenter road) and 326 (railway).
 - **Road rules:** main roads join the big places, dirt roads loop between them, each garage has its own driveway. Side roads meet at a square T, never on the railway. Each road crosses the railway at most once.
 - **Changed routes:** the Datacenter road leaves at the truck stop and follows the north bank (about 12,100 studs from the supplier) · the factory road goes past the factory gate to the causeway instead of through the yard · the quarry road joins the grain elevator, quarry, 23rd Regiment and factory into a loop · the shore road is a loop, not a dead end · the railway leaves west through a gap in the ridge, not under it.
-- **Ground:** ridges have real side hollows and no creases. Camps, farms and houses moved off steep ground and off the roads. Hills still block the view as before, and no garage sees a monument.
-- Numbers to build it from: `References/Map/draft 9 source/` (draft copies of ValleyConfig and ValleyRules, not in the game).
+- **Ground:** ridges have real side hollows and no creases. Camps, farms and houses moved off steep ground and off the roads. Hills still block the view as before, and no garage sees a monument. The numbers now live in the game's `ValleyConfig` and `ValleyRules`; the `draft 9 source` folder is only the first draft.
+- `References/Map/draft 9 source/` is only the first draft of those numbers, kept for reference.
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.

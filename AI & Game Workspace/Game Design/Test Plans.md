@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## MAP3 — The greybox valley, draft 9 (2026-12-25) — 20 minutes
+Setup: a copy of the place built before 2026-12-25 is out of date. Build it again in the copy (steps in § MAP2, "Build it"), game stopped, Output open.
+- [ ] Output has **no errors** on Play.
+- [ ] Pull, close and reopen your copy of the place, game stopped, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar (use `.build(nil, {here=true})` only if the copy is published on Roblox) → it says DONE with no "stopped" warning; save.
+- [ ] Play, Go to "The Summit" → flat top, grey platform and tall mast, seen from far off; drive the Summit road.
+- [ ] Go to the town → houses on both sides of the streets, none on a road or in the river.
+- [ ] Go to "Rail depot" → five wagons on the track east of the depot (a little tilted, the track climbs there).
+- [ ] Drive past the caves → each mouth reads as a cave in a hillside.
+
 ## MAP2 — The greybox valley (2026-12-24) — build once, then 20 minutes
 > **Only in a copy of the place.** The builder refuses to run in the real one. Grey boxes are on purpose: judge the **land and the distances**, not the looks.
 

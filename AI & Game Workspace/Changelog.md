@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-25 `8edc253` The greybox valley now matches map draft 9, with the Summit, new roads, town streets and moved farms and camps
 - 2026-12-24 `6e69f49` Delivery boxes land nearer your garage door on flat ground, and the countryside is no longer drawn 2 studs too high
 - 2026-12-24 `3a17a52` Delivery boxes, the drone, the bin and the ammo can have real models, and empty boxes fold themselves flat with a slam and dust
 - 2026-12-24 `a994e30` Hardwood stocks and grips now show bold walnut grain and polymer ones raised diamonds, using Luke's uploaded pictures
