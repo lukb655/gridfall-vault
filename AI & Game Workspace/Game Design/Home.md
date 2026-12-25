@@ -17,6 +17,7 @@ The master outline. Every page in the vault is one click from here.
 - [[Human Workspace/Session Log]] — latest handoffs.
 
 ## Design (what the game is)
+- [[AI & Game Workspace/Game Design/Launch Plan]] — **the whole launch game on one page** (2026-12-25). Start here.
 - [[AI & Game Workspace/Game Design/Core Loop]] — **the gameplay loop** (cut → order → shop), why testers said it lacked, and the six proposals waiting for Luke (2026-11-11).
 - [[AI & Game Workspace/Game Design/Game Direction]] — **the current direction**: pitch, pillars, loop, machines, setting, safe-abstraction rule.
 - [[AI & Game Workspace/Game Design/Progression & Campaign]] — **locked v2:** end goal (Relight + MERIDIAN), 4 acts, machine unlock order, factions (start with the Wire Jockeys), **Merv** (§5b: scanner, supply crates, weapons, re-flash), skill trees, plot raids.

@@ -17,6 +17,8 @@ aliases: [Long-Term Roadmap, Task order]
 4. **Clean up on reversal.** When Luke changes his mind, fix every open box and page it touches in the same session.
 5. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
+**The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (2026-12-25).
+
 ## Where we are (2026-12-22)
 The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1); Luke's fresh-save playtest (2026-12-22) found gun 2 has no clear purpose or parts list: LP2b, LP2c and all of LP2d are built, but all contracts are retired, there is no Shop Rank, and the only thing to fight is one drone that doesn't shoot back (Z2a). Prove it with testers, then widen.
 
@@ -167,7 +169,7 @@ Luke wants each of these designed on its own before it is built. One session eac
 | **H Home raids** (before launch; **bots, turrets, wiring and the CNC moved to Phase 7**, Luke 2026-12-25, so only the raids, the safe and Rubies in this row still count) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made; **the safe and Rubies**; **the full wiring system** for turrets, alarms and machines. Too big for one phase, so DS8–DS10 split it. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, **crews of up to 4 and "Try my gun"** ([[AI & Game Workspace/Game Design/Core Loop]] §3d, Luke 2026-12-25) | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
-| **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |
+| **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, a Robux shop with looks and comfort only, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |
 | **7 After launch** | **Base building** (bots, turrets, sensors, full wiring, CNC), the other red areas and the Summit (Luke 2026-12-25), **opt-in PvP**, skill trees, rooms, co-op arena, mechs (*proposal*) | — |
 
 ## Freeze list

@@ -100,13 +100,9 @@ Dev-tool Cells (`DevTools`) are never logged.
 - **Ads Manager** only once Day-1 and Day-7 return rates from the funnel look healthy — ads amplify a good loop, they can't fix a weak one. Small test budget first.
 - Update on a steady rhythm (raids, rooms) and post each one as a clip.
 
-**Money (Phase 7 Robux shop) — decided (Luke, 2026-12-16):** players can **never buy Cells**. Robux sells things that help make Cells or better weapons — premium blueprints, components, **manufacturing kits that come with parts**, **machine-time reducers**, **automation upgrades** and more — plus cosmetic finishes, extra save slots, private servers and Premium playtime payouts. *(Replaces the 2026-12-15 proposal "never sell quality, stats or rarity".)*
-
-*Open details for Luke (answer before Phase 7 is planned):*
-- **Kit parts' rarity:** do parts that come in a kit have a fixed rarity (e.g. always Uncommon), or roll like machined parts? Can rifles built with kit parts be delivered to work orders and count for the personal-best plate?
-- **Machine-time reducers:** hands-on machines have no timers (locked), so these would speed up the **process** steps (E-Forge smelting, FDM printing) and later automation. *Proposal:* time-limited (e.g. 30 min) so they can be bought again.
-- **Automation upgrades:** they need the automation phase (CNC rework + Crew) to exist first; until then the shop can't sell them.
-- **Premium blueprints:** new designs only (different looks, new stat spread), or better base stats than the free versions?
+**Money (Robux shop) — decided (Luke, 2026-12-25): sell looks and comfort, never power.** Replaces the 2026-12-16 list (premium blueprints, part kits, machine-time reducers, automation upgrades). Why: "you MADE this?" only works if nobody could have bought it.
+- **Never for Robux:** CELL$, Rubies, ranks, parts, better stats, mystery boxes.
+- *Proposal, what to sell at launch:* gun looks (paints, engravings, coloured tracers, a name plate with your shop's name), shop looks (signs, neon, floors, garage doors), Merv and truck skins, private servers, one supporter pack.
 - Test each product on its own after launch: keep it only if sales go up while session time and D7 hold ([[AI & Game Workspace/AI Research & Training/Video Research - Game Design]] §2, proposal 9).
 
 ## 6. Working with Claude without getting sloppy
@@ -121,6 +117,6 @@ Six YouTube transcripts (Roblox Creators, MoseyTube77, SmartyRBX, Develuper) wer
 - A daily reason to return without machining timers: daily featured work order *or* daily crate respawns.
 - Plan the **week-2 update** before launch; upload a **gameplay video** to the experience page; submit the **Standout** nomination; track the under-16 Kids and Select threshold (check in Creator Hub).
 - Co-play option C: Cells bonus while a friend is in the server + invite button.
-- Robux shop: a "+" by the Cells counter, add products one at a time, keep only if session time and D7 hold. Robux rules decided 2026-12-16 (§5): no Cells; blueprints, components, part kits, machine-time reducers and automation upgrades are allowed. Extra consumable ideas: finish applications, range ammo packs, order re-rolls.
+- Robux shop: a "+" by the Cells counter, add products one at a time, keep only if session time and D7 hold. Robux rules: looks and comfort only (§5, Luke 2026-12-25).
 
 Related: [[AI & Game Workspace/Game Design/Roadmap]] · [[Human Workspace/Current State & Next Steps]] · [[AI & Game Workspace/Game Design/Core Loop]] · [[AI & Game Workspace/Game Design/Progression & Campaign]]

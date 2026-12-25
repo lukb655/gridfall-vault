@@ -282,7 +282,7 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 
 **Rules.** Merv never does hands-on machining for you. He can be knocked down in a raid, never destroyed — he reboots. Skins later. Other players seeing your Merv needs server work (later).
 
-**What we deliberately skip:** idle "wait for it" timers on machines, selling Cells for Robux, random loot boxes. *(Changed 2026-12-16, Luke: Robux may buy blueprints, components, part kits, process-time reducers and automation upgrades — see [[AI & Game Workspace/Game Design/Launch & Growth]] §5.)*
+**What we deliberately skip:** idle "wait for it" timers on machines, selling Cells for Robux, random loot boxes. *(Robux sells looks and comfort, never power, Luke 2026-12-25 — see [[AI & Game Workspace/Game Design/Launch & Growth]] §5.)*
 
 ## 6. Reactive events and map features
 **Map (centre is the metal supplier since 2026-12-24):** the dark **Kessler Substation**, the **Rail Depot** (where trucks and convoys arrive), a **Scav Bazaar** trader, and gates to the **Arena** and **Test Range**.
@@ -353,7 +353,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 - **New Grid (rebirth):** voluntary, preview what resets and what stays (locked rules). You move to **Sector 2**, a bigger authored facility with more room slots and power cap; unlocks, rep, Maker's Mark history and paid items stay.
 - Each sector adds a **harder spec-contract tier** and one new product line.
 - **Endgame loops:** masterwork hunting (best-quality leaderboards per part), display room, weekly Valley events, harder wave tiers.
-- **Monetisation (decided 2026-12-16, Luke):** never Cells. Premium blueprints, components, manufacturing kits with parts, machine-time reducers, automation upgrades, plus cosmetic finishes, Merv skins, workshop decor and an extra save slot. Details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
+- **Monetisation (Luke 2026-12-25):** looks and comfort, never power: cosmetic finishes, Merv skins, workshop decor and the like. Details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
 
 ## 9. Diagram
 ```mermaid
