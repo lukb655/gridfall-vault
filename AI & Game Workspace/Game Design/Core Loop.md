@@ -232,37 +232,50 @@ Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolut
 
 ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 
-### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
+### 4f. Shop Rank (chunk U2; ladder redesigned with Luke 2026-12-25, was 10 ranks in 8 hours, DS4)
 **Locked by Luke**
-- **The ladder gets longer, with more space between new pieces (Luke 2026-12-25).** Being redesigned: the 10 ranks and 8 hours below are the old version. Still open: how many ranks, what fills the ranks in between, whether fighting also earns rank, and what upgrade chips do.
-- **One number, 1–10**, saved per slot. About **8 hours** from rank 1 to 10 for a normal player.
-- **Earned from delivered jobs**, more for better quality, **plus one-time boosts** for big firsts: first raid won, first boss beaten (first bot built: after launch).
-- **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies buy the few big ones.
-- **One clear new thing per rank**, shown on the rank bar so you can look forward to it, plus better jobs.
+- **One number, 1–20**, saved per slot. About **20 hours** from rank 1 to 20 for a normal player.
+- **Everything you do earns rank:** jobs, raider camps, home raids, the boss, and making something great for the first time. (Was: almost only delivered jobs.)
+- **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies plus CELL$ buy the few big ones.
+- **More space between new pieces:** a big new thing about every second rank, a small reward in between.
 
-| Rank | New thing | Paid with |
-|---|---|---|
-| 1 *(you sell gun 1)* | **Edge Tool** (Chamfered and Rounded edges), so gun 2 is the first fancy one | CELL$ |
-| 2 | Barrel length slider (Lathe) | CELL$ |
-| 3 | **Long-range rifle + Heavy rounds** | CELL$ |
-| 4 | Upgrade chips for the Mill and Lathe | CELL$ |
-| 5–10 | *Open, refilled 2026-12-25:* **scatter gun, pistol, new receivers and attachments**; order not set | *Open* |
+| Rank | Big new thing | Rank | Small reward |
+|---|---|---|---|
+| 1 *(you sell gun 1)* | **Edge Tool**, so gun 2 is the first fancy one | 2 | New paint colours |
+| 3 | **Barrel length slider** | 4 | Laser Guide chip |
+| 5 | **Long-range rifle + Heavy rounds** | 6 | Better-paying jobs |
+| 7 | **3-slot vest** | 8 | Steady Feed chip |
+| 9 | **Pistol** | 10 | Chatter Damper chip, harder jobs |
+| 11 | **Scatter gun** | 12 | New wood and grip looks |
+| 13 | **New receiver shapes** | 14 | Rough-Cut chip |
+| 15 | **Rare metal** (CELL$ + Rubies) | 16 | Top-paying jobs |
+| 18 | **4-slot vest** (CELL$ + Rubies) | 17, 19 | Rare paints |
+| 20 | **One-off receivers** (CELL$ + Rubies) | | |
 
-*Moved up one by Luke, 2026-12-24: rank 1 starts when gun 1 is sold; everything after the Edge Tool follows in the same order.*
+*Luke said yes to 20 ranks with this table on 2026-12-25; swapping single rows stays easy until Shop Rank is built.*
 
-- **The red death area is open to everyone.** Its warning sign says which rank it is meant for, about 6.
+- **The red death area is open to everyone.** Its warning sign says which rank it is meant for (*proposal:* about 11; was 6 of 10).
 - **Raids get harder with rank, and every step also gives better raid loot.** The game says so when you rank up.
 - **Skill trees wait until after launch.**
 
-*Proposals (Claude, not decided, numbers TBD)*
-- **Minutes to reach each rank:** 15 · 20 · 30 · 40 · 50 · 60 · 75 · 90 · 100 (ranks 2 to 10, 8 hours together).
-- **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
-- **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
-- **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
-- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), and the CNC and full wiring moved to after launch (2026-12-25), so Rubies now buy the big things in §3c (Luke 2026-12-25). Exact prices: DS6.
-- **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
+**Upgrade chips, one per machine, so you choose.** They are hidden today, and the only one in the code is for the parked E-Forge.
 
-ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.
+| Chip | Machine | What it does |
+|---|---|---|
+| Laser Guide | Mill | Shows where the cutter is about to go |
+| Steady Feed | Mill | Cut faster and still get a clean wall |
+| Chatter Damper | Lathe | Forgives shaky hands: fewer dark rings |
+| Rough-Cut *(new, Claude)* | Mill | The machine clears the boring middle, you cut the outline |
+
+*Proposals (Claude, not decided, numbers TBD)*
+- **Repeating the same thing pays less rank each time,** so mixing activities is the fastest way up.
+- **The first three ranks come within the first hour,** then the gaps grow to about two hours near the top.
+- **Jobs by rank:** 1–5 any quality · 6–9 Uncommon and up · 10–15 Rare to Epic · 16–20 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
+- **Raids stay small before about rank 7** (the 3-slot vest).
+- **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
+- **Old saves** get rank points for the jobs they already delivered. What things cost is DS6.
+
+ELI5: whatever you enjoy doing levels you up, with a big prize every couple of steps and a small treat in between.
 
 ### 4g. Scavenging: wrecks and supply crates (Luke 2026-11-11; chunks X1–X4)
 - **Wreckage and supply crates sit randomly around the map.** Search one → a find: **Upgrade Chips**, **materials**, **parts**, sometimes Cells.

@@ -231,7 +231,7 @@ ELI5: your gun drops bad guys fast, you last a bit longer, and they win by gangi
 **Locked by Luke: the area**
 - **Every monument gets a red area with a boss and survivors** (2026-12-24): factory first and easiest, datacenter among the hardest, power station hardest. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - **One great red area before the private alpha**: one place, one boss, all four abilities. More come later.
-- **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back (the area is open to everyone; the sign says which Shop Rank it is meant for, about 6); past it the red vignette stays on and the rules apply.
+- **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back (the area is open to everyone; the sign says which Shop Rank it is meant for, about 11 of 20); past it the red vignette stays on and the rules apply.
 - **Guards:** tougher armored robots patrol it, and a **big boss robot** guards the best loot. The boss comes back after a while.
 - **Rubies:** the boss **always drops one**; a few more are hidden around the area.
 
