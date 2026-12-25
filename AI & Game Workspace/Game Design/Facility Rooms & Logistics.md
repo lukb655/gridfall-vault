@@ -73,6 +73,11 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 ![[AI & Game Workspace/References/Map/Kessler Valley layout draft 9.png]]
 **Approved by Luke 2026-12-25, and the greybox code builds it (MAP3).** Not seen in Studio yet. Older picture: [[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|draft 8]].
 
+**What's finished at launch (Luke 2026-12-25):** the whole valley is there, but only part is finished: enough to make it good, and we keep working on it after launch.
+- **Closed at launch:** the datacenter, nuclear plant and Summit. You see them on the horizon, but the way in is blocked. Opening each one is an update.
+- *Proposal, fully finished:* garages, metal supplier, town, factory, the roads between them and 4-5 camp spots. *Small but finished:* the three faction places and the vehicle supplier.
+- **Three closer raider camps** (added to the greybox 2026-12-25, not on the draft 9 picture): north on the Valley road, east by the factory road, south-west near the town. Every garage has one 1 to 2.2 minutes away in the starter truck (was 3.3 to 4.3). Stolen things go to one of these; the far camps have better loot.
+
 **New in draft 9 (2026-12-25)**
 - **Luke:** the whole top left slowly climbs into one big mountain, with a **new rare area at the top**. Roads and height lines must look natural, never erratic or through mountains, and intersections must make sense.
 - **The Summit:** about 1,135 studs, the highest point on the map (the old ridges reach about 840). The Datacenter now sits on its shoulder. **Open: what the rare area is and what it gives** (after launch, Luke 2026-12-25).
@@ -128,7 +133,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
   - **Inside the garage it stays bright,** so night never gets in the way of machining.
   - New players start in the late afternoon, so the first thing they see is the warm sunset look from Luke's photo.
 - **Raider camps (proposal, all numbers guesses):**
-  - The server picks **2-3 camps at a time** from about 12 hand-picked flat spots outside the safer area, so a tent never lands in a river or on a road. Different every time.
+  - The server picks **2-3 camps at a time** from 15 hand-picked flat spots outside the safer area (three of them close, 2026-12-25), so a tent never lands in a river or on a road. Different every time.
   - **Finding one:** campfire smoke by day, firelight by night, sometimes a tip on CHATT3R. Not on the map until you've seen it.
   - **What's there:** a few tents, 3-6 raiders, a crate, sometimes a parked truck. Harder and better the farther out it is.
   - **Loot:** CELL$, rounds, metal stock, truck parts, now and then an attachment. Rubies stay in red areas and raids.

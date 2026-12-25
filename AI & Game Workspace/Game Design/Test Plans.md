@@ -17,7 +17,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ---
 
 ## MAP3 — The greybox valley, draft 9 (2026-12-25) — 20 minutes
-Setup: a copy of the place built before 2026-12-25 is out of date. Build it again in the copy (steps in § MAP2, "Build it"), game stopped, Output open.
+Setup: a copy of the place built before the three closer raider camps (2026-12-25, later the same day as MAP3) is out of date. Build it again in the copy (steps in § MAP2, "Build it"), game stopped, Output open.
 - [ ] Output has **no errors** on Play.
 - [ ] Pull, close and reopen your copy of the place, game stopped, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar (use `.build(nil, {here=true})` only if the copy is published on Roblox) → it says DONE with no "stopped" warning; save.
 - [ ] Play, Go to "The Summit" → flat top, grey platform and tall mast, seen from far off; drive the Summit road.
