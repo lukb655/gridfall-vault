@@ -20,7 +20,17 @@ aliases: [Long-Term Roadmap, Task order]
 ## Where we are (2026-12-22)
 The making half is built: claim a plot, supply crate, Mill, Lathe, Bench, first gun, first-person shooting, attachments, cleaning, Terminal shops. **The loop is nearly closed:** work orders are back on (LP1); Luke's fresh-save playtest (2026-12-22) found gun 2 has no clear purpose or parts list: LP2b, LP2c and all of LP2d are built, but all contracts are retired, there is no Shop Rank, and the only thing to fight is one drone that doesn't shoot back (Z2a). Prove it with testers, then widen.
 
-## Phase ART — Make it look worth playing ← **now** (Luke 2026-12-24)
+## Phase FIGHT — Make one fight fun ← **now** (Luke 2026-12-25)
+Goal: one small, plain, grey fight you want to play again. **Why now:** half the game is using what you made, but nothing can hurt the player and the only enemy never shoots back. The factory, home raids and raider camps all need these same pieces. Feel: **Phantom Forces and Rivals** (Luke). Phase ART waits for this.
+
+**Passes if** Luke wants to go again, and a great rifle clearly feels better than a bad one. *The split into chunks is Claude's proposal.*
+- [ ] **FT1** S — **the fight's rules**, decided with Luke: how fast you and a raider go down, healing, how raiders move and aim. Answers go in [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
+- [ ] **FT2** R+V — **player health:** getting hit, healing, going down, back at your garage with everything. *Needs: FT1.*
+- [ ] **FT3** R+V — **one raider** that moves, takes cover and shoots back with the same rounds and damage rules as players. No blood. *Needs: FT2.*
+- [ ] **FT4** V — **one grey yard** with a few walls, about the size of a raider camp, hidden from public players until it passes. *Needs: FT3.*
+- [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference?
+
+## Phase ART — Make it look worth playing (Luke 2026-12-24; paused 2026-12-25 for Phase FIGHT, Luke's valley walk can happen any time)
 Goal: a stranger sees one clip or one minute of the game and thinks "that's well made". **Why now:** Luke can't find testers. People in Discords like the idea but say what matters is **how well it's built and that it isn't sloppy**; a TikTok viewer called it slop.
 
 **Rules for this phase**
@@ -233,7 +243,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > 7. **Something to shoot before the screens** (2026-12-21): one drone (Z2a), then the map, drones and loot (Phase Z), come before the UI rework (Phase S), because a gun with nothing to shoot breaks the loop; Phase Z is grey-box only so a later layout change costs little.
 
 > [!info]- Chunk ids
-> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22) · **DS** design sessions with Luke, **H** home raids + bots (new 2026-12-23). Old ids are kept where the chunk survived; retired ids are never reused.
+> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22) · **DS** design sessions with Luke, **H** home raids + bots (new 2026-12-23) · **FT** the first fight (new 2026-12-25). Old ids are kept where the chunk survived; retired ids are never reused.
 
 > [!warning]- Risks
 > - **Custom-cut parts raise the part count** (a rifle becomes roughly 100–150 welded blocks, estimate): cap blocks per part in CC2 and measure held rifles on a full server in W3.
