@@ -69,8 +69,19 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - Reward: more space, room slots, power capacity, machine classes, contracts.
 - Never silently delete valuable inventory or paid items.
 
-## Map (DS11 + DS12, Luke 2026-12-24) — draft 8, not built
-![[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png]]
+## Map (DS11 + DS12, Luke 2026-12-24; draft 9, 2026-12-25)
+![[AI & Game Workspace/References/Map/Kessler Valley layout draft 9.png]]
+Draft 9 waits for Luke's yes. **The greybox code still builds draft 8** ([[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|picture]]) until Roadmap MAP3.
+
+**New in draft 9 (2026-12-25)**
+- **Luke:** the whole top left slowly climbs into one big mountain, with a **new rare area at the top**. Roads and height lines must look natural, never erratic or through mountains, and intersections must make sense.
+- **The Summit:** about 1,135 studs, the highest point on the map (the old ridges reach about 840). The Datacenter now sits on its shoulder. **Open: what the rare area is and what it gives.**
+- **One road up:** two long traverses with wide hairpins, then round the top. It starts at the Datacenter's gate and runs along its red area, so the way up is dangerous. About 20,600 studs from the metal supplier, 9,000 of it the climb.
+- **Roads redrawn** (measured with the greybox's own ground code). Deepest cut or fill: 26 studs on the main roads, dirt roads and railway, 38 on the Summit road. Draft 8 had 199 (Datacenter road) and 326 (railway).
+- **Road rules:** main roads join the big places, dirt roads loop between them, each garage has its own driveway. Side roads meet at a square T, never on the railway. Each road crosses the railway at most once.
+- **Changed routes:** the Datacenter road leaves at the truck stop and follows the north bank (about 12,100 studs from the supplier) · the factory road goes past the factory gate to the causeway instead of through the yard · the quarry road joins the grain elevator, quarry, 23rd Regiment and factory into a loop · the shore road is a loop, not a dead end · the railway leaves west through a gap in the ridge, not under it.
+- **Ground:** ridges have real side hollows and no creases. Camps, farms and houses moved off steep ground and off the roads. Hills still block the view as before, and no garage sees a monument.
+- Numbers to build it from: `References/Map/draft 9 source/` (draft copies of ValleyConfig and ValleyRules, not in the game).
 
 **Locked by Luke**
 - **It feels very big and open**, like Oaklands and Lumber Tycoon. Draft 1 (4,000 x 4,000, a round safe zone) was **way too small and too circular**: nothing should look like a ring. Mostly **farmland**, not lots of buildings, with more buildings and wreckage spread through it than today.
@@ -93,10 +104,10 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Draft 5 has the same outer size with a big lake in it:** about 256 million square studs of land, 2.7 times Oaklands'. Much of it is ridge and forest, which is cheap to fill. Build it in pieces: the safer area, the town and the factory first (about one Oaklands home island), with ridges and fog hiding the rest.
 - **Kessler Reservoir instead of an ocean:** a huge flooded lake fits an Appalachian valley, and a nuclear plant needs the cooling water. The river runs into it, so following the river still leads to the end goal.
 - **The nuclear plant sits on its own island** at the end of a long causeway: one way in, easy to guard, and it can be loaded separately if it gets heavy.
-- **Heights (first guess, tune on the grey-box):** ridges 400-600 studs (the highest peaks reach about 840), hills in the valley 80-250, rock outcrops 20-60. Roads stay gentle enough for a truck.
+- **Heights (first guess, tune on the grey-box):** ridges 400-600 studs (the highest peaks reach about 840; the Summit about 1,135, draft 9), hills in the valley 80-250, rock outcrops 20-60. Roads stay gentle enough for a truck.
 - **Hills between every place (Luke 2026-12-24, replaces "the safer area gently rolling"):** long wooded hills stand between the garages, the supplier, the town and the big monuments, and the roads run through the gaps. Measured on the greybox: standing on low ground, the farthest low ground you can see is usually about 720 studs (was 1,580), and no garage can see the town, factory, datacenter, 23rd Regiment or nuclear plant on the ground. Tall stacks and towers may still show over the hills.
 - **What the hills are for:** you never see the whole map at once, each crest shows the next landmark, cliffs give cover and high spots to shoot from. The towers and stacks still show over the hills.
-- **The road to the datacenter goes round the east end of the big ridge:** about 9,000 studs from the metal supplier instead of 5,700 (6 min sprinting, 2 min in a truck). You see its glow over the ridge before you ever get there.
+- **The road to the datacenter goes round the east end of the big ridge:** about 12,100 studs from the metal supplier on draft 9 (8 min 20 s sprinting, about 3 min in a truck). You see its glow over the ridge before you ever get there.
 - **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
