@@ -54,7 +54,7 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); things on the floor and in open crates (2026-12-25); hit machines go offline and you fix them by hand for free. *Open:* what happens to an item a thief gets away with |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); things on the floor and in open crates (2026-12-25); hit machines go offline and you fix them by hand for free. A thief who gets away takes it to a raider camp and you go get it back (§3c) |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
@@ -86,6 +86,7 @@ Nothing here is built yet.
 - **They live in your safe.** Raiders also take **things on the ground and from open crates** (Luke 2026-12-25; was: Rubies are the only thing they steal). CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)
 - **Chase the thief:** each raider takes **one thing only**, a Ruby or an item, and carries it off, glowing. Take the raider down and you get it back.
 - **The safe takes raiders a while to break into** (Luke 2026-12-25), so you have time to stop them.
+- **If the thief gets away (Luke 2026-12-25):** your map marks the raider camp they took it to. Drive out, clear the camp, take it back. **Materials and small stuff can be gone for good; guns and parts can always be found again.**
 - **Carry it home:** a Ruby you find is only safe once it's in the safe. In a red death area it drops with everything else, with one try to fetch it. In normal areas you keep it.
 - **They pay for the big things (Luke 2026-12-25), together with CELL$:** the top vest (4 hotbar slots), rare metal for a receiver, barrel or armor plate, and one-off receiver drawings. Some cost one Ruby, others several. The scatter gun, pistol and long-range rifle stay on CELL$ and rank. CELL$ alone pay for everyday things. (Automation and mechs join after launch.)
 - **Losing a raid costs Rubies, not CELL$.** You fix hit machines by hand for free. (Replaces the CELL$ repair cost decided earlier the same day.)
@@ -101,6 +102,8 @@ Nothing here is built yet.
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
 - **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25).
 - **A closed crate is safe, and so are sealed delivery boxes.** Merv's warning is your time to tidy up.
+- **Raids only start while you're home,** so exploring is never punished.
+- **When a camp packs up** before you get there (about 30 minutes of play), materials and Rubies are lost, and guns, gun parts, armor and attachments move on to the next camp with a new marker.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
 - **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back with wiring, after launch** (Luke 2026-12-25).
