@@ -234,6 +234,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 
 ### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
 **Locked by Luke**
+- **The ladder gets longer, with more space between new pieces (Luke 2026-12-25).** Being redesigned: the 10 ranks and 8 hours below are the old version. Still open: how many ranks, what fills the ranks in between, whether fighting also earns rank, and what upgrade chips do.
 - **One number, 1–10**, saved per slot. About **8 hours** from rank 1 to 10 for a normal player.
 - **Earned from delivered jobs**, more for better quality, **plus one-time boosts** for big firsts: first raid won, first boss beaten (first bot built: after launch).
 - **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies buy the few big ones.
