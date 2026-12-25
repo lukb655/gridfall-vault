@@ -16,6 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## FT2 — Player health (2026-12-25) — 12 minutes
+Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for check 2, and have a drone salvage piece and a crate block in your hands for check 4.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel, "Hit me 25" twice → health card, soft red edge and an orange marker pointing at the hit; about 5 s later health starts to refill, then the card goes away.
+- [ ] Hold the rifle, start a reload, "Knock me down" → "You're down" for 3 s, back at your garage at full health, gun and rounds still there.
+- [ ] "Knock me down" inside the Mill, the Lathe, the Bench (also cleaning), the Terminal and build mode → each one closes, camera and controls work, the job is still there.
+- [ ] Hold a drone salvage piece, then a crate block, "Knock me down" → each comes home, exactly one copy.
+- [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
+- [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
+
 ## MAP3 — The greybox valley, draft 9 (2026-12-25) — 20 minutes
 Setup: a copy of the place built before the three closer raider camps (2026-12-25, later the same day as MAP3) is out of date. Build it again in the copy (steps in § MAP2, "Build it"), game stopped, Output open.
 - [ ] Output has **no errors** on Play.

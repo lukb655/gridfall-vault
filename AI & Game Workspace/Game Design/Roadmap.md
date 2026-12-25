@@ -27,7 +27,7 @@ Goal: one small, plain, grey fight you want to play again. **Why now:** half the
 
 **Passes if** Luke wants to go again, and a great rifle clearly feels better than a bad one. *The split into chunks is Claude's proposal.*
 - [x] **FT1** S *done 2026-12-25.* — **the fight's rules**, decided with Luke: how fast you and a raider go down, healing, armor and vests. Answers: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
-- [ ] **FT2** R+V — **player health:** getting hit, health that comes back by itself, going down, back at your garage with everything. *Needs: FT1.*
+- [x] **FT2** R+V *done 2026-12-25 (offline-tested, 702 tests; not seen in Studio).* — **player health:** 100 health, only the server changes it; coming back starts 5 s after the last hit; going down = 3 s, then your garage with everything, also what you hold in your hand; health card, red edge and direction marker; Dev panel "Hit me 25" and "Knock me down" (Studio only). *Needs: FT1.*
 - [ ] **FT3** R+V — **one raider** that moves, takes cover and shoots back with the same rounds and damage rules as players. No blood. *Needs: FT2.*
 - [ ] **FT4** V — **one grey yard** (no armor or vests yet, *proposal:* they come right after it passes) with a few walls, about the size of a raider camp. *Needs: FT3.*
 - [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference?

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-25 `46d70db` Players have health now: it comes back by itself, and going down sends you back to your garage with everything
 - 2026-12-25 `86babd5` Three raider camp spots closer to the garages, so every garage has one within about two minutes' drive
 - 2026-12-25 `8edc253` The greybox valley now matches map draft 9, with the Summit, new roads, town streets and moved farms and camps
 - 2026-12-24 `6e69f49` Delivery boxes land nearer your garage door on flat ground, and the countryside is no longer drawn 2 studs too high

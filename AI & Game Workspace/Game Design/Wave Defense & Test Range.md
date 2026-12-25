@@ -215,6 +215,8 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 | Moving | Raiders miss more while you sprint or slide |
 | Group | 3-5 raiders: one pins you while another comes round the side |
 
+*Built in FT2 (2026-12-25): your health, healing by itself, going down and coming home. If nothing else has room, what you held goes in the backpack even over its limit, so nothing is ever lost.*
+
 *Proposals (Claude, not decided)*
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
 - **Healing items work during a fight, the free healing only after it.** So an item buys you a second chance, and nobody has to carry one.
