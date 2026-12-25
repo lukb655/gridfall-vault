@@ -282,10 +282,10 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 **How a raid works (*proposal*):**
 1. **Warning first.** Merv chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
-3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. Never the inventory.
+3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. They also grab **things on the ground and from open crates**, one thing per raider (Luke 2026-12-25). Never your backpack or a closed crate (*proposal*).
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
 5. **If you win** (main reward = **attachments** and some Cells, 2026-12-25; was bot parts): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
-6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is Rubies:** raiders break into your safe and carry them off one at a time; shoot the thief down and you get the Ruby back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). Raided crates no longer lose value. **No item is ever deleted.**
+6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is what they carry off:** the safe takes them a while to break into, and each raider takes one Ruby or one item; shoot the thief down and you get it back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). *Open:* what happens to an item when the thief gets away.
 
 **Drones + raiders together (locked: the mix, and that it gets worse; the rest is a *proposal* for DS8):**
 | Stage | Who comes | What's new |
@@ -310,7 +310,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 
 **Story link:** early raids are scavenger drones; mid-game they target power on purpose; after the substation powers up, MERIDIAN's drones arrive in formation — Relight Night is the biggest raid of all.
 
-ELI5: every so often robots try to break into your shop. You get a warning, you grab the gun you made, and you defend it. If they win, your machines just need a quick fix — you never lose your stuff.
+ELI5: every so often robots try to break into your shop. You get a warning, you grab the gun you made, and you defend it. If they win, your machines just need a quick fix, but a thief may run off with a Ruby or something you left lying around.
 
 ## 7. When the player gets to decide
 - **0–1 h (Act 1): no choices.** One goal at a time; learn the mill, drill press, lathe, printer and Assembly Bench, and build the first gun.

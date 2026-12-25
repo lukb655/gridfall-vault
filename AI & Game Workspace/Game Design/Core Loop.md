@@ -54,7 +54,7 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); things on the floor and in open crates (2026-12-25); hit machines go offline and you fix them by hand for free. *Open:* what happens to an item a thief gets away with |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
@@ -83,10 +83,11 @@ Nothing here is built yet.
 
 **Rubies — locked by Luke**
 - A **rare second currency**, not used often but very important: **finding and protecting Rubies is the main goal.** Raiders want them to make more of their AI.
-- **They live in your safe, and they are the only thing raiders steal.** CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)
-- **Chase the thief:** a raider grabs one Ruby and carries it off, glowing. Shoot it down before it leaves and you get it back. Only a few can be lost per raid.
+- **They live in your safe.** Raiders also take **things on the ground and from open crates** (Luke 2026-12-25; was: Rubies are the only thing they steal). CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)
+- **Chase the thief:** each raider takes **one thing only**, a Ruby or an item, and carries it off, glowing. Take the raider down and you get it back.
+- **The safe takes raiders a while to break into** (Luke 2026-12-25), so you have time to stop them.
 - **Carry it home:** a Ruby you find is only safe once it's in the safe. In a red death area it drops with everything else, with one try to fetch it. In normal areas you keep it.
-- **They pay for:** *open since 2026-12-25.* Was big shop upgrades, automation and **mechs**, which are after launch now. CELL$ pay for everyday things.
+- **They pay for the big things (Luke 2026-12-25), together with CELL$:** the top vest (4 hotbar slots), rare metal for a receiver, barrel or armor plate, and one-off receiver drawings. Some cost one Ruby, others several. The scatter gun, pistol and long-range rifle stay on CELL$ and rank. CELL$ alone pay for everyday things. (Automation and mechs join after launch.)
 - **Losing a raid costs Rubies, not CELL$.** You fix hit machines by hand for free. (Replaces the CELL$ repair cost decided earlier the same day.)
 
 **Wiring — locked by Luke**
@@ -98,6 +99,8 @@ Nothing here is built yet.
 
 *Proposals (Claude, not decided):*
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
+- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25).
+- **A closed crate is safe, and so are sealed delivery boxes.** Merv's warning is your time to tidy up.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
 - **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back with wiring, after launch** (Luke 2026-12-25).
@@ -105,7 +108,7 @@ Nothing here is built yet.
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
 
-ELI5: Rubies are your treasure. You find them in scary places, carry them home and lock them up. Robots break in to steal them, and your guns, bots and turrets stop them.
+ELI5: Rubies are your treasure. You find them in scary places, carry them home and lock them up. Raiders break in to steal them, and your guns stop them.
 
 ## 4. How each missing piece works
 Numbers are starting values (*TBD*, tuned in the E5 playtest).
@@ -252,7 +255,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 - **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
 - **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
 - **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
-- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), and the CNC and full wiring moved to after launch (2026-12-25), so **nothing costs Rubies today**. Decide what does before raids are built.
+- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), and the CNC and full wiring moved to after launch (2026-12-25), so Rubies now buy the big things in §3c (Luke 2026-12-25). Exact prices: DS6.
 - **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
 
 ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.
