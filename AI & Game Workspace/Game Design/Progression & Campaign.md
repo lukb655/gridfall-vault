@@ -282,7 +282,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
 3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. Never the inventory.
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
-5. **If you win** (main reward = bot parts and some Cells, Luke 2026-12-23): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
+5. **If you win** (some Cells; *open:* the main reward, was bot parts until bots moved to after launch, 2026-12-25): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
 6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is Rubies:** raiders break into your safe and carry them off one at a time; shoot the thief down and you get the Ruby back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). Raided crates no longer lose value. **No item is ever deleted.**
 
 **Drones + raiders together (locked: the mix, and that it gets worse; the rest is a *proposal* for DS8):**
@@ -291,7 +291,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 | 1 | 2-3 scavenger drones | The scripted first raid |
 | 2 | Drones + 1-2 raiders | Raiders follow the drones in to loot |
 | 3 | Drones hit your power, raiders go for the safe | Two jobs at once: lights or Rubies |
-| 4 | Armored drones, raiders in a truck, from two sides | You need turrets, bots or a friend |
+| 4 | Armored drones, raiders in a truck, from two sides | You need a great gun or a friend (turrets and bots: after launch) |
 | 5 | MERIDIAN's formations + a raider boss | Late game, building to Relight Night |
 
 - **Each side has its job:** drones cut the power, **humans carry off the Rubies**. Players can tell at a glance who to shoot first.
@@ -304,7 +304,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 
 **Pacing:** raids start **after your first finished faction job** (DS1, Luke 2026-12-23) and slowly get harder with **Shop Rank and story completion** (Luke 2026-12-23; was the Act 2 climax, scaling with level). *Proposal:* the first one is scripted, then roughly one raid per 20–30 minutes of play; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
 
-**Your bots** (Luke 2026-12-23): drones, bots and mechs you build and arm with guns you made fight beside you. Details: [[AI & Game Workspace/Game Design/Core Loop]] §3b.
+**Your bots** (Luke 2026-12-23; **after launch** since 2026-12-25): drones, bots and mechs you build and arm with guns you made fight beside you. Details: [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 
 **Story link:** early raids are scavenger drones; mid-game they target power on purpose; after the substation powers up, MERIDIAN's drones arrive in formation — Relight Night is the biggest raid of all.
 

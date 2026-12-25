@@ -49,12 +49,12 @@ flowchart LR
 ```
 
 ## 3b. Core loop v2 — guns get a job (DS1, designed with Luke 2026-12-23)
-**The loop:** make a gun → take it into a fight → win loot → build a bot, or a better gun → go further. Work orders stay the steady income beside it. Nothing here is built yet.
+**The loop:** make a gun → take it into a fight → win loot → build a better gun → go further (bots after launch, Luke 2026-12-25). Work orders stay the steady income beside it. Nothing here is built yet.
 
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | Bot parts and some CELL$ | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | Some CELL$; *open:* the main reward (was bot parts, bots are after launch, 2026-12-25) | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
@@ -65,7 +65,7 @@ flowchart LR
 - **Bots are built by hand, from a print you buy at the Printshop** (print added by Luke 2026-12-24)**:** cut the frame on the Mill, add a Motor, Camera and Microchip from drones, put it together at the Bench, give it a gun you made.
 - **Each bot either guards the garage or follows you.** Mechs and bigger bots are part of the plan too.
 - **A knocked-out bot is never deleted:** it goes home broken, needs a part or some Cells to fix, and its gun takes extra wear.
-- **Raids and the first bot come before the private alpha.**
+- **Raids come before launch; bots come after it** (Luke 2026-12-25; was: raids and the first bot before the alpha).
 
 *Proposals (Claude, not decided):*
 - One bot at first, more slots with Shop Rank; mechs after launch (DS9).
@@ -86,11 +86,11 @@ Nothing here is built yet.
 - **They live in your safe, and they are the only thing raiders steal.** CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)
 - **Chase the thief:** a raider grabs one Ruby and carries it off, glowing. Shoot it down before it leaves and you get it back. Only a few can be lost per raid.
 - **Carry it home:** a Ruby you find is only safe once it's in the safe. In a red death area it drops with everything else, with one try to fetch it. In normal areas you keep it.
-- **They pay for:** big shop upgrades, automation, and **mechs**. CELL$ pay for everyday things.
+- **They pay for:** *open since 2026-12-25.* Was big shop upgrades, automation and **mechs**, which are after launch now. CELL$ pay for everyday things.
 - **Losing a raid costs Rubies, not CELL$.** You fix hit machines by hand for free. (Replaces the CELL$ repair cost decided earlier the same day.)
 
 **Wiring — locked by Luke**
-- **The full system comes before the private alpha:** cables, switches, sensors and logic.
+- **The full system comes after launch** (Luke 2026-12-25; was before the private alpha): cables, switches, sensors and logic.
 - **It runs turrets and alarms** (sensors spot raiders, then turrets, lights and sirens switch on) **and machines** (start and stop by signal).
 - Not chosen for now: wired doors and room lights, and belts or arms that move items.
 
@@ -100,7 +100,7 @@ Nothing here is built yet.
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
 - **Where Rubies come from:** red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
-- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back before the alpha**, as the rank 9 unlock (§4f, Luke 2026-12-24).
+- **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back with wiring, after launch** (Luke 2026-12-25).
 - **Turrets work like the drones (Luke 2026-12-24: "maybe"):** buy the print at the Printshop, make the parts, put it together. Not sold at the hardware store.
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
@@ -181,7 +181,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 
 *Proposals (Claude, not decided):*
 - **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
-- **Electrical** opens at rank 6 (cables, junction boxes, breaker panel), **Automation** at rank 7 (sensors, sirens), then switches and logic with full wiring. Locked tabs show their rank.
+- **Electrical** and **Automation** come after launch with wiring (Luke 2026-12-25), so the tabs stay hidden until then.
 - **A print is bought once and kept**, like a drawing: you can build the same drone or turret again without paying for the print.
 
 ELI5: small things come from the computer. You only drive somewhere when the trip itself is worth it.
@@ -215,7 +215,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 ### 4f. Shop Rank (chunk U2; ladder designed with Luke 2026-12-24, DS4)
 **Locked by Luke**
 - **One number, 1–10**, saved per slot. About **8 hours** from rank 1 to 10 for a normal player.
-- **Earned from delivered jobs**, more for better quality, **plus one-time boosts** for big firsts: first raid won, first boss beaten, first bot built.
+- **Earned from delivered jobs**, more for better quality, **plus one-time boosts** for big firsts: first raid won, first boss beaten (first bot built: after launch).
 - **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies buy the few big ones.
 - **One clear new thing per rank**, shown on the rank bar so you can look forward to it, plus better jobs.
 
@@ -225,12 +225,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 | 2 | Barrel length slider (Lathe) | CELL$ |
 | 3 | **Long-range rifle + Heavy rounds** | CELL$ |
 | 4 | Upgrade chips for the Mill and Lathe | CELL$ |
-| 5 | **Your first bot** | CELL$ |
-| 6 | Cables and turrets | CELL$ |
-| 7 | Sensors and alarms | CELL$ |
-| 8 | Second bot | CELL$ |
-| 9 | **CNC + full wiring** | **Rubies** |
-| 10 | *Open.* Proposal: the CNC at 9 and full wiring at 10 | **Rubies** |
+| 5–10 | *Open, refilled 2026-12-25:* **scatter gun, pistol, new receivers and attachments**; order not set | *Open* |
 
 *Moved up one by Luke, 2026-12-24: rank 1 starts when gun 1 is sold; everything after the Edge Tool follows in the same order.*
 
@@ -243,7 +238,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 - **Jobs by rank:** 1–2 any quality · 3–4 Uncommon and up · 5–6 Rare and up, long-range rifle jobs · 7–8 Rare to Epic · 9–10 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
 - **Raids before rank 5 stay small**, because you fight them with only your gun and Merv.
 - **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
-- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), so only the CNC and full wiring cost Rubies now. Pick smaller Ruby upgrades in DS6.
+- **Rubies need something to buy before rank 9.** The better Mill was taken off the ladder (Luke 2026-12-24), and the CNC and full wiring moved to after launch (2026-12-25), so **nothing costs Rubies today**. Decide what does before raids are built.
 - **Old saves** get rank points for the jobs they already delivered. Which rank opens which attachment is DS5; what things cost is DS6.
 
 ELI5: do good work, go up a rank, and the shop gets one exciting new thing each time.

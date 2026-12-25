@@ -114,7 +114,7 @@ Your first attachments come from the faction you pick, right after gun 1 is sold
 - [ ] **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2b.*
 
 ## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
-Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10. Storage first, because it helps you make and sell more; pure decoration later.
+Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10, after launch (Luke 2026-12-25). Storage first, because it helps you make and sell more; pure decoration later.
 - [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app for good**, Luke 2026-12-24, [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*
 - [ ] **FS3** V — **the store itself:** buy a piece, it comes in a box at your door (DL), place it in build mode. *Needs: FS2, DL2b.*
@@ -143,20 +143,22 @@ Luke wants each of these designed on its own before it is built. One session eac
 | DS6 | **Economy** | How many Rubies you find, what they buy before rank 9 and what each upgrade costs in them ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
 | DS7 | **Storyline + factions** | Each faction's story, jobs and rewards, and its place on the map with small stores, and how **Merv connects you to them** (Luke 2026-12-24) | Phase S |
 | DS8 | **Home raids** | What attacks (drones **and** human raiders, worse over time: Luke 2026-12-24), how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
-| DS9 | **Bots** | Building one **from a Printshop print** (Luke 2026-12-24), arming it, orders, limits, wear | Phase H |
-| DS10 | **Wiring + turrets** | Turrets built **from a Printshop print, like the drones**; cables and automation sold at the hardware store (Luke 2026-12-24); how cables, sensors, switches and logic work, what order they are built in, and how the CNC, back as the rank 9 unlock, runs by signal ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
+| DS9 | **Bots** | Building one **from a Printshop print** (Luke 2026-12-24), arming it, orders, limits, wear | After launch (Luke 2026-12-25) |
+| DS10 | **Wiring + turrets** *(after launch, Luke 2026-12-25)* | Turrets built **from a Printshop print, like the drones**; cables and automation sold at the hardware store (Luke 2026-12-24); how cables, sensors, switches and logic work, what order they are built in, and how the CNC, back as the rank 9 unlock, runs by signal ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | Phase H |
 
 ## Later phases (goals only, in order)
+**Launch = five things to do (Luke 2026-12-25):** build and customize guns · jobs and faction story · drive and explore · home raids · the factory red area and its boss. The scatter gun and pistol are launch guns now. **Focus: refine the base mechanics and the factory.**
+
 | Phase | Goal | Gate question for testers |
 |---|---|---|
 | **Z World** | Grey-box map, metal supplier, **a day and night cycle, a slow, unreliable starter truck, a vehicle supplier and random raider tent camps** (Luke 2026-12-24), drone zones (further out = harder and better loot), **one red death area with a boss, Rubies and special parts: go down there and you drop everything you carry** (Luke 2026-12-23; more areas later), enemies that shoot back, armored ones with weak points, the **long-range rifle with Heavy rounds** (its place in this phase is a *proposal*), health and respawn | "Did you want a better gun to go further out?" |
 | **3 Give CELL$ a job** | Shop Rank and its ladder ([[AI & Game Workspace/Game Design/Core Loop]] §4f), upgrade chips back, order tiers, Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
 | **S Story + screens** | Faction pick and packages, power beat, cleaning jobs, Bench and backpack screens, Terminal settings | "Did you know what to do next without asking?" |
-| **H Home raids + your bots** (new; **before the private alpha**, Luke 2026-12-23) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made; **the safe and Rubies**; **the full wiring system** for turrets, alarms and machines. Too big for one phase, so DS8–DS10 split it. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
+| **H Home raids** (before launch; **bots, turrets, wiring and the CNC moved to Phase 7**, Luke 2026-12-25, so only the raids, the safe and Rubies in this row still count) | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; bots you build and arm with guns you made; **the safe and Rubies**; **the full wiring system** for turrets, alarms and machines. Too big for one phase, so DS8–DS10 split it. *Proposal:* one drone type first, mechs in Phase 7 | "Did you build a gun for your bot? Why?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, one play-with-friends feature, PvP decision | A new player finishes Act 1 alone |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
 | **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |
-| **7 After launch** | Skill trees, rooms, more guns (scatter gun, pistol), automation, co-op arena, a bigger bot army and mechs (*proposal*) | — |
+| **7 After launch** | **Base building** (bots, turrets, sensors, full wiring, CNC), the other red areas and the Summit (Luke 2026-12-25), skill trees, rooms, co-op arena, mechs (*proposal*) | — |
 
 ## Freeze list
 - **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, CNC, upgrade chips, roof solar fix, E-Forge, Generator. Fix only a crash or a save problem. Each returns with the phase that needs it.

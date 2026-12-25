@@ -72,7 +72,7 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 - **Barrel length is a slider**, picked **before** you cut the Round Stock, with a shortest and a longest. Longer = more accurate, more range, more weight; shorter = the opposite. (LP2g)
 - **Three made-up round sizes:** **Light, Standard, Heavy.** Heavy hits hardest but kicks more, holds fewer rounds and costs more CELL$; Light is the opposite.
 - **The receiver you mill decides the gun's style and its round size.** A new receiver drawing = a new kind of gun.
-- **New styles:** long-range rifle, scatter gun, pistol. **The long-range rifle (Heavy) comes before the private alpha**, the others after.
+- **New styles:** long-range rifle, scatter gun, pistol. **All three come before launch** (Luke 2026-12-25; was only the long-range rifle).
 - **Armored enemies** take less from body hits and full damage on weak points. Any gun can win with good aim.
 - **Every stat counts on a bot's gun** (table below).
 

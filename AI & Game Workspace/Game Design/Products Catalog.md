@@ -35,4 +35,4 @@ Parts are machined (Cut engine) → finished (Surface engine) → assembled (Ben
 
 Related: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] · [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Bench Mill Spec]]
 
-**Next guns (Luke 2026-12-23):** long-range rifle (Heavy rounds) before the private alpha; scatter gun and pistol after. The receiver drawing decides the style and the round size: Light, Standard or Heavy, all made up. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b.
+**Next guns (Luke 2026-12-23):** long-range rifle (Heavy rounds), scatter gun and pistol, all before launch (2026-12-25). The receiver drawing decides the style and the round size: Light, Standard or Heavy, all made up. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b.

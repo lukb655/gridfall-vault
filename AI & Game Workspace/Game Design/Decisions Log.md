@@ -74,7 +74,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 
 ## Launch plan — GRIDFALL: WEAPONSMITH (2026-10-22)
 Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI & Game Workspace/Game Design/Roadmap]].
-- **Release name: Apocalypse Machinist** (2026-12-23; was GRIDFALL: WEAPONSMITH). It ships after Phase 6 with only the core loop (which includes home raids and the first bot since 2026-12-23): buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
+- **Release name: Apocalypse Machinist** (2026-12-23; was GRIDFALL: WEAPONSMITH). It ships after Phase 6 with only the core loop (which includes home raids since 2026-12-23; bots moved to after launch 2026-12-25): buy scrap → smelt → machine → print → assemble → shoot → sell → upgrade. That loop **is the tutorial and Act 1**.
 - **Phase order:** see **Build order (2026-11-11)** above (was 1 Make a gun → 2 Map blockout → 3 Fire it → 4 Loop polish → 5 Map art → 6 Publish). After launch: **rooms first**, then decide (raids moved into the core loop, 2026-12-23).
 - **Player goal at launch:** the best-stat gun you can machine: the **Mk1 rifle**, plus the **long-range rifle** (2026-12-23; was Mk1 only).
 - **Mk1 build:** big parts, no true internals — receiver (mill), pin holes (drill press), barrel (lathe, from Round Stock), magazine + grip + stock (FDM Printer, from **Nylon Filament** bought in the Market), sealed **fire-control module** bought in the Market (likely never made). Part quality feeds the rifle's stats.
@@ -86,7 +86,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Terminal Market:** category list + item list with icons; details with a spinning 3D view for raw materials and components (not prints).
 - **FDM Printer** comes in Phase 1 with the other machines; mill Part Drawings for magazines, grips and stocks later.
 - **Garage:** same length, one door wide; **placement limits come from shop size** (room for one of each launch machine); if it doesn't fit, the width gives.
-- **CNC Mill hidden** until automation, which now comes **before the private alpha** as the rank 9 unlock (2026-12-24). **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
+- **CNC Mill hidden** until automation, which comes **after launch** (2026-12-25; was the rank 9 unlock before the alpha). **Battery** after launch unless Luke decides it's needed. **Merv's Sensor Housing** after the first loop. **Robux shop** later.
 - **Robux shop rules (Luke, 2026-12-16):** players can **never buy Cells** with Robux. Robux **can** buy things that help a player make Cells or better weapons: premium ("fancy") blueprints, components, **manufacturing kits that come with parts**, **machine-time reducers**, **automation upgrades** and more. Cosmetics stay in the shop too. Open details: [[AI & Game Workspace/Game Design/Launch & Growth]] §5.
 - **Ammo is buyable with Cells** at first; players can make their own soon after the first gun (2026-10-18).
 - Wave defense is **multiplayer** (co-op) (2026-10-18).
@@ -134,7 +134,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - 2026-12-22 (Luke) — **Players can't make a drilled receiver:** there is no Drill Press in play (Freeze list). The Mill's T-01 drawing makes the plain Mk1 Receiver again. Reverses that part of R8a (2026-12-18) and finishes R33c (2026-12-20). Drilled receivers already owned still sell and fit; the Printshop hides T-03 unless a Drill Press is placed.
 
 ## Progression (2026-10-19)
-- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19), plus **bots you build and arm** (2026-12-23).
+- **Companions:** hired **Crew** + **Merv**, the drone guide (2026-10-19), plus **bots you build and arm** (2026-12-23; after launch since 2026-12-25).
 - **Skill trees:** four Trades; players can eventually max them all (2026-10-19). **After launch** (2026-12-24).
 - **Launch with fewer than 12 machines**; the rest arrive in updates (2026-10-19).
 - **End goal: Relight + MERIDIAN** — power the Kessler Substation back on; that wakes MERIDIAN (the grid AI behind the drones), which the player shuts down in the finale — [[AI & Game Workspace/Game Design/Progression & Campaign]] (2026-10-19).
@@ -188,7 +188,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 - **Contract senders get names players half-recognise** (e.g. Rosie Hale, Wire Jockeys) (2026-10-21).
 
 ## Power
-- All machines need electricity; facility-level supply vs demand first; **full wiring before the private alpha** (2026-12-23; was "wiring/panels/breakers later").
+- All machines need electricity; facility-level supply vs demand first; **full wiring after launch** (2026-12-25; was before the private alpha).
 - **Generators run on gas**; hold RT / mouse to refuel (glug + start sounds, timer, bar); gas is the only fuelled power — a deliberate small chore that nudges upgrades (2026-10-14/15).
 - **Battery** placeable later; charges only from spare grid power (2026-10-15).
 - Later fuel-free sources: reactor, solar, wind; generator upgrades wait for machine upgrades (2026-10-15).
@@ -418,7 +418,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke) — **Some really hard areas** guard the good loot (Roadmap DS3).
 - 2026-12-23 (Luke, an idea to design) — **Special game-made guns, or precut receivers / parts, with abilities**; players can't copy them. *(Settled the same day: parts only.)*
 - 2026-12-23 (Luke) — **Weapon stats, progression, economy, storyline and attachments each get their own design session.** Roadmap: Design sessions.
-- 2026-12-23 (Luke) — **Home raids and the first bot come before the private alpha** (Roadmap Phase H).
+- 2026-12-23 (Luke) — **Home raids and the first bot come before the private alpha** (Roadmap Phase H). *(2026-12-25: raids stay, the bot moves to after launch.)*
 - 2026-12-23 (Luke, DS1) — **Red death areas:** a red vignette warns you; go down there and you drop everything you carry, guns too, with one try to fetch it before it's gone. Everywhere else you keep everything. Replaces "always respawn with all your stuff" for those areas only.
 - 2026-12-23 (Luke, DS1) — **The first raid comes after the first finished faction job**, not right at the faction pick. ~~**Losing a raid** = fix the hit machines by hand and pay some Cells~~ *(changed the same day: free fixes, the loss is Rubies)*; no item is deleted.
 - 2026-12-23 (Luke, DS1) — **Special finds are parts only**, never whole guns; one per gun, can't be copied.
@@ -428,10 +428,10 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-23 (Luke, ideas to design) — **Faction places on the map with small stores · wiring for turrets and automation · a safe, a 5,000 CELL$ pocket limit and raiders that steal · a rare currency, maybe Rubies, that raiders want.** *(Rubies, the safe and wiring were settled the same day, below; the pocket limit was dropped.)* [[AI & Game Workspace/Game Design/Core Loop]] §3c, Roadmap DS6, DS7, DS8, DS10.
 - 2026-12-23 (Luke) — **Rubies** are a rare second currency kept in a **safe**, and the only thing raiders steal. A thief carries one off and you get it back by shooting it down. A found Ruby must be carried home; it drops in red death areas only. They pay for big shop upgrades, automation and mechs. CELL$ have no pocket limit and are never stolen. [[AI & Game Workspace/Game Design/Core Loop]] §3c.
 - 2026-12-23 (Luke) — **Losing a raid costs Rubies, not CELL$.** Replaces the CELL$ repair cost from DS1.
-- 2026-12-23 (Luke) — **The full wiring system comes before the private alpha** (cables, switches, sensors, logic), for turrets, alarms and machines. Replaces "wiring / panels / breakers later". No item belts or wired doors for now.
+- 2026-12-23 (Luke) — **The full wiring system comes before the private alpha** (cables, switches, sensors, logic), for turrets, alarms and machines. Replaces "wiring / panels / breakers later". No item belts or wired doors for now. *(Reversed 2026-12-25: after launch.)*
 - 2026-12-23 (Luke, DS2) — ~~Better guns hit a bit harder (new stat Power)~~ *(changed the same day: the round sets the damage, below)*. **A great gun wins about 2 times faster** than a bad one. Damage drops to half with distance. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b.
 - 2026-12-23 (Luke, DS2) — **Barrel length is a slider**, picked before cutting: longer = more accurate, more range, heavier; shorter = the opposite. Roadmap LP2g.
-- 2026-12-23 (Luke, DS2) — **Three made-up round sizes, Light / Standard / Heavy**, set by the receiver drawing, which also sets the gun's style. Next styles: long-range rifle before the private alpha, then scatter gun and pistol.
+- 2026-12-23 (Luke, DS2) — **Three made-up round sizes, Light / Standard / Heavy**, set by the receiver drawing, which also sets the gun's style. Next styles: long-range rifle before the private alpha, then scatter gun and pistol. *(2026-12-25: all three before launch.)*
 - 2026-12-23 (Luke, DS2) — **Armored enemies** take less from body hits, full damage on weak points. **Every gun stat counts when a bot fires it.**
 - 2026-12-23 (Luke) — **Damage is set by the round size, not by the gun:** Light, Standard and Heavy each have their own number, and every gun firing that round hits equally hard. Better guns win through accuracy, recoil, handling, reload and wear. Replaces the Power stat (DS2, same day).
 - 2026-12-23 (Luke, DS3) — **One great red death area before the private alpha:** armored patrols and a boss that always drops a Ruby, with a few more Rubies hidden. A warning strip comes before the red line. [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas.
@@ -452,7 +452,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-24 (Luke) — **Looks come first now.** He can't get testers; people in Discords like the idea but say it depends on how well it's built and not sloppy. New **Phase ART** (sky and light, gun and hands, first street, machines, screens) goes before everything else, and public players' numbers replace the Loop gate. Replaces "testers before polish" (2026-12-22). [[AI & Game Workspace/Game Design/Roadmap]].
 - 2026-12-24 (Claude's proposal, Luke to check in Studio) — **Darker default gun:** dark blue-gray steel, walnut wood, charcoal magazines (were white), dark gray polymer (was light blue), brown leather gloves so the hands stand out from the black grip; the printer's glass bed is lighter so dark prints show. Roadmap ART2.
 - 2026-12-24 (Luke) — **Hands and arms are modelled in Blender, in our style** (chunky leather work gloves, dark knuckle plates). **Hardwood = bold walnut, polymer = raised diamond grip** (picked over straight grain, laminate, pebble and chipped). Paint covers the wood grain; diamonds show through paint. Roadmap ART2.
-- 2026-12-24 (Luke, DS4) — **Shop Rank ladder, guns first:** 2 Edge Tool · 3 barrel slider · 4 long-range rifle + Heavy rounds · 5 chips · 6 first bot · 7 cables and turrets · 8 sensors and alarms · 9 second bot · 10 CNC + full wiring (Rubies). About 8 hours. Rank opens things, CELL$ and Rubies buy them. [[AI & Game Workspace/Game Design/Core Loop]] §4f.
+- 2026-12-24 (Luke, DS4) — **Shop Rank ladder, guns first:** 2 Edge Tool · 3 barrel slider · 4 long-range rifle + Heavy rounds · 5 chips · 6 first bot · 7 cables and turrets · 8 sensors and alarms · 9 second bot · 10 CNC + full wiring (Rubies). About 8 hours. Rank opens things, CELL$ and Rubies buy them. *(2026-12-25: bots, turrets, sensors, CNC and wiring leave the ladder; guns, receivers and attachments fill the gap.)* [[AI & Game Workspace/Game Design/Core Loop]] §4f.
 - 2026-12-24 (Luke, DS4) — **The red area is open to everyone** with a sign for the rank it's meant for. **Harder raids always give better loot. Skill trees wait until after launch.**
 - 2026-12-24 (Luke) — **The Edge Tool is the rank 2 unlock**, everything after it moves up one, and the **better Mill is off the ladder**. Replaces "the edge tool unlocks after gun 2" (2026-12-22) once Shop Rank is built.
 - 2026-12-24 (Luke, DS13) — **The first street:** one crooked, cracked main road with each garage on its own dirt road off it; worn but lived in; the first thing a new player sees is down the street at sunset; signs, mailboxes, wrecks, bottles, cans, street lamps and scarecrows react when shot. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § DS13.
@@ -487,3 +487,6 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-25 (Luke) — **Map draft 9 is approved and replaces draft 8;** the greybox is rebuilt to match (MAP3). What the Summit's rare area is stays open. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - 2026-12-25 (Luke, grilling Q1) — **Players choose their own fun out of many things to do, like GTA.** About half making, half using what you made, with some base building. Machining is there so players can customize and make their guns their own, not to be repeated over and over. **Fighting and progression must stay.** Base building is something he loves but the first to go if something has to; nothing is cut yet. [[AI & Game Workspace/Game Design/Game Direction]].
 - 2026-12-25 (Luke, grilling Q1) — **No gathering players before launch.** The game launches as a good-quality game with enough content to entertain random people. Older lines that say "before the private alpha" now mean "before launch".
+- 2026-12-25 (Luke, grilling Q2) — **Five things to do at launch:** (1) build and customize guns, (2) jobs and faction story, (3) drive and explore (wrecks, drones, raider camps), (4) home raids, (5) the factory red area and its boss. Shop Rank ties them together. **Every activity uses something you made and pays you something for your next build.**
+- 2026-12-25 (Luke, grilling Q2) — **Base building waits until after launch:** bots, turrets, sensors, full wiring and the CNC, plus the other red areas and the Summit's rare area. Reverses "first bot, full wiring and CNC before the alpha" (2026-12-23 / 24). The freed Shop Ranks get the scatter gun, pistol, new receivers and attachments. Open: what Rubies buy and what raids pay, now that bots, wiring and the CNC are gone.
+- 2026-12-25 (Luke, grilling Q2) — **Focus: refine the base game mechanics and the first big mission area** (the factory).

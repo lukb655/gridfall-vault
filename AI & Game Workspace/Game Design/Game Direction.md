@@ -16,6 +16,8 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocaly
 
 **The player picks what to do (Luke 2026-12-25).** Many things to do, like GTA: about half making, half using what you made, with some base building. Machining is how you customize a gun and make it yours, never a chore to repeat. Fighting and progression are must-haves. Launch needs good quality and enough content to entertain a random player.
 
+**Five things to do at launch (Luke 2026-12-25):** build and customize guns · jobs and faction story · drive and explore · home raids · the factory red area and its boss. Every one uses something you made and pays you something for your next build. Base building comes after launch.
+
 ## Setting and tone
 - **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
 - **Kessler Valley, ~20 years later:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.
@@ -43,7 +45,7 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 5. **Use or earn:** deliver work orders (Terminal → Chatter), sell at Pawn, or shoot it.
 6. **Upgrade:** spend Cells on what lets you build a better gun, then go again.
 
-**Direction from 2026-12-23 (Luke):** "use" grows into home raids after the first faction job, red death areas with the best loot (go down there and you drop everything you carry), bots you build and arm with your own guns, and special found parts that can't be copied. Not built; details in [[AI & Game Workspace/Game Design/Core Loop]] §3b.
+**Direction from 2026-12-23 (Luke):** "use" grows into home raids after the first faction job, red death areas with the best loot (go down there and you drop everything you carry), and special found parts that can't be copied. Bots you build and arm come after launch (2026-12-25). Not built; details in [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 
 **Every new idea is tested against this: does it help the player make, use, earn or upgrade?** Working today: 1–4, selling and shooting for no reward. Work orders open right after the first gun (LP1, built 2026-12-22).
 

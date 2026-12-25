@@ -75,7 +75,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 **New in draft 9 (2026-12-25)**
 - **Luke:** the whole top left slowly climbs into one big mountain, with a **new rare area at the top**. Roads and height lines must look natural, never erratic or through mountains, and intersections must make sense.
-- **The Summit:** about 1,135 studs, the highest point on the map (the old ridges reach about 840). The Datacenter now sits on its shoulder. **Open: what the rare area is and what it gives.**
+- **The Summit:** about 1,135 studs, the highest point on the map (the old ridges reach about 840). The Datacenter now sits on its shoulder. **Open: what the rare area is and what it gives** (after launch, Luke 2026-12-25).
 - **One road up:** two long traverses with wide hairpins, then round the top. It starts at the Datacenter's gate and runs along its red area, so the way up is dangerous. About 20,600 studs from the metal supplier, 9,000 of it the climb.
 - **Roads redrawn** (measured with the greybox's own ground code). Deepest cut or fill: 26 studs on the main roads, dirt roads and railway, 38 on the Summit road. Draft 8 had 199 (Datacenter road) and 326 (railway).
 - **Road rules:** main roads join the big places, dirt roads loop between them, each garage has its own driveway. Side roads meet at a square T, never on the railway. Each road crosses the railway at most once.
@@ -139,7 +139,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **The safer area has a lumpy edge** that follows the river on the west and south and hedges and ridges elsewhere. Drones get meaner past it.
 - **Harder means farther:** the factory is just outside the safer area, the nuclear plant is out in the reservoir.
 - **MERIDIAN stays where the story has it, under the Kessler Substation, which is now part of the power station:** the hardest place is the finale (Relight Night). *(The earlier idea of putting it in the datacenter is dropped.)*
-- **Build one red area first: the factory.** It becomes the "one great red area before the private alpha" (DS3); the datacenter and power station follow.
+- **Build one red area first: the factory.** It becomes the "one great red area before the private alpha" (DS3); the datacenter and power station follow after launch (Luke 2026-12-25).
 - **Candidates for the next monuments:** quarry, rail depot, airstrip (already on the map as small stops), to fill the gap between easy and hard.
 - **Human raiders:** same guns, rounds and damage rules as players, so the gun code is reused. The new work is their behaviour: finding a path, using cover, aiming fairly, reacting to being hit. Start with one simple type at a tent camp, then the factory. No blood: they drop their gear and go down or run.
 - **Faction places:** **Wire Jockeys** inside the safer area, west side, in shacks round a dead radio mast (starting faction, so close and friendly) · **Brownstone Logistics** at the rail depot south of the river · **the 23rd Regiment** in a walled armory in the north-east, past the quarry, on the road up from the factory. The farther two are a reason to drive.
