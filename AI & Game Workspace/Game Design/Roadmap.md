@@ -149,7 +149,7 @@ Luke wants each of these designed on its own before it is built. One session eac
 | DS12 ✓ | **Map 2: layout** | Spawn and proving yard, where the plots sit, roads, landmarks, map size, the metal supplier, drone zones, the red area; space kept for faction places (DS7) | Phase Z |
 | DS13 ✓ | **Map 3: first street in detail** *(decided 2026-12-24)* | One garage and the street outside it, prop by prop, with a list of what to model, source or skip, and a part budget for phones | Phase Z |
 | DS4 ✓ | **Progression** *(done 2026-12-24)* | What each Shop Rank unlocks ([[AI & Game Workspace/Game Design/Core Loop]] §4f) | Phase 3 |
-| DS5 | **Attachments** | More variety, real trade-offs, how each is unlocked, which are sold only at faction stores (with CO1) | Phase 3 |
+| DS5 | **Attachments** | More variety, real trade-offs, the exact list per place (most are found, not bought, Luke 2026-12-25), which are sold only at faction stores (with CO1) | Phase 3 |
 | DS6 | **Economy** | How many Rubies you find, what they buy before rank 9 and what each upgrade costs in them ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
 | DS7 | **Storyline + factions** | Each faction's story, jobs and rewards, and its place on the map with small stores, and how **Merv connects you to them** (Luke 2026-12-24) | Phase S |
 | DS8 | **Home raids** | What attacks (drones **and** human raiders, worse over time: Luke 2026-12-24), how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |

@@ -284,7 +284,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
 3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. Never the inventory.
 4. **You fight with what you built** (guns, ammo, later armor). Neighbours can jump in and help — co-op without a teleport — and get a share of the salvage.
-5. **If you win** (some Cells; *open:* the main reward, was bot parts until bots moved to after launch, 2026-12-25): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
+5. **If you win** (main reward = **attachments** and some Cells, 2026-12-25; was bot parts): **salvage** (drone parts → a material used in electrical and Relight parts), Cells, rep.
 6. **If drones get through:** hit things are **knocked offline**, not destroyed — a sparking machine you fix by hand, for free. **The real loss is Rubies:** raiders break into your safe and carry them off one at a time; shoot the thief down and you get the Ruby back ([[AI & Game Workspace/Game Design/Core Loop]] §3c, Luke 2026-12-23). Raided crates no longer lose value. **No item is ever deleted.**
 
 **Drones + raiders together (locked: the mix, and that it gets worse; the rest is a *proposal* for DS8):**

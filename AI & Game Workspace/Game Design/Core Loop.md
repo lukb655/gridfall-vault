@@ -54,7 +54,7 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | Some CELL$; *open:* the main reward (was bot parts, bots are after launch, 2026-12-25) | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); hit machines go offline and you fix them by hand for free. No item is deleted |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
@@ -171,7 +171,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 
 | Shop | Where | Sells |
 |---|---|---|
-| Black Market | Terminal | Ammo, magazines, attachments, paints |
+| Black Market | Terminal | Ammo, magazines, paints, a few basic attachments (Luke 2026-12-25) |
 | Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool. No machines you already have, no drawings you already own |
 | Hardware store (new) | Terminal | Tabs: **Storage, Electrical, Automation**. No turrets |
 | Pawn | Terminal | Buys your parts and guns |
@@ -179,8 +179,19 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Vehicle supplier | **Physical**, south-west of the rail depot | Vehicles and upgrades |
 | Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
 
-**Luke's idea (2026-12-25), details open:** stop selling most attachments, so you find them in certain areas, wrecks and so on. It pushes players into the "use it" half.
-*Proposals (Claude, not decided):* the Black Market keeps one Common basic per slot; everything better is found, Uncommon to Legendary (attachments already support rarity, the shop only sells Common); each place has its own known list; spare ones sell at Pawn or fit another gun; raiders drop them, which gives home raids their missing reward. **Only switch the shop off once there are places to find them:** today nothing in the world drops one.
+**Attachments are mostly found, not bought (Luke 2026-12-25).** It gives players a reason to go out.
+- **The shop keeps a few Common basics:** one sight, one muzzle, one grip.
+- **Each place has its own known list,** so players can go looking for something.
+- **Spare ones are still worth something:** another gun, or Pawn.
+- **Switch the shop over only when the first raider camp is in.** Today nothing in the world drops an attachment.
+
+| Where | What you find (rarities TBD) |
+|---|---|
+| Black Market | Common basics, paint, ammo, magazines |
+| Your faction | Your first two, then its own special ones at its store |
+| Wrecks | Common to Uncommon: grips and lights |
+| Raider camps and home raids | Uncommon to Rare: muzzles and sights |
+| Factory boss | Epic to Legendary, any type |
 
 *Proposals (Claude, not decided):*
 - **The rule:** a shop is physical only if going there is part of the fun: you haul something home, drive something away, or meet someone.
