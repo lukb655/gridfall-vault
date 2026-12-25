@@ -29,7 +29,7 @@ Goal: one small, plain, grey fight you want to play again. **Why now:** half the
 - [x] **FT1** S *done 2026-12-25.* — **the fight's rules**, decided with Luke: how fast you and a raider go down, healing, armor and vests. Answers: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
 - [ ] **FT2** R+V — **player health:** getting hit, health that comes back by itself, going down, back at your garage with everything. *Needs: FT1.*
 - [ ] **FT3** R+V — **one raider** that moves, takes cover and shoots back with the same rounds and damage rules as players. No blood. *Needs: FT2.*
-- [ ] **FT4** V — **one grey yard** (no armor or vests yet, *proposal:* they come right after it passes) with a few walls, about the size of a raider camp, hidden from public players until it passes. *Needs: FT3.*
+- [ ] **FT4** V — **one grey yard** (no armor or vests yet, *proposal:* they come right after it passes) with a few walls, about the size of a raider camp. *Needs: FT3.*
 - [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference?
 
 ## Phase ART — Make it look worth playing (Luke 2026-12-24; paused 2026-12-25 for Phase FIGHT, Luke's valley walk can happen any time)
@@ -61,7 +61,7 @@ Goal: a stranger sees one clip or one minute of the game and thinks "that's well
 - [ ] **ART5** V — **clean screens:** real pictures instead of RED / HOL / 2X tiles, two fonts instead of about six, shop-paper details (work orders, machine plates). *Needs: Luke picks from two looks.*
 - [ ] **Luke:** after each chunk, one 15-second clip and a new experience thumbnail. Then read the numbers below.
 
-**Instead of testers (replaces the Loop gate):** the game is already public, so strangers are the test. After ART3c, look at the Creator Hub funnel: how many build **gun 1**, how many build **gun 2** (step 12), and how long they stay. If they leave before gun 1, fix the start; if they build gun 1 and stop, fix the reason for gun 2. Good looks bring people in, they can't make them stay, so the numbers decide what comes after ART.
+**Changed 2026-12-25 (Luke): the game goes private while we build,** so there are no player numbers until launch and Luke's own playtests decide. *Old plan:* **Instead of testers (replaces the Loop gate):** the game is already public, so strangers are the test. After ART3c, look at the Creator Hub funnel: how many build **gun 1**, how many build **gun 2** (step 12), and how long they stay. If they leave before gun 1, fix the start; if they build gun 1 and stop, fix the reason for gun 2. Good looks bring people in, they can't make them stay, so the numbers decide what comes after ART.
 
 ## Phase LP — Close the loop (built; now tested by real players' numbers)
 Goal: after the first gun, a player has a reason to build a second, better one.
@@ -125,7 +125,7 @@ Your first attachments come from the faction you pick, right after gun 1 is sold
 - [ ] **FP2** R+V — **the pick:** a direct prompt that comes to you after gun 1 is sold, logos side by side, one line and the two attachments under each; saved; one press on every device. *Needs: FP1.*
 - [ ] **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2b.*
 
-## Hardware store (was "furnishings store", Luke 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
+## Hardware store: extra storage, before launch, several options (Luke 2026-12-25; was "furnishings store", 2026-12-24) — after the tutorial chunks (*timing is Claude's proposal*)
 Luke: one Terminal app with three tabs, **Storage, Electrical, Automation**. Turrets are not sold here: their prints, like the drones', come from the Printshop. FS1-FS4 build the Storage tab; the other two come with DS10, after launch (Luke 2026-12-25). Storage first, because it helps you make and sell more; pure decoration later.
 - [ ] **FS1** S — **decide with Luke:** ~~where the store is~~ (**a Terminal app for good**, Luke 2026-12-24, [[AI & Game Workspace/Game Design/Core Loop]] §4e2), the first pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - [ ] **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. *Needs: FS1.*

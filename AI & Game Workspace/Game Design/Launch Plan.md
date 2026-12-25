@@ -43,6 +43,8 @@ aliases: [One-page plan, Launch scope]
 
 Details: [[AI & Game Workspace/Game Design/Core Loop]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map · [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d · [[AI & Game Workspace/Game Design/Launch & Growth]] §5
 
+**Also settled (Luke 2026-12-25):** the game goes **private while we build** · **extra storage comes before launch,** with several options to choose from (Roadmap FS1-FS4).
+
 ## After launch
 Base building (bots, turrets, sensors, wiring, CNC) · opt-in PvP · Datacenter · nuclear plant and Relight the Valley · Summit · co-op arena · skill trees · maybe trading.
 
@@ -68,8 +70,6 @@ Each step is playable by itself and reuses the one before it. The [[AI & Game Wo
 **Never cut:** fighting and progression (Luke), the fight feeling good, "Try my gun".
 
 ## Still open
-- Is the public version closed until launch, or does it stay open?
-- Does the storage tab (extra crates, shelves) count as base building and wait too?
 - Prices, Ruby amounts and the attachment list per place (DS5, DS6).
 - The 15 missions in detail (DS7), and raids in detail (DS8).
 
