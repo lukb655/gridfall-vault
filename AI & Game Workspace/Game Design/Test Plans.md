@@ -29,6 +29,7 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 ## MAP6 — The real map and the new start (2026-12-26) — 15 minutes
 Setup: pull, then **close Studio completely** and open your copy again (once: the old builder is still in Studio's memory). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()`, wait for `[Valley] DONE ... land number 603601136`, save. A different number = old land: tell Claude.
 - [ ] Play → no red "THIS LAND IS OUT OF DATE" line and no errors in the Output.
+- [ ] `StreamingEnabled` off, graphics on Manual and full → from the metal supplier you see the hills all round and the five landmarks. The Output's `[View]` line says what limits the view.
 - [ ] New save → you start in the metal supplier's yard; Merv says to check your map.
 - [ ] Every garage stands on flat ground, with a light gravel driveway to the road and a numbered orange sign.
 - [ ] N → drag, mouse wheel, + and -; the badges stay on their places.
@@ -80,7 +81,7 @@ Setup: a copy of the place built before the three closer raider camps (2026-12-2
 **Build it (once)**
 1. PowerShell: `cd C:\Dev\gridfall` → `git pull`. Open the real place in Studio and let Script Sync load the new scripts.
 2. **File → Download a Copy** → `C:\Dev\gridfall-test\valley-test.rbxl` (made 2026-12-24), then **File → Open from File** opens it in its own window. **Never publish it over the real game.**
-3. Click **Workspace** in the Explorer. In Properties: `StreamingEnabled` on, `StreamingMinRadius` 512, `StreamingTargetRadius` 4096.
+3. Click **Workspace** in the Explorer. In Properties: `StreamingEnabled` **off** for the greybox walk (with it on, far hills never load and all you see is sky; Luke 2026-12-26).
 4. Not in Play. Open the Command Bar (View → Command Bar) and run the quick look first:
    `require(game.ServerScriptService.Server.ValleyBuilder).build(3000)`
 5. Looks right? Run the whole valley: `require(game.ServerScriptService.Server.ValleyBuilder).build()`. Leave Studio alone until Output says `[Valley] DONE`. Save the file.
