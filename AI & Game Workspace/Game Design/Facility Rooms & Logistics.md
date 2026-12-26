@@ -73,6 +73,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 ![[AI & Game Workspace/References/Map/Kessler Valley layout draft 9.png]]
 **Approved by Luke 2026-12-25, and the greybox code builds it (MAP3).** Not seen in Studio yet. Older picture: [[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|draft 8]].
 
+**Size since 2026-12-26 (Luke, after walking the greybox): 70 % of draft 9,** about 11,300 x 13,200 studs, same layout. Distances and travel times further down this page are for full size: multiply them by 0.7 (heights shrink less, by about 0.84).
+
 **What's finished at launch (Luke 2026-12-25):** the whole valley is there, but only part is finished: enough to make it good, and we keep working on it after launch.
 - **Closed at launch:** the datacenter, nuclear plant and Summit. You see them on the horizon, but the way in is blocked. Opening each one is an update.
 - *Proposal, fully finished:* garages, metal supplier, town, factory, the roads between them and 4-5 camp spots. *Small but finished:* the three faction places and the vehicle supplier.
