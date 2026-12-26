@@ -26,6 +26,19 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP5 — The redrawn valley, map draft 12 (2026-12-26) — 25 minutes
+Setup: pull, close and reopen your copy of the place, game stopped. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar: an older copy keeps the old land until you do. Wait for `[Valley] DONE`, save. The MAP4 map checks below can be done on the same walk.
+- [ ] Output has **no errors** on Play. Tell Claude the build seconds.
+- [ ] You start in front of a garage on flat ground, not inside a barn or a house.
+- [ ] Stand at the metal supplier and turn all the way round → you can see the Summit mast, fire lookout, mine headframe, striped stack, white steeple, and the canyon gap to the north.
+- [ ] Drive from each garage to the supplier → short enough? Could you find the way back without the map?
+- [ ] Follow the creek south through the rock → it looks like the water cut the gorge.
+- [ ] Look at the roads → they stay low and never climb straight over a mountain.
+- [ ] Drive onto the concrete dock → level, no step at the edge, nothing on the road. Look at the cranes and ships.
+- [ ] Drive the truck road to Brownstone's rail depot → about a minute and a half, never too steep.
+- [ ] Walk the beach from the river mouth east → wide sand, no trees or holes.
+- [ ] **What should move?** Draw on *Kessler Valley layout draft 12* again if anything is off.
+
 ## MAP4 — The smaller valley and the map (2026-12-26) — 20 minutes
 Setup: pull, close and reopen your copy of the place, game stopped. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar again: an older copy stays at full size until you do. Wait for `[Valley] DONE`, save.
 - [ ] Output has **no errors** on Play. Tell Claude the build seconds and the file size.
