@@ -26,6 +26,19 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP4 — The smaller valley and the map (2026-12-26) — 20 minutes
+Setup: pull, close and reopen your copy of the place, game stopped. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar again: an older copy stays at full size until you do. Wait for `[Valley] DONE`, save.
+- [ ] Output has **no errors** on Play. Tell Claude the build seconds and the file size.
+- [ ] At a garage → the minimap is close up with machine dots. Go about 200 studs away → it zooms out: roads, river, place names, no names on top of each other.
+- [ ] Press N → the big map opens, the orange arrow is where you stand and points the way you look. N, Backspace and Close all shut it.
+- [ ] Pick "Metal supplier" → a label with the distance leads you there; turn your back on it → an arrow at the screen's edge points the right way. Arrive → "You're there", and it's gone.
+- [ ] Click a dot on the map picture → that place is marked. Click it again → cleared.
+- [ ] Gamepad: D-pad Up opens it, stick or D-pad moves down the list, A picks, B closes.
+- [ ] Phone emulator (small phone) → tap the minimap, scroll, tap a row; nothing covers the hotbar or fire buttons.
+- [ ] Open the backpack, a machine or build mode, then press N → the map stays shut.
+- [ ] The real place (no valley) → the minimap is as before and N does nothing.
+- [ ] **The walk (speed: starter truck):** garage to supplier, supplier to town, supplier to factory. Does it still feel big? Is any trip boring? What should move?
+
 ## MAP3 — The greybox valley, draft 9 (2026-12-25) — 20 minutes
 Setup: a copy of the place built before the three closer raider camps (2026-12-25, later the same day as MAP3) is out of date. Build it again in the copy (steps in § MAP2, "Build it"), game stopped, Output open.
 - [ ] Output has **no errors** on Play.
