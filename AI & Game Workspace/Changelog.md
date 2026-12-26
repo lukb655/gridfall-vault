@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `39aade5` The map shows the real top-down picture of the valley
 - 2026-12-26 `d880093` A real top-down map you can drag, zoom and set a waypoint on, new players start at the metal supplier, garages get flat yards and marked driveways, and old land can't be built by mistake
 - 2026-12-26 `16e46fe` The valley is redrawn from Luke's map: closer garages, rocky and forested mountains, a creek gorge, landmarks, a harbor with cranes and a big beach
 - 2026-12-26 `570bbec` A working valley map: roads and places on the minimap, a full map with a place list, and a marker that leads you there

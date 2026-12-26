@@ -37,7 +37,7 @@ Setup: pull, then **close Studio completely** and open your copy again (once: th
 - [ ] Legend rows hide and show their badges.
 - [ ] Claim a garage → it becomes "Your garage" on the map.
 - [ ] Controller: left stick, RT / LT, A, X, Y (legend), B. Phone emulator: drag, pinch, tap.
-- [ ] After the six picture ids are in: roads, driveways and the harbor on the picture match what you drive on; the minimap shows the same picture.
+- [ ] The six picture pieces join up with none swapped, blank or missing: roads, driveways and the harbor on the picture match what you drive on; the minimap shows the same picture.
 
 ## MAP5 — The redrawn valley, map draft 12 (2026-12-26) — 25 minutes
 Setup: pull, close and reopen your copy of the place, game stopped. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar: an older copy keeps the old land until you do. Wait for `[Valley] DONE`, save. The MAP4 map checks below can be done on the same walk.
