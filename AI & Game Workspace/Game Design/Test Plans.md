@@ -26,6 +26,19 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP6 — The real map and the new start (2026-12-26) — 15 minutes
+Setup: pull, then **close Studio completely** and open your copy again (once: the old builder is still in Studio's memory). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()`, wait for `[Valley] DONE ... land number 603601136`, save. A different number = old land: tell Claude.
+- [ ] Play → no red "THIS LAND IS OUT OF DATE" line and no errors in the Output.
+- [ ] New save → you start in the metal supplier's yard; Merv says to check your map.
+- [ ] Every garage stands on flat ground, with a light gravel driveway to the road and a numbered orange sign.
+- [ ] N → drag, mouse wheel, + and -; the badges stay on their places.
+- [ ] Click an open garage → waypoint, arrow in the world, Merv flies to that garage once it's marked.
+- [ ] Click empty ground → waypoint there; click it again → gone.
+- [ ] Legend rows hide and show their badges.
+- [ ] Claim a garage → it becomes "Your garage" on the map.
+- [ ] Controller: left stick, RT / LT, A, X, Y (legend), B. Phone emulator: drag, pinch, tap.
+- [ ] After the six picture ids are in: roads, driveways and the harbor on the picture match what you drive on; the minimap shows the same picture.
+
 ## MAP5 — The redrawn valley, map draft 12 (2026-12-26) — 25 minutes
 Setup: pull, close and reopen your copy of the place, game stopped. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar: an older copy keeps the old land until you do. Wait for `[Valley] DONE`, save. The MAP4 map checks below can be done on the same walk.
 - [ ] Output has **no errors** on Play. Tell Claude the build seconds.
