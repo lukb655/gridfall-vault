@@ -1,0 +1,48 @@
+local Cfg = __mods.ValleyConfig
+local V = __mods.ValleyRules.new(Cfg, Cfg.SCALE)
+local function dist(a,b) return math.sqrt((a[1]-b[1])^2+(a[2]-b[2])^2) end
+print("scale", V.scale, "size", V.halfX*2, V.halfZ*2)
+-- ground
+local st=40
+local cnt,wet,steep15,steep25,steep35=0,0,0,0,0
+local c2={0,0,0,0} -- low ground inside 1/2 map around the supplier
+local sup; for _,p in V.pads do if p.name=="Metal supplier" then sup=p end end
+for x=-V.halfX,V.halfX,st do for z=-V.halfZ,V.halfZ,st do
+  local h=V.height(x,z); cnt+=1
+  if h<=Cfg.WATER then wet+=1 else
+    local s=math.deg(math.atan(math.sqrt((V.height(x+8,z)-h)^2+(V.height(x,z+8)-h)^2)/8))
+    if s>12 then steep15+=1 end if s>25 then steep25+=1 end if s>35 then steep35+=1 end
+    local d=math.sqrt((x-sup.x)^2+(z-sup.z)^2)
+    if d<1500*V.scale/0.7 then c2[1]+=1 if s>8 then c2[2]+=1 end if s>12 then c2[3]+=1 end if s>25 then c2[4]+=1 end end
+  end end end
+local dry=cnt-wet
+print(string.format("land %.0fM sq studs, water %.0f%%; of land: >12deg %.0f%%, >25deg %.0f%%, >35deg %.0f%%", dry*st*st/1e6, wet/cnt*100, steep15/dry*100, steep25/dry*100, steep35/dry*100))
+print(string.format("home bowl: >8deg %.0f%% >12deg %.0f%% >25deg %.0f%%", c2[2]/c2[1]*100,c2[3]/c2[1]*100,c2[4]/c2[1]*100))
+-- roads
+local nodes,adj={}, {}
+local tot={}
+for _,r in V.roads do if r.kindName~="rail" then
+  local len,turn,climb,rev,lastTurn,tight=0,0,0,0,0,math.huge
+  local prev
+  for i,p in r.points do
+    table.insert(nodes,{p[1],p[2],r.name,r.y[i]}); local id=#nodes; adj[id]={}
+    if prev then local d=dist(p,nodes[prev]); len+=d; climb+=math.abs(r.y[i]-r.y[i-1]); table.insert(adj[id],{prev,d}); table.insert(adj[prev],{id,d})
+      if i<#r.points then local q=r.points[i+1]; local a=r.points[i-1]
+        local t=math.atan2(q[2]-p[2],q[1]-p[1])-math.atan2(p[2]-a[2],p[1]-a[1])
+        t=(t+math.pi)%(2*math.pi)-math.pi; turn+=math.abs(t)
+        if math.abs(t)>0.05 then tight=math.min(tight,d/math.abs(t)) end
+        if math.abs(t)>0.04 then if t*lastTurn<0 then rev+=1 end lastTurn=t end
+      end end
+    prev=id end
+  if r.kindName~="drive" and r.kindName~="street" and len>600*V.scale then print(string.format("ROAD %-16s %-5s len %5.0f  bends/1000 %4.0fdeg  left-right swaps/1000 %.1f  tightest r %4.0f  up+down/1000 %3.0f", r.name,r.kindName,len,math.deg(turn)/len*1000,rev/len*1000,tight,climb/len*1000)) end
+  local k=r.kindName; tot[k]=tot[k] or {0,0}; tot[k][1]+=len; tot[k][2]+=1
+end end
+for k,v in tot do print("TOTAL",k,math.floor(v[1]),v[2]) end
+for i=1,#nodes do for j=i+1,#nodes do if nodes[i][3]~=nodes[j][3] then local d=dist(nodes[i],nodes[j]); if d<42 then table.insert(adj[i],{j,d}); table.insert(adj[j],{i,d}) end end end end
+local function near(x,z) local b,bd=1,math.huge for i,n in nodes do local d=dist(n,{x,z}) if d<bd then b,bd=i,d end end return b,bd end
+local function run(s) local D=table.create(#nodes,math.huge) local done={} D[s]=0
+  while true do local b,bd=nil,math.huge for i=1,#nodes do if not done[i] and D[i]<bd then b,bd=i,D[i] end end if not b then break end done[b]=true for _,e in adj[b] do if bd+e[2]<D[e[1]] then D[e[1]]=bd+e[2] end end end return D end
+local P={} for _,p in V.pads do table.insert(P,{p.name,p.x,p.z}) end
+local function trips(name,x,z) local s,o=near(x,z) local D=run(s) for _,p in P do if not p[1]:find("Garage") or name=="Metal supplier" then local e,o2=near(p[2],p[3]) local d=D[e]+o+o2 print(string.format("TRIP %s -> %-16s %6.0f studs  sprint %4.0fs  truck40 %4.0fs  truck70 %4.0fs",name,p[1],d,d/24,d/40,d/70)) end end end
+trips("Metal supplier",sup.x,sup.z)
+for _,p in P do if p[1]=="Factory" then trips("Factory",p[2],p[3]) end end

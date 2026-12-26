@@ -1,0 +1,7 @@
+local Cfg = __mods.ValleyConfig
+local V = __mods.ValleyRules.new(Cfg, Cfg.SCALE)
+local n,a,b,c=0,0,0,0
+for _,r in V.roads do if (r.kindName=="main" or r.kindName=="dirt") and r.name~="Summit road" then for i=2,#r.points,2 do local p,o=r.points[i],r.points[i-1] local dx,dz=p[1]-o[1],p[2]-o[2] local l=math.sqrt(dx*dx+dz*dz)
+ for _,off in {-250,-200,-150,-100,-70,70,100,150,200,250} do local x,z=p[1]-dz/l*off,p[2]+dx/l*off local h=V.height(x,z) if h>Cfg.WATER then local s=math.deg(math.atan(math.sqrt((V.height(x+8,z)-h)^2+(V.height(x,z+8)-h)^2)/8)) n+=1 if s>8 then a+=1 end if s>15 then b+=1 end if s>25 then c+=1 end end end end end end
+print(string.format("ground 70-250 studs beside roads: >8deg %.0f%%  >15deg %.0f%%  >25deg %.0f%%",a/n*100,b/n*100,c/n*100))
+for _,r in V.roads do if r.name=="River road" then for _,q in V.roads do if q.name=="Railway" then local m=1e9 for _,p in r.points do for _,s in q.points do m=math.min(m,math.sqrt((p[1]-s[1])^2+(p[2]-s[2])^2)) end end print("river road to railway, closest", m) end end end end

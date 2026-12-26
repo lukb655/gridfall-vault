@@ -1,0 +1,12 @@
+local Cfg = __mods.ValleyConfig
+local V = __mods.ValleyRules.new(Cfg, Cfg.SCALE)
+local groups={} local seen={}
+for _,b in V.blocks() do groups[b.group]=(groups[b.group] or 0)+1 if b.shape~="Deck" and b.x then table.insert(seen,{b.x,b.z,b.group}) end end
+for k,v in groups do print("GROUP",k,v) end
+for _,r in V.roads do if r.kindName=="main" or r.kindName=="dirt" then
+  local gap,worst,at,len=0,0,nil,0 local gaps={}
+  for i=2,#r.points do local p,q=r.points[i],r.points[i-1] local d=math.sqrt((p[1]-q[1])^2+(p[2]-q[2])^2) len+=d gap+=d
+    local hit=false for _,s in seen do if (s[1]-p[1])^2+(s[2]-p[2])^2<200^2 then hit=true break end end
+    if hit then if gap>worst then worst=gap end gap=0 end end
+  if gap>worst then worst=gap end
+  if len>800 then print(string.format("GAP %-16s longest stretch with nothing within 200 studs: %5.0f studs = %3.0fs at 40",r.name,worst,worst/40)) end end end

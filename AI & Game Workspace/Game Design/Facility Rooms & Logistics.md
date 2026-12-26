@@ -75,6 +75,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 
 **Size since 2026-12-26 (Luke, after walking the greybox): 70 % of draft 9,** about 11,300 x 13,200 studs, same layout. Distances and travel times further down this page are for full size: multiply them by 0.7 (heights shrink less, by about 0.84).
 
+**Being reworked (Luke 2026-12-26, third walk):** smaller, flatter, wider roads, tall mountains stay. Proposal: map draft 13, [[AI & Game Workspace/AI Research & Training/Map Design - What Makes a Map Good (2026-12)]]. Until Luke approves it, draft 12 below is what the game builds.
+
 **Redrawn (MAP5, Luke 2026-12-26): the layout is map draft 12,** [[AI & Game Workspace/References/Map/Kessler Valley layout draft 12.png|whole map]] · [[AI & Game Workspace/References/Map/Draft 12, harbor.png|harbor]]. Garages 860-1,070 studs from the metal supplier. Rocky mountains north-west, south and east of them, forest west and north-east. Water carved the valleys; fields only on flat ground inside Luke's line. Landmarks seen from the supplier: Summit mast, fire lookout, white steeple, mine headframe, striped stack. South-west: harbor with a tiny town, a concrete dock with cranes, and a truck road to Brownstone's depot. North shore of the lake: big beach. Older place and distance notes further down this page describe draft 9.
 
 **What's finished at launch (Luke 2026-12-25):** the whole valley is there, but only part is finished: enough to make it good, and we keep working on it after launch.
