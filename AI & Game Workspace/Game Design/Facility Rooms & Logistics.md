@@ -102,7 +102,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **nuclear power station** (the hardest), **farther out than everything else**. A couple more come later.
 - **Every monument has a boss, a red area and survivors.** You **rescue the survivors, and they send you stuff in the mail** afterwards (2026-12-24).
 - **Human raiders** fight you too, not only drones and robots.
-- **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
+- **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there. Inside it: § The prize terminal.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
 - **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable. **Changed 2026-12-26: see § The truck** (it comes from your faction, no breakdowns at first, and upgrades are done in the Terminal).
@@ -242,3 +242,17 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - Everyone's hands are empty in the truck for now: no shooting or carrying while you ride (VEH2 is built this way; Luke can change it).
 
 ELI5: order your truck on the computer, a big drone sets it down outside, and if you lose it you just order it again.
+
+## The prize terminal (Luke 2026-12-27)
+The Lucky Wheel in the metal supplier's yard is a plain stand-in Luke tried and loves ("incredibly fun"). When the inside of the metal supplier is finished it moves in there. Roadmap SUP1.
+
+**Decided by Luke**
+- It stands **inside the metal supplier**, as a **retro terminal in the style of a slot machine, with a screen**.
+- It **plays like the regular Terminal**: same controls and feel.
+
+**Stays as built:** one Lucky Bullet = one spin, you pick one of four wheels, every slice wins, the server decides (`WheelRules`, `WheelConfig`). Only the machine (`WheelLook`) and the screen (`WheelView`) change. Other players in the store still see it spin.
+
+**Proposals (Claude)**
+- **You load the bullet into the machine and pull a big charging handle, like racking a gun,** instead of a casino lever.
+- **The screen shows the wheel, not reels**, and there are no 7s, cherries, coins or bets: Roblox bans gambling and simulated gambling, so the slot machine style stays in the cabinet's shape, lights and sounds. Check Roblox's rules again before launch.
+- Green retro screen (the Terminal's console look), orange only on the handle and the bullet slot.
