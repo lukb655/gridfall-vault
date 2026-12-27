@@ -124,7 +124,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
-- **The beat-up truck (numbers are guesses):** **70 studs a second since 2026-12-26** (Luke: 40 was too slow) against 24 sprinting, the same uphill; better trucks about 90-130. The truck times elsewhere on this page are for 70, so they now fit the starter truck.
+- **The beat-up truck (numbers are guesses):** **60 studs a second since 2026-12-26** (Luke: 40 was too slow) against 24 sprinting, the same uphill; better trucks about 90-130. The truck times elsewhere on this page are for 70, so the starter truck takes about a sixth longer.
 - **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck. **Not in the first version (Luke 2026-12-26):** no breakdowns until driving feels good.
 - **Who does what:** parts you **machine** fix reliability (*proposal:* water pump housing, axle shaft, brake drum: each one stops one kind of breakdown). What you **buy** adds speed, cargo and looks, or a whole new vehicle.
 - **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies. **It sells new vehicles only (Luke 2026-12-26);** upgrades moved to the Terminal.
@@ -226,7 +226,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - **Customizing happens in the Terminal. New vehicles are bought at the vehicle supplier** on the map.
 - **Your first truck comes from the faction you pick,** together with its two attachments. All three are trucks in different shapes; they don't have to differ much.
 - **No breakdowns at first.** Those can come once driving feels good.
-- **70 studs a second, with a speedometer** (Luke drove it 2026-12-26: 40 was too slow; 70 is Claude's pick, to be felt). Sprinting is 24.
+- **60 studs a second, with a speedometer that shows half of it as MPH** (30 at full speed, so it looks realistic; Luke 2026-12-26, after driving it at 40). Sprinting is 24.
 - **The truck is built before the raider** (FT3).
 
 *Proposals (Claude, not decided)*
