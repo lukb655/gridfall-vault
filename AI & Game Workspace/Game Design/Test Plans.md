@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## VEH3 — call the truck from the Terminal (2026-12-26) — 15 minutes
+Setup: Studio → Play, at your garage. If your save has no rifle yet: Dev panel > "Own the grey truck". A second player for check 5.
+- [ ] Output has **no errors** on Play.
+- [ ] Terminal > **Vehicles** (green icon, second row) → one card: Grey truck, "Not out", a big CALL IT button. On a new save without a rifle: "Finish your first rifle and a truck is yours."
+- [ ] CALL IT, log out, walk outside → a big drone flies in with a grey truck on cables, lowers it onto the driveway, lets go and flies off; "Your truck is outside" shows. No blink or jump when it lets go.
+- [ ] Get in and drive → same truck as before (30 MPH on the dial, wheels turn).
+- [ ] Drive away, flip it or leave it far off, walk home, Vehicles → "Out in the valley, N studs away" and BRING IT HOME. Press it with a friend still in the truck → the friend is set down there, the truck goes, a fresh one drops at your garage.
+- [ ] Press the button again while it is coming → it is greyed out; only ever one truck.
+- [ ] Stand on the landing spot while it comes down → you end up beside the truck, not inside it.
+- [ ] Gamepad: D-pad down from Black Market reaches Vehicles, up goes back, A calls, B closes. Touch: the icon and the button are easy to tap.
+- [ ] Switch save slot or leave while the drone is in the air → drone and truck are gone. Rejoin → the truck is still yours, "Not out".
+- [ ] Buy something at the Black Market → the parcel drone and its card look the same as before.
+
+Watch for: the drone going through trees or the garage, its size next to the truck. Times and heights are guesses in `TruckConfig.drop`.
+
 ## VEH2 — the grey truck (2026-12-26) — 20 minutes
 Setup: Studio → Play, Dev panel open, a second player (or a second Studio client) for check 8. Gamepad for check 6, phone emulator for check 7.
 - [ ] Output has **no errors** on Play.

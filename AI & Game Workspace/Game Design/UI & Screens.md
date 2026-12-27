@@ -185,6 +185,7 @@ Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type):
 - **Each app has its own coloured icon tile.** Buy vs sell: a green **BUY** or blue **SELL** badge in the tile corner, and the same colour on that app's action buttons. Markets are **separate apps**, never one combined screen.
 - **Buying (Luke 2026-12-21):** keep the R14a theme and spinning 3D item previews; **LT / RT** lower / raise the quantity, **A** buys (keyboard Q / E and Enter, touch −/+ and BUY). Work orders live in Chatter, not a market.
 - **Black Market cart (Luke 2026-12-24):** A = **ADD TO CART**, X / C = **CHECKOUT** (count and total always on the button) → the cart view (change, remove, **PAY**). One payment = one delivery box. The line beside the tabs says "On the way" / "At your door". The Printshop keeps one-press BUY.
+- **Vehicles app (VEH3, 2026-12-26):** one card with your truck, where it is, and one button: CALL IT / BRING IT HOME. Paint and upgrades come here later (VEH4).
 - **No Supplier app**: metal is bought in person (R40). Today's Materials tab leaves the Terminal when R41 lands.
 - **Settings app (Terminal only — never recolours the HUD or world):** accent colour (orange / teal / blue / red), screen style (Clean or Retro green console, R31e), wallpaper, text size, CRT scanlines, notification sound, 12 / 24 h clock, arrange icons (X to move).
 - Icons are our own art (rifle silhouette, unrolled print, cash), drawn in the Phase 5 icon pass; stand-ins until then.

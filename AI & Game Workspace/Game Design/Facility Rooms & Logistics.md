@@ -218,7 +218,7 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/UI & Screens]] · [[AI & Game Workspace/Game Design/Roadmap]]
 
-# The truck (VEH1, designed with Luke 2026-12-26) — the drivable grey truck is built (VEH2, 2026-12-26); the Terminal call and the drone are not (VEH3)
+# The truck (VEH1, designed with Luke 2026-12-26) — built 2026-12-26: the drivable grey truck (VEH2), the Terminal call and the drone (VEH3)
 
 **Locked by Luke**
 - **You call it from a panel in the Terminal,** and a drone bigger than the parcel drone drops it in front of your garage. No spawners to place.
@@ -233,6 +233,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - The three faction trucks drive exactly the same, so nobody picks a faction for its speed.
 - One truck out at a time. Only the owner drives; up to three friends ride along.
 - Calling it always works: anyone still sitting in it is set down safely first. It is put away when you leave the game.
+- The drone sets off 3 seconds after you call, so you can walk outside and watch; the truck is down about 6 seconds later. If a friend's truck stands on the spot, yours lands further out.
 - It lands on the driveway, clear of the parcels and of the spot where you appear.
 - Better trucks: about 90-130 studs a second (moved up with the starter truck).
 - **One upgrade is a part you machine.** Without breakdowns, nothing you make would improve the truck, and making things is the point of the game.
