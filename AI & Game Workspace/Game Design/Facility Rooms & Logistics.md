@@ -102,7 +102,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Monuments:** a **factory** (one of the first and easiest), a giant **datacenter** (one of the hardest) and a **nuclear power station** (the hardest), **farther out than everything else**. A couple more come later.
 - **Every monument has a boss, a red area and survivors.** You **rescue the survivors, and they send you stuff in the mail** afterwards (2026-12-24).
 - **Human raiders** fight you too, not only drones and robots.
-- **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there. Inside it: § The prize terminal.
+- **Metal supplier (now Kessler Supply, § below) in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there. Inside it: § The prize terminal.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
 - **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable. **Changed 2026-12-26: see § The truck** (free for everyone since 2026-12-27, no breakdowns at first, and upgrades are done in the Terminal).
@@ -260,51 +260,63 @@ ELI5: order your truck on the computer, a big drone sets it down outside, and if
 - **Faction styles as kits:** the same truck with that faction's paint, bumper, hood and lights, instead of three separate trucks.
 - **The tutorial can be built with today's grey truck** and get the new model when it's ready.
 
-## The metal supplier (Claude's proposal 2026-12-27, waiting for Luke; nothing built)
-![[AI & Game Workspace/References/Map/Metal supplier floor plan draft 1.png]]
+## Kessler Supply (was "metal supplier"; Luke 2026-12-27, being designed, nothing built)
+![[AI & Game Workspace/References/Map/Kessler Supply floor plan draft 2.png]]
+Older picture: [[AI & Game Workspace/References/Map/Metal supplier floor plan draft 1.png|draft 1]]. Saved and code names stay "Metal supplier".
 
-**Already decided by Luke:** it is a real place in the middle of the map · stock comes in packs of 3, bundles of 6 and pallets of 12, and the last two need a vehicle · a pack sits on the ground and vanishes when it is empty · stock is put on the machines by hand · the Terminal's Materials tab goes away when this opens · the prize terminal moves inside.
+**Decided by Luke 2026-12-27**
+- The name is **Kessler Supply**.
+- **Bigger, with room for future things and shelves.**
+- **Storage is sold here,** not in a Terminal app.
+- **Materials come in three sizes** (replaces 3 / 6 / 12):
 
-**Name (open).** *Proposal: **Kessler Supply** on the sign and the map.* Not "hardware store": that is already the Terminal shop for storage. Not "general store": that sounds like food and snacks. "Metal supplier" is too narrow, because it sells wood and polymer too. Code and map ids stay "Metal supplier".
-
-**How a visit goes (about a minute)**
-1. Drive in and stop under the roof, right beside the doors.
-2. Walk in and pick a pack off a rack with your hands. The price is on the rack.
-3. Put it on the counter. Put more on if you want. One press on PAY buys all of it.
-4. Carry the packs out and set them in your truck. You see them lying there while you drive home.
-5. At your garage, set a pack on the floor and take pieces out one at a time, or hold once to put them all in your backpack.
-
-**What it sells**
-
-| On the rack | In it | Price (today's prices, TBD) |
+| Size | Pieces | How it moves |
 |---|---|---|
-| **Rifle kit** | 1 Metal Billet, 1 Round Stock, 1 Polymer, 1 Hardwood: one gun | 115 |
-| Metal Billets | 3 | 75 |
-| Round Stock | 3 | 120 |
-| Polymer | 3 | 60 |
-| Hardwood | 3 | 90 |
-| Rare metal | behind a locked cage until rank 15, so you see what you are working towards | TBD |
+| **Pack** | 3 | the small buy |
+| **Bundle** | 10 | set down on your floor, pull pieces out of it like the ammo box |
+| **Pallet** | 20 | needs a **forklift** to load and unload the truck |
 
-- The **rifle kit** is what the tutorial sends you for: one thing to grab, no way to forget the barrel.
-- **The starter truck takes 4 packs,** so one trip covers about three guns. Better trucks take more, which gives the truck upgrades and new trucks a reason.
-- **No truck?** Carry one pack in your arms.
+- **Big things are place-only: bundles, pallets, storage crates and the like never go in the inventory.** Otherwise players put everything in the backpack and the truck bed is useless.
 
-**Rules so it is never a chore**
-- A pack you paid for is saved. Leave, crash or lose the truck and it waits at your garage.
-- Only you can take your packs. An unpaid pack goes back on the rack if you walk out with it.
-- The racks never run out, and every player can use the counter at the same time.
+**Still true from before:** a real place in the middle of the map · a pack, bundle or pallet vanishes when it is empty · stock is put on the machines by hand · the Terminal's Materials tab goes when this opens · the prize terminal moves inside.
+
+**The hole that is left, and the fix (*proposal, waiting for Luke*)**
+- A backpack has 36 slots with 4 pieces in each: **144 pieces, or 48 packs.** With place-only bundles, players would just buy 48 packs instead.
+- **Fix: a backpack carries at most 12 pieces of raw material** (one pack of each kind). Finished parts, guns and rounds don't count. An old save with more keeps it and just can't add any.
+- **A bundle opens only on your own garage floor,** so nobody empties it into the backpack at the shop.
+- **Bigger is cheaper per piece,** so hauling pays (all TBD, always above what Pawn pays):
+
+| | Pack of 3 | Bundle of 10 (10 % off) | Pallet of 20 (20 % off) |
+|---|---|---|---|
+| Metal Billet | 75 | 225 | 400 |
+| Round Stock | 120 | 360 | 640 |
+| Polymer | 60 | 180 | 320 |
+| Hardwood | 90 | 270 | 480 |
+
+**Truck beds (*proposal*):** a bundle takes 1 space, a pallet or a storage crate 2. The starter truck has **2 spaces**; better trucks have more, which is a reason to buy one.
+
+**How a visit goes (*proposal*)**
+- **Small shopping:** walk in, take packs off the racks, put them on the counter, one press on PAY, out.
+- **Big shopping:** stop at the dock, pay at the post, carry the bundle in both hands (one at a time, no sprinting) and set it in your truck. Storage works the same way: look at it inside, get yours at the dock.
+- **At home:** carry it in and set it on the floor. A bundle is never a build mode job; storage is.
+- **Gun 2 in the tutorial** needs three packs: billets, round stock, and polymer or hardwood. 255 to 285 CELL$ together, so gun 1's sale covers it.
+
+**Rules so it is never a chore (*proposal*)**
+- What you paid for is saved. Leave, crash or lose the truck and it waits at your garage. Only you can take it.
+- The racks never run out, and several players can pay at the same time.
 - It is in the safer area: no raiders inside.
 
-**The place (sizes in studs)**
-- The yard is 175 x 148, as it is on the map now. The shop is 80 x 44 and about 20 high, smaller than today's plain block (94 x 61, 44 high).
-- You drive through and never have to reverse: a loading lane, a passing lane, then round the yard and out.
-- A tall sign by the road, so you find it without the map.
-- **Look:** an old steel-town hardware building: brick or ribbed steel, big sliding doors, a warm light inside. Orange only on what you can use.
-- The east side stays empty for **bundles, pallets and a crane, later.** At home you open a pallet in the truck bed, so nobody needs a forklift first.
+**Pallets come with the forklift (*open*).** The forklift starts broken in your garage and its repair was planned for after launch (2026-10-22); that repair also uses the E-Forge and Drill Press, which are parked. *Proposal:* open with packs, bundles and storage, keep the pallet yard fenced off but visible, and add pallets together with the forklift. Then the shop has its own forklift for loading and you use yours at home.
 
-**Build order:** R41a plain blocks at real size, Luke walks and drives it → R41b packs, counter, truck bed and garage; the Materials tab goes → SUP1 the prize terminal → art last.
+**The place (sizes in studs, *proposal*)**
+- **Yard 270 x 196,** about twice today's 175 x 148. It grows north and west; the road is in the way to the south-east. It needs the valley built again, and the wheel and the start spot must stay where they stand.
+- **Shop 150 x 70,** about 24 high. The west quarter stays behind closed shutters until there is something to sell there, so the shop never looks empty.
+- Drive through, never reverse: a loading lane, a passing lane, round the yard and out. A tall sign by the road.
+- **Look:** an old steel-town hardware building, brick or ribbed steel, big sliding doors, a warm light inside. Orange only on what you can use. Rare metal sits in a locked cage until rank 15.
 
-**Loop check:** it helps *make*, and gives the truck a job. The risk is a boring errand, so watch one thing in the playtest: does the second trip still feel fine?
+**Build order:** R41a plain blocks at real size, Luke walks and drives it → R41b the rules → R41c buying and hauling → storage (FS1-FS4) → SUP1 → art last.
+
+**Watch in the playtest:** does the second trip still feel fine, and do you load the truck because you want to?
 
 ## The prize terminal (Luke 2026-12-27)
 The Lucky Wheel in the metal supplier's yard is a plain stand-in Luke tried and loves ("incredibly fun"). When the inside of the metal supplier is finished it moves in there. Roadmap SUP1.

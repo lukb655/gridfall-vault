@@ -110,7 +110,7 @@ Nothing here is built yet.
 - **Where Rubies come from:** raider camps (above), red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
 - **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back with wiring, after launch** (Luke 2026-12-25).
-- **Turrets work like the drones (Luke 2026-12-24: "maybe"):** buy the print at the Printshop, make the parts, put it together. Not sold at the hardware store.
+- **Turrets work like the drones (Luke 2026-12-24: "maybe"):** buy the print at the Printshop, make the parts, put it together. Not sold at Kessler Supply.
 - **A turret holds a gun you made**, like a bot that can't walk, and could be built before the walking bot (DS9, DS10).
 - **Faction stores** sell that faction's own attachments, so the factions could be the made-up companies of CO1.
 
@@ -195,15 +195,15 @@ Each part drives one or two stats, so players learn which machine to practise fo
 - Ammo. **No second manual machine of a type** (Luke 2026-12-24: no point), so the Generator, E-Forge and Bench Mill are off sale. (The Fire-Control Module was retired 2026-12-16.)
 
 ### 4e2. Where the shops are (Luke 2026-12-24)
-**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier. **The hardware store stays on the Terminal** (no town shop). Everything you buy there or at the Black Market arrives in a box at your door: §4e3.
+**Decided by Luke:** every shop starts as a Terminal app. Only super important places become physical, like the metal supplier. **Changed 2026-12-27 (Luke): storage is sold at Kessler Supply** (the metal supplier's name), so the hardware store app is no longer needed. What you buy at the Black Market arrives in a box at your door: §4e3.
 
 | Shop | Where | Sells |
 |---|---|---|
 | Black Market | Terminal | Ammo, magazines, paints, a few basic attachments (Luke 2026-12-25) |
 | Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool, **truck upgrades** (Luke 2026-12-26) and the drive shaft's print (Luke 2026-12-27). No machines you already have, no drawings you already own |
-| Hardware store (new) | Terminal | Tabs: **Storage, Electrical, Automation**. No turrets |
+| ~~Hardware store~~ | *Dropped 2026-12-27* | Storage moved to Kessler Supply (Luke). *Claude's reading:* Electrical and Automation go there too, after launch |
 | Pawn | Terminal | Buys your parts and guns |
-| Metal supplier | **Physical**, map centre | Metal and other stock; an app tab until the map is in |
+| **Kessler Supply** (was metal supplier) | **Physical**, map centre | Materials in packs of 3, bundles of 10 and pallets of 20, and **storage**; the Materials tab stays until it opens. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply |
 | Vehicle app (new) | Terminal | Pick a vehicle, call it to your garage, paint it, see its upgrades (Luke 2026-12-26) |
 | Vehicle supplier | **Physical**, south-west of the rail depot | New vehicles (Luke 2026-12-26) |
 | Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
@@ -233,7 +233,7 @@ ELI5: small things come from the computer. You only drive somewhere when the tri
 Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolutely loved."
 
 **Wanted by Luke**
-- **Everything from the hardware store and the Black Market comes in a box** to your door, ammo and magazines too. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
+- **Everything from the Black Market comes in a box** (storage and materials are hauled from Kessler Supply since 2026-12-27) to your door, ammo and magazines too. You carry it in, open it, pull the things out by hand, break the box down and throw it away.
 - A **drone drops the box** in front of the garage door.
 - **Instant ammo = an ammo box.** You buy one, set it on the floor and draw rounds out of it. It holds a set amount; when it's empty it disappears.
 - **The Printshop stays digital.**
