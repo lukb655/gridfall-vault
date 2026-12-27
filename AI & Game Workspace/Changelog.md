@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `6ea2771` The raider is a little easier: less health and a longer pause before his first shot
 - 2026-12-26 `8e4bde6` The starter truck does 60, and its speedometer shows half of that so it looks realistic (30 MPH flat out)
 - 2026-12-26 `98ecd08` The raider has a health bar, shoots slower and misses more
 - 2026-12-26 `e412aee` The truck is much faster (70 instead of 40) and shows a speedometer

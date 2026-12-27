@@ -209,7 +209,7 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 | | |
 |---|---|
-| Raider | 100 health: 5 body hits or 3 headshots with Standard rounds, about half a second if all land |
+| Raider | 80 health: 4 body hits or 2 headshots with Standard rounds, under half a second if all land (was 100; Luke 2026-12-26) |
 | You, no armor | About 4 seconds in the open at 25 studs, 7 at 40, against one raider (Luke 2026-12-26 after fighting him; was 2-3) |
 | Health coming back | Starts after about 5 seconds without being hit |
 | Moving | Raiders miss more while you sprint or slide |
