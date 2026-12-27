@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `fcf937d` Three raider camps with random danger and loot, shown on a bubble over each camp and on the map
 - 2026-12-27 `39ad3a5` Clearing the raider yard opens a loot crate with a gun attachment, and it fills again after ten minutes
 - 2026-12-27 `fb3bf7e` Raiders go down in 3 body hits instead of 4 (still 2 headshots)
 - 2026-12-27 `7b4cc6b` Raiders' shots hurt half as much: 10 a hit and 15 on the head, so the waves can be won

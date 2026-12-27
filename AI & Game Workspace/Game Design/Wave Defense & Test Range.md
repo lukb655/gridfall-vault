@@ -244,7 +244,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - **Clearing a camp opens a loot crate** with an attachment. Built first.
 
 *Proposals (Claude, not decided)*
-- LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health).
+- LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health). *Built so in FT5 and FT6 (2026-12-27), numbers in `CampConfig`: three close camps, each level equally likely, 10 minutes to fill again.*
 - A camp rolls a new danger each time it fills up again, never while someone is there. Everyone on the server sees the same word.
 - The rarity is rolled together with the danger, so the bubble tells the truth: LOW one find, mostly Uncommon; MEDIUM one, Uncommon or Rare; HIGH two, mostly Rare (chances TBD). Which attachment you get is rolled per player; a camp fills again after a while, so nobody farms the same one.
 - **Everyone keeps 4 hotbar slots until the first base raid is built,** because that is where the vest comes from. After that a new player has 1 slot until that raid.

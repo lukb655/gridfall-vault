@@ -88,6 +88,18 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## FT6 — Three random camps (2026-12-27) — 10 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and plenty of rounds, Dev panel. The valley does **not** need a rebuild. Camp 3 stands where the grey yard was, so FT5's checks work there with the camp buttons.
+- [ ] Start → no `[Camps]` warnings in Output.
+- [ ] Dev panel, Fight tab, "Go: camp 1", then 2 and 3 → grey walls round the tents, no wall through a tent, no tree inside.
+- [ ] The bubble over the camp → "Raider camp", the danger, the loot rarity and how many. Readable from the road and on the phone emulator.
+- [ ] Map → three camps with their danger word.
+- [ ] "Camp: make HIGH" → a hit takes 20 (40 head), raiders take 4 body hits. LOW: 10 (15 head), 3 body hits.
+- [ ] Win a HIGH camp → two different attachments from one crate.
+- [ ] After a win → bubble and map say CLEARED with a clock. "Camp: fill again" → a new roll.
+- [ ] Leave mid-fight and come back → same danger and loot as before.
+- [ ] The machine bubbles in your garage look and vanish as before.
+
 ## FT5 — The loot crate (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel.
 - [ ] Fight tab, "Take me to the yard", beat the 3 waves (or "clear the waves") → the crate's lid opens, the counter points you to the crate and counts down to the raiders' return.
