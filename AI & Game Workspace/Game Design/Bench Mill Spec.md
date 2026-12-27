@@ -130,7 +130,7 @@ Same camera rules (limited, R3 reset). The difference: on the bench the **right 
 | Abandon (pause menu) | Scrapped. |
 | Player leaves the game mid-cut | Scrapped (granted before the save on leave). Stops "rage-quit to re-roll". |
 
-Scrapped = the billet is gone, **+1 Scrapped Part** (id `ScrappedPart`, Material, Common, stacks 4, sells for a little; the Recycler later turns it back into Scrap Metal). One shared item for every failed part (locked).
+Scrapped = the billet is gone, **+1 Scrapped Part** (id `ScrappedPart`, Material, Common, stacks 3 in the main backpack slots, sells for a little; the Recycler later turns it back into Scrap Metal). One shared item for every failed part (locked).
 
 ### Quality score (0–100) for a finished part
 | Part | Points | Formula |

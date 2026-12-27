@@ -280,10 +280,11 @@ Older picture: [[AI & Game Workspace/References/Map/Metal supplier floor plan dr
 
 **Still true from before:** a real place in the middle of the map · a pack, bundle or pallet vanishes when it is empty · stock is put on the machines by hand · the Terminal's Materials tab goes when this opens · the prize terminal moves inside.
 
-**The hole that is left, and the fix (*proposal, waiting for Luke*)**
-- A backpack has 36 slots with 4 pieces in each: **144 pieces, or 48 packs.** With place-only bundles, players would just buy 48 packs instead.
-- **Fix: a backpack carries at most 12 pieces of raw material** (one pack of each kind). Finished parts, guns and rounds don't count. An old save with more keeps it and just can't add any.
-- **A bundle opens only on your own garage floor,** so nobody empties it into the backpack at the shop.
+**The backpack carries 12 pieces of raw material (Luke 2026-12-27, built)**
+- It used to hold 144 (36 slots of 4), so players would have bought 48 packs instead of a bundle.
+- **4 material cells in their own column on the left, 3 pieces each, only for raw materials. The rest is 4 rows of 8 slots** for parts, guns, rounds and everything else. An old save with more keeps it and just can't add any.
+- Claude's calls: a Scrapped Part goes in the main slots, so failed parts never block your metal; two cells may hold the same material; storage crates stack materials by 3 too; the materials wheel sends its 20 pieces to your garage in a delivery box.
+- *Proposal:* **a bundle opens only on your own garage floor,** so nobody empties it into the backpack at the shop.
 - **Bigger is cheaper per piece,** so hauling pays (all TBD, always above what Pawn pays):
 
 | | Pack of 3 | Bundle of 10 (10 % off) | Pallet of 20 (20 % off) |

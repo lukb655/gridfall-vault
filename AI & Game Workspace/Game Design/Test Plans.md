@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Backpack: material cells (2026-12-27) — 6 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play.
+- [ ] Open the backpack → 4 cells on the left under MATERIALS, a thin line, then 4 rows of 8.
+- [ ] Buy 3 billets → one cell, x3. Buy one more → a second cell.
+- [ ] Fill all 4 cells and buy more → "Material slots full", nothing charged, while the main slots still take parts.
+- [ ] Your old save with more materials → nothing is lost, the backpack scrolls; you can use them up but not add any.
+- [ ] A Scrapped Part goes in the main slots.
+- [ ] Controller: left from the first column goes to the material cells, right goes back; up and down stay on their side.
+- [ ] With the storage crate open: both panels fit, stacks move both ways, left and right still cross between them.
+- [ ] Spin the materials wheel → "A drone is bringing it to your garage", a box with 20 pieces arrives.
+- [ ] Phone size: every cell is easy to tap, no text on top of other text.
+
 ## First raid, start to finish (RAID1-RAID4, 2026-12-27) — 15 minutes
 *Start here. The four lists below are for when something looks wrong.*
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight.

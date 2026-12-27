@@ -88,7 +88,7 @@ Sell gun 1 → free grey truck → metal supplier → gun 2 → first raid → t
 ### D. Kessler Supply: materials and storage, before launch (Luke 2026-12-25, moved out of the Terminal 2026-12-27)
 The metal supplier's real name. A shop you drive to, with packs of 3, bundles of 10 and storage. Bundles, pallets and storage are place-only and ride in the truck. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply. *Needs first: Luke's answers under Small choices.*
 - **R41a** V — **plain blocks at real size:** the bigger yard, the shop, the dock and the lanes; the name on the map. Luke walks and drives it. *Needs: Luke OKs floor plan draft 2.*
-- **R41b** R+C — **the rules:** packs, bundles, prices, what is place-only, how much raw material a backpack takes, truck bed spaces, saved purchases. *Needs: the backpack limit decided.*
+- **R41b** R+C — **the rules:** packs, bundles, prices, what is place-only, truck bed spaces, saved purchases. *The backpack's part is done: 4 material cells of 3 (2026-12-27).*
 - **R41c** V — **buying and hauling:** racks and counter, the dock, a bundle in your hands, on the truck and on your floor; the Terminal's Materials tab goes. If it outgrows one session: packs first, bundles second. *Needs: R41a, R41b.*
 - **FS1** S — **decide with Luke:** the first storage pieces, prices, and how much storage a garage may have. *Needs: nothing.*
 - **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. Storage pieces stop being backpack items. *Needs: FS1.*
@@ -108,7 +108,7 @@ Any time after their *Needs*, except LP2g: it waits until after Phase ART.
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
-- **Kessler Supply:** is 12 pieces of raw material the most a backpack takes? Do pallets and the forklift come after launch? Is floor plan draft 2 right? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply. TUT8 and SUP1 wait for this shop.
+- **Kessler Supply:** do pallets and the forklift come after launch? Is floor plan draft 2 right? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply. TUT8 and SUP1 wait for this shop.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.
 - **Which Shop Rank opens the factory?** *Proposal: 7* (DS14).
