@@ -73,17 +73,20 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
-## FT4 — The grey yard (2026-12-26) — 10 minutes
-Setup: Studio → Play, rifle in hand with rounds, Dev panel open.
-- [ ] Output has **no errors** on Play.
-- [ ] Dev panel, "Take me to the yard" → you stand outside the wide opening looking in; grey walls sit on the ground with no gaps under them, **no errors** in Output, a raider is inside within a second or two.
-- [ ] Down him and stay → a new one about 8 seconds later, out of your sight if a spot allows.
-- [ ] Fight from behind walls → he moves between tall walls and tents, stays in or right by the yard, never gets stuck or stands on a low wall.
-- [ ] Chest-high walls → you can shoot over them standing and hide behind them crouched.
-- [ ] Go down on purpose → you wake up in your garage; go back, the fight starts again.
-- [ ] Drive the truck in through the wide north opening → it fits.
-- [ ] Drive far away for 15 seconds, open the map, pick "Grey yard" → he is gone, the marker leads you back and a new one comes.
-- [ ] One fight with a bad rifle, one with a great one → want to go again? Could you feel the difference?
+## FT4 — The grey yard with waves (2026-12-26) — 10 minutes
+Setup: Studio → Play, rifle in hand with plenty of rounds (a full run is 12 raiders), Dev panel open.
+*First try, one raider (Luke 2026-12-26): not fun, too easy, stupid around walls. Rebuilt with waves; check the new fight:*
+- [ ] Start with the controller and **don't touch the mouse** → take the gun out: no ring in the middle, only the crosshair. Put it away and take it out again, open and close a menu: still none.
+- [ ] Dev panel, "Take me to the yard" → **no errors** in Output; "WAVE 1 OF 3" under the top bar, 3 raiders.
+- [ ] Down all three → "WAVE 1 OF 3 DOWN", about 5 seconds later 4 come, then 5, then "YARD CLEARED"; stay and it starts over after 15 seconds.
+- [ ] Hide behind a wall and wait → they come and get you, some round the side. Nobody pushes against a wall or stands still for long.
+- [ ] Watch one at a chest-high wall → he ducks out of sight, stands up, shoots over it, ducks again. Legs don't stick out or sink into the ground.
+- [ ] Two or more never stand in the same spot; no jumping on walls.
+- [ ] Stand in the open → at most two shoot at you at once. Fair, too easy or too hard?
+- [ ] Go down in wave 2 → you wake up in your garage; go back after 10 seconds: wave 1 again.
+- [ ] Dev panel, "Put a raider here", somewhere else → still works, one at a time.
+- [ ] Phone emulator → the wave counter covers no buttons.
+- [ ] Then the real question: one run with a bad rifle, one with a great one. Want to go again? Could you feel the difference?
 
 ## FT3 — One raider (2026-12-26) — 10 minutes
 Setup: Studio → Play, rifle in hand with rounds, Dev panel open. Stand outside on flat, open ground.

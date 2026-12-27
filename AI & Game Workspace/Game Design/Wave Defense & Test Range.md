@@ -213,13 +213,13 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 | You, no armor | About 4 seconds in the open at 25 studs, 7 at 40, against one raider (Luke 2026-12-26 after fighting him; was 2-3) |
 | Health coming back | Starts after about 5 seconds without being hit |
 | Moving | Raiders miss more while you sprint or slide |
-| Group | 3-5 raiders: one pins you while another comes round the side |
+| Group | 3 waves of 3, 4 and 5 raiders, a whole wave at once (Luke 2026-12-26). Some hold you from further off, every second one comes round the side; only two shoot at you at the same moment (Claude's) |
 
 *Built in FT2 (2026-12-25): your health, healing by itself, going down and coming home. If nothing else has room, what you held goes in the backpack even over its limit, so nothing is ever lost.*
 
 *Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
 
-*Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, still one raider and no armor. Numbers: `YardConfig`.*
+*Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his 80 health stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
