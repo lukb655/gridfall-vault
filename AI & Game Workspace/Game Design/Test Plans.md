@@ -16,6 +16,20 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## VEH4a — paint and two upgrades in the Terminal (2026-12-26) — 20 minutes
+Setup: Studio → Play, at your garage, with your truck owned. Check 1 needs a save with under 50 CELL$. A second player for check 8.
+- [ ] Output has **no errors** on Play.
+- [ ] Terminal > Vehicles with under 50 CELL$ → CALL IT, then PAINT and UPGRADES; what you can't afford is greyed out and upgrades say "Need N more CELL$".
+- [ ] Truck parked outside, buy Black → 50 CELL$ taken once, button says IN USE, truck turns black. Pick Grey, then Black again → no charge.
+- [ ] Buy the Engine → 1,500 taken, FITTED. Drive flat out → speedometer reads 36 MPH and the truck is never snapped back.
+- [ ] Buy Tyres → 600 taken. Fast turn → slides less.
+- [ ] CALL IT with a painted truck → the drone carries it in that colour and it lands the same.
+- [ ] Controller only: D-pad from CALL IT down to ENGINE and back, buy something → the page scrolls along, the cursor stays on the same button, B closes.
+- [ ] Phone emulator → the page scrolls, every button can be tapped.
+- [ ] Two players, then rejoin → the other player sees your colour; paint and upgrades are still there.
+
+---
+
 ## VEH3 — call the truck from the Terminal (2026-12-26) — 15 minutes
 Setup: Studio → Play, at your garage. If your save has no rifle yet: Dev panel > "Own the grey truck". A second player for check 5.
 - [ ] Output has **no errors** on Play.

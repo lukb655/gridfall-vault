@@ -34,7 +34,8 @@ Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Force
 - [x] **FT4** V *done 2026-12-26 (offline-tested; not seen in Studio yet).* — **one grey yard** (no armor or vests yet, *proposal:* they come right after it passes) with a few walls, about the size of a raider camp. *Needs: FT3.* Built: 90 x 90 studs of plain grey walls round the tents of the raider camp nearest garage 6 (about 960 studs by road; the other garages 2,100-3,200). A raider appears when you come near, the next one 8 s after he goes down, and he leaves 10 s after you do. On the map as "Grey yard"; Dev panel "Take me to the yard".
 - [ ] **Luke:** upload `gun_hit_marker.wav` from `assets/sounds` and send Claude the id (the new hit marker sound; until then the old tick plays, louder).
 - [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference? *Drive there in the truck you call from the Terminal, so you check VEH3 and the new crosshair on the same trip* ([[AI & Game Workspace/Game Design/Test Plans]]).
-- [ ] **VEH4** R+V+C — **customize in the Terminal:** paint and bought upgrades for the truck you own; *proposal:* one upgrade is a part you machine yourself. *Needs: VEH3. Prices and first upgrades: Luke's OK first.*
+- [x] **VEH4a** R+V+C *done 2026-12-26 (offline-tested, 770 tests; not seen in Studio yet).* — **paint and two upgrades in the Terminal:** in the Vehicles app, for the truck you own. Tyres 600 CELL$ (slides less), engine 1,500 (60 to 72 studs a second, 36 MPH shown). Grey is free; black, white and tan 50 each; dark red, dark blue and dark green 100 each; a colour is bought once and works on every truck you own. *Needs: VEH3.*
+- [ ] **VEH4b** R+V+C — **the upgrade you make yourself** (Luke 2026-12-26): turn a drive shaft on the Lathe and fit it to your truck; it reaches top speed faster. Made, never sold. *Needs: VEH4a.*
 - [ ] **Luke:** connect Script Sync first, THEN build the block valley in your copy of the place and walk it (steps: [[AI & Game Workspace/Game Design/Test Plans]] § MAP11). *Nothing gets art before this is ticked.* **Layout approved by Luke 2026-12-26;** this box stays open until he reports the MAP11 checklist (errors, loading time, holes).
 
 ## Up next
@@ -80,7 +81,7 @@ One Terminal app with three tabs, **Storage, Electrical, Automation**. FS1-FS4 b
 
 ### E. Smaller ones
 Any time after their *Needs*, except LP2g: it waits until after Phase ART.
-- **VEH5** V+C — **the vehicle supplier sells new trucks:** you drive there to buy one; from then on the Terminal can call it. *Needs: VEH4.*
+- **VEH5** V+C — **the vehicle supplier sells new trucks:** you drive there to buy one; from then on the Terminal can call it. *Needs: VEH4a.*
 - **LP2g** R, then V — **barrel length slider** (designed 2026-12-23, DS2): pick a length between a shortest and a longest **before** cutting the Round Stock. Longer = more accurate, more range, heavier; shorter = the opposite. Range needs damage that drops with distance, so the R half builds that, with damage set per round size and the new gap numbers; the V half is the slider, the longer or shorter bar and the barrel on the gun. Two sessions. Old barrels = the middle length. It becomes the rank 3 unlock once Shop Rank exists; until then everyone past the tutorial has it (*proposal*). Spec: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b. *Needs: LP2e.*
 - **MAP7** V — **far hills that always show:** *mostly covered by MAP11: the whole block valley always stays loaded.* Left: measure memory and frame rate on a phone, and only make a simpler far version if it needs one. *Before launch testing on phones.*
 - **PF8** V, later — **item models as icons** in the backpack and crate, and a **stat card for every item**. *Needs PF6.*
@@ -136,6 +137,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > - R16e follow-ups (2026-12-19): catwalk support legs; a standalone power-box door prompt before the roof breaks; GarageRules.doorAction vs the PlotService door handler (keep one owner check).
 > - Chip boxes shaped per machine (with W4) — the code-built ones are placeholders.
 > - Real 3D models in the Market's spinning view (code-built stand-ins today; an attachment with an imported model already shows it: Red Dot Sight, 2x Scope and 4x Scope so far, 2026-12-22).
+> - 2026-12-26 (Luke) — **more truck paint colours for Robux,** nothing built or shown yet.
 > - Handguard part with rail types (Slim / Bottom / Side / Full) and side rail spots for side lights and canted optics (R3, parked 2026-12-18).
 > - Custom-cut parts (CC4 leftovers): 3D preview of the cut shape on the stat card; orange band line on the mill reveal; part material following its Finish score; per-cell chatter marks.
 > - R30 follow-ups (2026-12-20): smoothed client-side follow for the held part; lids that flip up (hinge-axis option, today Y only); a real click / snap sound.
