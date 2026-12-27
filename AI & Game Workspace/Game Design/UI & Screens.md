@@ -78,8 +78,9 @@ PLAY / SETTINGS / UPDATES over a live background. Restyle to A+: Roadmap L7.
 Luke 2026-12-27: like Oaklands, after picking a save. The camera hangs high in front of one garage; left / right flies to the next of the six and wraps round. It starts at the free one nearest the metal supplier. "GARAGE 3 OF 6", then OPEN or whose workshop it is; an outline round it, orange when free, grey when taken. CLAIM puts you in it, BACK goes to the save list. Switching saves in the middle of a game keeps the garage you have.
 
 ## 3. Player menu — built (B2 PR #11, B4 PR #17)
-Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · SETTINGS · SHOP** (Q / E or LB / RB).
+Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · INFO · SETTINGS · SHOP** (RANK: U2, 2026-12-27) (Q / E or LB / RB).
 - **3 save slots**: Load / New / Save / Delete; big red CONFIRM on Delete only; autosave every 5 min, on machine placement and on leaving; old single save became slot 1.
+- **Back to the main opening screen (MENU1, Luke 2026-12-27):** SETTINGS has a MAIN SCREEN row in game. It asks first, saves your workshop, gives up your garage and opens the main screen; PLAY starts again from the save list. Not in the middle of a mill cut or while you are down.
 - STATS: per-workshop tallies. INFO: how-to pages. SETTINGS: master volume, menu beeps, Merv's voice, look speed, control tips. SHOP: placeholder for the Robux shop.
 - Not yet: UI scale, waves survived.
 

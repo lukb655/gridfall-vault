@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## MENU1 — Back to the main screen (2026-12-27) — 6 minutes
+*Offline-tested only.*
+- [ ] In game: menu → SETTINGS → last row MAIN SCREEN → the red box asks → confirm: fade, the main screen with the slow camera, nothing of the game on top.
+- [ ] PLAY → same save → pick another garage: your CELL$, items, machines, things on the floor and rank are all as you left them.
+- [ ] Do it twice in a row, and once with another save: no cards, rank news, gun or truck left over from the first one.
+- [ ] After coming back you walk, sprint, aim and drive as fast as before.
+- [ ] In the middle of a mill cut: it refuses and says why. The same while you are down.
+- [ ] With a gun in hand, a block in hand, or sitting in the truck: it works and nothing is lost.
+- [ ] Two players: your old garage turns OPEN for the other one.
+- [ ] Controller, keyboard and phone can all reach the row, confirm and cancel. The main screen's own SETTINGS does not have the row.
+
 ## TUT7 — Choose your garage from the air (2026-12-27) — 6 minutes
 *Offline-tested only.*
 - [ ] PLAY → new save: the camera hangs over a garage near the metal supplier. No Merv, no path on the ground, no other screens.
