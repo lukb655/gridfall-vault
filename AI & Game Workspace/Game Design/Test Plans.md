@@ -102,7 +102,7 @@ Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a comm
 - [ ] Sprint, press R / X → the rifle comes half up and reloads while you run. Start reloading, then sprint → it goes on. Firing still waits until you stop.
 - [ ] Hit a raider → two rising notes, clearly not the gun; head = higher; the last hit = four notes.
 - [ ] A raider's shots → flash at his gun; his misses spark on walls; none in your face when he hits you.
-- [ ] Camp crates → behind the attachments stand an ammo can and materials: Common 40 rounds + 1 billet, Uncommon 60 + 2, Rare 100 + polymer + wood, Epic 160 + 2 of each. Each goes into the backpack by hand.
+- [ ] Camp crates → behind the attachments stand an ammo can and materials: rolled each time (billet, round stock, polymer, wood): Common 20-60 rounds + 0-1, Uncommon 40-80 + 0-2, Rare 60-140 + 1-3, Epic 100-220 + 2-4. "Camp: fill again" a few times → not the same set. Each goes into the backpack by hand.
 
 ## The camp's crate and rarity outlines (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel. Replaces FT5's lid and "take" checks below.
