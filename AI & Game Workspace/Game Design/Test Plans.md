@@ -105,7 +105,7 @@ Setup: Studio → Play, rifle in hand with plenty of rounds (a full run is 12 ra
 - [ ] Hide behind a wall and wait → they come and get you, some round the side. Nobody pushes against a wall or stands still for long.
 - [ ] Watch one at a chest-high wall → he ducks out of sight, stands up, shoots over it, ducks again. Legs don't stick out or sink into the ground.
 - [ ] Two or more never stand in the same spot; no jumping on walls.
-- [ ] Stand in the open → at most two shoot at you at once. Fair, too easy or too hard?
+- [ ] Stand in the open → at most two shoot at you at once. A hit takes 10 health, a headshot 15 (halved 2026-12-27: Luke could not win the waves). Fair, too easy or too hard?
 - [ ] Go down in wave 2 → you wake up in your garage; go back after 10 seconds: wave 1 again.
 - [ ] Dev panel, "Put a raider here", somewhere else → still works, one at a time.
 - [ ] Phone emulator → the wave counter covers no buttons.

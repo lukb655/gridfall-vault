@@ -217,7 +217,7 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 *Built in FT2 (2026-12-25): your health, healing by itself, going down and coming home. If nothing else has room, what you held goes in the backpack even over its limit, so nothing is ever lost.*
 
-*Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
+*Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do half your damage (10, 15 on the head; Luke 2026-12-27: the waves could not be won at 20 and 40), and he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
 
 *Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his 80 health stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
 
