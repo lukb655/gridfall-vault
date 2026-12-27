@@ -78,7 +78,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 >
 > **Changed 2026-12-27 (Luke):** **the faction pick comes after the first raid on your base,** at the end of the tutorial: the factions message you and ask which one you choose. **It no longer brings a truck;** the grey starter truck is free for everyone, earlier. Faction vehicle styles come later. The steps below are the old order; the new one: [[AI & Game Workspace/Game Design/UI & Screens]] § 4c.
 
-1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → battery + solar → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
+1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → ~~battery + solar~~ *(not in the tutorial, Luke 2026-12-27)* → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
 2. Merv: a notification in the Terminal → **Chatter opens** → each faction says they've been watching you → **pick one** (sets whose storyline you follow first; locked for a while, switchable later before finishing that faction's quest line).
 3. **Package alert email** → the package (a crate at your door, R39b) with your faction's **two attachments** + **their receiver blueprint sheet** (scan it, below). The attachments go on **gun 1** — the gun you use until you build a new one or upgrade its parts.
 4. **Black Market opens** (attachments, paints, ammo, magazines) — before gun 2, so you can buy the mag for it.

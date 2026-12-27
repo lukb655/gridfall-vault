@@ -137,6 +137,8 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 8. **The first raid on your base.**
 9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck. **The tutorial ends here, once you've picked.**
 
+**No solar fix anywhere in the tutorial** (Luke 2026-12-27). The only power repair is the raid's tripped breaker: wires back in the roof power box.
+
 **If you skip the tutorial (Luke 2026-12-27):** you still get the **storage crate**, the **free grey truck** and the **faction pick**, but **no attachments** with it. The factions message you right after you skip. **Your first base raid still comes, after you build your first gun,** so you get the vest too.
 
 ELI5: make one, sell it, go shopping in your truck, make one for yourself, defend your shop with it, and then the factions notice you.
