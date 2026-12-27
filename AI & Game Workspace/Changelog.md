@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `400af15` The first raid starts by itself with Merv's 60 second warning, and winning it gives your first vest; no vest means one hotbar slot
 - 2026-12-27 `56673f7` A raid thief forces your garage door, takes your best loose thing and runs; shoot him or fetch it from down the road
 - 2026-12-27 `b6514a2` Raid drone in wave 1 trips your garage's breaker unless you shoot it down; put the wires back in the roof power box
 - 2026-12-27 `92c7a19` Raid on your own garage: 2 raiders then 3 fight you from outside, and going down starts it over (Dev panel start)

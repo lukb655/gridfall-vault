@@ -256,7 +256,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health). *Built so in FT5 and FT6 (2026-12-27), numbers in `CampConfig`: three close camps, each level equally likely, 10 minutes to fill again.*
 - A camp rolls a new danger each time it fills up again, never while someone is there. Everyone on the server sees the same word.
 - The rarity is rolled together with the danger, so the bubble tells the truth: LOW one find, MEDIUM one, HIGH two. **Lowest loot per danger (Luke 2026-12-27): LOW Common or higher, MEDIUM Uncommon or higher, HIGH Rare or higher.** Chances (TBD): LOW 25 % Common, 65 % Uncommon, 10 % Rare; MEDIUM 60 % Uncommon, 35 % Rare, 5 % Epic; HIGH 40 % Rare, 40 % Epic, **20 % Legendary (Luke 2026-12-27; no other danger can drop it)**. **A Legendary crate has ONE Legendary attachment, the other is Epic (Luke 2026-12-27),** two different drone parts of the three instead of materials, and a very small chance (5 %, TBD) of a **Lucky Bullet**. **The bullet is an item: take it to the Lucky Wheel in the metal supplier's yard (own spot on the map) and pick one of four wheels:** Camos, Attachments (one, Epic or Legendary), Materials (20 of one, or 2 of every drone part) or CELL$ (500 to 5,000). 12 equal slices each, so the wheel shows the true odds; every slice wins; numbers TBD in `WheelConfig`. Camos: Arctic 5 of 12, Crimson 3, Toxic 3, Gold 1; ones you own are skipped until you have all four; looks only, Paint slot, never sold. **A spin is never sold, for Robux or CELL$, and it is a prize wheel, not a slot machine:** Roblox bans gambling and simulated gambling. Which attachment you get is rolled per player; a camp fills again after a while, so nobody farms the same one.
-- **Everyone keeps 4 hotbar slots until the first base raid is built,** because that is where the vest comes from. After that a new player has 1 slot until that raid.
+- *Built 2026-12-27 (RAID4):* a new player has **1 hotbar slot** until the first raid, then the basic vest's **2**. Before that everyone had 4.
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and rising notes when a shot lands (2026-12-27; the steel click was too like the gun) (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
@@ -266,7 +266,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - The first grey yard (FT4) is tested without armor, then armor is added on top.
 - Heavy metal soaks up more but slows you; light material is the opposite.
 - **Vest tiers:** basic 2 slots (from the first base raid, Luke 2026-12-27), middle 3, top 4 (4 is today's hotbar). Better ones are Shop Rank unlocks.
-- **Old saves** get the basic vest, and items in slots they lose stay in the backpack.
+- **Old saves** get the basic vest, and items in slots they lose stay in the backpack. *Built 2026-12-27; they get the first raid once as well.*
 
 ELI5: your gun drops bad guys fast, you last a bit longer, and they win by ganging up on you, not by perfect aim.
 

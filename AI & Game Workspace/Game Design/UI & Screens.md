@@ -148,7 +148,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 - **Gun 2 can't be sold until the raid is over.**
 - *Decided 2026-12-27, now in [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b:* the raid starts when gun 2 is finished and loaded, with a 60 second warning; go down and the whole raid starts over.
 - **The second work order (Mk1 Receiver) waits until after the raid,** so it doesn't pull you away from gun 2.
-- **Old saves** past the tutorial keep their truck and get the faction messages without the raid.
+- **Old saves** past the tutorial keep their truck and get the faction messages and, since RAID4 (2026-12-27), the raid once too.
 
 **Has to exist first**
 - A **metal supplier you can buy from in person** (today it is a Terminal tab; R41, Phase Z).

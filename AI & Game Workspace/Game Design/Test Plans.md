@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## First raid, start to finish (RAID1-RAID4, 2026-12-27) — 15 minutes
+*Start here. The four lists below are for when something looks wrong.*
+Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight.
+- [ ] Your old save: 2 hotbar slots instead of 4, everything still in the backpack.
+- [ ] "Raid: forget raid + vest" → 1 slot. Put a second item on the hotbar → it swaps, nothing lost.
+- [ ] Rifle in hand, a billet on the floor, door shut, "Raid: real start (60 s)" at your garage → Merv's line and RAID IN counting down.
+- [ ] Open the Terminal or a machine → the number stands still, and goes on when you close it.
+- [ ] Wave 1: 2 raiders and a drone. Let the drone finish → power off; fix the three wires in the roof box.
+- [ ] Wave 2: 2 raiders and the thief at your door. Let him take something once, shoot him the next time.
+- [ ] Go down once → it all starts over, your things are back, the power is on.
+- [ ] Win → a glowing vest; walk over it → "BASIC VEST: 2 hotbar slots".
+- [ ] Main screen and load again → vest still there, no second raid.
+- [ ] Without the Dev panel, on a brand-new save: the tutorial works with 1 slot; gun 1 does not start the raid; gun 2 with rounds does.
+- [ ] Phone and controller: the card, the wires and switching items with 1 and 2 slots.
+
 ## RAID3 — The thief (2026-12-27) — 12 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
 - [ ] A billet on the floor, a second rifle in the open crate, door shut, "Raid: thief only" → an orange THIEF bangs on the door with a bar on it, the card says THIEF AT YOUR DOOR, it opens after about 10 seconds.

@@ -22,7 +22,7 @@ aliases: [Long-Term Roadmap, Task order]
 
 ## Where we are (2026-12-27)
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, Shop Rank (U2, offline-tested), the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
-**Missing for the loop:** a fight that pays you something for your next gun. The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
+**Built 2026-12-27, waiting for Luke to play it:** three raider camps with loot, and the first raid on your garage (drone, thief, first vest). The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
 
 ## Phase FIGHT — Make one fight fun: **passed 2026-12-27** (Luke 2026-12-25)
 Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Forces and Rivals** (Luke). Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § The first fight.
@@ -54,7 +54,8 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - [ ] **Luke:** play the three camps ([[AI & Game Workspace/Game Design/Test Plans]] § FT6, the new crate and the faster bullets above it). Did you put something you found on a gun, and do you want to go back for more? Is HIGH the fun kind of hard?
 - [x] **RAID2** R+V *done 2026-12-27 (offline-tested; not seen in Studio yet).* — **the drone in wave 1:** it flies to your garage and trips the circuit breaker unless you shoot it down; you put the wires back in the power box on the roof (Luke 2026-12-27). Reuses the wires from the roof solar fix. *Needs: RAID1.*
 - [x] **RAID3** R+V *done 2026-12-27 (offline-tested; not seen in Studio yet).* — **the thief:** forces the door in about 10 seconds, takes the best loose thing, runs off glowing; if he gets away it lies at a marked spot down the road. *Needs: RAID1.*
-- **RAID4** R+V+C, next — **the vest and the real start:** a raider drops your first vest (and the hotbar slots that go with it); the raid starts by itself once per save, with Merv's 60 second warning. *Needs: RAID1; the place in the tutorial comes with TUT8.*
+- [x] **RAID4** R+V+C *done 2026-12-27 (offline-tested; not seen in Studio yet).* — **the vest and the real start:** a raider drops your first vest (and the hotbar slots that go with it); the raid starts by itself once per save, with Merv's 60 second warning. *Needs: RAID1; the place in the tutorial comes with TUT8.*
+- [ ] **Luke:** play the first raid ([[AI & Game Workspace/Game Design/Test Plans]] § First raid, start to finish). Did you want to defend it with your own gun? Too hard, too easy, or do you want another one?
 - **Later in this phase, no chunks yet:** each camp's own loot list (DS5), then the shop shrinks to a few Common basics · healing items (Luke still has to say how they work and where they come from) · armor cut on the Mill (it needs a vest to wear it, and the vest comes from the first raid on your base, Phase H; the raid is RAID1-RAID4 above).
 
 ## Up next
