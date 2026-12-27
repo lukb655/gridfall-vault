@@ -247,7 +247,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - **The easy grey yard is not part of the main game.** It stays as the test place until the real camps are in.
 - **Your first vest drops from a raider in the first raid on your base.** (Replaces the proposal "free after gun 1".)
 - **Armor is a plate cut on the Mill,** no new machine. Hits wear it down, it never breaks for good, and cleaning it at the Bench restores it.
-- **Clearing a camp opens a loot crate** with an attachment. Built first.
+- **Clearing a camp unlocks a loot crate** with an attachment. Built first. It is the supply crate from home with trims in the loot's rarity colour; you lift the lid and take your own finds out by hand (Luke 2026-12-27).
 
 *Proposals (Claude, not decided)*
 - LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health). *Built so in FT5 and FT6 (2026-12-27), numbers in `CampConfig`: three close camps, each level equally likely, 10 minutes to fill again.*

@@ -92,6 +92,18 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## The camp's crate and rarity outlines (2026-12-27) — 5 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel. Replaces FT5's lid and "take" checks below.
+- [ ] "Go: camp 1", "Camp: make HIGH" → by the tents stands a steel crate like the one at your garage: orange latches, trims glowing in the colour the bubble gives. Its lid can't be opened yet.
+- [ ] Win (or "clear the waves"), rifle still out, look at the crate → "Put the rifle away first".
+- [ ] Rifle away, E / X on the lid → latches pop, lid swings up, two real attachments lie inside. Nothing goes into the backpack by itself.
+- [ ] Look at one → outline in its rarity's colour, its name and rarity on the tag.
+- [ ] Y / F → in the backpack, and the card lists it. RT / left mouse → you carry it; let go → it falls and can be picked up again.
+- [ ] Full backpack → it says so and the piece stays in the crate.
+- [ ] "Camp: fill again" → lid shut, new trim colour.
+- [ ] At home: look at a rifle and at parts in your Storage Crate, on the floor and in a delivery box → outline in their rarity's colour; things without a rarity get a white one.
+- [ ] Two players: each sees only their own finds.
+
 ## Bullets — faster and true (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds.
 - [ ] Walk sideways and shoot a wall → each streak leaves the barrel and ends where you aim, none start off to the side.
