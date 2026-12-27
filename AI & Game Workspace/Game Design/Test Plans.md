@@ -92,6 +92,17 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## Lucky Bullet and camos (2026-12-27) — 5 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight.
+- [ ] Output has **no errors** on Play.
+- [ ] "Go: camp 1", "Camp: Legendary + bullet", "Camp: clear waves", open the crate → gold trims, two attachments, a glowing golden bullet between them, an ammo can and two different drone parts. Nothing overlaps.
+- [ ] Look at the bullet → gold outline, "Lucky Bullet", the tag says it rolls for a camo.
+- [ ] Y / F on it (or carry it and stow it) → three reels spin and stop one by one on the same camo, then a rifle turns in it with its name and odds. It closes by itself. Controller, mouse and phone.
+- [ ] Backpack → the camo is there. Bench > Attach & Paint > Paint → put it on; the gun has it in your hands too, sights and grips keep their own look.
+- [ ] Dev panel > Guns > "+1 of each camo" → look at all four on the gun (Toxic's magazine glows).
+- [ ] Full backpack → the bullet stays; make room and take it → it rolls then.
+- [ ] Do it four times → four different camos.
+
 ## Kick, flash, hit sound, reload on the run, crate supplies (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a common and a legendary rifle, rounds.
 - [ ] Fire from the hip → the rifle jumps back and up and twists, the view shakes a little, fire at the muzzle lights things up.
@@ -104,7 +115,7 @@ Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a comm
 - [ ] A raider's shots → flash at his gun; his misses spark on walls; none in your face when he hits you.
 - [ ] "Camp: make HIGH" ten times → the bubble never says Common or Uncommon, and about one in five says Legendary (gold); MEDIUM never Common or Legendary.
 - [ ] Open a camp crate, by day and at night → the inside lights up and you can tell what every piece is; shut it → the light goes out.
-- [ ] Camp crates → behind the attachments stand an ammo can and materials: rolled each time (billet, round stock, polymer, wood): Common 20-60 rounds + 0-1, Uncommon 40-80 + 0-2, Rare 60-140 + 1-3, Epic 100-220 + 2-4, Legendary 160-300 + 3-4. "Camp: fill again" a few times → not the same set. Each goes into the backpack by hand.
+- [ ] Camp crates → behind the attachments stand an ammo can and materials: rolled each time (billet, round stock, polymer, wood): Common 20-60 rounds + 0-1, Uncommon 40-80 + 0-2, Rare 60-140 + 1-3, Epic 100-220 + 2-4, Legendary 160-300 + two different drone parts (Motor, Camera, Microchip), no materials. "Camp: fill again" a few times → not the same set. Each goes into the backpack by hand.
 
 ## The camp's crate and rarity outlines (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel. Replaces FT5's lid and "take" checks below.
