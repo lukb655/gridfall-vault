@@ -16,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Raiders drop rounds (2026-12-27) — 3 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
+- [ ] Put a raider down → an ammo can lies where he fell, with "N rounds" over it (1 to 20).
+- [ ] Walk over it → "+N rounds" floats up, a click, and the spare rounds on the ammo counter go up by N, also with the rifle out.
+- [ ] Shoot at a raider standing behind a can → bullets pass through it.
+- [ ] Full backpack → the can stays and says why.
+- [ ] Leave one lying → gone after 2 minutes.
+- [ ] A whole camp → do the drops roughly pay back what you shoot? Too much or too little?
+
 ## MENU1 — Back to the main screen (2026-12-27) — 6 minutes
 *Offline-tested only.*
 - [ ] In game: menu → SETTINGS → last row MAIN SCREEN → the red box asks → confirm: fade, the main screen with the slow camera, nothing of the game on top.

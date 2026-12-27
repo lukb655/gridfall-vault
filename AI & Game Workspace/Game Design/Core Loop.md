@@ -81,6 +81,8 @@ ELI5: guns now have a use. Raids come to you and give robot parts. Red areas are
 ## 3c. Rubies, the safe, wiring and faction places (designed with Luke 2026-12-23)
 Nothing here is built yet.
 
+**⏸ Rubies and the safe are parked (Luke 2026-12-27).** Nothing below about them gets built until he picks them up again; the first home raid is designed without them.
+
 **Rubies — locked by Luke**
 - A **rare second currency**, not used often but very important: **finding and protecting Rubies is the main goal.** Raiders want them to make more of their AI.
 - **They live in your safe.** Raiders also take **things on the ground and from open crates** (Luke 2026-12-25; was: Rubies are the only thing they steal). CELL$ stay as they are: no pocket limit, never stolen. (The 5,000 limit idea is dropped.)

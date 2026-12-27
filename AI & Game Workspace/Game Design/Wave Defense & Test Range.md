@@ -227,6 +227,8 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 *Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his health (80 then, 60 since 2026-12-27) stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
 
+*Raiders drop rounds (Luke 2026-12-27): 1 to 20, every number as likely, in an ammo can where he fell. Walk over it and they are in your backpack; the first player there gets them; it lies there 2 minutes. Numbers: `RaiderConfig.drop`.*
+
 ### Raid difficulty (Luke 2026-12-27)
 Luke played two versions of the yard. The easy one is a good first raid that keeps players hooked; the hard one could not be won yet, but was **really fun as a reason to keep building better guns**. A Legendary rifle and attachments already make a clear difference. These are the two ends of the scale:
 

@@ -304,6 +304,8 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 ## 6b. Plot raids (Locked: drones **and human raiders** attack your plot together, and it gets worse over time — Luke 2026-12-24)
 Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger, harder mode with better rewards; **raids** are the frequent, small fights at home.
 
+**⏸ Rubies and the safe are parked (Luke 2026-12-27),** so read every Ruby below as "later". The first raid is being designed without them (DS8).
+
 **How a raid works (*proposal*):**
 1. **Warning first.** Merv chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
