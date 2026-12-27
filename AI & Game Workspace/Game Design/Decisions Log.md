@@ -21,7 +21,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - 2026-12-18 R1 follow-up (Luke): the Terminal stays a walk-up station for buying; its screens get easier (chat 4). Power stays: broken roof solar panels are fixed with a 20–40 s hands-on minigame at the start, then the power breaks after the first own gun is fired and must be fixed again before cutting your own stock and grip. Generator remains a later upgrade.
 
 ## Combat
-- **Raiders hit softer than you do** (Luke 2026-12-27): 10 a hit, 15 on the head, against your 20 and 40. Replaces "same damage as players"; he could not win the three waves.
+- **Raiders hit softer than you do** (Luke 2026-12-27): 10 a hit, 15 on the head, against your 20 and 40. Replaces "same damage as players"; he could not win the three waves. **They go down in 3 body hits or 2 headshots** (60 health; Luke 2026-12-27, was 80).
 - **PvP only when both players opt in** (2026-10-22; was No PvP), **and only after launch** (2026-12-25): a Settings toggle; both must have it on; a PvP marker with their level shows above their head; a **combat timer** blocks switching it off right after dealing or taking damage. Otherwise bullets pass through other players.
 - **Shoot anywhere you have ammo** (2026-10-22): the map has bottles, signs, targets, drones and more to shoot; a **firing range room** comes with the rooms expansion (replaces the test lane at the workshop).
 - **Score** = hits on targets, with **multipliers for consecutive hits and criticals** (2026-10-22). It no longer feeds a personal level: progression is **Shop Rank** (2026-11-11, see Core loop).

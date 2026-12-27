@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `fb3bf7e` Raiders go down in 3 body hits instead of 4 (still 2 headshots)
 - 2026-12-27 `7b4cc6b` Raiders' shots hurt half as much: 10 a hit and 15 on the head, so the waves can be won
 - 2026-12-26 `28b4791` Turn a drive shaft on the Lathe and fit it to your truck so it picks up speed faster
 - 2026-12-26 `9bbdd01` Dev panel has tabs, works on a controller (View opens it) and can give you a Common or a Legendary Mk1 Rifle

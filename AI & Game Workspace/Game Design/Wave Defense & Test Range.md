@@ -209,7 +209,7 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 | | |
 |---|---|
-| Raider | 80 health: 4 body hits or 2 headshots with Standard rounds, under half a second if all land (was 100; Luke 2026-12-26) |
+| Raider | 60 health: 3 body hits or 2 headshots with Standard rounds, under half a second if all land (was 100, then 80; Luke 2026-12-27) |
 | You, no armor | About 4 seconds in the open at 25 studs, 7 at 40, against one raider (Luke 2026-12-26 after fighting him; was 2-3) |
 | Health coming back | Starts after about 5 seconds without being hit |
 | Moving | Raiders miss more while you sprint or slide |
@@ -219,7 +219,7 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 *Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do half your damage (10, 15 on the head; Luke 2026-12-27: the waves could not be won at 20 and 40), and he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
 
-*Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his 80 health stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
+*Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his health (80 then, 60 since 2026-12-27) stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
