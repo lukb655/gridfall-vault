@@ -40,6 +40,7 @@ Setup: pull, then **close Studio completely** and open your copy again. **Wait u
 - [ ] Jump in the river → you swim, and you can get out on both sides.
 - [ ] Summit road → walkable to the top (parts of it stand high above the ground, like a bridge).
 - [ ] Two players → two different garages.
+- [ ] N → the map shows the new picture; the six pieces join up with none swapped or blank.
 Known: the fire lookout, the mine tower and the big ridge's top can't be reached on foot; the cliffs are walls.
 
 ## MAP10 — Square map and a bigger you (2026-12-26) — 5 minutes
