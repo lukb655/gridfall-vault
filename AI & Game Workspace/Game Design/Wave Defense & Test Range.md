@@ -219,6 +219,8 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 *Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
 
+*Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down).*
+
 *Proposals (Claude, not decided)*
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
 - **Healing items work during a fight, the free healing only after it.** So an item buys you a second chance, and nobody has to carry one.

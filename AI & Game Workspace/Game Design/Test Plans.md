@@ -49,6 +49,9 @@ Setup: Studio → Play, rifle in hand with rounds, Dev panel open. Stand outside
 - [ ] Red health bar over his head → shrinks with each hit, hidden behind walls, gone when he falls.
 - [ ] Stand still → a short pause, then slower bursts of 2-3 with a crack and streaks; you last about 4 s at 25 studs, about 7 s at 40. Still scary, no longer unfair?
 - [ ] Shoot him: 4 body hits or 2 headshots → he falls over and fades, no blood.
+- [ ] Shoot his arms, legs and boots, standing and while he walks → every hit shows the X, clicks and shortens his bar.
+- [ ] From the hip: four lines round the dot; hold the trigger → they spread, let go → they close. Aim or sprint → they fade out. Bullets land inside them.
+- [ ] Hit marker: white X = body, orange = head, bigger red = down; loud enough over the gun; nothing for a wall. Also through a scope, and on the drone (no red X there).
 - [ ] Place him near walls or crates → he ducks behind, steps out to shoot, moves after you hit him; walls stop his bullets.
 - [ ] Sprint or slide across him → he hits you clearly less.
 - [ ] Press the button again → still only one raider.

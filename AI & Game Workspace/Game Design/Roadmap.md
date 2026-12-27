@@ -32,6 +32,7 @@ Goal: one small, plain, grey fight you want to play again. **Why now:** half the
 - [x] **VEH2** R+V *done 2026-12-26, Luke drove it: works.* — **one plain grey truck you can drive** (Luke 2026-12-26: the truck comes before the raider): a driver and three riders, 60 studs a second with a speedometer (was 40: too slow, Luke), on gamepad, keyboard and touch. A Dev panel button puts it down for now. *Needs: nothing.*
 - [ ] **VEH3** R+V — **call it from the Terminal:** a vehicle app with your truck in it, a big drone drops it in front of your garage, calling again brings it home, saved. Until the faction pick is built, everyone who has finished gun 1 has the grey truck. *Needs: VEH2.*
 - [x] **FT3** R+V *done 2026-12-26 (Luke fought him in Studio: works; then tuned easier, new numbers not played yet).* — **one raider** that moves, takes cover and shoots back with the same rounds and damage rules as players. No blood. *Needs: FT2.* *Built beside VEH2 (Luke 2026-12-26; was after VEH2 and VEH3).* Built: grey blocks, Dev panel "Put a raider here" only, until FT4 gives it a yard.
+- [ ] **Luke:** upload `gun_hit_marker.wav` from `assets/sounds` and send Claude the id (the new hit marker sound; until then the old tick plays, louder).
 - [ ] **FT4** V — **one grey yard** (no armor or vests yet, *proposal:* they come right after it passes) with a few walls, about the size of a raider camp. *Needs: FT3.*
 - [ ] **Luke:** play the yard with a bad rifle and a great one. Want to go again? Could you feel the difference?
 
