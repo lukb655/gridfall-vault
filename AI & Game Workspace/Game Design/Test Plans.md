@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RAID1 — Raiders at your garage (2026-12-27) — 8 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
+- [ ] "Raid: start" in your garage → the card says RAID ON YOUR GARAGE, wave 1 of 2, and 2 raiders come from in front of the door.
+- [ ] Leave the door open → they shoot from outside and never walk in.
+- [ ] Put both down → about 5 seconds later 3 more.
+- [ ] Go down in wave 2 → they vanish, you wake at home, and about 8 seconds later it is wave 1 again.
+- [ ] Drive more than 250 studs away → they leave. Come back → wave 1 again.
+- [ ] Beat all five → RAID BEATEN for a few seconds.
+- [ ] "Raid: stop", or back to the main screen in the middle → raiders and card gone.
+- [ ] Try two other garages → raiders stand on open ground, no "[HomeRaid] no open ground" in Output.
+
 ## Raiders drop rounds (2026-12-27) — 3 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
 - [ ] Put a raider down → an ammo can lies where he fell, with "N rounds" over it (1 to 20).
