@@ -24,7 +24,7 @@ aliases: [Long-Term Roadmap, Task order]
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
 **Missing for the loop:** a fight that pays you something for your next gun, and Shop Rank to save up for. The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
 
-## Phase FIGHT — Make one fight fun ← **now** (Luke 2026-12-25)
+## Phase FIGHT — Make one fight fun: **passed 2026-12-27** (Luke 2026-12-25)
 Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Forces and Rivals** (Luke). Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § The first fight.
 
 **Passes if** Luke wants to go again, and a great rifle clearly feels better than a bad one.
@@ -38,18 +38,17 @@ Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Force
 - [x] **VEH4b** R+V+C *done 2026-12-26 (offline-tested, 784 tests; not seen in Studio yet).* — **the upgrade you make yourself** (Luke 2026-12-26): turn a drive shaft on the Lathe (drawing T-09, under Truck) and fit it on your truck's page in the Vehicles app; 30 MPH in about 1.4 s instead of 2.1. Made, never sold. *Needs: VEH4a.*
 - [ ] **Luke:** connect Script Sync first, THEN build the block valley in your copy of the place and walk it (steps: [[AI & Game Workspace/Game Design/Test Plans]] § MAP11). *Nothing gets art before this is ticked.* **Layout approved by Luke 2026-12-26;** this box stays open until he reports the MAP11 checklist (errors, loading time, holes).
 
+## Phase CAMP — The first raider camp ← **now** (Luke picked it over looks, 2026-12-27)
+Goal: go out with your gun, win something you can use on your next gun. Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Raid difficulty.
+
+**Passes if** Luke puts something he found on a gun and wants to go back for more.
+
+- [ ] **FT5** R+V — **the loot crate:** clear the last wave and a crate opens with an attachment, rolled per player by the server, saved, and fitted at the Bench like a bought one. It fills again after a while, never by leaving and coming back. Works for any raider place and takes the danger as a setting; tried out in the grey yard. *Needs: FT4.*
+- [ ] **FT6** R+V+C — **camps with danger:** the three close camps get walls and raiders, one LOW, one MEDIUM, one HIGH, with the word on screen as you come close and on the map. Harder numbers and better loot for each step. The grey yard leaves the main game and stays a Dev panel test place. *Needs: FT5.*
+- **Later in this phase, no chunks yet:** each camp's own loot list (DS5), then the shop shrinks to a few Common basics · healing items (Luke still has to say how they work and where they come from) · armor cut on the Mill (it needs a vest to wear it, and the vest comes from the first raid on your base, Phase H; Claude's proposal: build that first base raid right after FT6).
+
 ## Up next
 Plain lines, no boxes yet. *The order of the groups is Claude's proposal,* except what Luke decided: the fight comes before looks.
-
-> [!question] Luke picks after the yard: raider camp first, or looks first?
-> *Claude's pick: the raider camp.* Looks were first because testers were hard to find, but the game is private now, and the camp gives you something to win.
-
-### A. The first raider camp (Launch Plan step 2)
-Goal: go out with your gun, win something you can use on your next gun. Gets its chunks when it becomes "now". Decided with Luke 2026-12-25, [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § The first fight:
-- **Healing items, armor and vests.** First a short design session: Luke says yes or no to the proposals there (armor cut on the Mill, vest tiers with 2 / 3 / 4 slots, the basic vest free after gun 1).
-- **A group of 3-5 raiders** in one of the three close camps: one pins you while another comes round the side.
-- **An easy and a hard camp** (Luke 2026-12-27): today's yard is the easy starter; the hard one uses the saved first numbers and is the reason to build a better gun ([[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Raid difficulty). Better loot there; what opens it is open.
-- **Attachments you find there,** with the camp's own list (DS5). The shop shrinks to a few Common basics only when this is in.
 
 ### B. Phase ART — Make it look worth playing (Luke 2026-12-24; paused 2026-12-25 for the fight)
 Goal: a stranger sees one minute of the game and thinks "that's well made". People like the idea but say what matters is **how well it's built and that it isn't sloppy**.
@@ -114,7 +113,7 @@ Each of these is designed on its own before it is built. One session each, answe
 | **Z World** | *Already built: the block valley, day and night, a drone, health, one raider, the starter truck.* Left: metal supplier and vehicle supplier you drive to, more raider camps, drone zones (further out = harder and better loot), armored enemies with weak points, the **long-range rifle with Heavy rounds** (its place here is a *proposal*), and **one red area, the factory, with a boss, Rubies and special parts: go down there and you drop everything you carry** (Luke 2026-12-23), **that you can raid again and again on a timer** (Luke 2026-12-26, DS14) | "Did you want a better gun to go further out?" |
 | **3 Give CELL$ a job** | Shop Rank: **20 ranks in about 20 hours, everything you do earns it** (Luke 2026-12-25, [[AI & Game Workspace/Game Design/Core Loop]] §4f), upgrade chips back, scatter gun and pistol, order tiers, Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
 | **S Story + screens** | **The 15 launch missions** (Luke 2026-12-25), Merv in your faction's colours, power beat, cleaning jobs, backpack screens, Terminal settings | "Did you know what to do next without asking?" |
-| **H Home raids** | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story; **the safe and Rubies**; each raider takes one thing and a thief who gets away brings it to a camp where you can get it back (Luke 2026-12-25). Design first: DS8 | "Did you want to defend it with your own gun?" |
+| **H Home raids** | Raids on your garage, starting after the first finished faction job and getting harder with Shop Rank and story, from the easy numbers to the hard ones (Luke 2026-12-27); **a raider in the first one drops your first vest**; **the safe and Rubies**; each raider takes one thing and a thief who gets away brings it to a camp where you can get it back (Luke 2026-12-25). Design first: DS8 | "Did you want to defend it with your own gun?" |
 | **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, **crews of up to 4 and "Try my gun"** ([[AI & Game Workspace/Game Design/Core Loop]] §3d, Luke 2026-12-25) | Can a new player finish Act 1 alone? |
 | **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
 | **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, a Robux shop with looks and comfort only, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |

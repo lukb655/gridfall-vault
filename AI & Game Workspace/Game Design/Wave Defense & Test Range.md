@@ -221,10 +221,10 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 
 *Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, no armor. Luke's first try with one raider: not fun, too easy, stupid around walls. Rebuilt the same day with 3 waves and smarter raiders: 5 s between waves, all over again 15 s after the last. His aim and his health (80 then, 60 since 2026-12-27) stayed the same, because he was called too accurate before; more raiders and better moves make it harder. Numbers: `YardConfig`, `RaiderConfig`.*
 
-### Raid difficulty: easy and hard (Luke 2026-12-27)
-The yard as it is now is the **easy starter raid**, to keep new players hooked. The version before it was too hard to win, but Luke found it **really fun as a reason to keep building better guns**, so it comes back as a **harder raid**. A Legendary rifle and attachments already make a clear difference (Luke, after playing). Both versions were played on the same walls and waves:
+### Raid difficulty (Luke 2026-12-27)
+Luke played two versions of the yard. The easy one is a good first raid that keeps players hooked; the hard one could not be won yet, but was **really fun as a reason to keep building better guns**. A Legendary rifle and attachments already make a clear difference. These are the two ends of the scale:
 
-| | Easy (now) | Hard (played 2026-12-26, saved for later) |
+| | Easy end | Hard end (played 2026-12-26) |
 |---|---|---|
 | Raider's hit on you | 10, 15 on the head | **20, 40 on the head** |
 | Raider's health | 60: 3 body hits or 2 headshots | **80: 4 body hits or 2 headshots** |
@@ -233,7 +233,21 @@ The yard as it is now is the **easy starter raid**, to keep new players hooked. 
 | First shot after seeing you | 0.7 s | 0.7 s |
 | Spread / burst / pause | 8 degrees / 2-3 shots / 0.9-1.4 s | the same |
 
-The complete hard settings are in the game's git history at commit `24a84f7` (`RaiderConfig`, `YardConfig`). To build it: a difficulty per camp that sets those two rows, no new code for how they fight. *Not decided:* which camp is the hard one, what opens it, and its better loot (it should pay more, or nobody leaves the easy one).
+The complete hard settings are in the game's git history at commit `24a84f7` (`RaiderConfig`, `YardConfig`).
+
+**Locked by Luke (2026-12-27)**
+- **Raids on your base** start at the easy end and climb with **Shop Rank** to the hard end.
+- **Raider camps** follow your Shop Rank and have a danger you see as you come close: **LOW, MEDIUM or HIGH. Each step up means more and better loot.**
+- **The easy grey yard is not part of the main game.** It stays as the test place until the real camps are in.
+- **Your first vest drops from a raider in the first raid on your base.** (Replaces the proposal "free after gun 1".)
+- **Armor is a plate cut on the Mill,** no new machine. Hits wear it down, it never breaks for good, and cleaning it at the Bench restores it.
+- **Clearing a camp opens a loot crate** with an attachment. Built first.
+
+*Proposals (Claude, not decided)*
+- LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health).
+- Each camp keeps its own danger, so friends of different ranks see the same word. Shop Rank decides which camps your map points you to, and moves the numbers a little inside that danger. Until Shop Rank is built, only the danger counts.
+- Loot (rarities TBD): LOW one find, mostly Uncommon; MEDIUM one, Uncommon or Rare; HIGH two, mostly Rare. Rolled per player; a crate fills again after a while, so nobody farms the same camp.
+- **Everyone keeps 4 hotbar slots until the first base raid is built,** because that is where the vest comes from. After that a new player has 1 slot until that raid.
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
@@ -241,9 +255,8 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
 - **Healing items work during a fight, the free healing only after it.** So an item buys you a second chance, and nobody has to carry one.
 - The first grey yard (FT4) is tested without armor, then armor is added on top.
-- Armor is a plate cut on the Mill (no new machine). Hits wear it down, it never breaks for good, and cleaning brings it back.
 - Heavy metal soaks up more but slows you; light material is the opposite.
-- **Vest tiers:** basic 2 slots, middle 3, top 4 (4 is today's hotbar). The basic one comes early and free, right after gun 1, so nobody is stuck choosing between a gun and a healing item. Better ones are Shop Rank unlocks.
+- **Vest tiers:** basic 2 slots (from the first base raid, Luke 2026-12-27), middle 3, top 4 (4 is today's hotbar). Better ones are Shop Rank unlocks.
 - **Old saves** get the basic vest, and items in slots they lose stay in the backpack.
 
 ELI5: your gun drops bad guys fast, you last a bit longer, and they win by ganging up on you, not by perfect aim.
