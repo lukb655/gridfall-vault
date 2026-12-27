@@ -233,16 +233,21 @@ ELI5: your gun drops bad guys fast, you last a bit longer, and they win by gangi
 **Locked by Luke: the area**
 - **Every monument gets a red area with a boss and survivors** (2026-12-24): factory first and easiest, datacenter among the hardest, power station hardest. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map.
 - **One great red area before the private alpha**: one place, one boss, all four abilities. More come later.
-- **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back (the area is open to everyone; the sign says which Shop Rank it is meant for, about 11 of 20); past it the red vignette stays on and the rules apply.
+- **Entering:** a warning strip with signs and a pulsing red edge, where you can still turn back (the inside opens with Shop Rank, see the yard and the factory below); past it the red vignette stays on and the rules apply.
 - **Guards:** tougher armored robots patrol it, and a **big boss robot** guards the best loot. The boss comes back after a while.
 - **Rubies:** the boss **always drops one**; a few more are hidden around the area.
+
+**Locked by Luke: the yard and the factory (2026-12-26)**
+- **The outer yard is open to everyone.** Only drones and robots there, and maybe a few common crates.
+- **The factory itself unlocks with Shop Rank.** That is where the boss, the best loot and the first big win are.
+- *Proposals (Claude, for DS14):* it opens at rank 7, with the 3-slot vest · the locked gate shows the rank you need · the yard has normal rules, and the red rules (you drop everything) start at the factory's doors · faction mission 5 needs the same rank, so the story and the first win happen together.
 
 **Locked by Luke: raid it again and again (2026-12-26)**
 - **A red area can be raided over and over.** The factory is the easiest, so players do it first; you can see it from the garages, as something to aim for early.
 - **The first time is special:** a big moment in the story, with the best loot value.
 - **After that it still pays well.** A **timer** runs, then **everything comes back**: lockboxes, crates and chests with their loot, and the enemies.
 - *Proposals (Claude, for DS14):* the first win is saved per player and never comes back, so a friend's win doesn't use up yours · loot is rolled per player, like crates ([[AI & Game Workspace/Game Design/Core Loop]] §4g) · the timer starts when the boss falls and shows on the map and at the gate · nothing refills while someone is inside or close by · survivors are only rescued the first time.
-- **Open:** how long the timer is (the boss's 15 minutes below is only a guess), what the first win gives, how much less later wins pay, and whether you can win the factory before faction mission 5 sends you there.
+- **Open:** how long the timer is (the boss's 15 minutes below is only a guess), what the first win gives, how much less later wins pay, which rank opens the factory, and what happens if you have the rank but not mission 5 yet.
 
 **Locked by Luke: going down**
 - Everything you carry drops where you fell. You have **10 minutes and one try** to fetch it, with a timer and a map marker.

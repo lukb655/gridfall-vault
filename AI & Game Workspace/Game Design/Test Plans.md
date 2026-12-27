@@ -26,8 +26,16 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP10 — Square map and a bigger you (2026-12-26) — 5 minutes
+Setup: the MAP9 build below, with land number 804593509.
+- [ ] N → a square map with the buttons and legend beside it. Zoom all the way out → you can still drag it left, right, up and down.
+- [ ] Walk to a garage driveway → the marker stands on the same driveway on the big map and the minimap.
+- [ ] Turn round → the nose and the light beam point the way you look, on both maps. Big enough?
+- [ ] Controller: left stick reaches every corner at every zoom; Y picks legend rows, B comes back.
+- [ ] Phone emulator, lying down and upright → the whole panel fits, the legend scrolls.
+
 ## MAP9 — The smaller valley, map draft 13 (2026-12-26) — 20 minutes
-Setup: pull, then **close Studio completely** and open your copy again. The map pictures are already in. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
+Setup: pull, then **close Studio completely** and open your copy again. **Wait until Script Sync is connected** (if it asks about a conflict, keep the files on disk), or you build the old land again. The map pictures are already in. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
 - [ ] Output has **no errors** on Play.
 - [ ] Play → no errors and no "OUT OF DATE" line.
 - [ ] Stand at the metal supplier and turn round → the landmarks still show, and it feels like one flat valley with mountains as walls.

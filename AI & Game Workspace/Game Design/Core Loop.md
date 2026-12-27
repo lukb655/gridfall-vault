@@ -273,7 +273,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 
 *Luke said yes to 20 ranks with this table on 2026-12-25; swapping single rows stays easy until Shop Rank is built.*
 
-- **The red death area is open to everyone.** Its warning sign says which rank it is meant for (*proposal:* about 11; was 6 of 10).
+- **Shop Rank unlocks the factory (Luke 2026-12-26; was: open to everyone, with a sign).** Its **outer yard is open to everyone from the start:** only drones and robots, and maybe a few common crates. *Proposal:* the factory opens at **rank 7**, together with the 3-slot vest (the sign said about 11 before). Details: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas.
 - **Raids get harder with rank, and every step also gives better raid loot.** The game says so when you rank up.
 - **Skill trees wait until after launch.**
 

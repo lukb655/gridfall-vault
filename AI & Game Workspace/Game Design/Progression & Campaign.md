@@ -104,6 +104,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 | 5 | Take the factory and beat the boss | Everything at once |
 
 - **The ending:** the factory's lights come back on and MERIDIAN notices you. Far away, the nuclear plant flickers.
+- **The factory opens with Shop Rank (Luke 2026-12-26);** its yard is open to everyone. How that fits mission 5 is decided in DS14.
 - **You pick one faction first** and can play the other two afterwards.
 - **Merv stays the same drone, but his colours change** to your faction's (Luke 2026-12-25).
 
