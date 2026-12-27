@@ -26,6 +26,16 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## FT3 — One raider (2026-12-26) — 10 minutes
+Setup: Studio → Play, rifle in hand with rounds, Dev panel open. Stand outside on flat, open ground.
+- [ ] Dev panel, "Put a raider here" → one grey block man about 40 studs ahead, feet on the ground, **no errors** in Output.
+- [ ] Stand still → a short pause, then bursts with a crack and streaks; you go down in about 2-3 s.
+- [ ] Shoot him: 5 body hits or 3 headshots → he falls over and fades, no blood.
+- [ ] Place him near walls or crates → he ducks behind, steps out to shoot, moves after you hit him; walls stop his bullets.
+- [ ] Sprint or slide across him → he hits you clearly less.
+- [ ] Press the button again → still only one raider.
+- [ ] Watch his feet and walking: sinking, floating, sliding or stuck on a step → tell Claude where.
+
 ## MAP11 + TUT6 — The block valley and the new start (2026-12-26) — 20 minutes
 Setup: pull, then **close Studio completely** and open your copy again. **Wait until Script Sync is connected** (if it asks about a conflict, keep the files on disk). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 84439879`, turn **Workspace > StreamingEnabled ON**, save. A different number = old land: tell Claude.
 - [ ] Output has **no errors**, on the build and on Play, and no "OUT OF DATE" line.

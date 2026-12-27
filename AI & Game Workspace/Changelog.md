@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `d17299c` A first raider that moves, takes cover and shoots back, placed from the Dev panel
 - 2026-12-26 `10d9d32` Folding and slapping a delivery box flat now plays our own cardboard sounds
 - 2026-12-26 `0fad82d` The maps show the new top-down pictures of the block valley
 - 2026-12-26 `95557ff` The valley is built from simple flat blocks like Oaklands instead of terrain, and picking a save slot puts you straight in your own garage
