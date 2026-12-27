@@ -102,8 +102,9 @@ Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a comm
 - [ ] Sprint, press R / X → the rifle comes half up and reloads while you run. Start reloading, then sprint → it goes on. Firing still waits until you stop.
 - [ ] Hit a raider → two rising notes, clearly not the gun; head = higher; the last hit = four notes.
 - [ ] A raider's shots → flash at his gun; his misses spark on walls; none in your face when he hits you.
-- [ ] "Camp: make HIGH" ten times → the bubble never says Common or Uncommon; MEDIUM never Common.
-- [ ] Camp crates → behind the attachments stand an ammo can and materials: rolled each time (billet, round stock, polymer, wood): Common 20-60 rounds + 0-1, Uncommon 40-80 + 0-2, Rare 60-140 + 1-3, Epic 100-220 + 2-4. "Camp: fill again" a few times → not the same set. Each goes into the backpack by hand.
+- [ ] "Camp: make HIGH" ten times → the bubble never says Common or Uncommon, and about one in five says Legendary (gold); MEDIUM never Common or Legendary.
+- [ ] Open a camp crate, by day and at night → the inside lights up and you can tell what every piece is; shut it → the light goes out.
+- [ ] Camp crates → behind the attachments stand an ammo can and materials: rolled each time (billet, round stock, polymer, wood): Common 20-60 rounds + 0-1, Uncommon 40-80 + 0-2, Rare 60-140 + 1-3, Epic 100-220 + 2-4, Legendary 160-300 + 3-4. "Camp: fill again" a few times → not the same set. Each goes into the backpack by hand.
 
 ## The camp's crate and rarity outlines (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel. Replaces FT5's lid and "take" checks below.
