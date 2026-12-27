@@ -100,7 +100,7 @@ Nothing here is built yet.
 
 *Proposals (Claude, not decided):*
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
-- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25). *Since 2026-12-27 the first raid comes before any faction, so what they come for is open.*
+- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25). *Since 2026-12-27 the first raid comes before any faction, so they come for your new gun and loose things, and nothing is lost for good. The first Ruby stays the reward for that job.*
 - **A closed crate is safe, and so are sealed delivery boxes.** Merv's warning is your time to tidy up.
 - **Raids only start while you're home,** so exploring is never punished.
 - **When a camp packs up** before you get there (about 30 minutes of play), materials and Rubies are lost, and guns, gun parts, armor and attachments move on to the next camp with a new marker.

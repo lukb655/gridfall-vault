@@ -137,7 +137,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 8. **The first raid on your base.**
 9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck. **The tutorial ends here, once you've picked.**
 
-**If you skip the tutorial (Luke 2026-12-27):** you still get the **storage crate**, the **free grey truck** and the **faction pick**, but **no attachments** with it. *Proposal (Claude):* the factions message you right after you skip, without waiting for a raid.
+**If you skip the tutorial (Luke 2026-12-27):** you still get the **storage crate**, the **free grey truck** and the **faction pick**, but **no attachments** with it. The factions message you right after you skip. **Your first base raid still comes, after you build your first gun,** so you get the vest too.
 
 ELI5: make one, sell it, go shopping in your truck, make one for yourself, defend your shop with it, and then the factions notice you.
 
@@ -145,7 +145,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 - **You can't run out of money before gun 2.** Gun 1's sale has to cover all of gun 2's metal, magazine and rounds, and the tutorial's buyer can't be turned down. Other shopping waits until gun 2 is built, or Merv helps out if you're short.
 - **Gun 2 can't be sold until the raid is over.**
 - **The raid starts when gun 2 is finished and loaded,** never on a timer. So the tutorial makes sure you have rounds.
-- **Lose the raid and you can try again,** so the factions' messages always come. Nothing is stolen for good in this one.
+- **Lose the raid and you can try again,** so the factions' messages always come.
 - **The second work order (Mk1 Receiver) waits until after the raid,** so it doesn't pull you away from gun 2.
 - **Old saves** past the tutorial keep their truck and get the faction messages without the raid.
 
@@ -154,8 +154,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 - The **first home raid** (Phase H, designed in DS8).
 - The **faction pick** (FP2).
 
-**Open for Luke**
-- **What do the raiders come for?** The plan was the Ruby from your first faction job, but the raid now comes before any faction. *Proposal:* they come for your new gun and whatever lies around; the first Ruby stays the reward for faction mission 1.
+**What the first raiders come for (Luke 2026-12-27):** your new gun and whatever lies around. Nothing is lost for good. The first Ruby stays the reward for faction mission 1.
 
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```
