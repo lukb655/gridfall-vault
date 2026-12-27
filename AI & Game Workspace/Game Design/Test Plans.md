@@ -27,7 +27,7 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
 ## MAP9 — The smaller valley, map draft 13 (2026-12-26) — 20 minutes
-Setup: pull, then **close Studio completely** and open your copy again. Upload `assets/map/map_1.png` to `map_6.png` and send Claude the ids first, or the big map shows no land or roads. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
+Setup: pull, then **close Studio completely** and open your copy again. The map pictures are already in. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
 - [ ] Output has **no errors** on Play.
 - [ ] Play → no errors and no "OUT OF DATE" line.
 - [ ] Stand at the metal supplier and turn round → the landmarks still show, and it feels like one flat valley with mountains as walls.

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `fa18c25` The map shows the new top-down pictures of the smaller valley
 - 2026-12-26 `8eb4631` The valley is smaller and flatter (map draft 13): wide roads, a new River road from the factory to the rail depot, and the factory in sight of the garages
 - 2026-12-26 `4c5417d` Much thinner haze in the valley so landmarks show from far away, and the Output says what limits your view
 - 2026-12-26 `39aade5` The map shows the real top-down picture of the valley
