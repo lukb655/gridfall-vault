@@ -6,7 +6,7 @@ tags: [research, map, design]
 
 # What makes a map good, and what is wrong with ours (2026-12-26)
 
-Luke, after walking draft 12: still too vast, terrain too complex, roads too narrow, too hilly; the tall mountains are nice; exploring is the fun of Lumber Tycoon 2 and Oaklands. This page is the research, a measured check of our map, and **draft 13** (a proposal until Luke says yes). How we build places: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
+Luke, after walking draft 12: still too vast, terrain too complex, roads too narrow, too hilly; the tall mountains are nice; exploring is the fun of Lumber Tycoon 2 and Oaklands. This page is the research, a measured check of our map, and **draft 13** (approved by Luke and built into the greybox the same day, Roadmap MAP9). How we build places: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
 
 ## 1. What the research says
 **How sure:** mostly designers' articles and forum advice, not hard data. No source gives a "right" size in studs.
@@ -35,7 +35,7 @@ Luke, after walking draft 12: still too vast, terrain too complex, roads too nar
 - **Roads:** 30 studs wide (dirt 16), and they swerve left-right about twice every 1,000 studs.
 - **Nothing special to find yet** in the caves, forest or islands.
 
-## 3. Draft 13 (proposal)
+## 3. Draft 13 (approved by Luke 2026-12-26, built as MAP9)
 ![[AI & Game Workspace/References/Map/Kessler Valley layout draft 13.png]]
 Same scale side by side: [[AI & Game Workspace/References/Map/Draft 13, same scale as today.png|now and draft 13]].
 
@@ -55,8 +55,8 @@ Same scale side by side: [[AI & Game Workspace/References/Map/Draft 13, same sca
 - **Flat valley floor, mountains as walls.** 29 smaller hills and side ridges go; the big mountains stay.
 - **One new road, River road** (factory to rail depot), makes **the big circle:** supplier, town, depot, factory, supplier, about 4 min 50 s. Everything else hangs off it.
 - **Long gentle bends**, and the empty forest above the harbor is squeezed.
-- **Trade-off for Luke:** with fewer hills the garages can see the factory. Good for steering, but it goes against "you must not see all the way across" (2026-12-24). The far places are still hidden from the garages.
-- **To fix while building:** harbor pieces need resizing to the smaller map (a pier touches the road), the Summit road is a little too steep (closed at launch anyway), one road cut is 1 stud too deep, three tests use old positions or the old hill rule, and the map pictures must be made and uploaded again.
+- **You can see the factory from the garages** (Luke 2026-12-26: something to want early, and the easiest raid). The datacenter, nuclear plant and 23rd Regiment stay hidden from every garage.
+- **Fixed while building:** harbor pieces resized, Summit road rerouted with longer zigzags, one road cut made shallower, a raider camp moved out of the town.
 - Data and drawing scripts: `References/Map/draft 13 source/`.
 
 ## 4. Making it worth exploring (proposal, after the layout is approved)

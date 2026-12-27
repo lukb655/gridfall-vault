@@ -26,8 +26,21 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP9 — The smaller valley, map draft 13 (2026-12-26) — 20 minutes
+Setup: pull, then **close Studio completely** and open your copy again. Upload `assets/map/map_1.png` to `map_6.png` and send Claude the ids first, or the big map shows no land or roads. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
+- [ ] Output has **no errors** on Play.
+- [ ] Play → no errors and no "OUT OF DATE" line.
+- [ ] Stand at the metal supplier and turn round → the landmarks still show, and it feels like one flat valley with mountains as walls.
+- [ ] From the garages → can you see the factory? Does it make you want to go there?
+- [ ] Drive the circle: supplier, town, rail depot, River road, factory, supplier → just under 5 minutes at 40, no dead end, never lost. Were you bored anywhere? Where?
+- [ ] Two trucks side by side on a main road → plenty of room. Is the dirt road wide enough?
+- [ ] Drive off the road across the fields → easy, no bumps that stop you.
+- [ ] Harbor → piers and ships in the water, cranes and containers on the dock, nothing across the street.
+- [ ] Summit road → drivable to the top, no hairpin you get stuck on.
+- [ ] **Does it still feel too big?** Say what to move, or draw on *Kessler Valley layout draft 13*.
+
 ## MAP6 — The real map and the new start (2026-12-26) — 15 minutes
-Setup: pull, then **close Studio completely** and open your copy again (once: the old builder is still in Studio's memory). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()`, wait for `[Valley] DONE ... land number 603601136`, save. A different number = old land: tell Claude.
+Setup: pull, then **close Studio completely** and open your copy again (once: the old builder is still in Studio's memory). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()`, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
 - [ ] Play → no red "THIS LAND IS OUT OF DATE" line and no errors in the Output.
 - [ ] `StreamingEnabled` off, graphics on Manual and full → from the metal supplier you see the hills all round and the five landmarks. The Output's `[View]` line says what limits the view.
 - [ ] New save → you start in the metal supplier's yard; Merv says to check your map.

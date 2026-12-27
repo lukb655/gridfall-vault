@@ -237,6 +237,13 @@ ELI5: your gun drops bad guys fast, you last a bit longer, and they win by gangi
 - **Guards:** tougher armored robots patrol it, and a **big boss robot** guards the best loot. The boss comes back after a while.
 - **Rubies:** the boss **always drops one**; a few more are hidden around the area.
 
+**Locked by Luke: raid it again and again (2026-12-26)**
+- **A red area can be raided over and over.** The factory is the easiest, so players do it first; you can see it from the garages, as something to aim for early.
+- **The first time is special:** a big moment in the story, with the best loot value.
+- **After that it still pays well.** A **timer** runs, then **everything comes back**: lockboxes, crates and chests with their loot, and the enemies.
+- *Proposals (Claude, for DS14):* the first win is saved per player and never comes back, so a friend's win doesn't use up yours · loot is rolled per player, like crates ([[AI & Game Workspace/Game Design/Core Loop]] §4g) · the timer starts when the boss falls and shows on the map and at the gate · nothing refills while someone is inside or close by · survivors are only rescued the first time.
+- **Open:** how long the timer is (the boss's 15 minutes below is only a guess), what the first win gives, how much less later wins pay, and whether you can win the factory before faction mission 5 sends you there.
+
 **Locked by Luke: going down**
 - Everything you carry drops where you fell. You have **10 minutes and one try** to fetch it, with a timer and a map marker.
 - **Only you** can pick your things up. Friends help by fighting beside you.
