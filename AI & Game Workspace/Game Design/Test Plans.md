@@ -57,6 +57,18 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## FT4 — The grey yard (2026-12-26) — 10 minutes
+Setup: Studio → Play, rifle in hand with rounds, Dev panel open.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel, "Take me to the yard" → you stand outside the wide opening looking in; grey walls sit on the ground with no gaps under them, **no errors** in Output, a raider is inside within a second or two.
+- [ ] Down him and stay → a new one about 8 seconds later, out of your sight if a spot allows.
+- [ ] Fight from behind walls → he moves between tall walls and tents, stays in or right by the yard, never gets stuck or stands on a low wall.
+- [ ] Chest-high walls → you can shoot over them standing and hide behind them crouched.
+- [ ] Go down on purpose → you wake up in your garage; go back, the fight starts again.
+- [ ] Drive the truck in through the wide north opening → it fits.
+- [ ] Drive far away for 15 seconds, open the map, pick "Grey yard" → he is gone, the marker leads you back and a new one comes.
+- [ ] One fight with a bad rifle, one with a great one → want to go again? Could you feel the difference?
+
 ## FT3 — One raider (2026-12-26) — 10 minutes
 Setup: Studio → Play, rifle in hand with rounds, Dev panel open. Stand outside on flat, open ground.
 - [ ] Dev panel, "Put a raider here" → one grey block man about 40 studs ahead, feet on the ground, **no errors** in Output.

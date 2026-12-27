@@ -194,7 +194,7 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 ## W5. Phase 5 (parked: Roadmap → Parking lot)
 Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging handle, trigger; first-person arms — Blender), animations for every action above, casings, muzzle flash, impact dust and marks by material, sounds (L5), the weapon / attachment menu.
 
-# The first fight (FT1, designed with Luke 2026-12-25) — health (FT2) and one raider (FT3) built
+# The first fight (FT1, designed with Luke 2026-12-25) — health (FT2), one raider (FT3) and the grey yard (FT4) built
 
 **Locked by Luke**
 - **Feel:** Phantom Forces and Rivals.
@@ -218,6 +218,8 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 *Built in FT2 (2026-12-25): your health, healing by itself, going down and coming home. If nothing else has room, what you held goes in the backpack even over its limit, so nothing is ever lost.*
 
 *Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
+
+*Built in FT4 (2026-12-26): the first grey yard, 90 x 90 studs of plain walls at the raider camp nearest garage 6, still one raider and no armor. Numbers: `YardConfig`.*
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
