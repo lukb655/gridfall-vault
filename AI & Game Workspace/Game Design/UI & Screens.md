@@ -113,7 +113,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 7. **End on shooting, then selling:** scarecrows and bottles outside your door burst and pay CELL$, CHATT3R pings with the first buyer, you sell gun 1 and start gun 2 from nothing. Then Merv introduces the factions.
 8. **Help stays available** in the pause menu for anyone who wants the full guide.
 
-**Start (Luke 2026-12-26):** picking a save slot puts you in your own garage; the claim step ticks itself, so the first goal is the supply crate. *Proposal (VEH1):* a starter truck as the very first thing, like Oaklands.
+**Start (Luke 2026-12-26):** picking a save slot puts you in your own garage; the claim step ticks itself, so the first goal is the supply crate. The starter truck is **not** the first thing: it comes after the faction pick, with the faction's attachments (Luke 2026-12-26).
 
 **Build order:** Roadmap TUT2 to TUT5.
 

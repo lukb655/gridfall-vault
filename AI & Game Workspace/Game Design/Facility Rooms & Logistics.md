@@ -105,7 +105,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
-- **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable.
+- **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable. **Changed 2026-12-26: see § The truck** (it comes from your faction, no breakdowns at first, and upgrades are done in the Terminal).
 - **There is a day and night cycle** (2026-12-24).
 - **Raiders have temporary tent camps in random places** that players can find and raid (2026-12-24).
 - **Every faction has its own spot on the map** (with small stores, 2026-12-23).
@@ -125,9 +125,9 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
 - **The beat-up truck (numbers are guesses):** about 40 studs a second against 24 sprinting, slower uphill; better trucks 65-100 (Oaklands' range). Town about 1 min 45 s, nuclear plant about 6 min. The truck times elsewhere on this page are for a **better truck (70)**.
-- **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck.
+- **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck. **Not in the first version (Luke 2026-12-26):** the truck is just slow until driving feels good.
 - **Who does what:** parts you **machine** fix reliability (*proposal:* water pump housing, axle shaft, brake drum: each one stops one kind of breakdown). What you **buy** adds speed, cargo and looks, or a whole new vehicle.
-- **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies.
+- **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies. **It sells new vehicles only (Luke 2026-12-26);** upgrades moved to the Terminal.
 - **Rescued survivors (proposal, all numbers guesses):**
   - **The rescue:** find them locked up in a red area, sometimes in a raider camp. Free them (cut a lock, open a cage), then they run for it on their own. No escort: walking a slow helper out of a fight is rarely fun.
   - **The thank-you:** a letter in **Mail** now, and a **package at your garage** a while later. This keeps the 2026-12-20 rule that emails never carry items: the letter says a package is coming, the crate has the goods.
@@ -217,3 +217,24 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 - Hallway shapes, prices and the per-tier slot limit.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/UI & Screens]] · [[AI & Game Workspace/Game Design/Roadmap]]
+
+# The truck (VEH1, designed with Luke 2026-12-26) — not built yet
+
+**Locked by Luke**
+- **You call it from a panel in the Terminal,** and a drone bigger than the parcel drone drops it in front of your garage. No spawners to place.
+- **Only at your garage.** Lost, stuck or upside down: call it again and it comes home.
+- **Customizing happens in the Terminal. New vehicles are bought at the vehicle supplier** on the map.
+- **Your first truck comes from the faction you pick,** together with its two attachments. All three are trucks in different shapes; they don't have to differ much.
+- **Just slow at first, no breakdowns.** Those can come once driving feels good.
+- **The truck is built before the raider** (FT3).
+
+*Proposals (Claude, not decided)*
+- The three faction trucks drive exactly the same, so nobody picks a faction for its speed.
+- One truck out at a time. Only the owner drives; up to three friends ride along.
+- Calling it always works: anyone still sitting in it is set down safely first. It is put away when you leave the game.
+- It lands on the driveway, clear of the parcels and of the spot where you appear.
+- About 40 studs a second (sprinting is 24); better trucks 65-100.
+- **One upgrade is a part you machine.** Without breakdowns, nothing you make would improve the truck, and making things is the point of the game.
+- Until the faction pick is built, everyone who has finished gun 1 gets one plain grey truck. It turns into the faction's truck later.
+
+ELI5: order your truck on the computer, a big drone sets it down outside, and if you lose it you just order it again.

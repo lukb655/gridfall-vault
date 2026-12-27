@@ -201,7 +201,8 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Hardware store (new) | Terminal | Tabs: **Storage, Electrical, Automation**. No turrets |
 | Pawn | Terminal | Buys your parts and guns |
 | Metal supplier | **Physical**, map centre | Metal and other stock; an app tab until the map is in |
-| Vehicle supplier | **Physical**, south-west of the rail depot | Vehicles and upgrades |
+| Vehicle app (new) | Terminal | Calls your truck to your garage, and customizes it (Luke 2026-12-26) |
+| Vehicle supplier | **Physical**, south-west of the rail depot | New vehicles (Luke 2026-12-26) |
 | Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
 
 **Attachments are mostly found, not bought (Luke 2026-12-25).** It gives players a reason to go out.
