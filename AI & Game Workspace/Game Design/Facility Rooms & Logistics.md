@@ -218,11 +218,11 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/UI & Screens]] · [[AI & Game Workspace/Game Design/Roadmap]]
 
-# The truck (VEH1, designed with Luke 2026-12-26) — built 2026-12-26: the drivable grey truck (VEH2), the Terminal call and the drone (VEH3), paint and two upgrades in the Vehicles app (VEH4a)
+# The truck (VEH1, designed with Luke 2026-12-26) — built 2026-12-26: the drivable grey truck (VEH2), the Terminal call and the drone (VEH3), paint and two upgrades (VEH4a)
 
 **Locked by Luke**
 - **You call it from a panel in the Terminal,** and a drone bigger than the parcel drone drops it in front of your garage. No spawners to place.
-- **Paint and upgrades (Luke 2026-12-26):** tyres 600 and engine 1,500 CELL$ are bought in the Terminal. Grey paint is free; black, white and tan 50 each; dark red, dark blue and dark green 100 each. Other colours will cost Robux later.
+- **Paint and upgrades (Luke 2026-12-26):** tyres 600 and engine 1,500 CELL$ are bought in the Terminal's **Printshop**; paint is bought on the truck's page in the Vehicles app. Grey paint is free; black, white and tan 50 each; dark red, dark blue and dark green 100 each. Other colours will cost Robux later.
 - **The faster pickup is a drive shaft you machine yourself** (VEH4b), not something you buy.
 - **Only at your garage.** Lost, stuck or upside down: call it again and it comes home.
 - **Customizing happens in the Terminal. New vehicles are bought at the vehicle supplier** on the map.

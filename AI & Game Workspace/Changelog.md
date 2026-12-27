@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `6dc64e7` Vehicles app has a car icon, a grid to pick your truck and a 3D view of it, and truck upgrades are now sold in the Printshop
 - 2026-12-26 `8dc9d78` The new, punchier hit marker sound plays when your shot lands
 - 2026-12-26 `30ac4c3` Paint your truck and buy it better tyres and a faster engine from the Terminal
 - 2026-12-26 `983b5f1` A grey yard at a raider camp: walk up and fight the raider among walls, again and again

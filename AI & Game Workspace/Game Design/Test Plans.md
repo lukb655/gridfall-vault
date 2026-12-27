@@ -16,17 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## VEH4a — paint and two upgrades in the Terminal (2026-12-26) — 20 minutes
-Setup: Studio → Play, at your garage, with your truck owned. Check 1 needs a save with under 50 CELL$. A second player for check 8.
+## VEH4a — the Vehicles app, paint and upgrades (2026-12-26) — 15 minutes
+Luke played the first version 2026-12-26: it all works. These checks are for the new pages.
+Setup: Studio → Play, at your garage, with your truck owned.
 - [ ] Output has **no errors** on Play.
-- [ ] Terminal > Vehicles with under 50 CELL$ → CALL IT, then PAINT and UPGRADES; what you can't afford is greyed out and upgrades say "Need N more CELL$".
-- [ ] Truck parked outside, buy Black → 50 CELL$ taken once, button says IN USE, truck turns black. Pick Grey, then Black again → no charge.
-- [ ] Buy the Engine → 1,500 taken, FITTED. Drive flat out → speedometer reads 36 MPH and the truck is never snapped back.
-- [ ] Buy Tyres → 600 taken. Fast turn → slides less.
-- [ ] CALL IT with a painted truck → the drone carries it in that colour and it lands the same.
-- [ ] Controller only: D-pad from CALL IT down to ENGINE and back, buy something → the page scrolls along, the cursor stays on the same button, B closes.
-- [ ] Phone emulator → the page scrolls, every button can be tapped.
-- [ ] Two players, then rejoin → the other player sees your colour; paint and upgrades are still there.
+- [ ] Terminal desktop → the Vehicles icon is a car seen head-on.
+- [ ] Open Vehicles → your truck turns in 3D in the first cell, the other five say EMPTY.
+- [ ] Open the truck → it turns in 3D in its own paint, and its upgrades say FITTED or NOT FITTED.
+- [ ] Buy a colour → the 3D truck and the real one outside both change; charged once.
+- [ ] CALL IT → the drone brings it, as before.
+- [ ] Printshop > VEHICLES (LB / RB or a tap) → Tyres and Engine. Buy one → charged once, says FITTED here and on the truck's page.
+- [ ] B or Backspace on the truck's page → back to the grid; again → closes. The BACK button does the same.
+- [ ] Controller only → you can reach the truck, CALL IT, every colour and BACK.
+- [ ] Phone emulator → everything can be read and tapped, and the paint side scrolls.
 
 ---
 
