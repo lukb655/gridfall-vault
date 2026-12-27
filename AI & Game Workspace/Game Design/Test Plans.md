@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## VEH4b — the drive shaft you make (2026-12-26) — 15 minutes
+Setup: Studio → Play, at your garage, with your truck owned and at least two Round Stock (Black Market > Materials).
+- [ ] Output has **no errors** on Play.
+- [ ] Operate the Lathe → the first choice shows Rifle, Handgun and Truck. The Mill shows no Truck.
+- [ ] Truck > Drive shaft > Round Stock, turn it → the result is a stepped shaft called Drive Shaft, with no edge choice.
+- [ ] Operate the Lathe again → Drive shaft is locked: "You already made one, fit it at the Terminal".
+- [ ] Terminal > Vehicles > your truck → Drive shaft says NOT FITTED and a FIT DRIVE SHAFT button sits between CALL IT and PAINT. Reach it by mouse, controller and touch.
+- [ ] Press it → the shaft leaves your backpack, the list says FITTED, the button is gone.
+- [ ] Pull away from standstill, before and after → 30 MPH comes clearly sooner (about 1.4 s, was 2.1).
+- [ ] Lathe again → "Your truck has one". Printshop > VEHICLES still lists only Tyres and Engine.
+- [ ] Rejoin → the shaft is still fitted.
+- [ ] New save → Truck > Drive shaft says "Finish your first rifle first"; the tutorial's barrel step works as before.
+
+---
+
 ## VEH4a — the Vehicles app, paint and upgrades (2026-12-26) — 15 minutes
 Luke played the first version 2026-12-26: it all works. These checks are for the new pages.
 Setup: Studio → Play, at your garage, with your truck owned.
