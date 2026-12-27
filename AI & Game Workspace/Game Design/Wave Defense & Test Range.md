@@ -210,14 +210,14 @@ Working models (each Mk1 part its own mesh with pivots: bolt, magazine, charging
 | | |
 |---|---|
 | Raider | 100 health: 5 body hits or 3 headshots with Standard rounds, about half a second if all land |
-| You, no armor | About 2-3 seconds in the open under fire |
+| You, no armor | About 4 seconds in the open at 25 studs, 7 at 40, against one raider (Luke 2026-12-26 after fighting him; was 2-3) |
 | Health coming back | Starts after about 5 seconds without being hit |
 | Moving | Raiders miss more while you sprint or slide |
 | Group | 3-5 raiders: one pins you while another comes round the side |
 
 *Built in FT2 (2026-12-25): your health, healing by itself, going down and coming home. If nothing else has room, what you held goes in the backpack even over its limit, so nothing is ever lost.*
 
-*Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`.*
+*Built in FT3 (2026-12-26): one raider, only from the Dev panel. His rounds do the same damage as yours (20, double on the head); you last longer because he fires in bursts and aims worse. Numbers: `RaiderConfig`. Luke's first fight: he works and is scary, but hit too much and too fast, so he now shoots slower and wider, and has a health bar over his head.*
 
 *Proposals (Claude, not decided)*
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
