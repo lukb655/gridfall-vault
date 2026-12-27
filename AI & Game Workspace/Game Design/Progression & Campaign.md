@@ -98,7 +98,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 
 | Mission | What you do | What it teaches |
 |---|---|---|
-| 1 | Build a gun with your faction's receiver | Making; pays your **first Ruby** |
+| 1 | Build a gun with your faction's receiver | Making; pays a **Ruby** (your first, unless you cleared a camp before; Luke 2026-12-27) |
 | *Then* | *Raiders come for that Ruby* | *A home raid; your first one is already in the tutorial (Luke 2026-12-27)* |
 | 2 | Clear a raider camp that causes them trouble | Fighting |
 | 3 | Drive something across the valley and get ambushed | Exploring |

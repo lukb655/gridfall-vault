@@ -100,11 +100,11 @@ Nothing here is built yet.
 
 *Proposals (Claude, not decided):*
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
-- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25). *Since 2026-12-27 the first raid comes before any faction, so they come for your new gun and loose things, and nothing is lost for good. The first Ruby stays the reward for that job.*
+- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25). *Since 2026-12-27 the first raid comes before any faction, so they come for your new gun and loose things, and nothing is lost for good. That job still pays a Ruby, and so does your first camp.*
 - **A closed crate is safe, and so are sealed delivery boxes.** Merv's warning is your time to tidy up.
 - **Raids only start while you're home,** so exploring is never punished.
 - **When a camp packs up** before you get there (about 30 minutes of play), materials and Rubies are lost, and guns, gun parts, armor and attachments move on to the next camp with a new marker.
-- **The very first raider camp you clear always pays Rubies, whatever its danger; after that, camps drop them at random (Luke 2026-12-27).** Not a Lucky Bullet, which stays a rare find. *Open:* how many, and the chance after the first. *Proposal (Claude):* one Ruby the first time, then a small chance that grows with danger. The safe has to exist first.
+- **The very first raider camp you clear always pays Rubies, whatever its danger; after that, camps drop them at random (Luke 2026-12-27).** **Faction mission 1 pays a Ruby too,** so whichever you do first gives you your first one. Not a Lucky Bullet, which stays a rare find. *Open:* how many, and the chance after the first. *Proposal (Claude):* one Ruby the first time, then a small chance that grows with danger. The safe has to exist first.
 - **Where Rubies come from:** raider camps (above), red death areas, big raids and faction story steps. Never sold for Robux or CELL$ (DS6).
 - **Build the wiring in steps, each playable alone:** (1) cables and power, (2) sensors, turrets and alarms, (3) switches and logic, (4) machines.
 - **Machines by signal only fits self-running ones**, because the Mill and Lathe are cut by hand. So the **CNC comes back with wiring, after launch** (Luke 2026-12-25).

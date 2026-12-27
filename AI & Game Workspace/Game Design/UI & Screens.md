@@ -154,7 +154,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 - The **first home raid** (Phase H, designed in DS8).
 - The **faction pick** (FP2).
 
-**What the first raiders come for (Luke 2026-12-27):** your new gun and whatever lies around. Nothing is lost for good. The first Ruby stays the reward for faction mission 1.
+**What the first raiders come for (Luke 2026-12-27):** your new gun and whatever lies around. Nothing is lost for good. Your first Ruby comes from faction mission 1 or your first raider camp, whichever you do first.
 
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```
