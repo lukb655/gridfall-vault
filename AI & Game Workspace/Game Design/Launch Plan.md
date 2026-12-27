@@ -51,9 +51,9 @@ Base building (bots, turrets, sensors, wiring, CNC) · opt-in PvP · Datacenter 
 ## Build order (*proposal*)
 Each step is playable by itself and reuses the one before it. The [[AI & Game Workspace/Game Design/Roadmap]] still decides what's next.
 
-1. **One fun fight** (Phase FIGHT): health, one raider, a grey yard.
+1. **One fun fight** (Phase FIGHT): health, one raider, a grey yard. *Built 2026-12-26, Luke still has to play the yard.*
 2. **First raider camp:** found attachments, vests, armor, healing items.
-3. **The truck,** on the valley you've walked.
+3. **The truck,** on the valley you've walked. *Built early, 2026-12-26 (VEH1-VEH3).*
 4. **Home raids:** the safe, the first Ruby, thieves who run to a camp.
 5. **The factory and its boss.**
 6. **Rank and money:** 20 ranks, chips, the new guns, Ruby prices.
