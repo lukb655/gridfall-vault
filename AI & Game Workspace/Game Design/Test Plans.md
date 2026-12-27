@@ -88,6 +88,15 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## Bullets — faster and true (2026-12-27) — 5 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds.
+- [ ] Walk sideways and shoot a wall → each streak leaves the barrel and ends where you aim, none start off to the side.
+- [ ] Aim at a walking raider's chest at about 40-60 studs → hits without aiming ahead of him.
+- [ ] Hold the trigger for a whole magazine → 20 shots, 20 off the counter, no pause; the counter never jumps back up.
+- [ ] Sprint, stop, shoot at once → the first shots count.
+- [ ] Hip fire → as wide as before.
+- [ ] A raider shoots at you → his bullets still look slow enough to dodge.
+
 ## FT6 — Three random camps (2026-12-27) — 10 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and plenty of rounds, Dev panel. The valley does **not** need a rebuild. Camp 3 stands where the grey yard was, so FT5's checks work there with the camp buttons.
 - [ ] Start → no `[Camps]` warnings in Output.

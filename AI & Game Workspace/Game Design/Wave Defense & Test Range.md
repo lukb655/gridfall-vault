@@ -36,7 +36,7 @@ Controller first; every binding below is a *proposal* until F4a / F5 check it ag
 
 - **Equip:** the rifle is a Roblox Tool built from `PartModel.build(entry)` (F4a). Drawing it takes the equip time from Handling (§3); you cannot fire until it ends.
 - **Camera: replaced 2026-11-16 by § W3 (rifle drawn = first person with a viewmodel).** *Old rule:* third person over the shoulder while walking. **Hold aim → first person** down the rifle after the aim-in time; release → back to third person. The same held model is what you see in first person; no separate "viewmodel" art until Phase 5. A plain dot crosshair, nothing styled.
-- **Hip fire** (not aiming) is allowed: spread × 2.5, no sway.
+- **Hip fire** (not aiming) is allowed: spread × 9 (2026-12-27, was × 2.5: the hip is as wide as before, only aiming got tighter), no sway.
 - **Fire modes (locked):** **AUTO** — hold to fire at 600 rounds / min. **SEMI** — one round per pull, at most 360 / min. The HUD shows the word. The mode is not saved; a rifle is drawn in AUTO.
 - **HUD while a rifle is held (HudKit, no styling):** rounds in magazine / rounds carried · AUTO or SEMI · durability word + colour · JAMMED when jammed.
 
@@ -50,14 +50,14 @@ Stats are the six 0–100 numbers from `AssemblyRules.rifleStats` (K1 table, [[A
 
 | Stat (part) | What you feel | At 0 | At 100 |
 |---|---|---|---|
-| **Accuracy** (barrel) | Spread: half-angle of the cone the first shot lands in, aimed | 2.0° | 0.2° |
-| **Spread growth** (barrel finish) | Extra spread added by each shot in a burst | +0.30° | +0.05° |
+| **Accuracy** (barrel) | Spread: half-angle of the cone the first shot lands in, aimed (2026-12-27; was 2.0° / 0.2°) | 0.6° | 0.05° |
+| **Spread growth** (barrel finish) | Extra spread added by each shot in a burst (2026-12-27; was +0.30° / +0.05°) | +0.08° | +0.015° |
 | **Recoil** (stock) | How far each shot kicks the camera up (sideways: random, up to 40 % of that) | 1.6° | 0.4° |
 | **Handling** (grip) | Aim-in time · sway circle while aimed · equip time | 0.45 s · 0.6° · 0.9 s | 0.15 s · 0.1° · 0.4 s |
 | **Reload** (magazine quality) | Reload time | 3.2 s | 1.6 s |
 | **Reliability** (drilled receiver) | Wear speed multiplier · jam chance per shot when Damaged | × 1.5 · 4 % | × 0.5 · 1 % |
 
-- **Burst spread:** grown spread is capped at +3.0° and shrinks back at 6° / s once you stop firing for 0.15 s. So SEMI at a calm pace stays tight and AUTO shows the barrel's finish — that is the reason for the switch.
+- **Burst spread:** grown spread is capped at +0.8° and shrinks back at 1.6° / s (2026-12-27; was 3.0° and 6° / s) once you stop firing for 0.15 s. So SEMI at a calm pace stays tight and AUTO shows the barrel's finish — that is the reason for the switch.
 - **Recoil and sway move the camera** (the player fights them); **spread is rolled by the server** per shot. Half the kick settles back by itself.
 - **Weight** ([[AI & Game Workspace/Game Design/Custom-Cut Parts]] §4): up to ± 10 on Recoil and Handling at the heavy and light ends. `WeaponRules` takes a weight input now and treats "no weight" as neutral, so Phase 2b adds no rework.
 - **Magazine:** its quality drives reload time (K1, unchanged); its Print File drives size and look (Luke 2026-11-15). It never wears.
@@ -164,6 +164,12 @@ The client draws the shot at once; the server decides it. For each fire request 
 Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. These four answers **replace** the matching lines in §1, §2 and §5 above. Every number is a starting value (*TBD*). Everything is built plain first (blocks, no animation art); models, the rig's arms, animations, effects and sounds are Phase 5.
 
 ## W1. Bullets fly (replaces "hitscan", §2) — chunk F5c (built 2026-11-16)
+- **Changed 2026-12-27 (Luke: "they need to travel faster and hit where you're aiming", like Phantom Forces).** The numbers and the "show" line below are the old ones, kept for raiders' bullets only:
+  - Your bullet: **2500 studs / s**, falls at 100 studs / s², lives 0.5 s. 100 studs takes 0.04 s and drops 0.08 studs; 300 takes 0.12 s and drops 0.7. (Claude's numbers, *TBD*; Phantom Forces' own were not found.)
+  - **Your screen draws your bullet the moment you pull the trigger**, from the barrel to the point you aim at. It used to wait for the server and start from where you had moved to. The server gives each shot's random spread a seed your screen shares, so both fly the same line; the server still decides every hit.
+  - **Lag no longer eats shots:** the server holds the fire rate over the whole burst (0.12 s of slack) instead of refusing a shot that arrives a few milliseconds early.
+  - Aimed, the gun swings less when you walk and turn. The Red Dot still rides on the gun.
+  - Raiders' bullets keep 600 studs / s, so the camps are as hard as before from their side.
 - A bullet leaves the muzzle at **600 studs / s** and falls at **30 studs / s²** (about 0.1 s and no visible drop at the 60-stud proof plate; 0.5 s and about 4 studs of drop at 300). It lives **1 s** (600 studs), then is gone.
 - The **server flies every bullet** (a short ray each step along the arc) and decides the hit. It still rolls the spread itself. All F5a checks stay.
 - The server tells every client the launch point and velocity at once; each client flies the same bullet for show (a small fast streak, not the yellow line), then the server's hit report places the mark.
