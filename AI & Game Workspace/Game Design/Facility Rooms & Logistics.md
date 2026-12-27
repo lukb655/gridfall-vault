@@ -124,8 +124,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Caves (6 on the map):** two in the ridge sides, one in the quarry ridge, two in the southern hills, and one in the big ridge as a **dangerous shortcut on foot** to the datacenter (opens later, so new players don't wander in). Loot, ore, robots hiding from the light.
 - **More places:** small groups of houses along the roads, a sawmill, water towers. Woods and rock outcrops sit between the fields.
 - **Garages sit about 1,600-2,000 studs from the metal supplier** (65-85 s sprinting). Oaklands' plots are 550-900 studs from their neighbours. Town: about 3 min sprinting, 1 min in a truck. Nuclear plant: about 10 min sprinting, 3.5 min in a truck.
-- **The beat-up truck (numbers are guesses):** about 40 studs a second against 24 sprinting, slower uphill; better trucks 65-100 (Oaklands' range). Town about 1 min 45 s, nuclear plant about 6 min. The truck times elsewhere on this page are for a **better truck (70)**.
-- **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck. **Not in the first version (Luke 2026-12-26):** the truck is just slow until driving feels good.
+- **The beat-up truck (numbers are guesses):** **70 studs a second since 2026-12-26** (Luke: 40 was too slow) against 24 sprinting, the same uphill; better trucks about 90-130. The truck times elsewhere on this page are for 70, so they now fit the starter truck.
+- **Unreliable but never unfair:** it overheats on long climbs, coughs and stalls, always with a warning first (smoke, a rattle). A quick hands-on fix (open the hood, about 10 s) always gets it going, no parts or money needed. It never dies in a fight just by bad luck. **Not in the first version (Luke 2026-12-26):** no breakdowns until driving feels good.
 - **Who does what:** parts you **machine** fix reliability (*proposal:* water pump housing, axle shaft, brake drum: each one stops one kind of breakdown). What you **buy** adds speed, cargo and looks, or a whole new vehicle.
 - **Vehicle supplier (spot chosen by Luke):** south-west of the rail depot, on a loop road from the town past Brownstone. About 11,000 studs by road from the metal supplier, so 4-5 min in the starter truck: the first big trip outside the safer area. *Proposal:* Merv or a job sends you there, and the way in stays light on enemies. **It sells new vehicles only (Luke 2026-12-26);** upgrades moved to the Terminal.
 - **Rescued survivors (proposal, all numbers guesses):**
@@ -225,7 +225,8 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - **Only at your garage.** Lost, stuck or upside down: call it again and it comes home.
 - **Customizing happens in the Terminal. New vehicles are bought at the vehicle supplier** on the map.
 - **Your first truck comes from the faction you pick,** together with its two attachments. All three are trucks in different shapes; they don't have to differ much.
-- **Just slow at first, no breakdowns.** Those can come once driving feels good.
+- **No breakdowns at first.** Those can come once driving feels good.
+- **70 studs a second, with a speedometer** (Luke drove it 2026-12-26: 40 was too slow; 70 is Claude's pick, to be felt). Sprinting is 24.
 - **The truck is built before the raider** (FT3).
 
 *Proposals (Claude, not decided)*
@@ -233,7 +234,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - One truck out at a time. Only the owner drives; up to three friends ride along.
 - Calling it always works: anyone still sitting in it is set down safely first. It is put away when you leave the game.
 - It lands on the driveway, clear of the parcels and of the spot where you appear.
-- About 40 studs a second (sprinting is 24); better trucks 65-100.
+- Better trucks: about 90-130 studs a second (moved up with the starter truck).
 - **One upgrade is a part you machine.** Without breakdowns, nothing you make would improve the truck, and making things is the point of the game.
 - Until the faction pick is built, everyone who has finished gun 1 gets one plain grey truck. It turns into the faction's truck later.
 - Everyone's hands are empty in the truck for now: no shooting or carrying while you ride (VEH2 is built this way; Luke can change it).

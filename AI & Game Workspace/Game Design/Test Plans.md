@@ -21,7 +21,7 @@ Setup: Studio → Play, Dev panel open, a second player (or a second Studio clie
 - [ ] Output has **no errors** on Play.
 - [ ] Dev panel > "Truck: put it in front of my garage" → a grey pickup on your driveway, past where the boxes land, facing away from the garage. Try garages 2 and 3 too (their driveways bend) → same, on each driveway.
 - [ ] Walk up, press E → you sit in the driver seat, the view ahead is clear, your hands are empty, and the same press doesn't throw you out.
-- [ ] W/S, A/D or arrows, Space → about 40 studs a second, brakes then reverses, steers the right way; the view turns with the truck; wheels roll and the front ones steer.
+- [ ] W/S, A/D or arrows, Space → the speedometer climbs to 70 MPH in about 3 seconds and drops when you brake; the truck brakes then reverses, steers the right way and stays easy to hold at top speed; the view turns with the truck; wheels roll and the front ones steer.
 - [ ] Drive over a road edge and up a dirt hill, stop on the slope → no bouncing, flipping or sliding back.
 - [ ] E → you stand beside the truck, it brakes and parks, and you don't get straight back in. Space never throws you out.
 - [ ] Gamepad: X in, RT gas, LT brake/reverse, left stick steer, A handbrake, X out → same, and nothing else reacts.
