@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `5d2753b` The Lucky Bullet is taken to a Lucky Wheel by the metal supplier where you pick camos, attachments, materials or CELL$, and a Legendary crate has only one Legendary attachment
 - 2026-12-27 `1fa1572` Legendary camp crates hold two drone parts and rarely a Lucky Bullet that spins a slot machine for a gun camo, and high danger is 40% Epic
 - 2026-12-27 `64ea755` The inside of a camp crate lights up when you open it
 - 2026-12-27 `7fa2aee` High danger camps have a 20% chance of Legendary loot

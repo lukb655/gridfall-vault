@@ -92,16 +92,18 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
-## Lucky Bullet and camos (2026-12-27) — 5 minutes
+## Lucky Bullet, Lucky Wheel and camos (2026-12-27) — 8 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight.
 - [ ] Output has **no errors** on Play.
-- [ ] "Go: camp 1", "Camp: Legendary + bullet", "Camp: clear waves", open the crate → gold trims, two attachments, a glowing golden bullet between them, an ammo can and two different drone parts. Nothing overlaps.
-- [ ] Look at the bullet → gold outline, "Lucky Bullet", the tag says it rolls for a camo.
-- [ ] Y / F on it (or carry it and stow it) → three reels spin and stop one by one on the same camo, then a rifle turns in it with its name and odds. It closes by itself. Controller, mouse and phone.
-- [ ] Backpack → the camo is there. Bench > Attach & Paint > Paint → put it on; the gun has it in your hands too, sights and grips keep their own look.
-- [ ] Dev panel > Guns > "+1 of each camo" → look at all four on the gun (Toxic's magazine glows).
-- [ ] Full backpack → the bullet stays; make room and take it → it rolls then.
-- [ ] Do it four times → four different camos.
+- [ ] "Go: camp 1", "Camp: Legendary + bullet", "Camp: clear waves", open the crate → **one Legendary and one Epic** attachment, a glowing golden bullet between them, an ammo can and two different drone parts. Nothing overlaps.
+- [ ] Y / F on the bullet → it is in the backpack; the card says to take it to the Lucky Wheel. No spin yet.
+- [ ] Map → "Lucky Wheel" beside the metal supplier. "Go: Lucky Wheel" → it stands free, faces you, the words are readable, the sign is lit at night.
+- [ ] X / E at it → camera on the wheel, four cards; moving along them repaints the wheel. Controller, mouse and phone.
+- [ ] SPIN on each wheel ("+1 Lucky Bullet" for more) → it turns about 6 seconds and the slice at the orange pointer (right side) is what you get. One bullet less, prize in the backpack / CELL$ up.
+- [ ] No bullet → SPIN is grey and it says where to find one. Full backpack → "Make room in your backpack first", bullet kept.
+- [ ] B closes it; afterwards you walk, look and shoot as before.
+- [ ] Camo wheel four times → four different camos. Bench > Attach & Paint > Paint → put one on; it shows in your hands too (Toxic's magazine glows).
+- [ ] Two players: the other one sees it turn to the same slice, and can't spin until it stands still.
 
 ## Kick, flash, hit sound, reload on the run, crate supplies (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a common and a legendary rifle, rounds.
