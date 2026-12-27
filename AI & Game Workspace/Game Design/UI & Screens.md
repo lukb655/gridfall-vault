@@ -135,7 +135,9 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 6. **Drive to the metal supplier** and get metal.
 7. **Come back and build your first real gun. You keep this one.**
 8. **The first raid on your base.**
-9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck.
+9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck. **The tutorial ends here, once you've picked.**
+
+**If you skip the tutorial (Luke 2026-12-27):** you still get the **storage crate**, the **free grey truck** and the **faction pick**, but **no attachments** with it. *Proposal (Claude):* the factions message you right after you skip, without waiting for a raid.
 
 ELI5: make one, sell it, go shopping in your truck, make one for yourself, defend your shop with it, and then the factions notice you.
 
