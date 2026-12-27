@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `a081b64` Buy the drive shaft's print at the Printshop with the other truck upgrades before the Lathe can turn one
 - 2026-12-27 `864bd51` Your bullets fly four times faster, leave the barrel at once and land where you aim, also while you move
 - 2026-12-27 `fcf937d` Three raider camps with random danger and loot, shown on a bubble over each camp and on the map
 - 2026-12-27 `39ad3a5` Clearing the raider yard opens a loot crate with a gun attachment, and it fills again after ten minutes

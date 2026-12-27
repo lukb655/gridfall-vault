@@ -16,8 +16,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## VEH4b — the drive shaft you make (2026-12-26) — 15 minutes
-Setup: Studio → Play, at your garage, with your truck owned and at least two Round Stock (Black Market > Materials).
+## VEH4b — the drive shaft you make (2026-12-26; print added 2026-12-27) — 15 minutes
+Luke played it 2026-12-27: it works. The print steps are new.
+Setup: Studio → Play on a **new save slot** (a truck that already has a drive shaft counts as having the print). Dev panel: Own the grey truck, and some CELL$. Two Round Stock (Black Market > Materials).
+- [ ] Operate the Lathe > Truck → Drive shaft is locked: "Buy its print at the Printshop". The truck's page in the Vehicles app says the same.
+- [ ] Printshop > VEHICLES → a third card, **Drive shaft print**, 400 CELL$, with a turning shaft on it. Buy it (mouse, controller, touch) → it says OWNED and the Lathe's drawing opens.
+- [ ] Rejoin → the print is still owned.
 - [ ] Output has **no errors** on Play.
 - [ ] Operate the Lathe → the first choice shows Rifle, Handgun and Truck. The Mill shows no Truck.
 - [ ] Truck > Drive shaft > Round Stock, turn it → the result is a stepped shaft called Drive Shaft, with no edge choice.
@@ -25,7 +29,7 @@ Setup: Studio → Play, at your garage, with your truck owned and at least two R
 - [ ] Terminal > Vehicles > your truck → Drive shaft says NOT FITTED and a FIT DRIVE SHAFT button sits between CALL IT and PAINT. Reach it by mouse, controller and touch.
 - [ ] Press it → the shaft leaves your backpack, the list says FITTED, the button is gone.
 - [ ] Pull away from standstill, before and after → 30 MPH comes clearly sooner (about 1.4 s, was 2.1).
-- [ ] Lathe again → "Your truck has one". Printshop > VEHICLES still lists only Tyres and Engine.
+- [ ] Lathe again → "Your truck has one". Printshop > VEHICLES still says OWNED on the print.
 - [ ] Rejoin → the shaft is still fitted.
 - [ ] New save → Truck > Drive shaft says "Finish your first rifle first"; the tutorial's barrel step works as before.
 

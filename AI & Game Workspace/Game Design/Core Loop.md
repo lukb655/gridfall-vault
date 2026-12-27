@@ -197,7 +197,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Shop | Where | Sells |
 |---|---|---|
 | Black Market | Terminal | Ammo, magazines, paints, a few basic attachments (Luke 2026-12-25) |
-| Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool, **truck upgrades** (Luke 2026-12-26). No machines you already have, no drawings you already own |
+| Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool, **truck upgrades** (Luke 2026-12-26) and the drive shaft's print (Luke 2026-12-27). No machines you already have, no drawings you already own |
 | Hardware store (new) | Terminal | Tabs: **Storage, Electrical, Automation**. No turrets |
 | Pawn | Terminal | Buys your parts and guns |
 | Metal supplier | **Physical**, map centre | Metal and other stock; an app tab until the map is in |
