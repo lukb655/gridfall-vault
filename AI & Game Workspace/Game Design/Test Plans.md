@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## U2 — Shop Rank (2026-12-27) — 10 minutes
+*Offline-tested only. Use the Dev panel for the quick parts; the rank buttons are under Story.*
+- [ ] Load a save: the bar at the top shows RANK, your number and a thin progress bar. Press it: the player menu opens on the RANK page, at your rank.
+- [ ] On the RANK page, things that aren't in the game yet say COMING LATER, and no rank looks like it gave you one of them.
+- [ ] Dev panel "Reset rank to 1", open the shop: the 4x Scope says "Unlocks at Shop Rank 3" and can't be added. "Next rank" twice, open the shop again: you can buy it.
+- [ ] Deliver a job at the Terminal: nothing pops up while the Terminal is open. Close it: "+N RANK, Job delivered".
+- [ ] Dev panel "Camp: clear waves" at a camp: 40, 70 or 120 points for LOW, MEDIUM or HIGH, and the message covers neither the wave counter nor the loot list.
+- [ ] Dev panel "Next rank", close the panel: a "SHOP RANK" banner with what opened, or what comes next.
+- [ ] From rank 6, new jobs ask for Uncommon or better and pay more. At least one easy job still turns up.
+- [ ] Phone view, lying flat: the bar clears the minimap and the health card, and all six menu tabs and BACK are on the screen.
+
 ## VEH4b — the drive shaft you make (2026-12-26; print added 2026-12-27) — 15 minutes
 Luke played it 2026-12-27: it works. The print steps are new.
 Setup: Studio → Play on a **new save slot** (a truck that already has a drive shaft counts as having the print). Dev panel: Own the grey truck, and some CELL$. Two Round Stock (Black Market > Materials).

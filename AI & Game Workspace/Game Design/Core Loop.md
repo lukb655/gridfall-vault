@@ -259,6 +259,15 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 - **Rank opens, money buys:** a rank puts new things in the shop. CELL$ buy the normal ones, Rubies plus CELL$ buy the few big ones.
 - **More space between new pieces:** a big new thing about every second rank, a small reward in between.
 
+**Built 2026-12-27 (U2), Claude's numbers, TBD:**
+- 12,000 points from rank 1 to 20: gaps of 240 growing to 1,200, about 600 points an hour.
+- A job pays a tenth of its CELL$ as points, 20 to 150.
+- A camp pays 40 / 70 / 120 for LOW / MEDIUM / HIGH.
+- The first Rare / Epic / Legendary of each item pays 40 / 80 / 160, a rifle double.
+- Old saves got 40 per job already done.
+- The Edge Tool keeps its own gate (gun 1 sold).
+- Not built: repeating the same thing paying less (still a proposal, wait for a playtest); points from home raids and the boss come with them; drones give none.
+
 | Rank | Big new thing | Rank | Small reward |
 |---|---|---|---|
 | 1 *(you sell gun 1)* | **Edge Tool**, so gun 2 is the first fancy one | 2 | New paint colours |
@@ -290,7 +299,7 @@ ELI5: you order online, a drone drops the parcel, and you get to unpack it.
 *Proposals (Claude, not decided, numbers TBD)*
 - **Repeating the same thing pays less rank each time,** so mixing activities is the fastest way up.
 - **The first three ranks come within the first hour,** then the gaps grow to about two hours near the top.
-- **Jobs by rank:** 1–5 any quality · 6–9 Uncommon and up · 10–15 Rare to Epic · 16–20 Epic to Legendary. One easy job always stays on the board, so nobody gets stuck.
+- **Jobs by rank (built 2026-12-27):** easy jobs stay for everyone; the extra rows ask Uncommon from rank 6, Rare from 10, Epic from 16. One easy job always stays on the board, so nobody gets stuck.
 - **Raids stay small before about rank 7** (the 3-slot vest).
 - **The Edge Tool already opens this way in the game** (500 CELL$, 2026-12-24): once gun 1's buyer has it, or you turn the buyer down, or the gun went to Pawn. It becomes the rank 1 unlock when Shop Rank is built; anyone who owns it keeps it.
 - **Old saves** get rank points for the jobs they already delivered. What things cost is DS6.
