@@ -306,7 +306,24 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 
 **⏸ Rubies and the safe are parked (Luke 2026-12-27),** so read every Ruby below as "later". The first raid is being designed without them (DS8).
 
-**How a raid works (*proposal*):**
+### The first raid on your garage (DS8, designed with Luke 2026-12-27; not built)
+**Locked by Luke**
+1. **When:** the first gun you keep is finished and has rounds, and you're at your garage. Merv warns you **60 seconds** ahead. It waits while you're at a machine.
+2. **Who:** wave 1 = **2 raiders and 1 drone**, wave 2 = **3 raiders**. Raiders at the easy numbers (10 damage, 15 on the head, 60 health).
+3. **Getting in:** most of them fight you from outside. **One thief goes for the garage door** and needs about 10 seconds to force it open, with a loud noise.
+4. **What he takes:** one thing, the **most valuable loose thing first**: on the floor or in an open crate, a gun left lying around before anything else. What you hold, your backpack and closed crates are safe. Nothing loose = he leaves with nothing.
+5. **Getting it back:** he runs off glowing. Shoot him and it's yours. If he gets away, it lies at a **marked spot down the road** and you go and fetch it. Nothing is lost for good.
+6. **You go down:** the **whole raid starts over**. So everybody wins it in the end, gets the **first vest** from a raider, and then hears from the factions.
+
+*Proposals (Claude, not decided)*
+- The **last raider** of wave 2 drops the vest.
+- The **drone** flies to your generator and knocks it offline if you don't shoot it down in time; you fix it by hand for free.
+- When the raid starts over, whatever the thief took is back where it was, and there is a short breather before wave 1.
+- Rounds: Merv makes sure you have enough before a restart, so you can't get stuck with an empty gun.
+
+ELI5: Merv shouts, two bad guys and a drone show up, then three more. One tries to break your door and run off with something. If they beat you, you just try again.
+
+**How later raids work (*proposal*, still to design):**
 1. **Warning first.** Merv chirps and a top-of-screen warning shows ~60 s before drones arrive. **If you're in a machine view, the raid waits** until you step out (or 3 min max) — a raid never ruins a cut in progress.
 2. **Drones come from the map edge** toward your plot, in 1–3 small waves.
 3. **What they go for:** the **Rubies in your safe** (Luke 2026-12-23); on the way they hit your **generators/power** and **machines**. They also grab **things on the ground and from open crates**, one thing per raider (Luke 2026-12-25). Never your backpack or a closed crate (*proposal*).
@@ -317,7 +334,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 **Drones + raiders together (locked: the mix, and that it gets worse; the rest is a *proposal* for DS8):**
 | Stage | Who comes | What's new |
 |---|---|---|
-| 1 | 2-3 scavenger drones | The scripted first raid |
+| 1 | 2 raiders + 1 drone, then 3 raiders (Luke 2026-12-27; was 2-3 drones) | The scripted first raid, above |
 | 2 | Drones + 1-2 raiders | Raiders follow the drones in to loot |
 | 3 | Drones hit your power, raiders go for the safe | Two jobs at once: lights or Rubies |
 | 4 | Armored drones, raiders in a truck, from two sides | You need a great gun or a friend (turrets and bots: after launch) |
@@ -331,7 +348,7 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 
 **Defences (later, as products):** turrets (23rd Regiment), shield/jammer pylons (Wire Jockeys), reinforced doors and crate cages (Brownstone), and **Crew** can man a turret.
 
-**Pacing:** raids start **after your first finished faction job** (DS1, Luke 2026-12-23) and slowly get harder with **Shop Rank and story completion** (Luke 2026-12-23; was the Act 2 climax, scaling with level). *Proposal:* the first one is scripted, then roughly one raid per 20–30 minutes of play; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
+**Pacing:** the first raid comes **in the tutorial, once the first gun you keep is ready** (Luke 2026-12-27; was after your first faction job, DS1), and they slowly get harder with **Shop Rank and story completion** (Luke 2026-12-23; was the Act 2 climax, scaling with level). *Proposal:* the first one is scripted, then roughly one raid per 20–30 minutes of play; never while a player is in their first 45 minutes; a settings toggle for **Peaceful** (no raids, fewer rewards) so builders aren't forced to fight.
 
 **Your bots** (Luke 2026-12-23; **after launch** since 2026-12-25): drones, bots and mechs you build and arm with guns you made fight beside you. Details: [[AI & Game Workspace/Game Design/Core Loop]] §3b.
 

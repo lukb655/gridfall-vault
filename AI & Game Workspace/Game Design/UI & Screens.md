@@ -144,14 +144,13 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 **Proposals (Claude, not decided)**
 - **You can't run out of money before gun 2.** Gun 1's sale has to cover all of gun 2's metal, magazine and rounds, and the tutorial's buyer can't be turned down. Other shopping waits until gun 2 is built, or Merv helps out if you're short.
 - **Gun 2 can't be sold until the raid is over.**
-- **The raid starts when gun 2 is finished and loaded,** never on a timer. So the tutorial makes sure you have rounds.
-- **Lose the raid and you can try again,** so the factions' messages always come.
+- *Decided 2026-12-27, now in [[AI & Game Workspace/Game Design/Progression & Campaign]] §6b:* the raid starts when gun 2 is finished and loaded, with a 60 second warning; go down and the whole raid starts over.
 - **The second work order (Mk1 Receiver) waits until after the raid,** so it doesn't pull you away from gun 2.
 - **Old saves** past the tutorial keep their truck and get the faction messages without the raid.
 
 **Has to exist first**
 - A **metal supplier you can buy from in person** (today it is a Terminal tab; R41, Phase Z).
-- The **first home raid** (Phase H, designed in DS8).
+- The **first home raid** (designed 2026-12-27, built in RAID1-RAID4).
 - The **faction pick** (FP2).
 
 **What the first raiders come for (Luke 2026-12-27):** your new gun and whatever lies around. Nothing is lost for good. Your first Ruby comes from faction mission 1 or your first raider camp, whichever you do first.
