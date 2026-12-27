@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `c14dd02` No second circle in the middle of the screen when you hold the gun with a controller
 - 2026-12-26 `c232738` Call your truck from the Terminal: a big drone drops it outside your garage, and calling again brings it home
 - 2026-12-26 `801e420` Crosshair that shows your shot spread, a hit marker with a louder sound, and shots now count on the raider's arms, legs and boots and where you see him
 - 2026-12-26 `6ea2771` The raider is a little easier: less health and a longer pause before his first shot
