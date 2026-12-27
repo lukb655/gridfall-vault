@@ -237,7 +237,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 
 **Locked by Luke (2026-12-27)**
 - **Raids on your base** start at the easy end and climb with **Shop Rank** to the hard end.
-- **Raider camps** follow your Shop Rank and have a danger you see as you come close: **LOW, MEDIUM or HIGH. Each step up means more and better loot.**
+- **Raider camps are random:** the danger (**LOW, MEDIUM or HIGH**), the loot and its rarity are rolled for the camp. **An indicator bubble floats over the camp, like the ones over the machines in the shop, and shows the danger and the loot rarity.** **Not based on the players or their Shop Rank** (Luke, later the same day; was: follows Shop Rank). Each step up in danger still means more and better loot.
 - **The easy grey yard is not part of the main game.** It stays as the test place until the real camps are in.
 - **Your first vest drops from a raider in the first raid on your base.** (Replaces the proposal "free after gun 1".)
 - **Armor is a plate cut on the Mill,** no new machine. Hits wear it down, it never breaks for good, and cleaning it at the Bench restores it.
@@ -245,8 +245,8 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 
 *Proposals (Claude, not decided)*
 - LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health).
-- Each camp keeps its own danger, so friends of different ranks see the same word. Shop Rank decides which camps your map points you to, and moves the numbers a little inside that danger. Until Shop Rank is built, only the danger counts.
-- Loot (rarities TBD): LOW one find, mostly Uncommon; MEDIUM one, Uncommon or Rare; HIGH two, mostly Rare. Rolled per player; a crate fills again after a while, so nobody farms the same camp.
+- A camp rolls a new danger each time it fills up again, never while someone is there. Everyone on the server sees the same word.
+- The rarity is rolled together with the danger, so the bubble tells the truth: LOW one find, mostly Uncommon; MEDIUM one, Uncommon or Rare; HIGH two, mostly Rare (chances TBD). Which attachment you get is rolled per player; a camp fills again after a while, so nobody farms the same one.
 - **Everyone keeps 4 hotbar slots until the first base raid is built,** because that is where the vest comes from. After that a new player has 1 slot until that raid.
 
 *Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*

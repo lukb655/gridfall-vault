@@ -44,7 +44,7 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 **Passes if** Luke puts something he found on a gun and wants to go back for more.
 
 - [ ] **FT5** R+V — **the loot crate:** clear the last wave and a crate opens with an attachment, rolled per player by the server, saved, and fitted at the Bench like a bought one. It fills again after a while, never by leaving and coming back. Works for any raider place and takes the danger as a setting; tried out in the grey yard. *Needs: FT4.*
-- [ ] **FT6** R+V+C — **camps with danger:** the three close camps get walls and raiders, one LOW, one MEDIUM, one HIGH, with the word on screen as you come close and on the map. Harder numbers and better loot for each step. The grey yard leaves the main game and stays a Dev panel test place. *Needs: FT5.*
+- [ ] **FT6** R+V+C — **camps with danger:** the three close camps get walls and raiders. Each camp rolls LOW, MEDIUM or HIGH at random and rolls again when it fills up (Luke 2026-12-27: random, not from the players or Shop Rank), with an indicator bubble over the camp like the ones on the shop machines, showing the danger and the loot rarity, and the danger on the map. Harder numbers and more, better loot for each step. The grey yard leaves the main game and stays a Dev panel test place. *Needs: FT5.*
 - **Later in this phase, no chunks yet:** each camp's own loot list (DS5), then the shop shrinks to a few Common basics · healing items (Luke still has to say how they work and where they come from) · armor cut on the Mill (it needs a vest to wear it, and the vest comes from the first raid on your base, Phase H; Claude's proposal: build that first base raid right after FT6).
 
 ## Up next
