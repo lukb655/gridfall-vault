@@ -88,6 +88,15 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## FT5 — The loot crate (2026-12-27) — 5 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel.
+- [ ] Fight tab, "Take me to the yard", beat the 3 waves (or "clear the waves") → the crate's lid opens, the counter points you to the crate and counts down to the raiders' return.
+- [ ] Open the crate (E / X / tap) → the attachment's name and rarity show, and it's in your backpack. Open again → "already took yours".
+- [ ] Fit it on a rifle at the Bench, like a bought one.
+- [ ] Full backpack → a clear message, nothing lost; make room and open again → you get it.
+- [ ] Fight tab, "Fill it again now" → the lid shuts and the waves start again.
+- [ ] Then the real question: was it worth the fight?
+
 ## Dev panel — tabs, controller, two rifles (2026-12-26) — 3 minutes
 Setup: Studio → Play, controller only.
 - [ ] Press **View** → the panel opens on the Guns tab with the first button outlined in orange. LB / RB change tab, stick or D-pad picks, A uses it, B or View closes.
