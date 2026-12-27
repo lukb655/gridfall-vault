@@ -16,6 +16,22 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## VEH2 — the grey truck (2026-12-26) — 20 minutes
+Setup: Studio → Play, Dev panel open, a second player (or a second Studio client) for check 8. Gamepad for check 6, phone emulator for check 7.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel > "Truck: put it in front of my garage" → a grey pickup on your driveway, past where the boxes land, facing away from the garage. Try garages 2 and 3 too (their driveways bend) → same, on each driveway.
+- [ ] Walk up, press E → you sit in the driver seat, the view ahead is clear, your hands are empty, and the same press doesn't throw you out.
+- [ ] W/S, A/D or arrows, Space → about 40 studs a second, brakes then reverses, steers the right way; the view turns with the truck; wheels roll and the front ones steer.
+- [ ] Drive over a road edge and up a dirt hill, stop on the slope → no bouncing, flipping or sliding back.
+- [ ] E → you stand beside the truck, it brakes and parks, and you don't get straight back in. Space never throws you out.
+- [ ] Gamepad: X in, RT gas, LT brake/reverse, left stick steer, A handbrake, X out → same, and nothing else reacts.
+- [ ] Touch: tap the tag, thumbstick up / down / sideways, tap "Get out" → drives and gets out; the button doesn't cover the hotbar or jump button.
+- [ ] Second player → sees "Ride", never gets the driver seat, can get out while you drive.
+- [ ] Dev panel "Knock me down" while driving → the truck rolls to a stop, you come back at home with working controls and prompts.
+- [ ] Call the truck again while sitting in it, then from far away → everyone is set down beside the old spot, one truck stands at home. Switching save slot or leaving removes it.
+
+Watch for: jitter for riders, the camera fighting the turn, the hood blocking the view. Speeds and springs are guesses in `TruckConfig`.
+
 ## FT2 — Player health (2026-12-25) — 12 minutes
 Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for check 2, and have a drone salvage piece and a crate block in your hands for check 4.
 - [ ] Output has **no errors** on Play.
