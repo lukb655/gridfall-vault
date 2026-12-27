@@ -92,6 +92,18 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## Kick, flash, hit sound, reload on the run, crate supplies (2026-12-27) — 5 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel: a common and a legendary rifle, rounds.
+- [ ] Fire from the hip → the rifle jumps back and up and twists, the view shakes a little, fire at the muzzle lights things up.
+- [ ] Aim and fire, iron sights and a red dot → a smaller jump; the dot stays on the target and shots land on it.
+- [ ] Hold the trigger → it keeps kicking and settles right after. The common rifle kicks harder than the legendary.
+- [ ] Suppressor → hardly any flash. Scope → no fire in the scope picture.
+- [ ] Shoot a wall → sparks and a puff. The ground → mostly dust. From far away you can still see it.
+- [ ] Sprint, press R / X → the rifle comes half up and reloads while you run. Start reloading, then sprint → it goes on. Firing still waits until you stop.
+- [ ] Hit a raider → two rising notes, clearly not the gun; head = higher; the last hit = four notes.
+- [ ] A raider's shots → flash at his gun; his misses spark on walls; none in your face when he hits you.
+- [ ] Camp crates → behind the attachments stand an ammo can and materials: Common 40 rounds + 1 billet, Uncommon 60 + 2, Rare 100 + polymer + wood, Epic 160 + 2 of each. Each goes into the backpack by hand.
+
 ## The camp's crate and rarity outlines (2026-12-27) — 5 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel. Replaces FT5's lid and "take" checks below.
 - [ ] "Go: camp 1", "Camp: make HIGH" → by the tents stands a steel crate like the one at your garage: orange latches, trims glowing in the colour the bubble gives. Its lid can't be opened yet.

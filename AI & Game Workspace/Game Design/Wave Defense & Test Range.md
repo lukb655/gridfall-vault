@@ -177,7 +177,7 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 
 ## W2. Staged reload (replaces "reload fills the magazine", §5) — chunk F5d (built 2026-11-16; sprint interrupts from F5e)
 - Three stages, shares of the Reload stat's time: **magazine out 30 % → magazine in 45 % → bolt 25 %**.
-- Each stage is a server step. **Put the rifle away, sprint or open a menu mid-reload and the stage reached is kept**; reload again and it carries on from there. Kept per rifle while you are in the game; leaving the game puts the magazine back as it was.
+- Each stage is a server step. **Put the rifle away or open a menu mid-reload and the stage reached is kept**; reload again and it carries on from there. **You can reload while sprinting** (Luke 2026-12-27; a sprint used to stop it). Kept per rifle while you are in the game; leaving the game puts the magazine back as it was.
 - **A round still in the chamber skips the bolt stage** (reload before you run dry = 25 % faster). The magazine does not hold an extra round for it.
 - Rounds move at "magazine in": the magazine is topped up from the stack, rounds already in it are kept (unchanged from §5). While the magazine is out the rifle can fire only the chambered round.
 - A jam is cleared with the bolt stage alone (the 1 s clear is replaced by the bolt time).
@@ -187,12 +187,12 @@ Luke wants the shooting to feel like Phantom Forces and realistic weapon sims. T
 - **Changed 2026-12-18 (Luke, R2): first person always.** The rest of this line is the old rule: *Rifle drawn = third person over the right shoulder (RW7, 2026-12-16; was first person).* The character faces where the camera looks; hip fire goes from the muzzle to the point under the dot. **Aim or inspect = first person** with the viewmodel below; lean works only there. Empty hands = the normal third-person camera. Menus and machine views give the normal camera and cursor back.
 - You see a **viewmodel**: a copy of your rifle (the same six parts) drawn in front of the camera, only on your screen. Other players see your character holding the rifle as before. Arms come in Phase 5.
 - **Aim (hold LT / right mouse / AIM):** the rifle moves from the hip position to the sight line over the aim-in time, the view zooms a little, and the tight spread counts. A fitted optic is lined up with the middle of the screen: the Red Dot shows a red dot in its window, the 2x and 4x switch to a round scope view that zooms 2x / 4x and slows the turn to match (2026-12-22). The server is told when you start aiming and only gives the tight spread once the aim-in time has passed.
-- **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
+- **Recoil** kicks the camera (and the viewmodel) per shot; half settles back. *Since 2026-12-27 (Luke) the rifle itself jumps back, up and sideways and the view shakes, less when aimed or with a better Recoil stat; the shot still goes where the sights point. Fire at the muzzle, sparks and dust on walls (`ShotFx`, `WeaponConfig.feel`).* **Sway** drifts the aim in a small circle while aimed. Drawing the rifle raises it into view over the equip time; reloading dips it.
 
 ## W4. Handling actions — chunk F5e (built 2026-11-16, plain; only while a rifle is out; bindings as built, remapped 2026-12-19: sprint Shift / left-stick click, crouch C / **B** (crouch while sprinting = slide), AUTO / SEMI V / **tap D-pad Down**, lean **hold LB / RB (Q / E) while aiming** — see the Lean row; inspect hold T / **hold D-pad Down**)
 | Action | Effect (*TBD*) | Keyboard | Gamepad |
 |---|---|---|---|
-| **Sprint** | faster walk; the rifle lowers, **no firing or aiming**; 0.25 s to raise it again | hold Shift | click left stick |
+| **Sprint** | faster walk; the rifle lowers, **no firing or aiming** (reloading works); 0.25 s to raise it again | hold Shift | click left stick |
 | **Crouch** | sway and recoil × 0.75; slower walk | C | B |
 | **Lean** (Luke 2026-11-16, like Rainbow Six Siege) | view and rifle tilt and shift about 1.5 studs to that side. **Hold to lean, only while aiming (Luke 2026-12-19):** hold the side's button to lean; let it go, or stop aiming, and you stand upright. Sprinting or putting the rifle away stands you up. | Q / E while aiming (E is the machine prompt otherwise) | **LB / RB while aiming** (they switch hotbar slots otherwise) |
 | **Inspect** | the rifle turns over in view so you can see the parts; later opens the weapon / attachment menu | hold T | hold D-pad Down (a tap switches AUTO / SEMI) |
@@ -247,7 +247,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - **The easy grey yard is not part of the main game.** It stays as the test place until the real camps are in.
 - **Your first vest drops from a raider in the first raid on your base.** (Replaces the proposal "free after gun 1".)
 - **Armor is a plate cut on the Mill,** no new machine. Hits wear it down, it never breaks for good, and cleaning it at the Bench restores it.
-- **Clearing a camp unlocks a loot crate** with an attachment. Built first. It is the supply crate from home with trims in the loot's rarity colour; you lift the lid and take your own finds out by hand (Luke 2026-12-27).
+- **Clearing a camp unlocks a loot crate** with an attachment. Built first. It is the supply crate from home with trims in the loot's rarity colour; you lift the lid and take your own finds out by hand (Luke 2026-12-27). **Rounds and materials lie next to them, more in a rarer crate; Rare and Epic have polymer and wood** (Luke 2026-12-27; amounts in `CampConfig.supplies`, TBD).
 
 *Proposals (Claude, not decided)*
 - LOW = the easy end, HIGH = the hard end, MEDIUM halfway (15, 25 on the head, 70 health). *Built so in FT5 and FT6 (2026-12-27), numbers in `CampConfig`: three close camps, each level equally likely, 10 minutes to fill again.*
@@ -255,7 +255,7 @@ The complete hard settings are in the game's git history at commit `24a84f7` (`R
 - The rarity is rolled together with the danger, so the bubble tells the truth: LOW one find, mostly Uncommon; MEDIUM one, Uncommon or Rare; HIGH two, mostly Rare (chances TBD). Which attachment you get is rolled per player; a camp fills again after a while, so nobody farms the same one.
 - **Everyone keeps 4 hotbar slots until the first base raid is built,** because that is where the vest comes from. After that a new player has 1 slot until that raid.
 
-*Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and a loud click when a shot lands (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
+*Crosshair and hit marker (Luke 2026-12-26, like Call of Duty or GTA): lines that show the real shot spread, gone while aiming; an X and rising notes when a shot lands (2026-12-27; the steel click was too like the gun) (white = hit, orange = weak point, red = down). On a controller, Roblox's own ring pointer is hidden while the gun is out (Luke 2026-12-26).*
 
 *Proposals (Claude, not decided)*
 - Guns feel like Phantom Forces, movement like Rivals. PvP stays opt-in.
