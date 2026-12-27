@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RAID2 — The drone and the breaker (2026-12-27) — 8 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play on a brand-new save, rifle and rounds, Dev panel > Fight.
+- [ ] "Raid: start" → 2 raiders and a drone; it hovers in front of the garage, on the power box's side, and you can see it from the yard.
+- [ ] Leave it alone → the beam to the roof blinks and beeps faster for about 12 seconds, then the power is off, the box smokes and the card says BREAKER TRIPPED.
+- [ ] Start again and shoot it (4 body hits, 2 on the eye or battery), from the yard and from the door → it falls and the power stays on.
+- [ ] Climb to the box → "Fix breaker": three wires, about 10-15 seconds, power back. Nothing says solar. PC, controller and phone.
+- [ ] A print or machine job running when it trips → still finishes. A new one → "Breaker tripped: fix the box on the roof".
+- [ ] A Bench Mill cut when it trips ("Raid: trip the breaker") → pauses, and goes on after the fix.
+- [ ] Trip it, then go down, or switch save → the power is back.
+- [ ] Win with it tripped → it stays off until you fix it.
+
 ## RAID1 — Raiders at your garage (2026-12-27) — 8 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
 - [ ] "Raid: start" in your garage → the card says RAID ON YOUR GARAGE, wave 1 of 2, and 2 raiders come from in front of the door.
