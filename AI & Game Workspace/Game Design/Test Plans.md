@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## RAID3 — The thief (2026-12-27) — 12 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
+- [ ] A billet on the floor, a second rifle in the open crate, door shut, "Raid: thief only" → an orange THIEF bangs on the door with a bar on it, the card says THIEF AT YOUR DOOR, it opens after about 10 seconds.
+- [ ] Shut the door before he is in → the bar starts from zero. Leave it open → he walks straight in.
+- [ ] Let him in → after about 3 seconds he has the rifle, not the billet; he glows, runs, and never shoots.
+- [ ] Shoot him while he carries → the rifle lies where he fell; Y stows it, with the same rarity, attachments and wear.
+- [ ] Let him get away → "They dropped your ... down the road", a marker and a pin on the map and minimap; drive there and pick it up.
+- [ ] Crate shut and floor empty → he leaves with nothing.
+- [ ] A garage full of machines, and the truck parked at the door → he still finishes and never hangs the wave.
+- [ ] "Raid: start", go down while he carries → the raid starts over and the thing is back where it was.
+- [ ] While it lies on the road: main screen and load again → it is home, one copy only.
+- [ ] Two players: the neighbour can shoot him but can't pick it up.
+
 ## RAID2 — The drone and the breaker (2026-12-27) — 8 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play on a brand-new save, rifle and rounds, Dev panel > Fight.
 - [ ] "Raid: start" → 2 raiders and a drone; it hovers in front of the garage, on the power box's side, and you can see it from the yard.
