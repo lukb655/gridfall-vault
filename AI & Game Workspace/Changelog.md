@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `64ea755` The inside of a camp crate lights up when you open it
 - 2026-12-27 `7fa2aee` High danger camps have a 20% chance of Legendary loot
 - 2026-12-27 `6b60125` High danger camps only drop Rare loot or better, medium Uncommon or better, low Common or better
 - 2026-12-27 `b380afb` Camp crates roll random ammo and materials instead of the same set every time
