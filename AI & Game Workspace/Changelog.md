@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `6b60125` High danger camps only drop Rare loot or better, medium Uncommon or better, low Common or better
 - 2026-12-27 `b380afb` Camp crates roll random ammo and materials instead of the same set every time
 - 2026-12-27 `cee6b84` The rifle kicks, shakes and flashes, walls spark, hits chime, you can reload while sprinting, and camp crates also hold ammo and materials
 - 2026-12-27 `e93206b` The camp's loot crate looks and opens like your supply crate, you take the loot out by hand, and things you can pick up get an outline in their rarity colour
