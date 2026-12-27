@@ -104,6 +104,7 @@ Any time after their *Needs*, except LP2g: it waits until after Phase ART.
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
+- **Metal supplier (R41):** the name, the rifle kit and the floor plan. Proposal: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § The metal supplier. TUT8 and SUP1 wait for this shop.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.
 - **Which Shop Rank opens the factory?** *Proposal: 7* (DS14).

@@ -260,6 +260,52 @@ ELI5: order your truck on the computer, a big drone sets it down outside, and if
 - **Faction styles as kits:** the same truck with that faction's paint, bumper, hood and lights, instead of three separate trucks.
 - **The tutorial can be built with today's grey truck** and get the new model when it's ready.
 
+## The metal supplier (Claude's proposal 2026-12-27, waiting for Luke; nothing built)
+![[AI & Game Workspace/References/Map/Metal supplier floor plan draft 1.png]]
+
+**Already decided by Luke:** it is a real place in the middle of the map · stock comes in packs of 3, bundles of 6 and pallets of 12, and the last two need a vehicle · a pack sits on the ground and vanishes when it is empty · stock is put on the machines by hand · the Terminal's Materials tab goes away when this opens · the prize terminal moves inside.
+
+**Name (open).** *Proposal: **Kessler Supply** on the sign and the map.* Not "hardware store": that is already the Terminal shop for storage. Not "general store": that sounds like food and snacks. "Metal supplier" is too narrow, because it sells wood and polymer too. Code and map ids stay "Metal supplier".
+
+**How a visit goes (about a minute)**
+1. Drive in and stop under the roof, right beside the doors.
+2. Walk in and pick a pack off a rack with your hands. The price is on the rack.
+3. Put it on the counter. Put more on if you want. One press on PAY buys all of it.
+4. Carry the packs out and set them in your truck. You see them lying there while you drive home.
+5. At your garage, set a pack on the floor and take pieces out one at a time, or hold once to put them all in your backpack.
+
+**What it sells**
+
+| On the rack | In it | Price (today's prices, TBD) |
+|---|---|---|
+| **Rifle kit** | 1 Metal Billet, 1 Round Stock, 1 Polymer, 1 Hardwood: one gun | 115 |
+| Metal Billets | 3 | 75 |
+| Round Stock | 3 | 120 |
+| Polymer | 3 | 60 |
+| Hardwood | 3 | 90 |
+| Rare metal | behind a locked cage until rank 15, so you see what you are working towards | TBD |
+
+- The **rifle kit** is what the tutorial sends you for: one thing to grab, no way to forget the barrel.
+- **The starter truck takes 4 packs,** so one trip covers about three guns. Better trucks take more, which gives the truck upgrades and new trucks a reason.
+- **No truck?** Carry one pack in your arms.
+
+**Rules so it is never a chore**
+- A pack you paid for is saved. Leave, crash or lose the truck and it waits at your garage.
+- Only you can take your packs. An unpaid pack goes back on the rack if you walk out with it.
+- The racks never run out, and every player can use the counter at the same time.
+- It is in the safer area: no raiders inside.
+
+**The place (sizes in studs)**
+- The yard is 175 x 148, as it is on the map now. The shop is 80 x 44 and about 20 high, smaller than today's plain block (94 x 61, 44 high).
+- You drive through and never have to reverse: a loading lane, a passing lane, then round the yard and out.
+- A tall sign by the road, so you find it without the map.
+- **Look:** an old steel-town hardware building: brick or ribbed steel, big sliding doors, a warm light inside. Orange only on what you can use.
+- The east side stays empty for **bundles, pallets and a crane, later.** At home you open a pallet in the truck bed, so nobody needs a forklift first.
+
+**Build order:** R41a plain blocks at real size, Luke walks and drives it → R41b packs, counter, truck bed and garage; the Materials tab goes → SUP1 the prize terminal → art last.
+
+**Loop check:** it helps *make*, and gives the truck a job. The risk is a boring errand, so watch one thing in the playtest: does the second trip still feel fine?
+
 ## The prize terminal (Luke 2026-12-27)
 The Lucky Wheel in the metal supplier's yard is a plain stand-in Luke tried and loves ("incredibly fun"). When the inside of the metal supplier is finished it moves in there. Roadmap SUP1.
 
