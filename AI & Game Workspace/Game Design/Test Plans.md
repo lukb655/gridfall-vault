@@ -73,6 +73,14 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## Dev panel — tabs, controller, two rifles (2026-12-26) — 3 minutes
+Setup: Studio → Play, controller only.
+- [ ] Press **View** → the panel opens on the Guns tab with the first button outlined in orange. LB / RB change tab, stick or D-pad picks, A uses it, B or View closes.
+- [ ] Guns tab: "Mk1 Rifle, Common" then "Mk1 Rifle, Legendary" then "+100 Rifle Rounds" → two rifles in the hotbar. Stat cards: about 40 in every stat against 100. Shoot both: can you feel it?
+- [ ] Fight tab, "Take me to the yard" → the panel closes by itself. View again → the highlight is still on that button.
+- [ ] With the gun in hand and the panel open, D-pad Down moves the highlight and does not change AUTO / SEMI.
+- [ ] Mouse (button or **K**) and the phone emulator → everything can be clicked, long names fit.
+
 ## FT4 — The grey yard with waves (2026-12-26) — 10 minutes
 Setup: Studio → Play, rifle in hand with plenty of rounds (a full run is 12 raiders), Dev panel open.
 *First try, one raider (Luke 2026-12-26): not fun, too easy, stupid around walls. Rebuilt with waves; check the new fight:*
