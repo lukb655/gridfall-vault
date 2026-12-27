@@ -25,7 +25,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > - **Lore:** Merv is the **very first drone MERIDIAN built**, made to manage the power grid. After MERIDIAN's takeover the **Wire Jockeys reclaimed him** and repurposed him to guide survivors.
 > - **You start with the Wire Jockeys.** When you change factions, **Merv is re-flashed** (new paint, voice, faction module) — never replaced; his upgrades stay.
 > - **Merv's repair: finishing "First Cut" fixes his rotor (Deacon's pay buys the part; the Rotor Mount contract was cut 2026-12-19); his scanner comes back in Act 2 (re-ordered 2026-10-20):** he pings **supply crates** — both **random** drops and **specific** story crates — plus wrecks and points of interest. No resource nodes.
-> - **Arrival (Luke 2026-12-26, changed the same day):** players start **in their own garage** as soon as they pick a save slot; Merv sends them to the supply crate outside. (Was: start at the metal supplier and find an open garage.)
+> - **Arrival (Luke 2026-12-27):** after picking a save slot players **choose their garage from the air** (like Oaklands) and start in it; Merv sends them to the supply crate outside. (Was: a garage given at once, 2026-12-26; before that, start at the metal supplier and find one.)
 > - **Merv's upgrades include weapons** to help fight enemies.
 
 > [!success] Re-ordered by Luke (2026-10-20) — weapons first

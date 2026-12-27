@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## TUT7 — Choose your garage from the air (2026-12-27) — 6 minutes
+*Offline-tested only.*
+- [ ] PLAY → new save: the camera hangs over a garage near the metal supplier. No Merv, no path on the ground, no other screens.
+- [ ] Left / right goes round all six and back to the first; press fast: it goes where you pressed last. Can you see enough of the garage and its road, or is it too high or too low?
+- [ ] CLAIM → fade to black, you stand in that garage with your machines, the supply crate is outside, Merv sends you to it.
+- [ ] A save you had played before: its machines, crates and things on the floor are all there after CLAIM.
+- [ ] BACK → the save list; pick a save again → the garages come back.
+- [ ] Controller (stick, D-pad, LB / RB, A, B), keyboard (A / D, Enter, Backspace), mouse, phone buttons.
+- [ ] Two players: the other's garage is grey with their name, and CLAIM is off. Claim one while the other looks at it: it changes on their screen.
+- [ ] Load another save in the middle of a game: no picker, same garage.
+
 ## U2 — Shop Rank (2026-12-27) — 10 minutes
 *Offline-tested only. Use the Dev panel for the quick parts; the rank buttons are under Story.*
 - [ ] Load a save: the bar at the top shows RANK, your number and a thin progress bar. Press it: the player menu opens on the RANK page, at your rank.
@@ -214,9 +225,9 @@ Setup: Studio → Play, rifle in hand with rounds, Dev panel open. Stand outside
 Setup: pull, then **close Studio completely** and open your copy again. **Wait until Script Sync is connected** (if it asks about a conflict, keep the files on disk). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 84439879`, turn **Workspace > StreamingEnabled ON**, save. A different number = old land: tell Claude.
 - [ ] Output has **no errors**, on the build and on Play, and no "OUT OF DATE" line.
 - [ ] Play → does it load clearly faster than before? Say roughly how many seconds.
-- [ ] New save → you stand in your own garage, door open, facing out; Merv sends you to the crate outside.
-- [ ] A save that finished the tutorial → straight into its garage with your machines standing there, no tutorial card.
-- [ ] Leave to the menu, pick another slot → same garage, that slot's machines.
+- [ ] New save, garage claimed (TUT7) → you stand in it, door open, facing out; Merv sends you to the crate outside.
+- [ ] A save that finished the tutorial, garage claimed → you stand in it with your machines standing there, no tutorial card.
+- [ ] Player menu in game, load another slot → same garage, that slot's machines.
 - [ ] Walk the fields → flat and easy; no holes, no flickering ground, nothing you fall through.
 - [ ] Look round → big flat fields, stepped cliffs, simple trees. Too simple, too busy, or right?
 - [ ] You still know the place: Summit, fire lookout, mine, town, factory, harbor, nuclear plant.

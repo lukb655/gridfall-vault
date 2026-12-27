@@ -74,6 +74,9 @@ Logo, tip line, progress bar; skips to the main screen when assets are ready.
 ## 2. Main opening screen — built (B1, PR #10)
 PLAY / SETTINGS / UPDATES over a live background. Restyle to A+: Roadmap L7.
 
+## 2b. Choose your garage — built (TUT7, 2026-12-27)
+Luke 2026-12-27: like Oaklands, after picking a save. The camera hangs high in front of one garage; left / right flies to the next of the six and wraps round. It starts at the free one nearest the metal supplier. "GARAGE 3 OF 6", then OPEN or whose workshop it is; an outline round it, orange when free, grey when taken. CLAIM puts you in it, BACK goes to the save list. Switching saves in the middle of a game keeps the garage you have.
+
 ## 3. Player menu — built (B2 PR #11, B4 PR #17)
 Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · SETTINGS · SHOP** (Q / E or LB / RB).
 - **3 save slots**: Load / New / Save / Delete; big red CONFIRM on Delete only; autosave every 5 min, on machine placement and on leaving; old single save became slot 1.
@@ -113,7 +116,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · STATS · INFO · 
 7. **End on shooting, then selling:** scarecrows and bottles outside your door burst and pay CELL$, CHATT3R pings with the first buyer, you sell gun 1 and start gun 2 from nothing. Then Merv introduces the factions.
 8. **Help stays available** in the pause menu for anyone who wants the full guide.
 
-**Start (Luke 2026-12-26):** picking a save slot puts you in your own garage; the claim step ticks itself, so the first goal is the supply crate. The starter truck is **not** the first thing: it comes after the faction pick, with the faction's attachments (Luke 2026-12-26).
+**Start (Luke 2026-12-27):** after picking a save you **choose your garage from the air, like Oaklands** (§ 2b), then you stand in it; the claim step ticks itself, so the first goal is the supply crate. The starter truck is **not** the first thing: it comes after the faction pick, with the faction's attachments (Luke 2026-12-26).
 
 **Build order:** Roadmap TUT2 to TUT5.
 

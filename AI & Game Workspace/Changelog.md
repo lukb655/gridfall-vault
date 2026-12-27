@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `97e7033` Pick your garage from the air after choosing a save
 - 2026-12-27 `ad17311` Shop Rank on screen: a rank tile on the top bar, a RANK page in the player menu, and rank-up news
 - 2026-12-27 `423984c` Shop Rank rules: points from jobs, camps and first great builds, rank locks in the shop, better-paying work orders and new paints
 - 2026-12-27 `5d2753b` The Lucky Bullet is taken to a Lucky Wheel by the metal supplier where you pick camos, attachments, materials or CELL$, and a Legendary crate has only one Legendary attachment
