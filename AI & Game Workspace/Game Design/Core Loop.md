@@ -54,12 +54,12 @@ flowchart LR
 | Fight | When | Main reward | If you lose |
 |---|---|---|---|
 | **Work orders** (no fight) | Right after gun 1 | Cells | — |
-| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the first finished faction job; harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); things on the floor and in open crates (2026-12-25); hit machines go offline and you fix them by hand for free. A thief who gets away takes it to a raider camp and you go get it back (§3c) |
+| **Home raids** (drones and human raiders together, Luke 2026-12-24) | From the tutorial, after gun 2 (Luke 2026-12-27); harder with Shop Rank and story | **Attachments** and some CELL$ (2026-12-25; was bot parts) | Raiders can carry off **Rubies** from your safe (§3c); things on the floor and in open crates (2026-12-25); hit machines go offline and you fix them by hand for free. A thief who gets away takes it to a raider camp and you go get it back (§3c) |
 | **Normal areas** | Phase Z | Small drops, as the scavenger drone today | Respawn at your garage with everything |
 | **Red death areas** (the really hard ones) | Phase Z | **Special parts** | **You drop everything you carry, guns too**, and get one run to fetch it |
 
 **Locked by Luke (2026-12-23)**
-- **First raid:** small and scripted, after you pick a faction **and finish one job for it**.
+- **First raid:** small and scripted, in the tutorial after you build gun 2 and **before** the faction pick (Luke 2026-12-27; was: after a faction's first job). [[AI & Game Workspace/Game Design/UI & Screens]] § 4c.
 - **Red death areas:** a **red vignette** (like Destiny) warns you that you're in one. Go down there and everything you carry drops where you fell. You get **one try to fetch it**: go down again first, or run out of time, and it's gone. Everywhere else you keep everything.
 - **Special finds are parts only, never whole guns:** a precut part with an ability, one per gun; you make the rest. Players can't copy them.
 - **Bots are built by hand, from a print you buy at the Printshop** (print added by Luke 2026-12-24)**:** cut the frame on the Mill, add a Motor, Camera and Microchip from drones, put it together at the Bench, give it a gun you made.
@@ -100,7 +100,7 @@ Nothing here is built yet.
 
 *Proposals (Claude, not decided):*
 - **Story:** Rubies are red crystals MERIDIAN stores robot minds in.
-- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25).
+- **Your first Ruby comes from your first faction job,** just before the first raid, so the raiders have something to come for (2026-12-25). *Since 2026-12-27 the first raid comes before any faction, so what they come for is open.*
 - **A closed crate is safe, and so are sealed delivery boxes.** Merv's warning is your time to tidy up.
 - **Raids only start while you're home,** so exploring is never punished.
 - **When a camp packs up** before you get there (about 30 minutes of play), materials and Rubies are lost, and guns, gun parts, armor and attachments move on to the next camp with a new marker.

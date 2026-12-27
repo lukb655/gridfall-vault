@@ -114,14 +114,46 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 4. **Numbers appear when they matter.** Start with only PROGRESS. SURFACE shows up the first time you rush, OVERCUTS the first time you touch the part, each with one short line. The Lathe adds only what is new (spin first).
 5. **Help only when stuck.** No useful action for about 10 s: outline the next thing. About 10 s more: one line of text. Each hint once per task.
 6. **A reward every step:** sparks, a stamp on the part, a few CELL$, Merv being impressed. Biggest one for the finished rifle.
-7. **End on shooting, then selling:** scarecrows and bottles outside your door burst and pay CELL$, CHATT3R pings with the first buyer, you sell gun 1 and start gun 2 from nothing. Then Merv introduces the factions.
+7. **End on shooting, then selling:** scarecrows and bottles outside your door burst and pay CELL$, CHATT3R pings with the first buyer, you sell gun 1 and start gun 2 from nothing. *(Changed 2026-12-27: what comes after the sale is in § 4c; the factions come after the first raid.)*
 8. **Help stays available** in the pause menu for anyone who wants the full guide.
 
-**Start (Luke 2026-12-27):** after picking a save you **choose your garage from the air, like Oaklands** (§ 2b), then you stand in it; the claim step ticks itself, so the first goal is the supply crate. The starter truck is **not** the first thing: it comes after the faction pick, with the faction's attachments (Luke 2026-12-26).
+**Start (Luke 2026-12-27):** after picking a save you **choose your garage from the air, like Oaklands** (§ 2b), then you stand in it; the claim step ticks itself, so the first goal is the supply crate. The starter truck is **not** the first thing: it is free and comes after gun 1 is sold (Luke 2026-12-27; was: with the faction pick). Full order: § 4c.
 
 **Build order:** Roadmap TUT2 to TUT5.
 
 **How we know it worked:** the funnel, before and after: share of new saves reaching the receiver, gun 1 and gun 2, and time to gun 1.
+
+## 4c. The tutorial's order (Luke 2026-12-27, not built)
+**This replaces the order in § 4b** (step 7's ending and the truck coming with the faction). How it teaches (subtitles, first cut can't fail, help only when stuck) stays.
+
+**Locked by Luke**
+1. **Pick your slot** and start at your base. *(Choosing the garage from the air, § 2b, stays as built.)*
+2. **Turn round and take the supplies out of the crate,** as today. The crate then goes inside.
+3. **Build the starter gun** with the free grip and stock.
+4. **Sell it.**
+5. **Spawn your first vehicle:** the grey starter truck, **free for everyone**.
+6. **Drive to the metal supplier** and get metal.
+7. **Come back and build your first real gun. You keep this one.**
+8. **The first raid on your base.**
+9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck.
+
+ELI5: make one, sell it, go shopping in your truck, make one for yourself, defend your shop with it, and then the factions notice you.
+
+**Proposals (Claude, not decided)**
+- **You can't run out of money before gun 2.** Gun 1's sale has to cover all of gun 2's metal, magazine and rounds, and the tutorial's buyer can't be turned down. Other shopping waits until gun 2 is built, or Merv helps out if you're short.
+- **Gun 2 can't be sold until the raid is over.**
+- **The raid starts when gun 2 is finished and loaded,** never on a timer. So the tutorial makes sure you have rounds.
+- **Lose the raid and you can try again,** so the factions' messages always come. Nothing is stolen for good in this one.
+- **The second work order (Mk1 Receiver) waits until after the raid,** so it doesn't pull you away from gun 2.
+- **Old saves** past the tutorial keep their truck and get the faction messages without the raid.
+
+**Has to exist first**
+- A **metal supplier you can buy from in person** (today it is a Terminal tab; R41, Phase Z).
+- The **first home raid** (Phase H, designed in DS8).
+- The **faction pick** (FP2).
+
+**Open for Luke**
+- **What do the raiders come for?** The plan was the Ruby from your first faction job, but the raid now comes before any faction. *Proposal:* they come for your new gun and whatever lies around; the first Ruby stays the reward for faction mission 1.
 
 ## 5. HUD — layout locked 2026-10-18, style A+
 ```

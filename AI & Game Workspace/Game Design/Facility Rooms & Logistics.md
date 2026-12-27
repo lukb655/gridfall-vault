@@ -105,7 +105,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Metal supplier in the centre** of a **safer zone** where players start. **Player garages are scattered evenly but randomly** through it. Only **harmless scout drones** there. Inside it: § The prize terminal.
 - **Not flat** (2026-12-24, about draft 4): real ups and downs, hills, **caves, rock formations, more forests and more buildings**. Water may separate parts of the map if needed. Size "almost right" if it matches Oaklands.
 - **A big ridge between the datacenter and the starting area** (2026-12-24), so it doesn't feel close.
-- **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable. **Changed 2026-12-26: see § The truck** (it comes from your faction, no breakdowns at first, and upgrades are done in the Terminal).
+- **Every player gets a beat-up truck: really slow and unreliable** (2026-12-24). A **vehicle supplier**, down and to the left of Brownstone's rail depot, sells **new vehicles and upgrades**. Players can also **machine some parts** that make the truck more reliable. **Changed 2026-12-26: see § The truck** (free for everyone since 2026-12-27, no breakdowns at first, and upgrades are done in the Terminal).
 - **There is a day and night cycle** (2026-12-24).
 - **Raiders have temporary tent camps in random places** that players can find and raid (2026-12-24).
 - **Every faction has its own spot on the map** (with small stores, 2026-12-23).
@@ -226,22 +226,39 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - **The faster pickup is a drive shaft you machine yourself** (VEH4b), not something you buy. **You buy its print first, at the Printshop with the other upgrades** (Luke 2026-12-27): once, for every truck, 400 CELL$ (*Claude's number*). Built 2026-12-26: turned on the Lathe from one Round Stock, fitted on the truck's page in the Vehicles app; pull 28 to 42 (*Claude's number*). *Proposals (Claude):* any quality works the same, it can't be pawned, and the drawing locks when your truck doesn't need one.
 - **Only at your garage.** Lost, stuck or upside down: call it again and it comes home.
 - **Customizing happens in the Terminal. New vehicles are bought at the vehicle supplier** on the map.
-- **Your first truck comes from the faction you pick,** together with its two attachments. All three are trucks in different shapes; they don't have to differ much.
+- **Your first truck is the grey one, free for everyone,** in the tutorial right after you sell gun 1 (Luke 2026-12-27; was: from the faction you pick, in its shape). Order: [[AI & Game Workspace/Game Design/UI & Screens]] § 4c. Factions get their own vehicle styles later, how is open.
 - **No breakdowns at first.** Those can come once driving feels good.
 - **60 studs a second, with a speedometer that shows half of it as MPH** (30 at full speed, so it looks realistic; Luke 2026-12-26, after driving it at 40). Sprinting is 24.
 - **The truck is built before the raider** (FT3).
 
 *Proposals (Claude, not decided)*
-- The three faction trucks drive exactly the same, so nobody picks a faction for its speed.
+- Faction vehicle styles are looks only, so nobody picks a faction for its speed.
 - One truck out at a time. Only the owner drives; up to three friends ride along.
 - Calling it always works: anyone still sitting in it is set down safely first. It is put away when you leave the game.
 - The drone sets off 3 seconds after you call, so you can walk outside and watch; the truck is down about 6 seconds later. If a friend's truck stands on the spot, yours lands further out.
 - It lands on the driveway, clear of the parcels and of the spot where you appear.
 - Better trucks: about 90-130 studs a second (moved up with the starter truck).
-- Until the faction pick is built, everyone who has finished gun 1 gets one plain grey truck. It turns into the faction's truck later.
+- As built today, everyone who has finished gun 1 has the grey truck. The new tutorial gives it when gun 1 is **sold**.
 - Everyone's hands are empty in the truck for now: no shooting or carrying while you ride (VEH2 is built this way; Luke can change it).
 
 ELI5: order your truck on the computer, a big drone sets it down outside, and if you lose it you just order it again.
+
+## Starter truck redesign (Luke 2026-12-27, not built)
+**Decided by Luke**
+- **The free grey vehicle and the beat-up starter truck are the same truck.** It needs a redesign before it goes in for good.
+- **Look: a retro-futuristic farm pickup.** Modelled after the 1960s-70s with a modern take, a bit like Fallout. This is about the truck only; the valley keeps its look.
+- **Factions get vehicle styles too, later.** How is still open.
+
+**Design brief (Claude's proposal)**
+- **Shape:** long flat hood, rounded fenders, small upright cab, short open bed. A chunky, simple outline you can read from far away.
+- **The future as the 60s imagined it:** one round glowing power unit showing through the hood, a few chrome fins or vents, big round warm headlights. **Two or three such details at most;** more looks sloppy.
+- **Wear:** faded grey paint with primer patches, rust along the bottom edges, one door that doesn't match, a dented tailgate. Beat-up on purpose, but well made.
+- **Inside:** chunky dials, toggle switches, a small amber screen.
+- **Bed:** wood slats and metal rails, sized so the metal you buy is seen lying in it.
+- **Separate parts:** hood, power unit, wheels, front bumper, doors, bed rails, so upgrades can show on the truck. The paint colours must still work on it.
+- **Our own design:** borrow the mood, never Fallout's cars, logos or colour schemes.
+- **Faction styles as kits:** the same truck with that faction's paint, bumper, hood and lights, instead of three separate trucks.
+- **The tutorial can be built with today's grey truck** and get the new model when it's ready.
 
 ## The prize terminal (Luke 2026-12-27)
 The Lucky Wheel in the metal supplier's yard is a plain stand-in Luke tried and loves ("incredibly fun"). When the inside of the metal supplier is finished it moves in there. Roadmap SUP1.

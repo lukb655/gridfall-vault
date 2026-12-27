@@ -74,7 +74,9 @@ Each works with Merv as the guide and gives rebirth a story reason.
 **Order after the tutorial:**
 > **Changed 2026-12-22 (Luke):** between steps 1 and 2, CHATT3R's **first work order buys gun 1** (declinable); the next order pays in **attachments**, which is now their reveal. Work orders open right after gun 1 (LP1), not after faction quest 1. Steps 2–6 follow later and their package needs a new reward. Roadmap LP2b.
 >
-> **Changed 2026-12-24 (Luke):** **your first attachments come from the faction you pick**, again. The faction's package replaces the Red Dot + Compensator that the second work order pays today; that reward stays only until the pick is built. The pick is a **more direct prompt**: it comes to you, with **each faction's logo** shown side by side, once the logos are made. The package is a delivery box ([[AI & Game Workspace/Game Design/Core Loop]] §4e3). Roadmap FP1-FP3. **Since 2026-12-26 (Luke) your starter truck comes with it too,** in that faction's shape: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § The truck.
+> **Changed 2026-12-24 (Luke):** **your first attachments come from the faction you pick**, again. The faction's package replaces the Red Dot + Compensator that the second work order pays today; that reward stays only until the pick is built. The pick is a **more direct prompt**: it comes to you, with **each faction's logo** shown side by side, once the logos are made. The package is a delivery box ([[AI & Game Workspace/Game Design/Core Loop]] §4e3). Roadmap FP1-FP3. ~~Since 2026-12-26 your starter truck comes with it too.~~
+>
+> **Changed 2026-12-27 (Luke):** **the faction pick comes after the first raid on your base,** at the end of the tutorial: the factions message you and ask which one you choose. **It no longer brings a truck;** the grey starter truck is free for everyone, earlier. Faction vehicle styles come later. The steps below are the old order; the new one: [[AI & Game Workspace/Game Design/UI & Screens]] § 4c.
 
 1. **Gun 1** (tutorial, no emails): loaner → plot (Merv takes the loaner) → metal supplier → battery + solar → mill receiver, barrel, stock, grip → buy a mag → assemble → test.
 2. Merv: a notification in the Terminal → **Chatter opens** → each faction says they've been watching you → **pick one** (sets whose storyline you follow first; locked for a while, switchable later before finishing that faction's quest line).
@@ -97,7 +99,7 @@ Each works with Merv as the guide and gives rebirth a story reason.
 | Mission | What you do | What it teaches |
 |---|---|---|
 | 1 | Build a gun with your faction's receiver | Making; pays your **first Ruby** |
-| *Then* | *Raiders come for that Ruby* | *Your first home raid* |
+| *Then* | *Raiders come for that Ruby* | *A home raid; your first one is already in the tutorial (Luke 2026-12-27)* |
 | 2 | Clear a raider camp that causes them trouble | Fighting |
 | 3 | Drive something across the valley and get ambushed | Exploring |
 | 4 | Build something special for the big push, like armor | Customizing |
@@ -338,7 +340,7 @@ ELI5: every so often robots try to break into your shop. You get a warning, you 
 ## 7. When the player gets to decide
 - **0–1 h (Act 1): no choices.** One goal at a time; learn the mill, drill press, lathe, printer and Assembly Bench, and build the first gun.
 - **~1 h:** first small choices — sell or keep, refine scrap or buy billets (exists).
-- ~~**~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch (Merv gets re-flashed).~~ **Changed 2026-12-20 (Luke):** **Chapter 1 = Relight the Valley** (long; MERIDIAN and anything after are later chapters, room to grow). The first faction pick comes right after the first rifle (a package with two attachments from each faction; you pick whose storyline to follow first). It only sets the order of faction submissions; every faction is completed on the way to Relight. See Roadmap R38.
+- ~~**~2 h (end of Act 2): first big choice** — stay with the Wire Jockeys or switch (Merv gets re-flashed).~~ **Changed 2026-12-20 (Luke):** **Chapter 1 = Relight the Valley** (long; MERIDIAN and anything after are later chapters, room to grow). The first faction pick comes right after the first rifle, *since 2026-12-27 after the first raid* (a package with two attachments from each faction; you pick whose storyline to follow first). It only sets the order of faction submissions; every faction is completed on the way to Relight. See Roadmap R38.
 - **Act 3 onward, the decisions are:**
   - Faction order and depth; when to switch.
   - Which Merv upgrades first.
