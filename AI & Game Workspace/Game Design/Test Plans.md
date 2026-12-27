@@ -26,8 +26,24 @@ Setup: Studio → Play, Dev panel open. Hold the rifle with a few rounds for che
 - [ ] Reset character, and jump off the edge of the map → same screen, back at the garage, nothing stuck.
 - [ ] Studio's phone emulator (small phone) and a gamepad → the health card covers nothing (top bar, hotbar, Merv's line, fire buttons).
 
+## MAP11 + TUT6 — The block valley and the new start (2026-12-26) — 20 minutes
+Setup: pull, then **close Studio completely** and open your copy again. **Wait until Script Sync is connected** (if it asks about a conflict, keep the files on disk). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 84439879`, turn **Workspace > StreamingEnabled ON**, save. A different number = old land: tell Claude.
+- [ ] Output has **no errors**, on the build and on Play, and no "OUT OF DATE" line.
+- [ ] Play → does it load clearly faster than before? Say roughly how many seconds.
+- [ ] New save → you stand in your own garage, door open, facing out; Merv sends you to the crate outside.
+- [ ] A save that finished the tutorial → straight into its garage with your machines standing there, no tutorial card.
+- [ ] Leave to the menu, pick another slot → same garage, that slot's machines.
+- [ ] Walk the fields → flat and easy; no holes, no flickering ground, nothing you fall through.
+- [ ] Look round → big flat fields, stepped cliffs, simple trees. Too simple, too busy, or right?
+- [ ] You still know the place: Summit, fire lookout, mine, town, factory, harbor, nuclear plant.
+- [ ] Every garage: floor level with the ground, driveway reaches the road.
+- [ ] Jump in the river → you swim, and you can get out on both sides.
+- [ ] Summit road → walkable to the top (parts of it stand high above the ground, like a bridge).
+- [ ] Two players → two different garages.
+Known: the fire lookout, the mine tower and the big ridge's top can't be reached on foot; the cliffs are walls.
+
 ## MAP10 — Square map and a bigger you (2026-12-26) — 5 minutes
-Setup: the MAP9 build below, with land number 804593509.
+Setup: the MAP11 build above (its land number counts now).
 - [ ] N → a square map with the buttons and legend beside it. Zoom all the way out → you can still drag it left, right, up and down.
 - [ ] Walk to a garage driveway → the marker stands on the same driveway on the big map and the minimap.
 - [ ] Turn round → the nose and the light beam point the way you look, on both maps. Big enough?
@@ -35,6 +51,7 @@ Setup: the MAP9 build below, with land number 804593509.
 - [ ] Phone emulator, lying down and upright → the whole panel fits, the legend scrolls.
 
 ## MAP9 — The smaller valley, map draft 13 (2026-12-26) — 20 minutes
+*The ground is built in blocks since MAP11: use that build and land number.*
 Setup: pull, then **close Studio completely** and open your copy again. **Wait until Script Sync is connected** (if it asks about a conflict, keep the files on disk), or you build the old land again. The map pictures are already in. Run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
 - [ ] Output has **no errors** on Play.
 - [ ] Play → no errors and no "OUT OF DATE" line.
@@ -51,7 +68,6 @@ Setup: pull, then **close Studio completely** and open your copy again. **Wait u
 Setup: pull, then **close Studio completely** and open your copy again (once: the old builder is still in Studio's memory). Run `require(game.ServerScriptService.Server.ValleyBuilder).build()`, wait for `[Valley] DONE ... land number 804593509`, save. A different number = old land: tell Claude.
 - [ ] Play → no red "THIS LAND IS OUT OF DATE" line and no errors in the Output.
 - [ ] `StreamingEnabled` off, graphics on Manual and full → from the metal supplier you see the hills all round and the five landmarks. The Output's `[View]` line says what limits the view.
-- [ ] New save → you start in the metal supplier's yard; Merv says to check your map.
 - [ ] Every garage stands on flat ground, with a light gravel driveway to the road and a numbered orange sign.
 - [ ] N → drag, mouse wheel, + and -; the badges stay on their places.
 - [ ] Click an open garage → waypoint, arrow in the world, Merv flies to that garage once it's marked.

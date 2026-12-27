@@ -72,3 +72,10 @@ Same scale side by side: [[AI & Game Workspace/References/Map/Draft 13, same sca
 3. Close the map: what do you steer by?
 4. Stop when you get bored. How long since the last interesting thing?
 5. What made you leave the road, and was it worth it?
+
+## 6. Building it simply: how Oaklands' land looks (2026-12-26)
+**Seen in Oaklands' wiki pictures** ([Finlay](https://oaklandsrblxwiki.miraheze.org/wiki/Finlay), [Locations](https://oaklandsrblxwiki.miraheze.org/wiki/Locations)): big flat or gently sloped green pieces, rock cliffs with vertical sides and flat grass tops, mountains as stacked slabs, roads as flat strips, sand banks, flat blue water, one plain colour per surface. I found nothing from its makers on how they build it, so this is what the pictures show, not their method.
+
+**From Roblox's forum** (players' experience, not official numbers): lots of small wedges can cost more than smooth terrain, so few, big pieces matter: [wedges against terrain](https://devforum.roblox.com/t/differences-between-triangle-terrain-and-roblox-smooth-terrain-performance-wise/474171), [efficient terrain](https://devforum.roblox.com/t/guide-making-efficient-terrain/2291922).
+
+**What we do:** a 64-stud grid; flat squares are merged into big boxes, slopes are one or two wedges, cliffs are long wall boxes with a grass cap. About 12,000 pieces, 18,000 parts at most. Loading speed in Studio is not measured yet.

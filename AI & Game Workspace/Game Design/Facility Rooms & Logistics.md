@@ -10,7 +10,7 @@ aliases: [Room expansions, Forklift, Shipping trucks, Facility tiers, Rebirth, H
 How the workshop grows and how goods move. Luke, 2026-10-18: **premade building expansions** and a **forklift** to move **crates** to **shipping trucks**. Locked items are his; the rest are *proposals*.
 
 ## Locked (Luke)
-- Each plot starts with the **garage workshop**: since 2026-12-19 (Luke) a smaller, shorter **shed** with walls, a **gable roof** and **one garage door** you open and close — opening it the first time claims the plot. The Bench is a long counter on the back wall with three walk-up sections (tools + pegboard, brushes + cleaners, spray cans). Since 2026-12-20 the roof stays on while you walk around (it lifts only in build mode), warm hanging lamps light the inside, and the door rolls up inside the front wall. Grows by Lumber Tycoon-style expansion slots. ~~2026-10-18: two open roll-up doors toward the center, windows, a roof that fades while you're inside.~~ (Roadmap R16e, R27)
+- Each plot starts with the **garage workshop**: since 2026-12-19 (Luke) a smaller, shorter **shed** with walls, a **gable roof** and **one garage door** you open and close — picking a save slot gives you one (since 2026-12-26; before, opening it the first time claimed the plot). The Bench is a long counter on the back wall with three walk-up sections (tools + pegboard, brushes + cleaners, spray cans). Since 2026-12-20 the roof stays on while you walk around (it lifts only in build mode), warm hanging lamps light the inside, and the door rolls up inside the front wall. Grows by Lumber Tycoon-style expansion slots. ~~2026-10-18: two open roll-up doors toward the center, windows, a roof that fades while you're inside.~~ (Roadmap R16e, R27)
 - Players expand with **premade rooms**: **storage, display, power, assembly, paint** rooms and more. No wall drawing (since the v0.3 design: authored facilities, players customise by placing machines and power).
 - A **forklift** moves **crates**; **shipping trucks** carry goods away.
 - Long-term: bigger authored facilities through **voluntary rebirth**.
@@ -74,6 +74,8 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 **Approved by Luke 2026-12-25, and the greybox code builds it (MAP3).** Not seen in Studio yet. Older picture: [[AI & Game Workspace/References/Map/Kessler Valley layout draft 8.png|draft 8]].
 
 **Size since 2026-12-26 (Luke, after walking the greybox): 70 % of draft 9,** about 11,300 x 13,200 studs, same layout. Distances and travel times further down this page are for full size: multiply them by 0.7 (heights shrink less, by about 0.84).
+
+**Built from flat blocks (Luke 2026-12-26, MAP11):** the layout is still draft 13, but the ground is plain parts like Oaklands, not smooth terrain: [[AI & Game Workspace/References/Map/Valley in blocks, preview.png|preview]] · [[AI & Game Workspace/References/Map/Valley in blocks, whole map.png|whole map]]. Rules: low ground has three heights (-12, 0, 12); hills are stacked slabs with vertical rock sides and grass tops; roads are flat strips; terrain is only used for water; the land stays under 20,000 parts (a test checks) and never unloads. Details: [[AI & Game Workspace/AI Research & Training/Map Design - What Makes a Map Good (2026-12)]] § 6.
 
 **Being reworked (Luke 2026-12-26, third walk):** smaller, flatter, wider roads, tall mountains stay. **Approved the same day: map draft 13,** 8,192 x 8,704 studs, [[AI & Game Workspace/AI Research & Training/Map Design - What Makes a Map Good (2026-12)]] § 3 (Roadmap MAP9). Everything below about draft 12 and older is replaced where it differs.
 
@@ -171,7 +173,7 @@ A hallway is a **room-sized** connector tile with attachment points on its other
 - **Factory:** a dense heavy plant dropped in the middle of open fields: tall stacks (one red-and-white striped), steel frames and pipe racks, big sheds, silos, a rail siding, smoke.
 - **Farmland:** a patchwork of gold, green and yellow fields with hedgerows between them, leaning barbed-wire fences, old steel windpumps, pale dirt roads over low hills, forested ridges behind.
 
-**Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as terrain, town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Greybox first (Roadmap MAP2, moved forward 2026-12-24): walk it before any art. How we build places: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
+**Build rules:** far monuments get a simple distant version that never streams out, so towers and stacks show on the horizon, StreamingEnabled on, fields and grass as flat blocks (MAP11; was terrain), town buildings share a few meshes, most doors closed (2-4 buildings you can enter). Greybox first (Roadmap MAP2, moved forward 2026-12-24): walk it before any art. How we build places: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
 
 **Open:** which monument is built first (proposal: the factory)?
 
