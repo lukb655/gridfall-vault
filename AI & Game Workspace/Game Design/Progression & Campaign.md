@@ -314,10 +314,11 @@ Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger,
 4. **What he takes:** one thing, the **most valuable loose thing first**: on the floor or in an open crate, a gun left lying around before anything else. What you hold, your backpack and closed crates are safe. Nothing loose = he leaves with nothing.
 5. **Getting it back:** he runs off glowing. Shoot him and it's yours. If he gets away, it lies at a **marked spot down the road** and you go and fetch it. Nothing is lost for good.
 6. **You go down:** the **whole raid starts over**. So everybody wins it in the end, gets the **first vest** from a raider, and then hears from the factions.
+7. **The drone trips your circuit breaker** if you don't shoot it down in time: all power off, solar and battery. You climb to the **power box on the roof and put the wires back into place**, a small free fix. Not the generator: garages only have solar and a battery at this point.
 
 *Proposals (Claude, not decided)*
 - The **last raider** of wave 2 drops the vest.
-- The **drone** flies to your generator and knocks it offline if you don't shoot it down in time; you fix it by hand for free.
+- The drone charges for about 12 seconds before the breaker trips, and tripping it never ruins a part or print in progress.
 - When the raid starts over, whatever the thief took is back where it was, and there is a short breather before wave 1.
 - Rounds: Merv makes sure you have enough before a restart, so you can't get stuck with an empty gun.
 
