@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-26 `9bbdd01` Dev panel has tabs, works on a controller (View opens it) and can give you a Common or a Legendary Mk1 Rifle
 - 2026-12-26 `24a84f7` The grey yard is now 3 waves of 3, 4 and 5 raiders at once, who use the walls and come round the side, and the controller ring stays hidden with the gun out
 - 2026-12-26 `6dc64e7` Vehicles app has a car icon, a grid to pick your truck and a 3D view of it, and truck upgrades are now sold in the Printshop
 - 2026-12-26 `8dc9d78` The new, punchier hit marker sound plays when your shot lands
