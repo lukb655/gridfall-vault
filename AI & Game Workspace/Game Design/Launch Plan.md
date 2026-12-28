@@ -7,70 +7,67 @@ aliases: [One-page plan, Launch scope]
 
 # Launch Plan
 
-**The whole launch game on one page.** Decided with Luke on 2026-12-25, question by question. Details live on the linked pages; if this page and a topic page disagree, the newest line in the Decisions Log wins. Lines marked *proposal* are Claude's.
+**The whole launch game on one page.** Rewritten 2026-12-27 after Luke changed the core loop. Details live on the linked pages; if this page and a topic page disagree, the newest line in the Decisions Log wins. Lines marked *proposal* are Claude's.
 
 > [!abstract] In one line
-> **Make a gun that's yours, then go use it.** About half making, half using, and the player picks what to do.
+> **Make the rifle that sells for the most, copy it, and build a huge shop with the money.**
 
-**The rule for every activity:** it uses something you made and pays you something for your next build.
+**The loop:** cut up wrecks → hand-make an original → the CNC copies it → haul and sell → buy better tools, trucks, machines and rooms → better metal, better original. In full, with the first hour: [[AI & Game Workspace/Game Design/Core Loop]] §0.
 
-## Five things to do
+## What's in the game
 
-| | What you do | What it pays |
+| | What you do | What it gives the loop |
 |---|---|---|
-| **1. Build and customize** | Cut, turn, assemble, attach, paint, finish edges | The gun you use everywhere |
-| **2. Jobs and faction story** | Work orders, 15 missions | CELL$, rank, your first Ruby |
-| **3. Drive and explore** | Wrecks, drones, raider camps | Attachments, materials |
-| **4. Home raids** | Defend your safe | Attachments, some CELL$ |
-| **5. The factory red area** | Fight to the boss | Rubies, special parts, the best attachments |
+| **1. Gather** | Cut up old trains, machines and factories with a torch | Metal; rarer metal further out |
+| **2. Make** | Mill, turn, assemble, attach, paint | The original, which sets the price of every copy |
+| **3. Copy and haul** | CNC, E-Forge, crates, forklift, trucks | Most of your money |
+| **4. Build your base** | Rooms that snap together, styles, colours, display wall | Space for machines, and something to show |
+| **5. Fight** | Raider camps, the factory and its boss | Attachments and parts that make guns worth more |
+| **6. Show off** | Display wall, Try my gun, server board, crews | A reason to make another one |
+| **On the side** | Jobs, factions, 15 missions | Extra money and rewards; **never needed** |
 
-## The rules
+**The test for every idea stays:** does it help the player make, use, earn or upgrade? If not, it's a side thing.
+
+## The rules that stay
 
 | Topic | Decided |
 |---|---|
 | **Fighting** | Feels like Phantom Forces and Rivals. You are tougher than raiders. Health comes back by itself, healing items exist too |
-| **Armor** | Made once and kept, restored by cleaning at the Bench. Worn in a vest |
-| **Vests** | Tiers. They hold armor and add hotbar slots; no vest = 1 slot |
+| **Shooting is optional** | You can get rich without it, but it makes it easier (Luke 2026-12-27) |
+| **Armor and vests** | Armor is made once and kept. Vests come in tiers and add hotbar slots; no vest = 1 slot |
 | **Attachments** | Mostly found. The shop keeps a few Common basics |
-| **Rubies** | With CELL$, they buy the big things: top vest, rare metal, one-off receivers |
-| **Raids** | Each raider takes one thing: a Ruby, or an item from the floor or an open crate. The safe slows them down |
-| **A thief gets away** | They take it to a marked camp and you go get it. Guns and parts can always be found again; materials can't |
-| **Shop Rank** | 20 ranks, about 20 hours, everything you do earns it |
+| **Home raids** | Built and staying for now. Luke decides once there are copies to lose |
+| **Rubies and the safe** | Parked |
+| **Shop Rank** | 20 ranks, everything you do earns it. The ladder gets looked at again in Step 7 |
 | **Map** | The whole valley is there. Datacenter, nuclear plant and Summit are closed until updates |
-| **Story** | Five mixed missions per faction, ending at the factory boss. Merv wears your faction's colours |
 | **Friends** | Crews of up to 4, own loot for everyone, "Try my gun" |
 | **Robux** | Looks and comfort, never power |
 
-Details: [[AI & Game Workspace/Game Design/Core Loop]] · [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] · [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map · [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d · [[AI & Game Workspace/Game Design/Launch & Growth]] §5
+## Build order
+Every step can be played by itself. Chunks and details: [[AI & Game Workspace/Game Design/Roadmap]].
 
-**Also settled (Luke 2026-12-25):** the game goes **private while we build** · **extra storage comes before launch,** with several options to choose from (Roadmap FS1-FS4).
+1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC, crates, prices that move.
+2. **Metals and places:** rarer metal further out, better torches, the E-Forge.
+3. **Kessler Supply:** the shop, the dock, storage.
+4. **Your base:** rooms that snap together, more machines, the display wall.
+5. **Logistics:** forklift, pallets, bigger trucks.
+6. **Show off and friends:** Try my gun, the server board, crews.
+7. **More to make:** new receivers and guns, chips, more attachments.
+8. **Raids and the factory boss.**
+9. **The story,** as a side thing.
+10. **Teach it, make it beautiful, launch.**
+
+**Why this order:** Step 1 tests the one thing everything else hangs on: do you want to go back and make a better original? If not, we fix that before building on it.
 
 ## After launch
-Base building (bots, turrets, sensors, wiring, CNC) · opt-in PvP · Datacenter · nuclear plant and Relight the Valley · Summit · co-op arena · skill trees · maybe trading.
+Bots, turrets, sensors and wiring · opt-in PvP · Datacenter, nuclear plant and Summit · co-op arena · skill trees · maybe trading. *Claude's reading: "bring everything before launch" (Luke 2026-12-27) means what we talked about that day, not this list.*
 
-## Build order (*proposal*)
-Each step is playable by itself and reuses the one before it. The [[AI & Game Workspace/Game Design/Roadmap]] still decides what's next.
-
-1. **One fun fight** (Phase FIGHT): health, one raider, a grey yard. *Built 2026-12-26, Luke still has to play the yard.*
-2. **First raider camp:** found attachments, vests, armor, healing items.
-3. **The truck,** on the valley you've walked. *Built early, 2026-12-26 (VEH1-VEH3).*
-4. **Home raids:** the safe, the first Ruby, thieves who run to a camp.
-5. **The factory and its boss.**
-6. **Rank and money:** 20 ranks, chips, the new guns, Ruby prices.
-7. **Crews and "Try my gun".**
-8. **The 15 missions.**
-9. **Make it beautiful, teach it, then launch.** The street corner (ART3b) can move earlier if a clip is needed.
-
-## If it gets too big, cut in this order (*proposal*)
-1. Share missions 1 and 5 between the factions (15 → 11).
-2. The scatter gun or the pistol becomes the first update.
-3. The vehicle supplier opens later; everyone keeps the starter truck.
-4. The two farther faction places start as small outposts.
-
-**Never cut:** fighting and progression (Luke), the fight feeling good, "Try my gun".
+## If it gets too big (*proposal*)
+Steps 1 to 6 plus Step 10 are already a whole game. Then these become the first updates, in this order: missions, the pistol and scatter gun, the factory boss.
 
 ## Still open
-- Prices, Ruby amounts and the attachment list per place (DS5, DS6).
-- The 15 missions in detail (DS7), and raids in detail (DS8).
+- The numbers: what makes a gun worth more, how fast prices drop, what the CNC costs (TY1).
+- Home raids: keep, optional or gone (TY29).
+- Prices and the attachment list per place (DS5, DS6), the 15 missions in detail (DS7).
 
-ELI5: this is the whole game on one page. Build one step, make it fun, then build the next on top.
+ELI5: this is the whole game on one page. First we build a small, ugly version of the money snowball. If that's fun, everything else makes it bigger.

@@ -22,6 +22,20 @@ How the workshop grows and how goods move. Luke, 2026-10-18: **premade building 
 - **Room sizes:** all standard rooms are **identical in size**; some special rooms are **bigger** (2026-10-18).
 - **Hallways are the same size as a room.** In practice they expand the plot, but they're presented as hallways, not as "plot expansions" (2026-10-18).
 
+## Your base (Luke 2026-12-27; Roadmap Step 4, nothing built)
+**Decided by Luke**
+- **Before launch.** Replaces "rooms after launch" (2026-12-25).
+- **Modular, not brick by brick:** buildings in set sizes with different designs and styles, so everything fits the theme and players can focus on milling.
+- **More hours should show:** bases can get huge, larger, taller and in different colours.
+- **Rooms you put together blend into one finished building,** like Tiny Glade.
+
+**How it can work (*proposal*)**
+- All rooms sit on one grid. Where two rooms touch, the wall between them opens and the roof and trim swap to matching pieces, so it looks like one building. Everything Tiny Glade does (free shapes, any curve) is too much for us; this keeps the feeling.
+- Two plain rooms get tested first (TY15). If joining them doesn't feel good, we change the idea before making styles.
+- Rooms earn their price: space for more CNCs, crates and your display wall.
+
+ELI5: like LEGO made of whole rooms. Click two together and the seam disappears.
+
 ## Premade rooms (proposal)
 Rooms are modules. The garage (and later each room) shows its free **attachment points**; the player picks one, sees a ghost preview, and confirms — like building out a vault in *Fallout Shelter*. Bought with Cells at the Terminal. ELI5: the garage has sockets on its walls; you choose which socket your new room plugs into.
 
@@ -264,6 +278,9 @@ ELI5: order your truck on the computer, a big drone sets it down outside, and if
 ![[AI & Game Workspace/References/Map/Kessler Supply floor plan draft 2.png]]
 Older picture: [[AI & Game Workspace/References/Map/Metal supplier floor plan draft 1.png|draft 1]]. Saved and code names stay "Metal supplier".
 
+> [!important] Changed later on 2026-12-27: you gather your own metal
+> Luke leans to a shop that **sells no materials**, but isn't sure. *Proposal:* it sells torches, machines, storage and rooms, and **buys your crates of copies at the dock**. Bundles of 10 and pallets of 20 become sizes you **haul**, not sizes you buy, so the metal prices below aren't used. Checked in Roadmap Step 1; the loop is in [[AI & Game Workspace/Game Design/Core Loop]] §0. The name, the size, storage and the place-only rule all stay.
+
 **Decided by Luke 2026-12-27**
 - The name is **Kessler Supply**.
 - **Bigger, with room for future things and shelves.**
@@ -307,7 +324,7 @@ Older picture: [[AI & Game Workspace/References/Map/Metal supplier floor plan dr
 - The racks never run out, and several players can pay at the same time.
 - It is in the safer area: no raiders inside.
 
-**Pallets come with the forklift (*open*).** The forklift starts broken in your garage and its repair was planned for after launch (2026-10-22); that repair also uses the E-Forge and Drill Press, which are parked. *Proposal:* open with packs, bundles and storage, keep the pallet yard fenced off but visible, and add pallets together with the forklift. Then the shop has its own forklift for loading and you use yours at home.
+**Pallets come with the forklift: before launch (Luke 2026-12-27), Roadmap Step 5.** *Older text:* The forklift starts broken in your garage and its repair was planned for after launch (2026-10-22); that repair also uses the E-Forge and Drill Press, which are parked. *Proposal:* open with packs, bundles and storage, keep the pallet yard fenced off but visible, and add pallets together with the forklift. Then the shop has its own forklift for loading and you use yours at home.
 
 **The place (sizes in studs, *proposal*)**
 - **Yard 270 x 196,** about twice today's 175 x 148. It grows north and west; the road is in the way to the south-east. It needs the valley built again, and the wheel and the start spot must stay where they stand.

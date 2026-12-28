@@ -1,7 +1,7 @@
 ---
 title: Roadmap
 date: 2026-11-11
-updated: 2026-12-26
+updated: 2026-12-27
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
@@ -18,13 +18,113 @@ aliases: [Long-Term Roadmap, Task order]
 5. **Move finished chunks out.** When "now" has more than about five ticked boxes, move them to the Archive word for word.
 6. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
-**The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (2026-12-25).
+**The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (rewritten 2026-12-27 for the new loop).
 
 ## Where we are (2026-12-27)
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, Shop Rank (U2, offline-tested), the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
 **Built 2026-12-27, waiting for Luke to play it:** three raider camps with loot, and the first raid on your garage (drone, thief, first vest). The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
 
-## Phase FIGHT — Make one fight fun: **passed 2026-12-27** (Luke 2026-12-25)
+## Step 1 — The snowball, in plain blocks ← **now** (Luke 2026-12-27)
+Goal: the whole loop once, small and ugly: cut up a wreck, make an original, copy it, sell the copies, buy something that makes the next round better. Design: [[AI & Game Workspace/Game Design/Core Loop]] §0.
+
+**Passes if** Luke goes back to the mill because he *wants* a better original. If not, fix this before Step 2.
+
+- [ ] **TY1** S — **the numbers, with Luke:** what makes a gun worth more (metal, cut quality, attachments), what counts as an original, how fast a price drops and comes back, what a torch and the CNC cost, the first hour. Goes on Core Loop §0. *Needs: nothing.*
+- [ ] **TY2** R+C — **what a gun is worth:** its price from TY1's rules, and a price per model that falls with each sale and slowly climbs back. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
+- **TY3** R+V — **cut up a wreck:** a torch and one old rail car in plain blocks. Follow a line, a piece drops off, take it: small pieces go in the material cells, big ones on the truck. Loot rolled by the server, refills after a while. *The part that has to be fun; try it before making more wrecks. Needs: TY1.*
+- **TY4** R+V — **the truck carries things:** set a place-only thing on the bed, it rides along, comes off at home and is never lost. Starter truck: 2 spaces (*proposal*). *Needs: nothing.*
+- **TY5** R — **copies, the rules:** pick an original you own, put metal in, copies come out at about half its price; sell the original and its copies stop (*proposal*). *Needs: TY2.*
+- **TY6** V — **the CNC is back:** the parked machine and its screen, now with your originals to pick from. It runs by itself and fills a crate of 10. *Needs: TY5.*
+- **TY7** V — **sell in bulk:** a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY6.*
+- **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
+- **Luke:** play it from a fresh save. What were you saving up for? Did you go back to the mill?
+
+## Up next
+Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke asked for "a good order to be built" with everything before launch.
+
+### Step 2 — Metals and places
+Goal: a reason to go further out. **Passes if** Luke plans a trip for one certain metal.
+- **TY9** R+C — **three metals to start:** each worth more and harder to cut, on the wreck and on the mill. Names with Luke. *Needs: Step 1 passed.*
+- **TY10** R+V — **better torches:** faster, and strong enough for the next metal. *Needs: TY9.*
+- **TY11** R+V — **the E-Forge in bulk:** tip in scrap, walk away, bars for the CNC come out. Never needed for a handmade gun. *Needs: TY6.*
+- **TY12** M+V — **more kinds of wreck:** machines, factory halls and barns, also for wood and polymer. Then the Terminal's Materials tab goes. *Needs: TY3 is fun.*
+- **TY13** V — **where the wrecks stand:** easy ones close by, rare metal far away and near camps; on the map. *Needs: TY9, TY12.*
+
+### Step 3 — Kessler Supply
+Goal: one big place to spend money and sell crates. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
+- **R41a** V — **plain blocks at real size:** the bigger yard, the shop, the dock and the lanes; the name on the map. Luke walks and drives it. *Needs: Luke OKs floor plan draft 2.*
+- **R41b** R+C — **the rules:** what it sells (torches, machines, storage, rooms), what it buys, saved purchases. *Changed 2026-12-27: no packs or bundles of metal for sale (proposal).*
+- **R41c** V — **buying and selling there:** racks, counter and dock; what you buy rides home on the truck. *Needs: R41a, R41b, TY7.*
+- **FS1** S — **decide with Luke:** the first storage pieces, prices, and how much storage a garage may have. *Needs: nothing.*
+- **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. Storage pieces stop being backpack items. *Needs: FS1.*
+- **FS3** V — **storage at Kessler Supply:** buy a piece, drive it home, place it in build mode. *Needs: FS2, R41c.*
+- **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
+- **SUP1** M+V — **the prize terminal inside Kessler Supply** (Luke 2026-12-27): the Lucky Wheel moves off the yard into a retro terminal with a screen, played like your own Terminal. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § The prize terminal. *Needs: R41c.*
+
+### Step 4 — Your base
+Goal: a base that shows your hours: larger, taller, in your own style. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Your base.
+- **TY14** S — **decide with Luke:** room sizes, how high, styles and colours, how big a base may get. *Needs: nothing.*
+- **TY15** V — **two plain rooms that join:** put them together and the wall between them opens, the roof and trim join up. The test for the whole idea. *Needs: TY14.*
+- **TY16** R+V — **buy and place rooms:** pick a socket, see a ghost, confirm; hallways; saved. *Needs: TY15.*
+- **TY17** R+V — **upstairs:** a second floor and stairs. *Needs: TY16.*
+- **TY18** M+V — **styles and colours:** two finished styles first. *Needs: TY16.*
+- **TY19** R+V — **more CNCs and forges:** as many as your rooms hold. The Mill and Lathe stay one each (Luke 2026-12-24). *Needs: TY16.*
+- **TY20** R+V — **the display wall:** hang your guns, visitors see the price, the metal and who made it. *Needs: TY5.*
+
+### Step 5 — Logistics
+Goal: moving more at once. **Passes if** a big load feels like a win.
+- **TY21** M+V — **the forklift:** fix it with parts you make, then drive it and lift. *Needs: TY7. Shorter repair than the 2026-10-22 plan, which used the parked Drill Press (proposal).*
+- **TY22** R+V — **pallets of 20:** too heavy to carry, forklift only. *Needs: TY21.*
+- **VEH5** V+C — **the vehicle supplier sells bigger trucks:** you drive there to buy one; from then on the Terminal can call it. *Needs: VEH4a.*
+- **VEH7** M+V — **the redesigned starter truck,** a retro-futuristic farm pickup in separate parts; replaces the plain grey model. Brief: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Starter truck redesign. *Needs: Luke approves the look.*
+- **TY23** R+C — **big orders:** a buyer wants 20 of one kind of gun and pays more. *Needs: TY7.*
+
+### Step 6 — Show off and friends
+Goal: other players see what you made. **Passes if** Luke wants to show someone a gun.
+- **TY24** V — **the maker's card:** look at a gun and see who made it, the metal, and how well every part was cut. *Needs: TY20.*
+- **TY25** R+V — **"Try my gun":** a friend shoots it, it stays yours. [[AI & Game Workspace/Game Design/Core Loop]] §3d. *Needs: nothing.*
+- **TY26** R+V — **the server board:** the priciest guns sold on this server; *proposal:* the top three stand in Kessler Supply's showroom. *Needs: TY7, R41c.*
+- **TY27** R+V — **crews of up to 4.** Core Loop §3d. *Needs: TY25.*
+- **TY28** R+V — **the Daily Cut** (*proposal*)**:** everyone gets the same drawing, the board shows the best cut. *Needs: TY26.*
+
+### Step 7 — More to make
+Goal: always another gun worth inventing. Not split into chunks yet, except the slider.
+- **LP2g** R, then V — **barrel length slider** (designed 2026-12-23, DS2): pick a length between a shortest and a longest **before** cutting the Round Stock. Longer = more accurate, more range, heavier; shorter = the opposite. Range needs damage that drops with distance, so the R half builds that, with damage set per round size and the new gap numbers; the V half is the slider, the longer or shorter bar and the barrel on the gun. Two sessions. Old barrels = the middle length. It becomes the rank 3 unlock once Shop Rank exists; until then everyone past the tutorial has it (*proposal*). Spec: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b. *Needs: LP2e.*
+- **New receiver shapes · long-range rifle with Heavy rounds · pistol · scatter gun · upgrade chips · armor cut on the Mill, vests and healing items · each camp's own loot list** (DS5, CO1), then the shop shrinks to a few Common basics · **the Shop Rank ladder again,** so it fits the new loop · **one pass over all prices** (DS6).
+
+### Step 8 — Raids and the factory boss
+- **TY29** S — **home raids, decide with Luke:** he plays a raid with crates of copies in the garage, then says keep, optional or gone. *Needs: Step 1. Until then nobody extends or removes them.*
+- **The factory:** the open yard, then the factory with its boss, that you can raid again on a timer (DS14). Special parts from there make guns worth more. More raider camps, drone zones, armored enemies.
+
+### Step 9 — The story, as a side thing
+Nothing here may ever be needed for making, selling or building (Luke 2026-12-27).
+- **FP2** R+V — **the pick:** the factions message you after the first raid (Luke 2026-12-27; may move, because the story is optional now), logos side by side, one line and the two attachments under each; saved; one press on every device. *Needs: Luke uploads the three logos from `art/factions` to Roblox and sends the ids.*
+- **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2b.* No truck in it (Luke 2026-12-27).
+- **VEH6** M+V, later — **faction vehicle styles:** no longer part of the pick (Luke 2026-12-27); how you get them is open. *Needs: VEH7, FP3.*
+- **The 15 missions** (DS7), Merv in your faction's colours.
+
+### Step 10 — Teach it, make it beautiful, launch
+**Rules for this phase**
+1. **A small place finished beats a big place started.** Plain blocks → Luke walks it → one finished corner → cover the rest. How: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
+2. **Finish one thing completely** before the next: no placeholder left beside finished work.
+3. **Fix bugs people can see first.** A flipped gun or a stuck prompt reads as slop faster than a plain wall.
+4. **Luke looks at every chunk in Studio** before the next one starts, and records a 15-second clip of it.
+
+- **TUT8** R+V — **the first hour, new order:** gun 1 from the crate, sell it, truck and torch, first wreck, gun 2 as your first original, first copies. Order: [[AI & Game Workspace/Game Design/Core Loop]] §0. Where the first raid and the faction pick go is decided after TY29. Skipping still gives the storage crate and the truck (Luke 2026-12-27). *Needs: Steps 1 and 2.*
+- **TUT4** R+V — **help only when you need it:** Mill and Lathe start with only PROGRESS, the other numbers show up when they first matter; the reading steps in all guides go, a stuck player gets an outline after about 10 s and one line after about 20 s; the full guide stays in the pause menu. *Needs: TUT2.*
+- **TUT5** V+C — **a reward every step and a strong ending:** small reward and praise per step, a big moment for gun 1, shoot the street, the first buyer, then gun 2 from scratch (what follows the sale: TUT8). *Needs: TUT2, ART3c.*
+- **ART3b** M+V — **one finished corner of the valley:** one garage, about 300 studs of its road and the view from it, taken all the way: ground, trees, fences, wrecks, power poles, mailboxes, lamps, signs, scarecrows, bottles and cans, far ridges. Premade models first, recoloured to our palette ([[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]] § 5; Luke OKs each download), Blender for the rest. If it outgrows one session: ground and trees first, props second. *Needs: Luke's MAP11 checklist (layout approved 2026-12-26). Luke's photos help.*
+- **ART3c** V+R — **shoot the street:** signs and mailboxes clang and swing, wrecks spark, windows break, a hubcap falls off, a tyre goes flat, lamps pop, bottles shatter, scarecrows burst; everything resets. Scarecrows and bottles pay a few CELL$, capped. The proving yard leaves the map centre, the tutorial's last step becomes shooting those (or the air), and the drone gets a new spot. *Needs: ART3b.*
+- **ART4** V — **machines that feel good:** chips and sparks that fly and settle, the mill head never see-through in an ugly way, the lathe's dark background lit, one matching set of sounds. *Needs: ART1 seen in Studio.*
+- **ART5** V — **clean screens:** real pictures instead of RED / HOL / 2X tiles, two fonts instead of about six, shop-paper details (work orders, machine plates). *Needs: Luke picks from two looks.*
+- **MAP7** V — **far hills that always show:** *mostly covered by MAP11: the whole block valley always stays loaded.* Left: measure memory and frame rate on a phone, and only make a simpler far version if it needs one. *Before launch testing on phones.*
+- **PF8** V, later — **item models as icons** in the backpack and crate, and a **stat card for every item**. *Needs PF6.*
+- **Launch:** saves safe, Roblox questionnaire, experience page, a Robux shop with looks and comfort only.
+
+## Built, waiting for Luke to play
+*Older phases. The open boxes are playtests, not builds.*
+
+### Phase FIGHT — Make one fight fun: **passed 2026-12-27** (Luke 2026-12-25)
 Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Forces and Rivals** (Luke). Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § The first fight.
 
 **Passes if** Luke wants to go again, and a great rifle clearly feels better than a bad one.
@@ -38,7 +138,7 @@ Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Force
 - [x] **VEH4b** R+V+C *done 2026-12-26; Luke played it 2026-12-27: it works. The print is newer: offline-tested, not seen in Studio yet.* — **the upgrade you make yourself** (Luke 2026-12-26): turn a drive shaft on the Lathe (drawing T-09, under Truck) and fit it on your truck's page in the Vehicles app; 30 MPH in about 1.4 s instead of 2.1. The part is made, never sold; **its print is bought once at the Printshop, under Vehicles, for 400 CELL$** (Luke 2026-12-27). *Needs: VEH4a.*
 - [ ] **Luke:** connect Script Sync first, THEN build the block valley in your copy of the place and walk it (steps: [[AI & Game Workspace/Game Design/Test Plans]] § MAP11). *Nothing gets art before this is ticked.* **Layout approved by Luke 2026-12-26;** this box stays open until he reports the MAP11 checklist (errors, loading time, holes).
 
-## Phase CAMP — The first raider camp ← **now** (Luke picked it over looks, 2026-12-27)
+### Phase CAMP — The first raider camp (Luke picked it over looks, 2026-12-27)
 Goal: go out with your gun, win something you can use on your next gun. Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Raid difficulty.
 
 **Passes if** Luke puts something he found on a gun and wants to go back for more.
@@ -58,57 +158,12 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - [ ] **Luke:** play the first raid ([[AI & Game Workspace/Game Design/Test Plans]] § First raid, start to finish). Did you want to defend it with your own gun? Too hard, too easy, or do you want another one?
 - **Later in this phase, no chunks yet:** each camp's own loot list (DS5), then the shop shrinks to a few Common basics · healing items (Luke still has to say how they work and where they come from) · armor cut on the Mill (it needs a vest to wear it, and the vest comes from the first raid on your base, Phase H; the raid is RAID1-RAID4 above).
 
-## Up next
-Plain lines, no boxes yet. *The order of the groups is Claude's proposal,* except what Luke decided: the fight comes before looks.
-
-### B. Phase ART — Make it look worth playing (Luke 2026-12-24; paused 2026-12-25 for the fight)
-Goal: a stranger sees one minute of the game and thinks "that's well made". People like the idea but say what matters is **how well it's built and that it isn't sloppy**.
-
-**Rules for this phase**
-1. **A small place finished beats a big place started.** Plain blocks → Luke walks it → one finished corner → cover the rest. How: [[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]].
-2. **Finish one thing completely** before the next: no placeholder left beside finished work.
-3. **Fix bugs people can see first.** A flipped gun or a stuck prompt reads as slop faster than a plain wall.
-4. **Luke looks at every chunk in Studio** before the next one starts, and records a 15-second clip of it.
-
-- **ART3b** M+V — **one finished corner of the valley:** one garage, about 300 studs of its road and the view from it, taken all the way: ground, trees, fences, wrecks, power poles, mailboxes, lamps, signs, scarecrows, bottles and cans, far ridges. Premade models first, recoloured to our palette ([[AI & Game Workspace/AI Research & Training/Map Building & Art Workflow (2026-12)]] § 5; Luke OKs each download), Blender for the rest. If it outgrows one session: ground and trees first, props second. *Needs: Luke's MAP11 checklist (layout approved 2026-12-26). Luke's photos help.*
-- **ART3c** V+R — **shoot the street:** signs and mailboxes clang and swing, wrecks spark, windows break, a hubcap falls off, a tyre goes flat, lamps pop, bottles shatter, scarecrows burst; everything resets. Scarecrows and bottles pay a few CELL$, capped. The proving yard leaves the map centre, the tutorial's last step becomes shooting those (or the air), and the drone gets a new spot. *Needs: ART3b.*
-- **TUT4** R+V — **help only when you need it:** Mill and Lathe start with only PROGRESS, the other numbers show up when they first matter; the reading steps in all guides go, a stuck player gets an outline after about 10 s and one line after about 20 s; the full guide stays in the pause menu. *Needs: TUT2.*
-- **TUT5** V+C — **a reward every step and a strong ending:** small reward and praise per step, a big moment for gun 1, shoot the street, the first buyer, then gun 2 from scratch (what follows the sale: TUT8). *Needs: TUT2, ART3c.*
-- **ART4** V — **machines that feel good:** chips and sparks that fly and settle, the mill head never see-through in an ugly way, the lathe's dark background lit, one matching set of sounds. *Needs: ART1 seen in Studio.*
-- **ART5** V — **clean screens:** real pictures instead of RED / HOL / 2X tiles, two fonts instead of about six, shop-paper details (work orders, machine plates). *Needs: Luke picks from two looks.*
-
-### C. New tutorial order + faction pick (Luke 2026-12-24, reordered 2026-12-27)
-Sell gun 1 → free grey truck → metal supplier → gun 2 → first raid → the factions message you. Order: [[AI & Game Workspace/Game Design/UI & Screens]] § 4c. Your first attachments come from the faction you pick; the truck no longer does. The three logos are done (FP1). Design: [[AI & Game Workspace/Game Design/Progression & Campaign]] §1c.
-- **TUT8** R+V — **the new order:** the free truck after the sale, the trip for metal, gun 2 to keep, the first raid, then the pick, which ends the tutorial. Skipping it still gives the storage crate, the truck and the pick, without attachments (Luke 2026-12-27). *Needs: Kessler Supply open for packs (R41c, group D), the first home raid (RAID1-RAID4), FP2.*
-- **VEH7** M+V — **the redesigned starter truck,** a retro-futuristic farm pickup in separate parts; replaces the plain grey model. Brief: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Starter truck redesign. *Needs: Luke approves the look.*
-- **FP2** R+V — **the pick:** the factions message you after the first raid (Luke 2026-12-27; was: after gun 1 is sold), logos side by side, one line and the two attachments under each; saved; one press on every device. *Needs: Luke uploads the three logos from `art/factions` to Roblox and sends the ids.*
-- **FP3** V — **the package:** the drone brings your faction's two attachments in a box with its logo; the second work order stops paying attachments. *Needs: FP2, DL2b.* No truck in it (Luke 2026-12-27).
-- **VEH6** M+V, later — **faction vehicle styles:** no longer part of the pick (Luke 2026-12-27); how you get them is open. *Needs: VEH7, FP3.*
-
-### D. Kessler Supply: materials and storage, before launch (Luke 2026-12-25, moved out of the Terminal 2026-12-27)
-The metal supplier's real name. A shop you drive to, with packs of 3, bundles of 10 and storage. Bundles, pallets and storage are place-only and ride in the truck. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply. *Needs first: Luke's answers under Small choices.*
-- **R41a** V — **plain blocks at real size:** the bigger yard, the shop, the dock and the lanes; the name on the map. Luke walks and drives it. *Needs: Luke OKs floor plan draft 2.*
-- **R41b** R+C — **the rules:** packs, bundles, prices, what is place-only, truck bed spaces, saved purchases. *The backpack's part is done: 4 material cells of 3 (2026-12-27).*
-- **R41c** V — **buying and hauling:** racks and counter, the dock, a bundle in your hands, on the truck and on your floor; the Terminal's Materials tab goes. If it outgrows one session: packs first, bundles second. *Needs: R41a, R41b.*
-- **FS1** S — **decide with Luke:** the first storage pieces, prices, and how much storage a garage may have. *Needs: nothing.*
-- **FS2** R+C — **more than one storage box:** today a plot can have one crate and its box id is fixed; give each piece its own saved box, sizes and a limit per garage. Storage pieces stop being backpack items. *Needs: FS1.*
-- **FS3** V — **storage at Kessler Supply:** buy a piece, drive it home, place it in build mode. *Needs: FS2, R41c.*
-- **FS4** M — **the first models**, *proposal:* second crate, wall shelf, gun rack, parts bin. *Needs: FS1.*
-- **Later: pallets of 20,** together with the forklift.
-
-### E. Smaller ones
-Any time after their *Needs*, except LP2g: it waits until after Phase ART.
-- **SUP1** M+V — **the prize terminal inside the metal supplier** (Luke 2026-12-27): the Lucky Wheel moves off the yard into a retro terminal with a screen, played like your own Terminal. Part of finishing the supplier's inside. Design: [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § The prize terminal. *Needs: R41c.*
-- **VEH5** V+C — **the vehicle supplier sells new trucks:** you drive there to buy one; from then on the Terminal can call it. *Needs: VEH4a.*
-- **LP2g** R, then V — **barrel length slider** (designed 2026-12-23, DS2): pick a length between a shortest and a longest **before** cutting the Round Stock. Longer = more accurate, more range, heavier; shorter = the opposite. Range needs damage that drops with distance, so the R half builds that, with damage set per round size and the new gap numbers; the V half is the slider, the longer or shorter bar and the barrel on the gun. Two sessions. Old barrels = the middle length. It becomes the rank 3 unlock once Shop Rank exists; until then everyone past the tutorial has it (*proposal*). Spec: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b. *Needs: LP2e.*
-- **MAP7** V — **far hills that always show:** *mostly covered by MAP11: the whole block valley always stays loaded.* Left: measure memory and frame rate on a phone, and only make a simpler far version if it needs one. *Before launch testing on phones.*
-- **PF8** V, later — **item models as icons** in the backpack and crate, and a **stat card for every item**. *Needs PF6.*
-
 ## Parked by Luke
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
-- **Kessler Supply:** do pallets and the forklift come after launch? Is floor plan draft 2 right? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply. TUT8 and SUP1 wait for this shop.
+- **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
+- **Originals:** does selling the original stop its copies? [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.
 - **Which Shop Rank opens the factory?** *Proposal: 7* (DS14).
@@ -118,31 +173,20 @@ Each of these is designed on its own before it is built. One session each, answe
 
 | # | Session | Decides | Before |
 |---|---|---|---|
-| DS5 | **Attachments** | More variety, real trade-offs, the exact list per place (most are found, not bought, Luke 2026-12-25), which are sold only at faction stores (with CO1) | The first raider camp |
-| CO1 | **Companies** *(with DS5)* | **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided. | The first raider camp |
-| DS6 | **Economy** | How many Rubies you find and what each big purchase costs in Rubies and CELL$ ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Phase 3 |
-| DS7 | **Storyline + factions** | The 15 launch missions in detail (five per faction, ending at the factory boss, [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d), each faction's story, jobs and rewards, and its place on the map with small stores, and how **Merv connects you to them** (Luke 2026-12-24) | Phase S |
-| DS8 | **Later home raids** *(the first one is designed, 2026-12-27)* | What attacks (drones **and** human raiders, worse over time: Luke 2026-12-24), how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Phase H |
-| DS14 | **Factory raid: mechanics + economy** *(Luke 2026-12-26)* | The open yard (drones, robots, a few common crates) and the factory behind a Shop Rank: which rank, and how it fits mission 5. Raids you can do over and over: the first win (story + best loot), the timer, what lockboxes, crates and chests hold and how they and the enemies come back, and what a repeat raid pays next to jobs and guns ([[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas); together with DS6 | Phase Z |
+| DS5 | **Attachments** | More variety, real trade-offs, the exact list per place (most are found, not bought, Luke 2026-12-25), which are sold only at faction stores (with CO1) | Step 7 |
+| CO1 | **Companies** *(with DS5)* | **made-up manufacturers** for attachments and parts, each with a name, logo, style, and its own pros and cons; HoloSight comes from a different company than the first attachments; items get more detailed over time. Open: Claude suggests companies only on things players **buy**, so parts they machine stay their own brand; Luke hasn't decided. | Step 7 |
+| DS6 | **Economy** | How many Rubies you find and what each big purchase costs in Rubies and CELL$ ([[AI & Game Workspace/Game Design/Core Loop]] §3c), prices, pay, loot value, repair and ammo cost; after DS2, DS4 and DS5, because it prices them | Step 7 |
+| DS7 | **Storyline + factions** | The 15 launch missions in detail (five per faction, ending at the factory boss, [[AI & Game Workspace/Game Design/Progression & Campaign]] §1d), each faction's story, jobs and rewards, and its place on the map with small stores, and how **Merv connects you to them** (Luke 2026-12-24) | Step 9 |
+| DS8 | **Later home raids** *(the first one is designed, 2026-12-27)* | What attacks (drones **and** human raiders, worse over time: Luke 2026-12-24), how it scales, how the thief gets to the safe and how many Rubies it can take, what you win or lose ([[AI & Game Workspace/Game Design/Progression & Campaign]] §6b) | Step 8 |
+| DS14 | **Factory raid: mechanics + economy** *(Luke 2026-12-26)* | The open yard (drones, robots, a few common crates) and the factory behind a Shop Rank: which rank, and how it fits mission 5. Raids you can do over and over: the first win (story + best loot), the timer, what lockboxes, crates and chests hold and how they and the enemies come back, and what a repeat raid pays next to jobs and guns ([[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § Red death areas); together with DS6 | Step 8 |
 | DS9 | **Bots** | Building one **from a Printshop print** (Luke 2026-12-24), arming it, orders, limits, wear | After launch (Luke 2026-12-25) |
 | DS10 | **Wiring + turrets** *(after launch, Luke 2026-12-25)* | Turrets built **from a Printshop print, like the drones**; cables and automation sold at Kessler Supply (*Claude's reading* of Luke 2026-12-27; was the hardware store app); how cables, sensors, switches and logic work, what order they are built in, and how the CNC runs by signal ([[AI & Game Workspace/Game Design/Core Loop]] §3c) | After launch |
 
-## Later phases (goals only, in order)
-**Launch = five things to do (Luke 2026-12-25):** build and customize guns · jobs and faction story · drive and explore · home raids · the factory red area and its boss. The scatter gun and pistol are launch guns now. **Focus: refine the base mechanics and the factory.** The whole valley is there, but the datacenter, nuclear plant and Summit are closed until updates. One page: [[AI & Game Workspace/Game Design/Launch Plan]].
-
-| Phase | Goal | Question for Luke's playtest |
-|---|---|---|
-| **Z World** | *Already built: the block valley, day and night, a drone, health, one raider, the starter truck.* Left: Kessler Supply (group D above) and the vehicle supplier you drive to, more raider camps, drone zones (further out = harder and better loot), armored enemies with weak points, the **long-range rifle with Heavy rounds** (its place here is a *proposal*), and **one red area, the factory, with a boss, Rubies and special parts: go down there and you drop everything you carry** (Luke 2026-12-23), **that you can raid again and again on a timer** (Luke 2026-12-26, DS14) | "Did you want a better gun to go further out?" |
-| **3 Give CELL$ a job** | Shop Rank and order tiers are built (U2). Left: what the ladder still promises (barrel slider, upgrade chips, vests, long-range rifle, pistol, scatter gun, receiver shapes, rare metal; Luke 2026-12-25, [[AI & Game Workspace/Game Design/Core Loop]] §4f), Pawn pricing (spec: [[AI & Game Workspace/Game Design/Core Loop]] §4a2), economy tuning in one pass | "What were you saving up for?" |
-| **S Story + screens** | **The 15 launch missions** (Luke 2026-12-25), Merv in your faction's colours, power beat, cleaning jobs, backpack screens, Terminal settings | "Did you know what to do next without asking?" |
-| **H Home raids** | Raids on your garage, the first one in the tutorial before the faction pick (Luke 2026-12-27, TUT8), getting harder with Shop Rank and story, from the easy numbers to the hard ones (Luke 2026-12-27); **a raider in the first one drops your first vest**; **the safe and Rubies**; each raider takes one thing and a thief who gets away brings it to a camp where you can get it back (Luke 2026-12-25). Design first: DS8 | "Did you want to defend it with your own gun?" |
-| **4 Teach it + play together** | Final tutorial and on-screen guides, Merv's lines, **crews of up to 4 and "Try my gun"** ([[AI & Game Workspace/Game Design/Core Loop]] §3d, Luke 2026-12-25) | Can a new player finish Act 1 alone? |
-| **5 Character and detail** | Models, sounds, cutting effects, inspect, walls and light, performance; the Parking lot | Nothing looks like a placeholder |
-| **6 🚩 Publish** | Apocalypse Machinist: saves safe, Roblox questionnaire, experience page, a Robux shop with looks and comfort only, **launch** (no gathering players first, Luke 2026-12-25; "before the private alpha" on any page means before launch) | Good quality, and enough content to entertain a random player |
-| **7 After launch** | **Base building** (bots, turrets, sensors, full wiring, CNC), the other red areas and the Summit (Luke 2026-12-25), **opt-in PvP**, skill trees, rooms, co-op arena, mechs (*proposal*) | — |
+## After launch
+Bots, turrets, sensors and wiring (DS9, DS10) · opt-in PvP · the other red areas, the Summit and the closed places on the map · co-op arena · skill trees · mechs (*proposal*). The old phase table was replaced by Steps 1 to 10 on 2026-12-27.
 
 ## Freeze list
-- **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, CNC, upgrade chips, roof solar fix, E-Forge, Generator. Fix only a crash or a save problem. Each returns with the phase that needs it.
+- **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, upgrade chips, roof solar fix, Generator. (The CNC comes back in TY6 and the E-Forge in TY11.) Fix only a crash or a save problem. Each returns with the phase that needs it.
 - **Settled until a playtest trips over it:** the opening order (your own garage → supplies → mill → lathe → magazine → bench → shoot), free grip and stock for gun 1, no loaner, the garage layout, the valley's layout (Luke 2026-12-26), the three bench stations, the supply and storage crates, machine bubbles and prompt tags, the Terminal desktop.
 
 ## Parking lot (detail waiting for Phase 5)
@@ -201,10 +245,10 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > 3. **Luke's own playtests answer the questions until launch** (Luke 2026-12-25; was real testers). Claude never answers them.
 > 4. **Build-once items wait for what they depend on:** the final tutorial after the loop is final, map art after the layout is walked, Blender models after the behaviour is settled.
 > 5. **Systems before content:** build an engine once; new products, orders and chips are data rows.
-> 6. **Nothing from Phase 7 becomes a dependency of Phases 1–6.**
+> 6. **Nothing from After launch becomes a dependency of Steps 1–10.**
 
 > [!info]- Chunk ids
-> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22) · **DS** design sessions with Luke, **H** home raids + bots (new 2026-12-23) · **PF** playtest fixes, **CO** companies (new 2026-12-23) · **ART** looks, **MAP** the valley, **TUT** tutorial, **DL** deliveries, **FP** faction pick, **FS** hardware store (new 2026-12-24) · **FT** the first fight (new 2026-12-25) · **VEH** vehicles (new 2026-12-26). Old ids are kept where the chunk survived; retired ids are never reused.
+> **D** make a gun · **K** loop spec · **E** economy + orders · **F** fire it · **Y** proving yard · **U** upgrades + rank · **L** teach + polish · **M** map + garage · **W** world art · **P** publish · **O** first five minutes · **AN** analytics · **CC** custom-cut parts · **RW** 2026-12-15 rework · **R** 2026-12-18 rework · **X** scavenging · **Z** world + enemies (new 2026-12-21) · **LP** close the loop (new 2026-12-22) · **DS** design sessions with Luke, **H** home raids + bots (new 2026-12-23) · **PF** playtest fixes, **CO** companies (new 2026-12-23) · **ART** looks, **MAP** the valley, **TUT** tutorial, **DL** deliveries, **FP** faction pick, **FS** hardware store (new 2026-12-24) · **FT** the first fight (new 2026-12-25) · **VEH** vehicles (new 2026-12-26) · **TY** the tycoon loop (new 2026-12-27). Old ids are kept where the chunk survived; retired ids are never reused.
 
 > [!warning]- Risks
 > - **Custom-cut parts raise the part count** (a rifle becomes roughly 100–150 welded blocks, estimate): cap blocks per part in CC2 and measure held rifles on a full server in W3.

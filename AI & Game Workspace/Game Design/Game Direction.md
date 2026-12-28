@@ -14,9 +14,11 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocalypse Machinist you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
+**The goal (Luke 2026-12-27): make the rifle that sells for the most, copy it on the CNC, and build a huge shop with the money.** You gather your own metal. Story is optional. The loop: [[AI & Game Workspace/Game Design/Core Loop]] §0; the whole launch game: [[AI & Game Workspace/Game Design/Launch Plan]]. Where an older line below disagrees, those two win.
+
 **The player picks what to do (Luke 2026-12-25).** Many things to do, like GTA: about half making, half using what you made, with some base building. Machining is how you customize a gun and make it yours, never a chore to repeat. Fighting and progression are must-haves. Launch needs good quality and enough content to entertain a random player.
 
-**Five things to do at launch (Luke 2026-12-25):** build and customize guns · jobs and faction story · drive and explore · home raids · the factory red area and its boss. Every one uses something you made and pays you something for your next build. Base building comes after launch.
+**Five things to do at launch (Luke 2026-12-25):** build and customize guns · jobs and faction story · drive and explore · home raids · the factory red area and its boss. Every one uses something you made and pays you something for your next build. *Changed 2026-12-27: gathering, copying and base building come before launch too, and jobs and story are optional.*
 
 ## Setting and tone
 - **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
@@ -38,7 +40,8 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocaly
 Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, **explosives** and more. All of it is game-defined and abstract: parts snap together and have game stats, never real-world dimensions, recipes or build steps.
 
 ## The core loop
-1. **Buy** blanks ready to cut at the Terminal (the metal supplier takes this over later).
+*What works today. The new loop (gather → original → copies → sell → grow) is in [[AI & Game Workspace/Game Design/Core Loop]] §0 and gets built from Roadmap Step 1.*
+1. **Buy** blanks ready to cut at the Terminal (gathering takes this over).
 2. **Machine** parts by hand: the Bench Mill cuts the receiver, stock and grip, the Lathe turns the barrel.
 3. **Assemble** them on the Assembly Bench.
 4. **Finish** them (paint, powder coat, engrave) for value and looks.
@@ -53,7 +56,7 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 
 ## The blended machine model (locked 2026-10-17)
 - **Manual machines are hands-on:** you drive the cutter, following a drawing template. Early game, where skill shows.
-- **CNC is setup + run:** pick the program, set up stock, run and watch. It's the **automation upgrade** — by the time hand-cutting gets old you've earned the machine that does it for you. *Proposal:* a CNC program unlocks after you've hand-made that part, and its best output is tied to your best manual result.
+- **CNC is setup + run:** pick the program, set up stock, run and watch. It's the **automation upgrade** — by the time hand-cutting gets old you've earned the machine that does it for you. **Since 2026-12-27 (Luke): it copies a gun you made by hand, a copy sells for about half, and your first one comes after about an hour.**
 - **Assembly stays hands-on all game:** move parts into place, rotate, snap, drive fasteners.
 - **3D views, simple controls:** limited camera angles, hard to get lost; right stick = rotation; LB / RB kept free.
 
@@ -91,7 +94,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## Economy and progression
 - **Wrecks and supply crates** around the map hold chips, small amounts of materials, and parts (2026-11-11) — the lucky extra; the Market stays the dependable source. Loop: [[AI & Game Workspace/Game Design/Core Loop]].
-- **Terminal Market** sells all materials (node gathering was removed 2026-10-17) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the Inventory) moves machines for free or removes them, and removing gives the blueprint back.
+- **Terminal Market** sells all materials (gathering was removed 2026-10-17 and **comes back**, Luke 2026-12-27: you cut up wrecks with a torch) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the Inventory) moves machines for free or removes them, and removing gives the blueprint back.
 - **Terminal Mail** brings contracts as emails from survivors. Contracts unlock recipes and materials and can demand a minimum rarity ("deliver an Uncommon-or-better receiver").
 - **Sell** works anywhere in the Market; contracts pay better.
 - Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).

@@ -44,6 +44,9 @@ This page builds on locked decisions (starter kit, forklift repair chain, wave d
 
 ELI5: right now the game is "unlock things until there's nothing left." This page gives it a story with a finish line. Every machine you unlock is a step toward turning the lights back on in the valley.
 
+> [!important] The story is optional (Luke 2026-12-27)
+> You can play the whole game without a single mission, so nothing you need for making, selling or building may sit behind one. The main goal is the rifle that sells for the most: [[AI & Game Workspace/Game Design/Core Loop]] §0.
+
 ## 1. The end goal — Relight, then MERIDIAN (Locked: A + B)
 - The **Kessler Substation** sits dark, away from the centre. *Changed 2026-12-24: Luke put the metal supplier in the map centre; proposal: the substation joins the power station ([[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Map).*
 - The **AI-run grid** that caused the Brownout still sends **grid drones** — these are the wave-defense enemies, so combat has a reason to exist.
@@ -302,6 +305,8 @@ ELI5: Merv is your drone sidekick. He was the first robot the grid computer ever
 *Proposal:* events start in Act 2, max one at a time, and none can destroy player items.
 
 ## 6b. Plot raids (Locked: drones **and human raiders** attack your plot together, and it gets worse over time — Luke 2026-12-24)
+**Open (Luke 2026-12-27):** he isn't sure whether home raids stay. With CNC copies in the garage there is more to lose, so he plays one then and decides (Roadmap TY29). Until then they are neither extended nor removed.
+
 Combat comes to you. The co-op **arena** (teleport, locked) stays as the bigger, harder mode with better rewards; **raids** are the frequent, small fights at home.
 
 **⏸ Rubies and the safe are parked (Luke 2026-12-27),** so read every Ruby below as "later". The first raid is being designed without them (DS8).

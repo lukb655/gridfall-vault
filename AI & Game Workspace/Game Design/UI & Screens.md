@@ -124,6 +124,9 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 **How we know it worked:** the funnel, before and after: share of new saves reaching the receiver, gun 1 and gun 2, and time to gun 1.
 
 ## 4c. The tutorial's order (Luke 2026-12-27, not built)
+> [!important] Will change (Luke 2026-12-27, later the same day)
+> Metal is gathered from wrecks now, not bought, and the CNC comes after about an hour. The new first hour is a *proposal* in [[AI & Game Workspace/Game Design/Core Loop]] §0. Where the raid and the faction pick go is decided after TY29. Built as TUT8, near the end.
+
 **This replaces the order in § 4b** (step 7's ending and the truck coming with the faction). How it teaches (subtitles, first cut can't fail, help only when stuck) stays.
 
 **Locked by Luke**

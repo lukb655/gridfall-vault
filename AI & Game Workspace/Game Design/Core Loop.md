@@ -11,6 +11,55 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
+## 0. The loop since 2026-12-27: make an original, copy it, sell it, grow
+**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Nothing here is built yet.
+
+**The goal (Luke):** make the rifle that sells for the most money. The money builds a huge base. Story is a side thing you can skip.
+
+```mermaid
+flowchart LR
+  G[Cut up wrecks<br/>rarer metal further out] --> O[Hand-make an ORIGINAL<br/>metal + skill + attachments = its price]
+  O --> C[The CNC copies it<br/>uses more metal]
+  C --> H[Haul the copies in your truck<br/>sell them]
+  H --> B[Buy: torch, truck,<br/>machines, rooms]
+  B --> G
+```
+
+**Why it keeps going:** a better original makes **every copy** worth more, so going back to the mill is the biggest raise you can give yourself.
+
+**Decided by Luke (2026-12-27)**
+- **You gather your own metal,** and rarer materials lie in different, harder areas. Brings back what was cut on 2026-10-17. Reason: it gives the mill steady work, because you can't just make a rifle any time you want.
+- **You gather by cutting up old trains, machines and factories with a torch** and loading the pieces.
+- **A good gun can be copied on the CNC and sold in bulk** with trucks and forklifts. **A copy sells for about half** of the original.
+- **The first CNC comes after about an hour;** tuned once it works.
+- **Selling the same rifle over and over lowers its price,** and you can follow that in the Terminal. New materials open up new guns.
+- **You can get rich without shooting, but shooting makes it easier:** camps give attachments that make rifles worth more.
+- **Showing off:** a display wall in your shop, friends trying your gun, and a server board for the priciest gun sold.
+- **Base building, gathering, the CNC, the missions and the factory boss all come before launch.**
+
+**Claude's answers to what was open (*proposals*)**
+- **The original:** a gun whose parts you all cut by hand. **You can copy it for as long as you own it.** Selling it pays the big price once, and its copies stop. So keeping it on your wall is a real choice.
+- **Copies come out as whole guns, packed in a crate of 10.** Putting 10 copies together by hand would be the chore we don't want.
+- **One refining step, and never in front of a handmade gun.** Clean pieces go straight to the machines: an axle is round stock, an engine block is a billet, a barn beam is wood, a dashboard is polymer. Everything else is **mixed scrap**. The **E-Forge** comes back only for that: tip in a load, walk away, and bars for the CNC come out. It was cut before because you had to wait for it before gun 1; now you never do.
+- **Kessler Supply sells no gun metal** (Luke leans this way too). It sells torches, machines, storage and rooms, and it **buys your crates at the dock**. Nobody can get stuck, because cutting wrecks is free. Packs of 3 stay the size in your backpack; bundles of 10 and pallets of 20 become what you **haul**, not what you buy. Checked in the playtest of Step 1.
+- **Home raids stay as they are** until there are copies to steal (Luke isn't sure about removing them). Then he plays one and decides: keep, optional or gone. *Proposal for then:* they only come when you have finished crates standing around, and never take more than one crate.
+- **Two extra ways to show off:** the top guns of the server stand in **Kessler Supply's showroom**, where you can look at them and see who made them; and **the Daily Cut**: everyone gets the same drawing, and the board shows who cut it best. The Daily Cut shows machining skill itself, which nothing else does.
+
+**From a fresh start to money (*proposal*, times tuned later)**
+
+| | You do | You get |
+|---|---|---|
+| 1 | Pick a garage, take the supplies out of the crate (metal for gun 1 is in it) | |
+| 2 | Cut the receiver, turn the barrel, put gun 1 together, shoot it | You fired a gun before you ever gathered |
+| 3 | Sell it | Money, the free grey truck and a basic torch |
+| 4 | Drive to a wreck close by, cut it up, load the truck | Metal for gun 2 and a pile of scrap |
+| 5 | Make gun 2, better than the first | **Your first original** |
+| 6 | A few jobs, sales or a camp | Enough for the CNC and the E-Forge, about an hour in |
+| 7 | Scrap in the forge, bars in the CNC, crate on the truck, sell | **Money from copies: the snowball starts** |
+| 8 | Better torch, bigger truck, second CNC, first new room | Rarer metal, so a better original |
+
+ELI5: you're the inventor and the CNC is your factory. You make one great gun by hand, the factory copies it for money, and the money helps you invent a better one.
+
 ## 1. Why testers say it lacks (checked in the game repo, 2026-11-11)
 | # | Finding | Evidence |
 |---|---|---|
@@ -203,7 +252,7 @@ Each part drives one or two stats, so players learn which machine to practise fo
 | Printshop | Terminal | Prints for **drones** and **turrets**, upgrade chips, the Edge Tool, **truck upgrades** (Luke 2026-12-26) and the drive shaft's print (Luke 2026-12-27). No machines you already have, no drawings you already own |
 | ~~Hardware store~~ | *Dropped 2026-12-27* | Storage moved to Kessler Supply (Luke). *Claude's reading:* Electrical and Automation go there too, after launch |
 | Pawn | Terminal | Buys your parts and guns |
-| **Kessler Supply** (was metal supplier) | **Physical**, map centre | Materials in packs of 3, bundles of 10 and pallets of 20, and **storage**; the Materials tab stays until it opens. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply |
+| **Kessler Supply** (was metal supplier) | **Physical**, map centre | Torches, machines, storage and rooms; **buys your crates of copies.** *Proposal:* no gun metal (§0). The Materials tab stays until gathering works. [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply |
 | Vehicle app (new) | Terminal | Pick a vehicle, call it to your garage, paint it, see its upgrades (Luke 2026-12-26) |
 | Vehicle supplier | **Physical**, south-west of the rail depot | New vehicles (Luke 2026-12-26) |
 | Faction places | **Physical**, one each | Story, jobs and that faction's own attachments |
