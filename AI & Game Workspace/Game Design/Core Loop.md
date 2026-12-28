@@ -130,7 +130,12 @@ The CNC is the start of a line. After the assembler the gun travels on, and ever
 
 **Built in TY2 (2026-12-27):** `ValueRules` and `Data/ValueConfig`. Parts you cut count with their **own** cut, so a sloppy barrel lowers the price even on a perfect receiver; parts you fit are a share of the receiver's value. Attachments count more at higher rarity. Even plain paints add a little (10 %), so the first paint booth is useful. Nothing sells with it until crates do (TY7); Pawn keeps today's prices.
 
-**Built in TY5 (2026-12-28):** `CopyRules` and `Data/CopyConfig`. Only a receiver you cut by hand can be the original; a copy never can. One copy takes 1 Metal Billet and 60 seconds, the machine holds 20 metal (Claude's first numbers, tuned in TY8). One crate holds copies of one original: to switch, take the crate out first, full or not. A crate keeps the price of the cut it was made from. You can't remove the machine while something is inside. **Changes in TY5b** (Luke, the same day): four kinds of part instead of only the receiver, copies come out as loose parts instead of in a crate, and a Cut button starts it.
+**Built in TY5 and TY5b (2026-12-28):** `CopyRules` and `Data/CopyConfig`.
+- Only a part you cut by hand can be the original (Mill, or Lathe for a barrel). Printed, bought and starter parts can't, and a copy never can.
+- One copy takes what cutting it by hand takes, and 60 seconds. The feed container and the out container hold 20 each. *Claude's first numbers, tuned in TY8.*
+- **Cut** is a switch. Out of material or out of room, it waits and goes on by itself. Taking the original out switches it off.
+- The out container can hold copies of several originals, so you can swap without emptying it. You can't remove the machine while something is inside.
+- **Where copies count (Claude's call, *proposal*):** Pawn pays half for each copied part, also inside a gun. **Jobs and orders refuse copies** and guns with a copied part, or the CNC would do your jobs for full pay. Copies give no Shop Rank points.
 
 **Cutting up a wreck (built in TY3, 2026-12-27)**
 - **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.

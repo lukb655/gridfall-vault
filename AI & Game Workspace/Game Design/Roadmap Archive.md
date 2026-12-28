@@ -152,6 +152,11 @@ Goal: nothing looks or sounds like a placeholder. Everything in the Parking lot 
 ## Finished (folded — click to open)
 Every box here is built; Studio-tested ones say so. Per-chunk test notes: [[AI & Game Workspace/Game Design/Project Status]] and [[AI & Game Workspace/Game Design/Test Plans]].
 
+> [!success]- Step 1, the snowball (moved here 2026-12-28)
+> - [x] **TY1** S *done 2026-12-27.* — **the numbers, with Luke:** prices, demand, the assembly line and the first prices are on [[AI & Game Workspace/Game Design/Core Loop]] §0.
+> - [x] **TY2** R+C *done 2026-12-27 (offline-tested, 869 tests; nothing to see in the game yet).* — **what a gun is worth:** receiver = metal x cutting, plus every part on it; each style and each part has its own demand, saved: 10 % down per crate to 10 %, then after 10 minutes 33 % an hour back, offline too. Pawn keeps its prices until crates sell (TY7).
+> - [x] **TY3** R+V *built and played 2026-12-27.* — **cut up a wreck:** an old rail car in plain blocks by the metal supplier. Cut any beam or sheet anywhere, what nothing holds falls, short pieces go in the backpack. Whole again after 10 minutes. How it works: [[AI & Game Workspace/Game Design/Core Loop]] §0. **Luke played it: fun, but far too much metal for a new player, and clicks got lost.** Fixed in TY3b. Long pieces wait for TY4.
+
 > [!success]- Built after the 2026-12-22 re-plan (moved here 2026-12-26)
 > **Phase FIGHT — Make one fight fun (Luke 2026-12-25)**
 > - [x] **FT1** S *done 2026-12-25.* — **the fight's rules**, decided with Luke: how fast you and a raider go down, healing, armor and vests. Answers: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]]. *Needs: nothing.*
