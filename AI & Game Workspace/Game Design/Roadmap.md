@@ -33,8 +33,8 @@ Goal: the whole loop once, small and ugly: cut up a wreck, make an original, cop
 - [ ] **TY2** R+C — **what a gun is worth:** its price from TY1's rules, and a price per model that falls with each sale and slowly climbs back. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
 - **TY3** R+V — **cut up a wreck:** a torch and one old rail car in plain blocks. Follow a line, a piece drops off, take it: small pieces go in the material cells, big ones on the truck. Loot rolled by the server, refills after a while. *The part that has to be fun; try it before making more wrecks. Needs: TY1.*
 - **TY4** R+V — **the truck carries things:** set a place-only thing on the bed, it rides along, comes off at home and is never lost. Starter truck: 2 spaces (*proposal*). *Needs: nothing.*
-- **TY5** R — **copies, the rules:** pick an original you own, put metal in, copies come out at about half its price; sell the original and its copies stop (*proposal*). *Needs: TY2.*
-- **TY6** V — **the CNC is back:** the parked machine and its screen, now with your originals to pick from. It runs by itself and fills a crate of 10. *Needs: TY5.*
+- **TY5** R — **copies, the rules:** put the original and metal in, copies come out at about half its price; the original can't be used while it's inside, and selling it ends its copies (Luke 2026-12-27). *Needs: TY2.*
+- **TY6** V — **the CNC is back:** the parked machine and its screen; your original goes inside, behind a window (the window is a *proposal*). It runs by itself and fills a crate of 10. *Needs: TY5.*
 - **TY7** V — **sell in bulk:** a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY6.*
 - **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
 - **Luke:** play it from a fresh save. What were you saving up for? Did you go back to the mill?
@@ -163,7 +163,6 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 
 ## Small choices waiting for Luke
 - **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
-- **Originals:** does selling the original stop its copies? [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.
 - **Which Shop Rank opens the factory?** *Proposal: 7* (DS14).

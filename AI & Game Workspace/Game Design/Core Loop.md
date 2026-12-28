@@ -37,8 +37,24 @@ flowchart LR
 - **Showing off:** a display wall in your shop, friends trying your gun, and a server board for the priciest gun sold.
 - **Base building, gathering, the CNC, the missions and the factory boss all come before launch.**
 
+- **The original goes inside the CNC while it is copied, and you can't use it until you take it out.** Selling it pays the big price once, and its copies stop.
+- **What raises a gun's price, in this order:** metal, then how well you cut it, then attachments.
+
+**What a gun is worth (*proposal*, waiting for Luke)**
+Price = base x metal x cutting x attachments. Metal: x1, x2, x4. Cutting: x1 to x3, the rarity table the game already has. Attachments: up to x1.5. With a base of 1,000 (example) and no attachments:
+
+| Metal | Sloppy | Perfect |
+|---|---|---|
+| Basic | 1,000 | 3,000 |
+| Middle | 2,000 | 6,000 |
+| Rare | 4,000 | 12,000 |
+
+- **A perfect gun beats a sloppy one that is one metal better, never two.** So skill always counts, and rare metal is still worth 4 times as much for the same cutting.
+- Each new metal added later is worth twice the one before it.
+- The Pawn plan's price drop (8 % per gun, §4a2) is too fast for crates: a crate of 10 would hit the lowest price after 7 guns. TY1 picks a drop **per crate** instead.
+
 **Claude's answers to what was open (*proposals*)**
-- **The original:** a gun whose parts you all cut by hand. **You can copy it for as long as you own it.** Selling it pays the big price once, and its copies stop. So keeping it on your wall is a real choice.
+- **The original** is a gun whose parts you all cut by hand. You can take it out of the CNC at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.
 - **Copies come out as whole guns, packed in a crate of 10.** Putting 10 copies together by hand would be the chore we don't want.
 - **One refining step, and never in front of a handmade gun.** Clean pieces go straight to the machines: an axle is round stock, an engine block is a billet, a barn beam is wood, a dashboard is polymer. Everything else is **mixed scrap**. The **E-Forge** comes back only for that: tip in a load, walk away, and bars for the CNC come out. It was cut before because you had to wait for it before gun 1; now you never do.
 - **Kessler Supply sells no gun metal** (Luke leans this way too). It sells torches, machines, storage and rooms, and it **buys your crates at the dock**. Nobody can get stuck, because cutting wrecks is free. Packs of 3 stay the size in your backpack; bundles of 10 and pallets of 20 become what you **haul**, not what you buy. Checked in the playtest of Step 1.
