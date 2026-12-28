@@ -12,7 +12,7 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
 ## 0. The loop since 2026-12-27: make an original, copy it, sell it, grow
-**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: only the price rules (TY2).
+**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: the price rules (TY2) and the first wreck (TY3).
 
 **The goal (Luke):** make the rifle that sells for the most money. The money builds a huge base. Story is a side thing you can skip.
 
@@ -100,6 +100,15 @@ The CNC is the start of a line. The gun travels down it, and every machine adds 
 A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itself back with the first crate or two.
 
 **Built in TY2 (2026-12-27):** `ValueRules` and `Data/ValueConfig`. Parts you cut count with their **own** cut, so a sloppy barrel lowers the price even on a perfect receiver; parts you fit are a share of the receiver's value. Attachments count more at higher rarity. Even plain paints add a little (10 %), so the first paint booth is useful. Nothing sells with it until crates do (TY7); Pawn keeps today's prices.
+
+**Cutting up a wreck (built in TY3, 2026-12-27)**
+- **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.
+- *How it works (Claude, tuned after Luke plays it):* **cut anywhere.** Empty hands, look at a beam or sheet, hold the trigger, and a glowing cut burns across it in 0.5 to 2 seconds. No timing, no aiming skill.
+- **What nothing holds any more falls.** Cut the six posts above the walls and the whole roof slides off and bursts into beams and sheets.
+- **You choose the length.** The tag shows the metal on each side of the cut. The longest piece you can lift is worth 3, one full material cell. Longer pieces are worth more and need the truck (TY4).
+- Beams give Metal Billets, sheets give Scrap Metal. A whole car: 59 billets and 84 scrap in about 70 cuts, worth about 876 CELL$ at Pawn, so it's no way round making guns.
+- What you cut off is yours until you leave. The car stands whole again 10 minutes after the last cut, once nobody is near.
+- The torch needs no slot yet: everyone has it. Buying and upgrading torches comes with TY10; "Too thick for this torch" already shows on the underframe.
 
 **Claude's answers to what was open (*proposals*)**
 - **The original** is now a part you cut by hand: the receiver in the CNC, a barrel in the barrel machine. You can take it out at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.

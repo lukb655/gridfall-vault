@@ -16,6 +16,21 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Cut up a wreck (TY3, 2026-12-27) — 10 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play in the valley → Dev panel > Go to > "Go: rail car (torch)". Put the rifle away.
+- [ ] Look at a beam → an orange line shows the cut and a tag shows the metal on each side. Moving your aim moves the line.
+- [ ] Hold RT → a glowing cut with sparks grows across it, and the block is in two.
+- [ ] Let go halfway → the cut stops, and you can start another straight away.
+- [ ] Cut a wall next to its posts → it topples outward, it doesn't stay standing on its edge.
+- [ ] Cut all six posts above the walls → the whole roof slides off to the low side and bursts apart. **Is it cool?**
+- [ ] Cut a beam into short pieces → each says "Metal Billet x3" or less. Hold RT to drag, Y to stow → they are in the material cells.
+- [ ] Material cells full → it says so, and the piece stays.
+- [ ] Look at the underframe → "Too thick for this torch".
+- [ ] With the rifle out, RT shoots and never cuts.
+- [ ] Touch: press and hold cuts, lifting your finger stops.
+- [ ] Two players: both see the cuts and the fall; you can't take a piece the other cut off.
+- [ ] Dev panel > "Rail car: make whole again" → it stands again.
+
 ## Backpack: material cells (2026-12-27) — 6 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play.
 - [ ] Open the backpack → 4 cells on the left under MATERIALS, a thin line, then 4 rows of 8.

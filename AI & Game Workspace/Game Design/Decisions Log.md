@@ -585,3 +585,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-27 (Luke) — **Only the original receiver goes in the CNC, not the whole gun.** Other parts are copied in their own machines. [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - 2026-12-27 (Luke) — **Collecting is one of the main goals: lots and lots of paints, and a huge number of attachments and materials.**
 - 2026-12-27 (Luke) — **The assembly line does not run while you're offline.** Prices do come back.
+- 2026-12-27 (Luke) — **Cutting up wrecks isn't too challenging,** with Oaklands and Lumber Tycoon as the examples, and it should be cool. Claude's answer, built in TY3: cut anywhere, what nothing holds falls, you choose the length. [[AI & Game Workspace/Game Design/Core Loop]] §0.
