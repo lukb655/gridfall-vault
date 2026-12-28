@@ -586,3 +586,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-27 (Luke) — **Collecting is one of the main goals: lots and lots of paints, and a huge number of attachments and materials.**
 - 2026-12-27 (Luke) — **The assembly line does not run while you're offline.** Prices do come back.
 - 2026-12-27 (Luke) — **Cutting up wrecks isn't too challenging,** with Oaklands and Lumber Tycoon as the examples, and it should be cool. Claude's answer, built in TY3: cut anywhere, what nothing holds falls, you choose the length. [[AI & Game Workspace/Game Design/Core Loop]] §0.
+- 2026-12-27 (Luke, played TY3) — **Small scrap for new players, big wrecks later.** The rail car is fun but gives way too much. New players harvest barrels, road signs, thin metal and other things spawned around at random; rail cars and the like come later, for automation materials. Cutting must work on every press.
+- 2026-12-27 (Luke) — **The power fix is a real thing, not an on-screen minigame:** drag the coloured cable into its socket, it clicks with a sound and sparks, or big sparks if it's the wrong one. Replaces the wire menu of RAID2.
+- 2026-12-27 (Luke) — **The backpack has a card on the right** with a slot for the vest, a slot for a helmet, and the player's health and status. There are no helmets in the game yet.
+- 2026-12-27 — **Open: "remove the materials section"** (Luke). Asked whether he means the Terminal's Materials tab or the backpack's material cells.

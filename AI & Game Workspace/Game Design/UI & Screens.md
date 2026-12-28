@@ -140,7 +140,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 8. **The first raid on your base.**
 9. **Raid done: the factions message you** and ask which one you choose. The pick no longer gives you a truck. **The tutorial ends here, once you've picked.**
 
-**No solar fix anywhere in the tutorial** (Luke 2026-12-27). The only power repair is the raid's tripped breaker: wires back in the roof power box.
+**No solar fix anywhere in the tutorial** (Luke 2026-12-27). The only power repair is the raid's tripped breaker: coloured cables dragged into their sockets in the roof power box (real objects, no menu, Luke 2026-12-27).
 
 **If you skip the tutorial (Luke 2026-12-27):** you still get the **storage crate**, the **free grey truck** and the **faction pick**, but **no attachments** with it. The factions message you right after you skip. **Your first base raid still comes, after you build your first gun,** so you get the vest too.
 
@@ -178,6 +178,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 - **Bottom right:** control tips for the current context.
 
 ## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)
+**Built 2026-12-27 (Luke):** a card on the far right with your health, one line on how you're doing, a helmet slot (empty until there are helmets) and the vest slot. On a small screen it takes turns with the item details; beside a storage crate it hides.
 R4 look (dark panel, Montserrat, one orange accent). Mood images were made with ForgeGUI (not a spec, not committed). **Luke liked the layout, not the art:** the generated icons and rarity card are too realistic for our simpler theme. In-game base images / templates (icons, rarity card frames, bars) get generated later in the simpler style: chunky shapes, solid colours, gentle shading, Roblox at heart.
 - **Tabs:** All · Weapons · Parts · Materials · Tools (LB / RB to switch). Capacity shown top right.
 - **Grid:** item cards with a rarity strip; Epic and Legendary get sheen + glint (matches the stat-card rule of 2026-12-20). Hotbar row below the grid.

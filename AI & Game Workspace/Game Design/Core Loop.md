@@ -103,11 +103,13 @@ A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itse
 
 **Cutting up a wreck (built in TY3, 2026-12-27)**
 - **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.
-- *How it works (Claude, tuned after Luke plays it):* **cut anywhere.** Empty hands, look at a beam or sheet, hold the trigger, and a glowing cut burns across it in 0.5 to 2 seconds. No timing, no aiming skill.
+- *How it works (Claude, tuned after Luke plays it):* **cut anywhere.** Empty hands, point at a beam or sheet, press once, and a glowing cut burns across it in 0.5 to 2 seconds. No timing, no aiming skill.
 - **What nothing holds any more falls.** Cut the six posts above the walls and the whole roof slides off and bursts into beams and sheets.
 - **You choose the length.** The tag shows the metal on each side of the cut. The longest piece you can lift is worth 3, one full material cell. Longer pieces are worth more and need the truck (TY4).
 - Beams give Metal Billets, sheets give Scrap Metal. A whole car: 59 billets and 84 scrap in about 70 cuts, worth about 876 CELL$ at Pawn, so it's no way round making guns.
 - What you cut off is yours until you leave. The car stands whole again 10 minutes after the last cut, once nobody is near.
+- **Small scrap first, big wrecks later** (Luke 2026-12-27, after playing it): one wreck gave a new player way too much. New players cut barrels, road signs, thin metal and other small things lying around at random; rail cars and the like come later, as metal for the automation.
+- *Built (TY3b, numbers are Claude's first guess):* 30 small finds by the roads, 12 of them near the garages, 2 to 6 metal each. Barrels, signs and sheets give Scrap Metal; now and then a girder (Metal Billets) or an old axle (Round Stock). The rail car says "Needs a bigger torch".
 - The torch needs no slot yet: everyone has it. Buying and upgrading torches comes with TY10; "Too thick for this torch" already shows on the underframe.
 
 **Claude's answers to what was open (*proposals*)**

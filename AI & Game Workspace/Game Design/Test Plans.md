@@ -16,20 +16,27 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Cut up a wreck (TY3, 2026-12-27) — 10 minutes
-Setup: Studio → Script Sync connected (Shared too) → Play in the valley → Dev panel > Go to > "Go: rail car (torch)". Put the rifle away.
-- [ ] Look at a beam → an orange line shows the cut and a tag shows the metal on each side. Moving your aim moves the line.
-- [ ] Hold RT → a glowing cut with sparks grows across it, and the block is in two.
-- [ ] Let go halfway → the cut stops, and you can start another straight away.
-- [ ] Cut a wall next to its posts → it topples outward, it doesn't stay standing on its edge.
-- [ ] Cut all six posts above the walls → the whole roof slides off to the low side and bursts apart. **Is it cool?**
-- [ ] Cut a beam into short pieces → each says "Metal Billet x3" or less. Hold RT to drag, Y to stow → they are in the material cells.
-- [ ] Material cells full → it says so, and the piece stays.
-- [ ] Look at the underframe → "Too thick for this torch".
-- [ ] With the rifle out, RT shoots and never cuts.
-- [ ] Touch: press and hold cuts, lifting your finger stops.
-- [ ] Two players: both see the cuts and the fall; you can't take a piece the other cut off.
-- [ ] Dev panel > "Rail car: make whole again" → it stands again.
+## Small scrap and the torch (TY3b, 2026-12-27) — 10 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play in the valley → Dev panel > Go to > "Go: next small scrap". Put the rifle away.
+- [ ] Press it a few times → a barrel, road sign, sheet, girder or axle each time, on the ground, not in a road, a wall or water. The log says "[Wreck] 30 of 30 small finds placed" (or nearly).
+- [ ] Point at a barrel → it gets an outline, a line shows the cut, a tag shows the metal on each side.
+- [ ] Press once and let go → it cuts through by itself. **Ten cuts in a row, does every press work?**
+- [ ] While one cut burns, press on another block → "Next", and it follows by itself.
+- [ ] Stand too far away and press → "Get closer"; step closer within a second → it cuts.
+- [ ] Walk off during a cut → it stops and says "Stay close while it cuts".
+- [ ] Cut a road sign low on its pole → pole and sign fall. Hold RT to drag a piece, Y to stow → it's in the material cells.
+- [ ] **Is 2 to 6 metal per find the right amount?** Do you find enough of them just driving around?
+- [ ] "Go: rail car (torch)" → "Needs a bigger torch". Dev panel > "Rail car: whole again, this torch cuts it" → now you can cut it.
+- [ ] With the rifle out, RT shoots and never cuts. Touch: a tap cuts.
+- [ ] Two players: both see the cuts; you can't take a piece the other cut off.
+
+## Your card in the backpack (2026-12-27) — 3 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play.
+- [ ] Open the backpack → on the far right a card: YOU, health bar with the number, one line ("Fit and well"), a HELMET slot (empty) and a VEST slot.
+- [ ] No vest → "None: 1 hotbar slot". With the vest → "BASIC VEST, 2 hotbar slots".
+- [ ] Dev panel > Fight > "hit 25", then open it → the bar is down and says "Hurt", then "Getting better".
+- [ ] Small phone screen → the card shows until you pick an item, then its details; tap an empty slot → the card again.
+- [ ] Next to an open storage crate → the card hides, so both still fit.
 
 ## Backpack: material cells (2026-12-27) — 6 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play.
@@ -60,6 +67,7 @@ Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight
 
 ## RAID3 — The thief (2026-12-27) — 12 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds, Dev panel > Fight.
+- [ ] **First (he stood still in Luke's playtest):** "Raid: thief only" → he sets off within about 3 seconds. If he slides through something, the log has a line "[Raider] errand:" with the reason: tell Claude that line.
 - [ ] A billet on the floor, a second rifle in the open crate, door shut, "Raid: thief only" → an orange THIEF bangs on the door with a bar on it, the card says THIEF AT YOUR DOOR, it opens after about 10 seconds.
 - [ ] Shut the door before he is in → the bar starts from zero. Leave it open → he walks straight in.
 - [ ] Let him in → after about 3 seconds he has the rifle, not the billet; he glows, runs, and never shoots.
@@ -76,7 +84,10 @@ Setup: Studio → Script Sync connected (Shared too) → Play on a brand-new sav
 - [ ] "Raid: start" → 2 raiders and a drone; it hovers in front of the garage, on the power box's side, and you can see it from the yard.
 - [ ] Leave it alone → the beam to the roof blinks and beeps faster for about 12 seconds, then the power is off, the box smokes and the card says BREAKER TRIPPED.
 - [ ] Start again and shoot it (4 body hits, 2 on the eye or battery), from the yard and from the door → it falls and the power stays on.
-- [ ] Climb to the box → "Fix breaker": three wires, about 10-15 seconds, power back. Nothing says solar. PC, controller and phone.
+- [ ] Climb to the box → "Open" (E / X): the door swings open, three loose cables hang under three coloured sockets. No menu.
+- [ ] Hold RT / left click on a cable and drag it into the socket of its colour → a click and small sparks, it stays in.
+- [ ] Drag one into the wrong socket → a bang, big sparks, and the cable is back where it hung.
+- [ ] Let go halfway → it swings back. All three in → the door shuts and the power is back. PC, controller and phone.
 - [ ] A print or machine job running when it trips → still finishes. A new one → "Breaker tripped: fix the box on the roof".
 - [ ] A Bench Mill cut when it trips ("Raid: trip the breaker") → pauses, and goes on after the fix.
 - [ ] Trip it, then go down, or switch save → the power is back.
