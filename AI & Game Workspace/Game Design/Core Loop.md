@@ -12,7 +12,7 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
 ## 0. The loop since 2026-12-27: make an original, copy it, sell it, grow
-**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: the price rules (TY2) and the first wreck (TY3).
+**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: the price rules (TY2), the first wreck (TY3) and the copy rules (TY5).
 
 **The goal (Luke):** make the rifle that sells for the most money. The money builds a huge base. Story is a side thing you can skip.
 
@@ -100,6 +100,8 @@ The CNC is the start of a line. The gun travels down it, and every machine adds 
 A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itself back with the first crate or two.
 
 **Built in TY2 (2026-12-27):** `ValueRules` and `Data/ValueConfig`. Parts you cut count with their **own** cut, so a sloppy barrel lowers the price even on a perfect receiver; parts you fit are a share of the receiver's value. Attachments count more at higher rarity. Even plain paints add a little (10 %), so the first paint booth is useful. Nothing sells with it until crates do (TY7); Pawn keeps today's prices.
+
+**Built in TY5 (2026-12-28):** `CopyRules` and `Data/CopyConfig`. Only a receiver you cut by hand can be the original; a copy never can. One copy takes 1 Metal Billet and 60 seconds, the machine holds 20 metal (Claude's first numbers, tuned in TY8). One crate holds copies of one original: to switch, take the crate out first, full or not. A crate keeps the price of the cut it was made from. You can't remove the machine while something is inside.
 
 **Cutting up a wreck (built in TY3, 2026-12-27)**
 - **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.
