@@ -77,11 +77,12 @@ Goal: a base that shows your hours: larger, taller, in your own style. Design: [
 
 ### Step 5 — The assembly line and logistics
 Goal: a line that builds whole guns, and trucks to keep it fed. **Passes if** Luke stands and watches his line run, then changes it to sell something else.
-- **TY32** R+V — **moving things between machines:** links an OUT container to an IN container. **Tubes, belts or both: Luke picks,** [[AI & Game Workspace/Game Design/Core Loop]] §0 "How material and parts move". *Needs: TY31, TY16.*
-- **TY36** R+V — **the paint booth:** one paint you own, on every gun that passes. *Needs: TY32.*
-- **TY37** R+V — **the crating machine:** packs 10 guns in a crate by itself. *Needs: TY7, TY32.*
+- **TY32** R+V — **tubes:** drag a clear tube overhead from one machine's OUT container to another's IN container; material and parts travel through it. *Needs: TY31.*
+- **TY38** R+V — **the gun belt:** one short, straight belt that carries whole guns from the assembler to the machines behind it. *Needs: TY31.*
+- **TY36** R+V — **the paint booth:** one paint you own, on every gun that passes. *Needs: TY38.*
+- **TY37** R+V — **the crating machine:** packs 10 guns in a crate by itself. *Needs: TY7, TY38.*
 - *TY33 (own machines for barrel, stock and grip) is gone: the one CNC does them all (Luke 2026-12-28).*
-- **TY34** R+V+C — **machines that fit:** optic, muzzle and underbarrel, fed from crates. *Needs: TY32.*
+- **TY34** R+V+C — **machines that fit:** optic, muzzle and underbarrel, fed from crates. *Needs: TY38.*
 - **TY35** R+C+V — **supplies:** crates of attachments wholesale at the Black Market, or found in camps and on the map. *Needs: TY34.*
 - **TY21** M+V — **the forklift:** fix it with parts you make, then drive it and lift. *Needs: TY7. Shorter repair than the 2026-10-22 plan, which used the parked Drill Press (proposal).*
 - **TY22** R+V — **pallets of 20:** too heavy to carry, forklift only. *Needs: TY21.*
@@ -172,7 +173,6 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
-- **How do material and parts move between machines?** *Proposal:* by hand first, then clear tubes for small things and one straight belt for whole guns. [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.

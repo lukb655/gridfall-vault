@@ -77,8 +77,12 @@ Price = base x metal x cutting. Metal: x1, x2, x4 and so on. Cutting: x1 to x3, 
 - **One CNC does one part at a time,** so a whole gun takes four turns, or more CNCs. That is the reason to buy a second one. TY8 sets the speed so ten guns don't take 40 minutes.
 - **The assembler should be the first machine after the CNC,** before paint: ten guns by hand is 50 parts to snap on, and that gets old fast.
 
-**How material and parts move (OPEN, Luke to pick)**
-Every machine gets one **IN container** and one **OUT container**. You can always fill and empty them by hand; whatever we pick only links an OUT to an IN.
+**How material and parts move: tubes, plus a belt for guns (Luke 2026-12-28)**
+- **Clear tubes overhead** carry the small things: material and parts.
+- **One straight belt** carries whole guns, from the assembler past paint to the crating machine.
+- *How it works (proposal):* every machine has one **IN container** and one **OUT container** that you can always fill and empty by hand. A tube or the belt only links an OUT to an IN, with the same rules behind both. You drag a tube from machine to machine like the power cables. By hand comes first, so the CNC and the assembler don't wait for tubes.
+
+What we compared:
 
 | | Good | Bad |
 |---|---|---|
@@ -86,7 +90,7 @@ Every machine gets one **IN container** and one **OUT container**. You can alway
 | **Belts on the floor** | You see your guns ride by, the most "factory" look | Fill a small garage, corners and crossings are a puzzle, heavier on phones |
 | **Only by hand** | Nothing to build | Gets old after a few crates |
 
-*Proposal:* **by hand first, then tubes for small things (material and parts), and one straight belt for whole guns** from the assembler past paint to the crater. One set of rules behind both, only the look differs.
+ELI5: tubes are the straws that feed the machines, the belt is the catwalk your finished guns ride on.
 
 **The assembly line (Luke 2026-12-27)**
 The CNC is the start of a line. After the assembler the gun travels on, and every machine adds one thing: optic, muzzle, paint. It takes room, work and supplies to set up; once it runs, your job is to **make the best possible cuts** and keep changing what you build.
@@ -247,7 +251,7 @@ Nothing here is built yet.
 **Wiring — locked by Luke**
 - **The full system comes after launch** (Luke 2026-12-25; was before the private alpha): cables, switches, sensors and logic.
 - **It runs turrets and alarms** (sensors spot raiders, then turrets, lights and sirens switch on) **and machines** (start and stop by signal).
-- Not chosen for now: wired doors and room lights, and belts or arms that move items.
+- Not chosen for now: wired doors and room lights, and arms that move items. *(Tubes and a gun belt were chosen on 2026-12-28, §0.)*
 
 **Faction places — wanted by Luke, details in DS5 and DS7:** each faction has a real place on the map with small stores for attachments and other things.
 
