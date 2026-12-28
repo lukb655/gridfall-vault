@@ -244,18 +244,21 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - **No breakdowns at first.** Those can come once driving feels good.
 - **60 studs a second, with a speedometer that shows half of it as MPH** (30 at full speed, so it looks realistic; Luke 2026-12-26, after driving it at 40). Sprinting is 24.
 - **The truck is built before the raider** (FT3).
+- **The bed is just a bed: you throw things in and drive off** (Luke 2026-12-28, after trying the first version). Nothing snaps into place, there are no bed spaces, and there is no limit on how much lies in the truck, on the road or around your garage.
+- **Five seats: a bench for three in front, and one on each wheel well in the bed** (Luke 2026-12-28).
 
 *Proposals (Claude, not decided)*
 - Faction vehicle styles are looks only, so nobody picks a faction for its speed.
-- One truck out at a time. Only the owner drives; up to three friends ride along.
+- One truck out at a time. Only the owner drives; up to four friends ride along. Standing at the back you get a wheel well first, else the bench.
 - Calling it always works: anyone still sitting in it is set down safely first. It is put away when you leave the game.
 - The drone sets off 3 seconds after you call, so you can walk outside and watch; the truck is down about 6 seconds later. If a friend's truck stands on the spot, yours lands further out.
 - It lands on the driveway, clear of the parcels and of the spot where you appear.
 - Better trucks: about 90-130 studs a second (moved up with the starter truck).
 - As built today, everyone who has finished gun 1 has the grey truck. The new tutorial gives it when gun 1 is **sold**.
 - Everyone's hands are empty in the truck for now: no shooting or carrying while you ride (VEH2 is built this way; Luke can change it).
-- **Loading (built in TY4, 2026-12-27):** the two spaces are where the rear seats are, so a load closes the seat on that side.
-- A thing you let go of on the road lies there, yours only, at most 4 at a time. If you die, leave or it falls out of the world, it comes back on the truck, or on your garage floor if there's no space.
+- **How a load rides (rebuilt 2026-12-28):** it falls and tumbles for real, and once it lies still it is held to the truck just as it lies, so nothing bounces out or hangs in the air. Take one out and the rest of the pile falls into place. Works in a friend's truck too.
+- Your own truck's load is saved with you and lies the same way in the next truck you call.
+- A thing you let go of on the road lies there, yours only. If you die, it falls where you were. If you leave or it falls out of the world, it is on your garage floor.
 - Raiders leave place-only things alone for now.
 
 ELI5: order your truck on the computer, a big drone sets it down outside, and if you lose it you just order it again.

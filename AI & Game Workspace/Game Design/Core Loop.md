@@ -368,7 +368,7 @@ Reference: Luke's Build an AI unboxing clip (seconds 2-10). "A feature I absolut
 - A **blue recycling bin by the door** under a RECYCLING sign: aim, one press, gone. Two boxes took about 7 seconds. Boxes carry a shop name and printed arrows.
 
 *Built 2026-12-24 (DL1-DL3, DL5) from Claude's proposals; all numbers TBD until Luke has played it:*
-- **Ammo box:** 200 rounds for 180 CELL$ (a 20-pack is 20). One press fills your gun's magazine (no gun in hand: 20 rounds to the backpack), a hold tops the backpack up to 100. The number left shows on the can. Saved with the garage, only on your own floor, two out at most. The 20-pack stays, for a new player's first magazine.
+- **Ammo box:** 200 rounds for 180 CELL$ (a 20-pack is 20). One press fills your gun's magazine (no gun in hand: 20 rounds to the backpack), a hold tops the backpack up to 100. The number left shows on the can. Saved with the garage, only on your own floor, as many out as you like (Luke 2026-12-28). The 20-pack stays, for a new player's first magazine.
 - **One order = one box**, so three attachments are one box, not three. Bigger orders get a bigger box.
 - **One cart for everything:** every item says ADD TO CART, one CHECKOUT sends the drone. No second kind of buying to learn. Metal ships too, until the metal supplier exists.
 - **The drone** has its own friendly look (blue lights, a beep), so nobody mistakes it for a raider drone, and can't be shot. It arrives about 10 seconds after checkout.

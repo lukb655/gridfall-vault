@@ -16,17 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## The truck carries things (TY4, 2026-12-27) — 10 minutes
+## The truck carries things (TY4, second try, 2026-12-28) — 10 minutes
+*Luke tried the first version on 2026-12-28: no snapping, no limits, and pieces hung in the air when he drove off.*
 Setup: Studio → Script Sync connected (Shared too) → Play → Dev panel > Go to.
 - [ ] Output has **no errors** on Play.
-- [ ] Dev panel > Go to: "Own the grey truck", then "Truck: put it in front of my garage", then "A long wreck piece in my hands" → you hold it and can't sprint.
-- [ ] E / X at the back of your truck → it lies on the bed, and the rear seat on that side is closed. A second one fits; a third says the truck is full.
-- [ ] Drive around → the load rides along and doesn't shake the truck. Call the truck again from the Terminal → the new one has the load on it.
-- [ ] Lift one off, set it on your garage floor, press E / X on it → the metal goes in your backpack; with a full backpack the rest stays in the piece.
-- [ ] Dev panel: "Rail car: whole again, this torch cuts it". Cut a piece 4 to 6.5 studs long → E / X lifts it. Drop it on the road → it lies there and only you can lift it again. With 4 lying around, lifting a 5th is refused.
-- [ ] Die while holding one, or leave and come back with one lying outside → it is on your truck, or on your garage floor if the truck is full.
-- [ ] Phone (emulated): tap lifts a piece from the bed or the ground; on a wreck piece a tap cuts and the "Lift" button lifts.
-- [ ] Watch for: pieces sticking through the tailgate, a load that floats or tips the truck, a piece that exists twice.
+- [ ] "Own the grey truck", then "Truck: put it in front of my garage" → a bench with three places in front, a wheel well with a seat on each side of the bed.
+- [ ] "A long wreck piece in my hands", stand at the side or back of the bed, let go (E / X) → it falls in and lies where it lands. Do 4 or 5 → they pile up.
+- [ ] Drive off right after letting go, brake hard, turn at full speed → everything stays in the truck, nothing hangs in the air behind you.
+- [ ] Stop, take one out from the bottom of the pile → the others fall into place.
+- [ ] Call the truck again from the Terminal → the load lies in the new one the same way.
+- [ ] Drop 6 or more on the road and on your garage floor → never refused. E / X on one on your floor → the metal goes in your backpack.
+- [ ] Cut a short piece off a wreck, drag it over the bed and let go → it rides along too.
+- [ ] Two players: a friend at the front gets the bench, at the back a wheel well. Five fit.
+- [ ] Watch for: a load that shakes or tips the truck, a piece that falls through the bed, sinks into another or exists twice.
 
 ## The fuse box, second try (RAID3, 2026-12-27) — 5 minutes
 *The thief, the scrap and the backpack passed Luke's playtest 3. Only the box and the fuses changed.*
