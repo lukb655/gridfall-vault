@@ -16,18 +16,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## The thief shoots, and fixing a machine (RAID3, 2026-12-27) — 10 minutes
-Setup: Studio → Script Sync connected (Shared too) → Play in the valley, a few machines in the garage, Dev panel > Fight.
-- [ ] "Break the machine near me" → sparks, smoke, an open box on the machine's front, the bubble says DAMAGED.
-- [ ] Try to start it → it says to swap the fuse. Pack it up in build mode → not allowed; moving it works, the box moves along.
-- [ ] Push the new fuse (orange band) in while the burnt one is still there → big bang, it jumps back.
-- [ ] Drag the burnt fuse out, let go → it falls. Push the new one in → click, sparks, the machine works again.
-- [ ] Do the box and both fuses look right and reach easily on the mill, the lathe, the printer and the furnace?
-- [ ] Nothing loose on the floor, crate shut, "Raid: thief only" → his legs move, he pounds on the door, waits until it is open, walks in through the middle.
-- [ ] Stand where he can see you → he shoots at you, also on his way to the door.
-- [ ] Nothing to take → the card says HE'S SHOOTING UP YOUR GARAGE, he shoots machines and you in turn, breaks 1 or 2, runs.
-- [ ] **Does he look like a person now?** If he slides, tell Claude the "[Raider] errand:" line from the log.
-- [ ] Phone and controller: dragging the fuses works.
+## The fuse box, second try (RAID3, 2026-12-27) — 5 minutes
+*The thief, the scrap and the backpack passed Luke's playtest 3. Only the box and the fuses changed.*
+Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight > "Break the machine near me".
+- [ ] On the mill, lathe, drill press, printer, E-Forge and CNC → the box sits flat on the machine, no air behind it. A machine with no flat spot gets a box on a post with a pipe.
+- [ ] The burnt fuse → black with a glowing middle and an orange outline, on a light panel. Easy to find?
+- [ ] Grab it, ten times on different machines → out on the first grab every time, also when you let go fast; it drops to the floor.
+- [ ] Then the new fuse gets a green outline. Drag it over → from about halfway it goes in by itself: click, sparks, machine works.
+- [ ] New fuse in first → big bang, it goes back to its clip.
+- [ ] The roof box's cables still drag and click in as before.
+- [ ] Phone and controller too.
 
 ## Small scrap and the torch (TY3b, 2026-12-27) — 10 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play in the valley → Dev panel > Go to > "Go: next small scrap". Put the rifle away.
