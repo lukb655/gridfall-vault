@@ -29,12 +29,13 @@ Goal: the whole loop once, small and ugly: cut up a wreck, make an original, cop
 
 **Passes if** Luke goes back to the mill because he *wants* a better original. If not, fix this before Step 2.
 
-- [ ] **TY1** S — **the numbers, with Luke:** *mostly answered 2026-12-27.* Left: what counts as a style, paints on the original, what a torch and the CNC cost, the first hour. Goes on Core Loop §0. *Needs: nothing.*
-- [ ] **TY2** R+C — **what a gun is worth:** metal x cutting, and a price per style: 10 % down per crate to 10 %, then after 10 minutes 33 % an hour back. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
+- [ ] **TY1** S — **the numbers, with Luke:** *mostly answered 2026-12-27.* Left: what goes in the CNC, whether a found paint runs out, what a torch and the CNC cost, the first hour. Goes on Core Loop §0. *Needs: nothing.*
+- [ ] **TY2** R+C — **what a gun is worth:** receiver = metal x cutting, plus a bonus for every part on it; **each part and each receiver style has its own demand:** 10 % down per crate to 10 %, then after 10 minutes 33 % an hour back, offline too. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
 - **TY3** R+V — **cut up a wreck:** a torch and one old rail car in plain blocks. Follow a line, a piece drops off, take it: small pieces go in the material cells, big ones on the truck. Loot rolled by the server, refills after a while. *The part that has to be fun; try it before making more wrecks. Needs: TY1.*
 - **TY4** R+V — **the truck carries things:** set a place-only thing on the bed, it rides along, comes off at home and is never lost. Starter truck: 2 spaces (*proposal*). *Needs: nothing.*
 - **TY5** R — **copies, the rules:** put the original and metal in, copies come out at about half its price; the original can't be used while it's inside, and selling it ends its copies (Luke 2026-12-27). *Needs: TY2.*
 - **TY6** V — **the CNC is back:** the parked machine and its screen; your original goes inside, behind a window (the window is a *proposal*). It runs by itself and fills a crate of 10. *Needs: TY5.*
+- **TY31** R+V — **the first machine on the line:** a paint booth behind the CNC on one short, straight belt. *Tests the assembly line before more machines are built. Needs: TY6.*
 - **TY7** V — **sell in bulk:** a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY6.*
 - **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
 - **Luke:** play it from a fresh save. What were you saving up for? Did you go back to the mill?
@@ -72,8 +73,12 @@ Goal: a base that shows your hours: larger, taller, in your own style. Design: [
 - **TY19** R+V — **more CNCs and forges:** as many as your rooms hold. The Mill and Lathe stay one each (Luke 2026-12-24). *Needs: TY16.*
 - **TY20** R+V — **the display wall:** hang your guns, visitors see the price, the metal and who made it. *Needs: TY5.*
 
-### Step 5 — Logistics
-Goal: moving more at once. **Passes if** a big load feels like a win.
+### Step 5 — The assembly line and logistics
+Goal: a line that builds whole guns, and trucks to keep it fed. **Passes if** Luke stands and watches his line run, then changes it to sell something else.
+- **TY32** R+V — **belts and layout:** longer belts and corners through your rooms, machines snap on; one gun on the belt can stand for several, so it stays light on phones. *Needs: TY31, TY16.*
+- **TY33** R+V+C — **machines that copy:** barrel, stock and grip, each from a part you cut by hand. *Needs: TY32.*
+- **TY34** R+V+C — **machines that fit:** optic, muzzle and underbarrel, fed from crates. *Needs: TY32.*
+- **TY35** R+C+V — **supplies:** crates of attachments wholesale at the Black Market, or found in camps and on the map. *Needs: TY34.*
 - **TY21** M+V — **the forklift:** fix it with parts you make, then drive it and lift. *Needs: TY7. Shorter repair than the 2026-10-22 plan, which used the parked Drill Press (proposal).*
 - **TY22** R+V — **pallets of 20:** too heavy to carry, forklift only. *Needs: TY21.*
 - **VEH5** V+C — **the vehicle supplier sells bigger trucks:** you drive there to buy one; from then on the Terminal can call it. *Needs: VEH4a.*
@@ -163,7 +168,7 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
-- **Styles and paints:** is a style a receiver shape in one metal? Do paints and attachments raise only the original's own sale, never the copies? [[AI & Game Workspace/Game Design/Core Loop]] §0.
+- **The line:** does only the receiver go in the CNC, or the whole gun? Does a rare paint you found run out? [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.

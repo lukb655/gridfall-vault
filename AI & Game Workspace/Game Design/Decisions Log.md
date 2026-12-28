@@ -579,3 +579,6 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-27 (Luke) — **The receiver marks the gun:** once cut it can't be cut again and its score is set.
 - 2026-12-27 (Luke) — **A gun's price drops 10 % per crate down to 10 %, so spamming one gun forces a new style. Ten minutes after the last sale it comes back 33 % an hour, to 100 %.** Replaces 8 % per gun, floor 60 %, back in 10 minutes (Pawn plan, 2026-12-21).
 - 2026-12-27 (Luke) — **Open: should super rare paints raise a gun's price a lot?** Claude's proposal: yes, but only on the original's own sale (x5 to x10); copies stay plain.
+- 2026-12-27 (Luke) — **You build an assembly line:** the copied gun goes through machines that each add a part (barrel, grip, optic, paint and so on). They need supplies: crates bought wholesale at the Black Market, or found in camps and around the map. A rare paint goes in the auto paint booth. Replaces Claude's proposal that copies stay plain. [[AI & Game Workspace/Game Design/Core Loop]] §0.
+- 2026-12-27 (Luke) — **Every part of a gun has its own value and its own demand,** not just the gun, so you can't live off one attachment or one paint.
+- 2026-12-27 (Luke) — **A style is a receiver blueprint in one metal, not any freshly cut receiver. Prices also come back while you're offline.**

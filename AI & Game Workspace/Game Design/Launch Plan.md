@@ -20,7 +20,7 @@ aliases: [One-page plan, Launch scope]
 |---|---|---|
 | **1. Gather** | Cut up old trains, machines and factories with a torch | Metal; rarer metal further out |
 | **2. Make** | Mill, turn, assemble, attach, paint | The original, which sets the price of every copy |
-| **3. Copy and haul** | CNC, E-Forge, crates, forklift, trucks | Most of your money |
+| **3. Build a line** | CNC, then machines that add barrel, grip, optic and paint; E-Forge, crates, forklift, trucks | Most of your money |
 | **4. Build your base** | Rooms that snap together, styles, colours, display wall | Space for machines, and something to show |
 | **5. Fight** | Raider camps, the factory and its boss | Attachments and parts that make guns worth more |
 | **6. Show off** | Display wall, Try my gun, server board, crews | A reason to make another one |
@@ -46,11 +46,11 @@ aliases: [One-page plan, Launch scope]
 ## Build order
 Every step can be played by itself. Chunks and details: [[AI & Game Workspace/Game Design/Roadmap]].
 
-1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC, crates, prices that move.
+1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC with one machine behind it, crates, prices that move.
 2. **Metals, shapes and places:** rarer metal further out, more receiver shapes, better torches, the E-Forge.
 3. **Kessler Supply:** the shop, the dock, storage.
 4. **Your base:** rooms that snap together, more machines, the display wall.
-5. **Logistics:** forklift, pallets, bigger trucks.
+5. **The assembly line and logistics:** machines that build the whole gun, supplies, forklift, pallets, bigger trucks.
 6. **Show off and friends:** Try my gun, the server board, crews.
 7. **More to make:** new guns, chips, more shapes and attachments.
 8. **Raids and the factory boss.**
