@@ -12,7 +12,7 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
 ## 0. The loop since 2026-12-27: make an original, copy it, sell it, grow
-**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Nothing here is built yet.
+**This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: only the price rules (TY2).
 
 **The goal (Luke):** make the rifle that sells for the most money. The money builds a huge base. Story is a side thing you can skip.
 
@@ -38,7 +38,7 @@ flowchart LR
 - **Showing off:** a display wall in your shop, friends trying your gun, and a server board for the priciest gun sold.
 - **Base building, gathering, the CNC, the missions and the factory boss all come before launch.**
 
-- **The original goes inside the CNC while it is copied, and you can't use it until you take it out.** Selling it pays the big price once, and its copies stop.
+- **The original receiver goes inside the CNC while it is copied** (only the receiver, not the whole gun), **and you can't use it until you take it out.** The barrel machine and the others work the same way with their own part. Selling it pays the big price once, and its copies stop.
 - **What raises a gun's price, in this order:** metal, then how well you cut it, then attachments.
 
 **What a gun is worth (table OK'd by Luke 2026-12-27; the base of 1,000 is an example)**
@@ -66,7 +66,8 @@ Price = base x metal x cutting. Metal: x1, x2, x4 and so on. Cutting: x1 to x3, 
 **The assembly line (Luke 2026-12-27)**
 The CNC is the start of a line. The gun travels down it, and every machine adds one thing: barrel, grip, optic, muzzle, paint. It takes room, work and supplies to set up; once it runs, your job is to **make the best possible cuts** and keep changing what you build.
 - **Machines that fit something need supplies:** the optic machine wants crates of optics. **Buy them wholesale at the Black Market, or find them in camps and around the map.**
-- **A rare paint you find goes in the paint booth,** and the whole line gets it.
+- **A rare paint you find goes in the paint booth,** and the whole line gets it. *Read as:* a paint you own never runs out.
+- **Collecting is a main goal of the game:** lots and lots of paints, and a huge number of attachments and materials.
 - **Every part has its own value and its own demand.** Sell too many 4x scopes and scopes get cheap, whatever gun they're on. So you can't stock up on one attachment or keep selling one paint.
 - Replaces Claude's idea that copies stay plain.
 
@@ -84,11 +85,24 @@ The CNC is the start of a line. The gun travels down it, and every machine adds 
 
 - **Checked with a small simulation:** 12 crates, one every 10 minutes. The same gun each time pays 1.33 million, three receivers with the same parts 1.71, three completely different builds 2.64. One crate every 30 minutes never drops anything.
 - **Wholesale has a real price,** so putting scopes on when scopes are down can lose you money.
-- **More kinds of parts are needed:** 4 optics, 3 muzzles and 14 paints exist today.
-- The line only runs while you're in the game.
+- **More kinds of parts are needed:** 4 optics, 3 muzzles, 6 underbarrel parts and 14 paints exist today, and really only one gun: both receiver drawings make the same Mk1 receiver.
+- **The line only runs while you're in the game (Luke).**
+
+**First prices (Claude, TBD, tuned in TY8)**
+
+| | CELL$ | Why |
+|---|---|---|
+| Basic torch | free, with the truck | Nobody can get stuck |
+| CNC | 3,000 | Together about 4,000. Jobs pay up to about 6,000 an hour (the pace Shop Rank is built on), and gun 1 pays 1,500, so this lands around an hour in |
+| E-Forge | 1,000 | |
+| A plain Common receiver | 400, copies 200 | A whole Common gun is 1,000, as in the table |
+
+A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itself back with the first crate or two.
+
+**Built in TY2 (2026-12-27):** `ValueRules` and `Data/ValueConfig`. Parts you cut count with their **own** cut, so a sloppy barrel lowers the price even on a perfect receiver; parts you fit are a share of the receiver's value. Attachments count more at higher rarity. Even plain paints add a little (10 %), so the first paint booth is useful. Nothing sells with it until crates do (TY7); Pawn keeps today's prices.
 
 **Claude's answers to what was open (*proposals*)**
-- **The original** is now a part you cut by hand: the receiver in the CNC, a barrel in the barrel machine. *Luke first said the gun goes in the CNC; a receiver alone fits the line better, asked.* You can take it out at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.
+- **The original** is now a part you cut by hand: the receiver in the CNC, a barrel in the barrel machine. You can take it out at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.
 - **Copies leave the line in a crate of 10,** as far built as your line goes. Putting copies together by hand would be the chore we don't want.
 - **One refining step, and never in front of a handmade gun.** Clean pieces go straight to the machines: an axle is round stock, an engine block is a billet, a barn beam is wood, a dashboard is polymer. Everything else is **mixed scrap**. The **E-Forge** comes back only for that: tip in a load, walk away, and bars for the CNC come out. It was cut before because you had to wait for it before gun 1; now you never do.
 - **Kessler Supply sells no gun metal** (Luke leans this way too). It sells torches, machines, storage and rooms, and it **buys your crates at the dock**. Nobody can get stuck, because cutting wrecks is free. Packs of 3 stay the size in your backpack; bundles of 10 and pallets of 20 become what you **haul**, not what you buy. Checked in the playtest of Step 1.

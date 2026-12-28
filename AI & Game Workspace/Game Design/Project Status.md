@@ -51,6 +51,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Shooting feel (PF3)** — falling shells, a red dot that rides on the gun, own 2x view, quiet Suppressor shot | **Done** | 2026-12-23: Luke's playtest passed |
 | **Station bubble icons (PF7)** — all in the crate icon's style | **Done** | 2026-12-23: Luke's playtest passed |
 | **Two optics (PF4)** — HoloSight beside the Red Dot; old Red Dots removed once | **Done** | 2026-12-23: Luke's playtest passed |
+| **What a gun is worth (TY2)** — price per part, demand per style and part, saved | **Offline-tested** | 2026-12-27: 869 tests. Rules only: nothing sells with them until TY7, so no Studio check yet |
 | **Backpack: material cells** — 4 cells of 3 raw materials in their own column on the left, 32 main slots (4 x 8); the materials wheel's prize comes by drone | **Offline-tested** | 2026-12-27: 860 tests. Checklist: Test Plans, Backpack: material cells |
 | **Backpack (PF6)** — 36 slots (32 + 4 material cells since 2026-12-27), 2-slot rifles, stat card on A, rarity in words | **Done** | 2026-12-23: Luke's playtest passed |
 | **Drone loot on the ground (PF5)** — blocks only the earner can take | **Done** | 2026-12-23: Luke's playtest passed |

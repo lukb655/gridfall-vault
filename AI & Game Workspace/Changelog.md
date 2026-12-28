@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `6c81862` Price rules for the new loop: a gun is worth its metal, cuts, attachments and paint, and each part gets cheaper when you sell too many (rules only, nothing sells with them yet)
 - 2026-12-27 `b3cd9bc` Backpack gets 4 material cells on the left (3 pieces each, raw materials only) and 32 main slots; the materials wheel sends its prize by drone
 - 2026-12-27 `400af15` The first raid starts by itself with Merv's 60 second warning, and winning it gives your first vest; no vest means one hotbar slot
 - 2026-12-27 `56673f7` A raid thief forces your garage door, takes your best loose thing and runs; shoot him or fetch it from down the road

@@ -582,3 +582,6 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-27 (Luke) — **You build an assembly line:** the copied gun goes through machines that each add a part (barrel, grip, optic, paint and so on). They need supplies: crates bought wholesale at the Black Market, or found in camps and around the map. A rare paint goes in the auto paint booth. Replaces Claude's proposal that copies stay plain. [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - 2026-12-27 (Luke) — **Every part of a gun has its own value and its own demand,** not just the gun, so you can't live off one attachment or one paint.
 - 2026-12-27 (Luke) — **A style is a receiver blueprint in one metal, not any freshly cut receiver. Prices also come back while you're offline.**
+- 2026-12-27 (Luke) — **Only the original receiver goes in the CNC, not the whole gun.** Other parts are copied in their own machines. [[AI & Game Workspace/Game Design/Core Loop]] §0.
+- 2026-12-27 (Luke) — **Collecting is one of the main goals: lots and lots of paints, and a huge number of attachments and materials.**
+- 2026-12-27 (Luke) — **The assembly line does not run while you're offline.** Prices do come back.
