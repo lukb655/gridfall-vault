@@ -40,8 +40,8 @@ flowchart LR
 - **The original goes inside the CNC while it is copied, and you can't use it until you take it out.** Selling it pays the big price once, and its copies stop.
 - **What raises a gun's price, in this order:** metal, then how well you cut it, then attachments.
 
-**What a gun is worth (*proposal*, waiting for Luke)**
-Price = base x metal x cutting x attachments. Metal: x1, x2, x4. Cutting: x1 to x3, the rarity table the game already has. Attachments: up to x1.5. With a base of 1,000 (example) and no attachments:
+**What a gun is worth (table OK'd by Luke 2026-12-27; the base of 1,000 is an example)**
+Price = base x metal x cutting. Metal: x1, x2, x4 and so on. Cutting: x1 to x3, the rarity table the game already has.
 
 | Metal | Sloppy | Perfect |
 |---|---|---|
@@ -50,8 +50,22 @@ Price = base x metal x cutting x attachments. Metal: x1, x2, x4. Cutting: x1 to 
 | Rare | 4,000 | 12,000 |
 
 - **A perfect gun beats a sloppy one that is one metal better, never two.** So skill always counts, and rare metal is still worth 4 times as much for the same cutting.
-- Each new metal added later is worth twice the one before it.
-- The Pawn plan's price drop (8 % per gun, §4a2) is too fast for crates: a crate of 10 would hit the lowest price after 7 guns. TY1 picks a drop **per crate** instead.
+- **More than three metals (Luke).** Each is worth twice the one before it, so the rule above holds for any number. *Proposal:* three first, six at launch (x1 to x32).
+- **The receiver marks the gun (Luke):** once it's cut it can't be cut again, and its score is set.
+
+**The price of a style (Luke 2026-12-27)**
+- Every crate you sell lowers that style's price by **10 %, down to 10 %,** where it stops. Spam one gun and you have to make a new one.
+- **10 minutes after your last sale it starts to come back, 33 % an hour,** up to 100 %.
+- What that does: 10 crates in a row pay like 5.5 crates, and from the bottom it takes just under 3 hours to be full again. One crate about every 28 minutes never drops the price at all. So one CNC can live off one gun, and **every extra CNC wants its own original** (TY8 sets the CNC's speed with this in mind).
+- *Proposal:* a **style** is a receiver shape in one metal. A fresh cut of the same shape and metal gets a new score, not a new price; otherwise a few minutes at the mill would reset it.
+- *Proposal:* prices also come back while you're offline.
+- Replaces the 8 % per gun of §4a2 for guns.
+
+**Paints and attachments (*proposal*, waiting for Luke)**
+- **Copies are always plain:** only metal and cutting count.
+- **On the original they multiply its one big sale.** Attachments up to x1.5; shop paints nothing; a wheel camo **x5 to x10**. The camo is sold with the gun. A perfect gun in the third metal goes from 12,000 to 120,000: a jackpot worth two crates of copies.
+- Why not on copies: one lucky spin would then multiply everything you ever sell, and cutting would stop mattering. A camo comes from a Lucky Bullet, about 1 in 100 HIGH camps today.
+- Lucky Bullets are never sold for Robux.
 
 **Claude's answers to what was open (*proposals*)**
 - **The original** is a gun whose parts you all cut by hand. You can take it out of the CNC at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.

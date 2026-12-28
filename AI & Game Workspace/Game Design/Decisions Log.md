@@ -575,3 +575,7 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-27 (Luke) — **Everything we talked about comes before launch, in one build order:** Roadmap Steps 1 to 10. The order is Claude's.
 - 2026-12-27 (Luke) — **The original goes inside the CNC while it is copied, and you can't use it meanwhile. Selling it is one big payment and ends its copies.** [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - 2026-12-27 (Luke) — **What raises a gun's price: metal first, then how well you cut it, then attachments.** Open: whether a perfect gun in cheap metal beats a sloppy one in rare metal. Luke leans yes, if the gap between metals stays big; Claude's numbers for that are a proposal in Core Loop §0.
+- 2026-12-27 (Luke) — **Gun prices: the table of metal (each worth twice the last) x cutting (x1 to x3) is right, with more than three metals.** A perfect gun beats a sloppy one that is one metal better, never two. [[AI & Game Workspace/Game Design/Core Loop]] §0.
+- 2026-12-27 (Luke) — **The receiver marks the gun:** once cut it can't be cut again and its score is set.
+- 2026-12-27 (Luke) — **A gun's price drops 10 % per crate down to 10 %, so spamming one gun forces a new style. Ten minutes after the last sale it comes back 33 % an hour, to 100 %.** Replaces 8 % per gun, floor 60 %, back in 10 minutes (Pawn plan, 2026-12-21).
+- 2026-12-27 (Luke) — **Open: should super rare paints raise a gun's price a lot?** Claude's proposal: yes, but only on the original's own sale (x5 to x10); copies stay plain.

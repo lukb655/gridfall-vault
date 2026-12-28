@@ -29,8 +29,8 @@ Goal: the whole loop once, small and ugly: cut up a wreck, make an original, cop
 
 **Passes if** Luke goes back to the mill because he *wants* a better original. If not, fix this before Step 2.
 
-- [ ] **TY1** S — **the numbers, with Luke:** what makes a gun worth more (metal, cut quality, attachments), what counts as an original, how fast a price drops and comes back, what a torch and the CNC cost, the first hour. Goes on Core Loop §0. *Needs: nothing.*
-- [ ] **TY2** R+C — **what a gun is worth:** its price from TY1's rules, and a price per model that falls with each sale and slowly climbs back. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
+- [ ] **TY1** S — **the numbers, with Luke:** *mostly answered 2026-12-27.* Left: what counts as a style, paints on the original, what a torch and the CNC cost, the first hour. Goes on Core Loop §0. *Needs: nothing.*
+- [ ] **TY2** R+C — **what a gun is worth:** metal x cutting, and a price per style: 10 % down per crate to 10 %, then after 10 minutes 33 % an hour back. Extends `EconomyRules.sellPrice` and the Pawn plan (Core Loop §4a2). *Needs: TY1.*
 - **TY3** R+V — **cut up a wreck:** a torch and one old rail car in plain blocks. Follow a line, a piece drops off, take it: small pieces go in the material cells, big ones on the truck. Loot rolled by the server, refills after a while. *The part that has to be fun; try it before making more wrecks. Needs: TY1.*
 - **TY4** R+V — **the truck carries things:** set a place-only thing on the bed, it rides along, comes off at home and is never lost. Starter truck: 2 spaces (*proposal*). *Needs: nothing.*
 - **TY5** R — **copies, the rules:** put the original and metal in, copies come out at about half its price; the original can't be used while it's inside, and selling it ends its copies (Luke 2026-12-27). *Needs: TY2.*
@@ -44,7 +44,8 @@ Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke a
 
 ### Step 2 — Metals and places
 Goal: a reason to go further out. **Passes if** Luke plans a trip for one certain metal.
-- **TY9** R+C — **three metals to start:** each worth more and harder to cut, on the wreck and on the mill. Names with Luke. *Needs: Step 1 passed.*
+- **TY9** R+C — **three metals to start, more later** (*proposal:* six at launch)**:** each worth twice the last and harder to cut, on the wreck and on the mill. Names with Luke. *Needs: Step 1 passed.*
+- **TY30** C+R — **more receiver shapes:** there are only two drawings today (T-01, T-05), and a new style is what a dropped price asks for. *Proposal:* four new ones first. *Needs: TY2.*
 - **TY10** R+V — **better torches:** faster, and strong enough for the next metal. *Needs: TY9.*
 - **TY11** R+V — **the E-Forge in bulk:** tip in scrap, walk away, bars for the CNC come out. Never needed for a handmade gun. *Needs: TY6.*
 - **TY12** M+V — **more kinds of wreck:** machines, factory halls and barns, also for wood and polymer. Then the Terminal's Materials tab goes. *Needs: TY3 is fun.*
@@ -90,7 +91,7 @@ Goal: other players see what you made. **Passes if** Luke wants to show someone 
 ### Step 7 — More to make
 Goal: always another gun worth inventing. Not split into chunks yet, except the slider.
 - **LP2g** R, then V — **barrel length slider** (designed 2026-12-23, DS2): pick a length between a shortest and a longest **before** cutting the Round Stock. Longer = more accurate, more range, heavier; shorter = the opposite. Range needs damage that drops with distance, so the R half builds that, with damage set per round size and the new gap numbers; the V half is the slider, the longer or shorter bar and the barrel on the gun. Two sessions. Old barrels = the middle length. It becomes the rank 3 unlock once Shop Rank exists; until then everyone past the tutorial has it (*proposal*). Spec: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] §3b. *Needs: LP2e.*
-- **New receiver shapes · long-range rifle with Heavy rounds · pistol · scatter gun · upgrade chips · armor cut on the Mill, vests and healing items · each camp's own loot list** (DS5, CO1), then the shop shrinks to a few Common basics · **the Shop Rank ladder again,** so it fits the new loop · **one pass over all prices** (DS6).
+- **Still more receiver shapes · long-range rifle with Heavy rounds · pistol · scatter gun · upgrade chips · armor cut on the Mill, vests and healing items · each camp's own loot list** (DS5, CO1), then the shop shrinks to a few Common basics · **the Shop Rank ladder again,** so it fits the new loop · **one pass over all prices** (DS6).
 
 ### Step 8 — Raids and the factory boss
 - **TY29** S — **home raids, decide with Luke:** he plays a raid with crates of copies in the garage, then says keep, optional or gone. *Needs: Step 1. Until then nobody extends or removes them.*
@@ -162,6 +163,7 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
+- **Styles and paints:** is a style a receiver shape in one metal? Do paints and attachments raise only the original's own sale, never the copies? [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.

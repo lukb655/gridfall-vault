@@ -47,12 +47,12 @@ aliases: [One-page plan, Launch scope]
 Every step can be played by itself. Chunks and details: [[AI & Game Workspace/Game Design/Roadmap]].
 
 1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC, crates, prices that move.
-2. **Metals and places:** rarer metal further out, better torches, the E-Forge.
+2. **Metals, shapes and places:** rarer metal further out, more receiver shapes, better torches, the E-Forge.
 3. **Kessler Supply:** the shop, the dock, storage.
 4. **Your base:** rooms that snap together, more machines, the display wall.
 5. **Logistics:** forklift, pallets, bigger trucks.
 6. **Show off and friends:** Try my gun, the server board, crews.
-7. **More to make:** new receivers and guns, chips, more attachments.
+7. **More to make:** new guns, chips, more shapes and attachments.
 8. **Raids and the factory boss.**
 9. **The story,** as a side thing.
 10. **Teach it, make it beautiful, launch.**
