@@ -12,7 +12,7 @@ aliases: [One-page plan, Launch scope]
 > [!abstract] In one line
 > **Make the rifle that sells for the most, copy it, and build a huge shop with the money.**
 
-**The loop:** cut up wrecks → hand-make an original → the CNC copies it → haul and sell → buy better tools, trucks, machines and rooms → better metal, better original. In full, with the first hour: [[AI & Game Workspace/Game Design/Core Loop]] §0.
+**The loop:** cut up wrecks → hand-make an original → the CNC copies its parts → build them into guns, by hand or by machine → haul and sell → buy better tools, trucks, machines and rooms → better metal, better original. In full, with the first hour: [[AI & Game Workspace/Game Design/Core Loop]] §0.
 
 ## What's in the game
 
@@ -20,7 +20,7 @@ aliases: [One-page plan, Launch scope]
 |---|---|---|
 | **1. Gather** | Cut up old trains, machines and factories with a torch | Metal; rarer metal further out |
 | **2. Make** | Mill, turn, assemble, attach, paint | The original, which sets the price of every copy |
-| **3. Build a line** | CNC, then machines that add barrel, grip, optic and paint; E-Forge, crates, forklift, trucks | Most of your money |
+| **3. Build a line** | CNC for parts, then machines that assemble, add optic and paint, and pack; E-Forge, crates, forklift, trucks | Most of your money |
 | **4. Build your base** | Rooms that snap together, styles, colours, display wall | Space for machines, and something to show |
 | **5. Fight** | Raider camps, the factory and its boss | Attachments and parts that make guns worth more |
 | **6. Show off** | Display wall, Try my gun, server board, crews | A reason to make another one |
@@ -46,7 +46,7 @@ aliases: [One-page plan, Launch scope]
 ## Build order
 Every step can be played by itself. Chunks and details: [[AI & Game Workspace/Game Design/Roadmap]].
 
-1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC with one machine behind it, crates, prices that move.
+1. **The snowball,** in plain blocks: one wreck, the truck bed, the CNC with an assembler behind it, crates, prices that move.
 2. **Metals, shapes and places:** rarer metal further out, more receiver shapes, better torches, the E-Forge.
 3. **Kessler Supply:** the shop, the dock, storage.
 4. **Your base:** rooms that snap together, more machines, the display wall.

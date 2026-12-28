@@ -35,9 +35,10 @@ Goal: the whole loop once, small and ugly: cut up a wreck, make an original, cop
 - [x] **TY3b** R+V *built 2026-12-27 (offline-tested, not seen in Studio yet; checklist in Test Plans).* — **small scrap for new players:** barrels, road signs, sheet metal, girders and old axles at random spots by the roads, 2 to 6 metal each, new ones keep turning up. The rail car now needs a bigger torch (for the automation step, Luke 2026-12-27). The torch cuts with one press. *Luke: is it the right amount?*
 - [x] **TY4** R+V *built 2026-12-27, rebuilt 2026-12-28 after Luke tried it (offline-tested, 896 tests; the new version not seen in Studio yet; checklist in Test Plans).* — **the truck carries things:** a plain truck bed you throw big things into and drive off; they lie where they land, no spaces, no limits, never lost. A bench for three in front, a seat on each wheel well. *Needs: nothing.* Long wreck pieces (up to 6.5 studs, 5 metal) are the first load; what is in the truck is saved with you, not with the truck. Until TY10 the only wreck long enough is the rail car, so in normal play the bed stays empty until the crate of copies (TY6, TY7).
 - [x] **TY5** R *done 2026-12-28 (offline-tested, 903 tests; nothing to see in the game yet).* — **copies, the rules:** put an original receiver you cut yourself and metal in, copies come out at half its price, in crates of 10; the original can't be used while it's inside, and selling it stops new copies (finished ones stay yours). It only runs while you play. *Needs: TY2.*
-- [ ] **TY6** V — **the CNC is back:** the parked machine and its screen; your original goes inside, behind a window (the window is a *proposal*). It runs by itself and fills a crate of 10. *Needs: TY5.*
-- **TY31** R+V — **the first machine on the line:** a paint booth behind the CNC on one short, straight belt. *Tests the assembly line before more machines are built. Needs: TY6.*
-- **TY7** V — **sell in bulk:** a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY6.*
+- [ ] **TY5b** R — **one CNC, one job** (Luke 2026-12-28): the copy rules change to his new design. A receiver, barrel, stock or grip can go in; Cut starts and stops it; it eats the right material from its feed container; copies come out as loose parts marked as copies (half price on any gun, never an original), not in a crate. Keep one saved shape for all copies of a part, so saves stay small. *Needs: TY5.*
+- **TY6** V — **the CNC is back:** the parked machine and its screen with a **Cut** button; your original goes inside, behind a window (the window is a *proposal*). It runs by itself from its feed container and puts finished parts in its out container, both filled and emptied by hand. *Needs: TY5b.*
+- **TY31** R+V — **the assembler** (*proposal: first, before paint*)**:** copied parts and magazines in, whole guns out. Filled by hand at first. *Was the paint booth, which moved to Step 5 as TY36. Needs: TY6.*
+- **TY7** V — **sell in bulk:** pack 10 guns in a crate by hand, a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY31.*
 - **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
 - **Luke:** play it from a fresh save. What were you saving up for? Did you go back to the mill?
 
@@ -76,8 +77,10 @@ Goal: a base that shows your hours: larger, taller, in your own style. Design: [
 
 ### Step 5 — The assembly line and logistics
 Goal: a line that builds whole guns, and trucks to keep it fed. **Passes if** Luke stands and watches his line run, then changes it to sell something else.
-- **TY32** R+V — **belts and layout:** longer belts and corners through your rooms, machines snap on; one gun on the belt can stand for several, so it stays light on phones. *Needs: TY31, TY16.*
-- **TY33** R+V+C — **machines that copy:** barrel, stock and grip, each from a part you cut by hand. *Needs: TY32.*
+- **TY32** R+V — **moving things between machines:** links an OUT container to an IN container. **Tubes, belts or both: Luke picks,** [[AI & Game Workspace/Game Design/Core Loop]] §0 "How material and parts move". *Needs: TY31, TY16.*
+- **TY36** R+V — **the paint booth:** one paint you own, on every gun that passes. *Needs: TY32.*
+- **TY37** R+V — **the crating machine:** packs 10 guns in a crate by itself. *Needs: TY7, TY32.*
+- *TY33 (own machines for barrel, stock and grip) is gone: the one CNC does them all (Luke 2026-12-28).*
 - **TY34** R+V+C — **machines that fit:** optic, muzzle and underbarrel, fed from crates. *Needs: TY32.*
 - **TY35** R+C+V — **supplies:** crates of attachments wholesale at the Black Market, or found in camps and on the map. *Needs: TY34.*
 - **TY21** M+V — **the forklift:** fix it with parts you make, then drive it and lift. *Needs: TY7. Shorter repair than the 2026-10-22 plan, which used the parked Drill Press (proposal).*
@@ -169,6 +172,7 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
+- **How do material and parts move between machines?** *Proposal:* by hand first, then clear tubes for small things and one straight belt for whole guns. [[AI & Game Workspace/Game Design/Core Loop]] §0.
 - **Kessler Supply:** is floor plan draft 2 right? Is it right that it sells no gun metal at all? [[AI & Game Workspace/Game Design/Facility Rooms & Logistics]] § Kessler Supply.
 - **Lathe difficulty (LP2e):** with the finer grid fewer sloppy barrels are ruined (47 %, was 64 %). Keep it, or set the overcut limit to 14 (now 16) to bring it back to about 62 %?
 - **Drone parts (Z2a):** what is the first thing you build from a Motor, Camera or Microchip? They only pile up today, and bots come after launch.

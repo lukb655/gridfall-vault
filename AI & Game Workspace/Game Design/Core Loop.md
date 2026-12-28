@@ -19,8 +19,9 @@ ELI5: right now the game is a great set of machine lessons with no job at the en
 ```mermaid
 flowchart LR
   G[Cut up wrecks<br/>rarer metal further out] --> O[Hand-make an ORIGINAL<br/>metal + skill + attachments = its price]
-  O --> C[The CNC copies it<br/>uses more metal]
-  C --> H[Haul the copies in your truck<br/>sell them]
+  O --> C[The CNC copies its parts<br/>uses more material]
+  C --> A[Put the copies together<br/>by hand or in an assembler]
+  A --> H[Haul the guns in your truck<br/>sell them]
   H --> B[Buy: torch, truck,<br/>machines, rooms]
   B --> G
 ```
@@ -38,7 +39,7 @@ flowchart LR
 - **Showing off:** a display wall in your shop, friends trying your gun, and a server board for the priciest gun sold.
 - **Base building, gathering, the CNC, the missions and the factory boss all come before launch.**
 
-- **The original receiver goes inside the CNC while it is copied** (only the receiver, not the whole gun), **and you can't use it until you take it out.** The barrel machine and the others work the same way with their own part. Selling it pays the big price once, and its copies stop.
+- **One CNC copies any part you cut (Luke 2026-12-28):** a receiver, barrel, stock or grip. The original stays inside while it is copied, **and you can't use it until you take it out.** Selling it pays the big price once, and no new copies are made. *Replaces "only the receiver, every other part in its own machine" (2026-12-27).*
 - **What raises a gun's price, in this order:** metal, then how well you cut it, then attachments.
 
 **What a gun is worth (table OK'd by Luke 2026-12-27; the base of 1,000 is an example)**
@@ -63,8 +64,32 @@ Price = base x metal x cutting. Metal: x1, x2, x4 and so on. Cutting: x1 to x3, 
 - **The same rule counts for every part,** each with its own percentage (see the assembly line).
 - Replaces the 8 % per gun of §4a2 for guns.
 
+**One machine, one job (Luke 2026-12-28; wins over the rest of this section)**
+- **The CNC only makes finished gun parts.** Put in a receiver, stock, grip or barrel you cut, press **Cut** on its screen (the HMI), and it keeps copying as long as there is material in its **feed container**.
+- **It never makes a gun.** Its parts go into an **assembler**, or you build them into a gun by hand on the Bench.
+- **Every other job is its own machine:** assembling, painting, crating and more.
+- **You can stop the chain anywhere** and do the next step yourself. Automation is only forced on the cheap copies; your best guns stay handmade.
+
+*What follows from it (Claude, proposal)*
+- A copy is a **real part you can hold**, marked as a copy. It pays half, on any gun you put it on, and can never be an original itself.
+- **Material fits the part:** Metal Billet for a receiver, Round Stock for a barrel, Polymer Block for a stock or grip (walnut for a wooden one), the same as cutting it by hand.
+- **The magazine** is the one part no CNC makes. You buy it, and the assembler gets it as a supply.
+- **One CNC does one part at a time,** so a whole gun takes four turns, or more CNCs. That is the reason to buy a second one. TY8 sets the speed so ten guns don't take 40 minutes.
+- **The assembler should be the first machine after the CNC,** before paint: ten guns by hand is 50 parts to snap on, and that gets old fast.
+
+**How material and parts move (OPEN, Luke to pick)**
+Every machine gets one **IN container** and one **OUT container**. You can always fill and empty them by hand; whatever we pick only links an OUT to an IN.
+
+| | Good | Bad |
+|---|---|---|
+| **Clear tubes overhead** | Drag one from OUT to IN, like the power cables; takes no floor; goes through walls and rooms; light on phones | A whole gun doesn't fit |
+| **Belts on the floor** | You see your guns ride by, the most "factory" look | Fill a small garage, corners and crossings are a puzzle, heavier on phones |
+| **Only by hand** | Nothing to build | Gets old after a few crates |
+
+*Proposal:* **by hand first, then tubes for small things (material and parts), and one straight belt for whole guns** from the assembler past paint to the crater. One set of rules behind both, only the look differs.
+
 **The assembly line (Luke 2026-12-27)**
-The CNC is the start of a line. The gun travels down it, and every machine adds one thing: barrel, grip, optic, muzzle, paint. It takes room, work and supplies to set up; once it runs, your job is to **make the best possible cuts** and keep changing what you build.
+The CNC is the start of a line. After the assembler the gun travels on, and every machine adds one thing: optic, muzzle, paint. It takes room, work and supplies to set up; once it runs, your job is to **make the best possible cuts** and keep changing what you build.
 - **Machines that fit something need supplies:** the optic machine wants crates of optics. **Buy them wholesale at the Black Market, or find them in camps and around the map.**
 - **A rare paint you find goes in the paint booth,** and the whole line gets it. *Read as:* a paint you own never runs out.
 - **Collecting is a main goal of the game:** lots and lots of paints, and a huge number of attachments and materials.
@@ -72,8 +97,8 @@ The CNC is the start of a line. The gun travels down it, and every machine adds 
 - Replaces Claude's idea that copies stay plain.
 
 *How it works (proposal)*
-- **Two kinds of machine, one system.** *Copy* machines (CNC, barrel, stock, grip) copy a part **you** cut by hand, so the Lathe and every other cut keep their use. *Fit* machines (optic, muzzle, underbarrel, paint) put on what you supply. New machines are mostly rows of data.
-- **The line can stop anywhere.** A crate of plain receivers already sells, so the first CNC earns money alone, and each machine you add makes every crate worth more.
+- **Each machine does one job:** the CNC copies parts **you** cut by hand, so the Mill, the Lathe and every cut keep their use. The assembler puts parts together. *Fit* machines (optic, muzzle, underbarrel, paint) put on what you supply. The crater packs.
+- **The line can stop anywhere,** and you do the rest by hand. Loose parts are not sold by the crate: they have to become a gun first (Luke 2026-12-28).
 - **Price = receiver value x (receiver's demand + each part's bonus x that part's demand).** A part's bonus is a share of the receiver's value, so a great scope is worth more on a great gun, and cutting always counts. Example bonuses: 4x scope 0.5, suppressor 0.4, rare paint 2.0.
 
 | Luke's example (one gun, all perfect cuts) | Price |
@@ -97,11 +122,11 @@ The CNC is the start of a line. The gun travels down it, and every machine adds 
 | E-Forge | 1,000 | |
 | A plain Common receiver | 400, copies 200 | A whole Common gun is 1,000, as in the table |
 
-A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itself back with the first crate or two.
+*Older sum, from before 2026-12-28:* a crate of 10 copied receivers with a Rare cut pays 3,200. Receivers alone aren't sold any more; a crate of 10 whole Common copies pays about 5,000 fresh, minus the magazines. TY8 does the sums again.
 
 **Built in TY2 (2026-12-27):** `ValueRules` and `Data/ValueConfig`. Parts you cut count with their **own** cut, so a sloppy barrel lowers the price even on a perfect receiver; parts you fit are a share of the receiver's value. Attachments count more at higher rarity. Even plain paints add a little (10 %), so the first paint booth is useful. Nothing sells with it until crates do (TY7); Pawn keeps today's prices.
 
-**Built in TY5 (2026-12-28):** `CopyRules` and `Data/CopyConfig`. Only a receiver you cut by hand can be the original; a copy never can. One copy takes 1 Metal Billet and 60 seconds, the machine holds 20 metal (Claude's first numbers, tuned in TY8). One crate holds copies of one original: to switch, take the crate out first, full or not. A crate keeps the price of the cut it was made from. You can't remove the machine while something is inside.
+**Built in TY5 (2026-12-28):** `CopyRules` and `Data/CopyConfig`. Only a receiver you cut by hand can be the original; a copy never can. One copy takes 1 Metal Billet and 60 seconds, the machine holds 20 metal (Claude's first numbers, tuned in TY8). One crate holds copies of one original: to switch, take the crate out first, full or not. A crate keeps the price of the cut it was made from. You can't remove the machine while something is inside. **Changes in TY5b** (Luke, the same day): four kinds of part instead of only the receiver, copies come out as loose parts instead of in a crate, and a Cut button starts it.
 
 **Cutting up a wreck (built in TY3, 2026-12-27)**
 - **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.
@@ -115,8 +140,8 @@ A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itse
 - The torch needs no slot yet: everyone has it. Buying and upgrading torches comes with TY10; "Too thick for this torch" already shows on the underframe.
 
 **Claude's answers to what was open (*proposals*)**
-- **The original** is now a part you cut by hand: the receiver in the CNC, a barrel in the barrel machine. You can take it out at any time; finished copies stay. The CNC has a window, so people still see your best gun while it works. *Side effect we want:* you need a second gun to go out with.
-- **Copies leave the line in a crate of 10,** as far built as your line goes. Putting copies together by hand would be the chore we don't want.
+- **The original** is a part you cut by hand: receiver, barrel, stock or grip. You can take it out at any time; finished copies stay. The CNC has a window, so people still see your best part while it works. *Side effect we want:* you need a second gun to go out with.
+- **Guns are sold in crates of 10,** packed by hand first and by a crating machine later. *(Until 2026-12-28 the CNC filled the crate itself.)*
 - **One refining step, and never in front of a handmade gun.** Clean pieces go straight to the machines: an axle is round stock, an engine block is a billet, a barn beam is wood, a dashboard is polymer. Everything else is **mixed scrap**. The **E-Forge** comes back only for that: tip in a load, walk away, and bars for the CNC come out. It was cut before because you had to wait for it before gun 1; now you never do.
 - **Kessler Supply sells no gun metal** (Luke leans this way too). It sells torches, machines, storage and rooms, and it **buys your crates at the dock**. Nobody can get stuck, because cutting wrecks is free. Packs of 3 stay the size in your backpack; bundles of 10 and pallets of 20 become what you **haul**, not what you buy. Checked in the playtest of Step 1.
 - **Home raids stay as they are** until there are copies to steal (Luke isn't sure about removing them). Then he plays one and decides: keep, optional or gone. *Proposal for then:* they only come when you have finished crates standing around, and never take more than one crate.
@@ -132,7 +157,7 @@ A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itse
 | 4 | Drive to a wreck close by, cut it up, load the truck | Metal for gun 2 and a pile of scrap |
 | 5 | Make gun 2, better than the first | **Your first original** |
 | 6 | A few jobs, sales or a camp | Enough for the CNC and the E-Forge, about an hour in |
-| 7 | Scrap in the forge, bars in the CNC, crate on the truck, sell | **Money from copies: the snowball starts** |
+| 7 | Scrap in the forge, bars in the CNC, build the copies into guns, crate on the truck, sell | **Money from copies: the snowball starts** |
 | 8 | First machine behind the CNC, better torch, first new room | Every crate worth more, rarer metal |
 
 ELI5: you're the inventor and the CNC is your factory. You make one great gun by hand, the factory copies it for money, and the money helps you invent a better one.

@@ -56,7 +56,7 @@ Fictional **firearms and weapons**, **ammunition**, **armor**, **accessories**, 
 
 ## The blended machine model (locked 2026-10-17)
 - **Manual machines are hands-on:** you drive the cutter, following a drawing template. Early game, where skill shows.
-- **CNC is setup + run:** pick the program, set up stock, run and watch. It's the **automation upgrade** — by the time hand-cutting gets old you've earned the machine that does it for you. **Since 2026-12-27 (Luke): it copies a gun you made by hand, a copy sells for about half, and your first one comes after about an hour.**
+- **CNC is setup + run:** pick the program, set up stock, run and watch. It's the **automation upgrade** — by the time hand-cutting gets old you've earned the machine that does it for you. **Since 2026-12-27 (Luke): it copies a gun you made by hand, a copy sells for about half, and your first one comes after about an hour.** **Since 2026-12-28 (Luke): it has one job, copying one part you cut (receiver, barrel, stock or grip). Assembling, painting and crating are other machines, or your own hands.**
 - **Assembly stays hands-on all game:** move parts into place, rotate, snap, drive fasteners.
 - **3D views, simple controls:** limited camera angles, hard to get lost; right stick = rotation; LB / RB kept free.
 
