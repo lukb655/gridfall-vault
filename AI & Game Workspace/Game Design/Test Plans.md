@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## The truck carries things (TY4, 2026-12-27) — 10 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play → Dev panel > Go to.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel > Go to: "Own the grey truck", then "Truck: put it in front of my garage", then "A long wreck piece in my hands" → you hold it and can't sprint.
+- [ ] E / X at the back of your truck → it lies on the bed, and the rear seat on that side is closed. A second one fits; a third says the truck is full.
+- [ ] Drive around → the load rides along and doesn't shake the truck. Call the truck again from the Terminal → the new one has the load on it.
+- [ ] Lift one off, set it on your garage floor, press E / X on it → the metal goes in your backpack; with a full backpack the rest stays in the piece.
+- [ ] Dev panel: "Rail car: whole again, this torch cuts it". Cut a piece 4 to 6.5 studs long → E / X lifts it. Drop it on the road → it lies there and only you can lift it again. With 4 lying around, lifting a 5th is refused.
+- [ ] Die while holding one, or leave and come back with one lying outside → it is on your truck, or on your garage floor if the truck is full.
+- [ ] Phone (emulated): tap lifts a piece from the bed or the ground; on a wreck piece a tap cuts and the "Lift" button lifts.
+- [ ] Watch for: pieces sticking through the tailgate, a load that floats or tips the truck, a piece that exists twice.
+
 ## The fuse box, second try (RAID3, 2026-12-27) — 5 minutes
 *The thief, the scrap and the backpack passed Luke's playtest 3. Only the box and the fuses changed.*
 Setup: Studio → Script Sync connected (Shared too) → Play, Dev panel > Fight > "Break the machine near me".

@@ -254,6 +254,9 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - Better trucks: about 90-130 studs a second (moved up with the starter truck).
 - As built today, everyone who has finished gun 1 has the grey truck. The new tutorial gives it when gun 1 is **sold**.
 - Everyone's hands are empty in the truck for now: no shooting or carrying while you ride (VEH2 is built this way; Luke can change it).
+- **Loading (built in TY4, 2026-12-27):** the two spaces are where the rear seats are, so a load closes the seat on that side.
+- A thing you let go of on the road lies there, yours only, at most 4 at a time. If you die, leave or it falls out of the world, it comes back on the truck, or on your garage floor if there's no space.
+- Raiders leave place-only things alone for now.
 
 ELI5: order your truck on the computer, a big drone sets it down outside, and if you lose it you just order it again.
 

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `4e00dd1` The truck carries things: long wreck pieces ride on the bed, lie where you leave them and are never lost
 - 2026-12-27 `96505d1` The fuse box sits flat on the machine instead of floating, the burnt fuse glows on a light panel, and fuses come out on the first grab instead of snapping back
 - 2026-12-27 `774e7fd` The thief shoots at you, and with nothing to take he shoots up your garage: broken machines need a new fuse, by hand. His legs move, small scrap turns up again, and the backpack is 32 plain slots without material cells
 - 2026-12-27 `3a26b23` Fix the power by dragging coloured cables into their sockets, no menu; the backpack shows your health, helmet slot and vest; small scrap (barrels, road signs, sheet metal) turns up by the roads and the rail car needs a bigger torch
