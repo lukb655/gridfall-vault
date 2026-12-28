@@ -299,7 +299,7 @@ Older picture: [[AI & Game Workspace/References/Map/Metal supplier floor plan dr
 
 **The backpack carries 12 pieces of raw material (Luke 2026-12-27, built)**
 - It used to hold 144 (36 slots of 4), so players would have bought 48 packs instead of a bundle.
-- **4 material cells in their own column on the left, 3 pieces each, only for raw materials. The rest is 4 rows of 8 slots** for parts, guns, rounds and everything else. An old save with more keeps it and just can't add any.
+- **4 rows of 8 slots for everything. Raw materials stack by 3.** The column of 4 material cells is gone again (Luke 2026-12-27). An old save with more keeps it and just can't add any.
 - Claude's calls: a Scrapped Part goes in the main slots, so failed parts never block your metal; two cells may hold the same material; storage crates stack materials by 3 too; the materials wheel sends its 20 pieces to your garage in a delivery box.
 - *Proposal:* **a bundle opens only on your own garage floor,** so nobody empties it into the backpack at the shop.
 - **Bigger is cheaper per piece,** so hauling pays (all TBD, always above what Pawn pays):

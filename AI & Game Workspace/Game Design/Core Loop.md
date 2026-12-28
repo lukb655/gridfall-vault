@@ -105,7 +105,7 @@ A crate of 10 copied receivers with a Rare cut pays 3,200, so the CNC earns itse
 - **Luke:** not too challenging, with Oaklands and Lumber Tycoon in mind, and something cool. So the skill stays at the mill; here it's about choosing what to cut.
 - *How it works (Claude, tuned after Luke plays it):* **cut anywhere.** Empty hands, point at a beam or sheet, press once, and a glowing cut burns across it in 0.5 to 2 seconds. No timing, no aiming skill.
 - **What nothing holds any more falls.** Cut the six posts above the walls and the whole roof slides off and bursts into beams and sheets.
-- **You choose the length.** The tag shows the metal on each side of the cut. The longest piece you can lift is worth 3, one full material cell. Longer pieces are worth more and need the truck (TY4).
+- **You choose the length.** The tag shows the metal on each side of the cut. The longest piece you can lift is worth 3, one full slot in the backpack. Longer pieces are worth more and need the truck (TY4).
 - Beams give Metal Billets, sheets give Scrap Metal. A whole car: 59 billets and 84 scrap in about 70 cuts, worth about 876 CELL$ at Pawn, so it's no way round making guns.
 - What you cut off is yours until you leave. The car stands whole again 10 minutes after the last cut, once nobody is near.
 - **Small scrap first, big wrecks later** (Luke 2026-12-27, after playing it): one wreck gave a new player way too much. New players cut barrels, road signs, thin metal and other small things lying around at random; rail cars and the like come later, as metal for the automation.

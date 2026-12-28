@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-27 `774e7fd` The thief shoots at you, and with nothing to take he shoots up your garage: broken machines need a new fuse, by hand. His legs move, small scrap turns up again, and the backpack is 32 plain slots without material cells
 - 2026-12-27 `3a26b23` Fix the power by dragging coloured cables into their sockets, no menu; the backpack shows your health, helmet slot and vest; small scrap (barrels, road signs, sheet metal) turns up by the roads and the rail car needs a bigger torch
 - 2026-12-27 `7e0197e` The raid thief can no longer get stuck: when he finds no way he goes straight there. The torch cuts with one press, lights up the block you point at, remembers an early press and says why when it can't
 - 2026-12-27 `29bbc9a` Cut up an old rail car with a torch: cut any beam anywhere, what nothing holds falls, and short pieces become metal in your backpack (plain blocks, by the metal supplier)

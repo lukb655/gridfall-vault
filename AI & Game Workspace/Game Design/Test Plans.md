@@ -16,6 +16,19 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## The thief shoots, and fixing a machine (RAID3, 2026-12-27) — 10 minutes
+Setup: Studio → Script Sync connected (Shared too) → Play in the valley, a few machines in the garage, Dev panel > Fight.
+- [ ] "Break the machine near me" → sparks, smoke, an open box on the machine's front, the bubble says DAMAGED.
+- [ ] Try to start it → it says to swap the fuse. Pack it up in build mode → not allowed; moving it works, the box moves along.
+- [ ] Push the new fuse (orange band) in while the burnt one is still there → big bang, it jumps back.
+- [ ] Drag the burnt fuse out, let go → it falls. Push the new one in → click, sparks, the machine works again.
+- [ ] Do the box and both fuses look right and reach easily on the mill, the lathe, the printer and the furnace?
+- [ ] Nothing loose on the floor, crate shut, "Raid: thief only" → his legs move, he pounds on the door, waits until it is open, walks in through the middle.
+- [ ] Stand where he can see you → he shoots at you, also on his way to the door.
+- [ ] Nothing to take → the card says HE'S SHOOTING UP YOUR GARAGE, he shoots machines and you in turn, breaks 1 or 2, runs.
+- [ ] **Does he look like a person now?** If he slides, tell Claude the "[Raider] errand:" line from the log.
+- [ ] Phone and controller: dragging the fuses works.
+
 ## Small scrap and the torch (TY3b, 2026-12-27) — 10 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play in the valley → Dev panel > Go to > "Go: next small scrap". Put the rifle away.
 - [ ] Press it a few times → a barrel, road sign, sheet, girder or axle each time, on the ground, not in a road, a wall or water. The log says "[Wreck] 30 of 30 small finds placed" (or nearly).
@@ -24,7 +37,7 @@ Setup: Studio → Script Sync connected (Shared too) → Play in the valley → 
 - [ ] While one cut burns, press on another block → "Next", and it follows by itself.
 - [ ] Stand too far away and press → "Get closer"; step closer within a second → it cuts.
 - [ ] Walk off during a cut → it stops and says "Stay close while it cuts".
-- [ ] Cut a road sign low on its pole → pole and sign fall. Hold RT to drag a piece, Y to stow → it's in the material cells.
+- [ ] Cut a road sign low on its pole → pole and sign fall. Hold RT to drag a piece, Y to stow → it's in the backpack.
 - [ ] **Is 2 to 6 metal per find the right amount?** Do you find enough of them just driving around?
 - [ ] "Go: rail car (torch)" → "Needs a bigger torch". Dev panel > "Rail car: whole again, this torch cuts it" → now you can cut it.
 - [ ] With the rifle out, RT shoots and never cuts. Touch: a tap cuts.
@@ -38,17 +51,13 @@ Setup: Studio → Script Sync connected (Shared too) → Play.
 - [ ] Small phone screen → the card shows until you pick an item, then its details; tap an empty slot → the card again.
 - [ ] Next to an open storage crate → the card hides, so both still fit.
 
-## Backpack: material cells (2026-12-27) — 6 minutes
+## Backpack: 32 slots (2026-12-27) — 3 minutes
 Setup: Studio → Script Sync connected (Shared too) → Play.
-- [ ] Open the backpack → 4 cells on the left under MATERIALS, a thin line, then 4 rows of 8.
-- [ ] Buy 3 billets → one cell, x3. Buy one more → a second cell.
-- [ ] Fill all 4 cells and buy more → "Material slots full", nothing charged, while the main slots still take parts.
-- [ ] Your old save with more materials → nothing is lost, the backpack scrolls; you can use them up but not add any.
-- [ ] A Scrapped Part goes in the main slots.
-- [ ] Controller: left from the first column goes to the material cells, right goes back; up and down stay on their side.
-- [ ] With the storage crate open: both panels fit, stacks move both ways, left and right still cross between them.
+- [ ] Open the backpack → no materials column, just 4 rows of 8.
+- [ ] Buy 3 billets → one slot, x3. Buy one more → a second slot.
+- [ ] Your old save with more materials → nothing is lost, the backpack scrolls.
+- [ ] With the storage crate open: both panels fit, stacks move both ways, the controller crosses between them.
 - [ ] Spin the materials wheel → "A drone is bringing it to your garage", a box with 20 pieces arrives.
-- [ ] Phone size: every cell is easy to tap, no text on top of other text.
 
 ## First raid, start to finish (RAID1-RAID4, 2026-12-27) — 15 minutes
 *Start here. The four lists below are for when something looks wrong.*
@@ -70,7 +79,7 @@ Setup: Studio → Script Sync connected (Shared too) → Play, rifle and rounds,
 - [ ] **First (he stood still in Luke's playtest):** "Raid: thief only" → he sets off within about 3 seconds. If he slides through something, the log has a line "[Raider] errand:" with the reason: tell Claude that line.
 - [ ] A billet on the floor, a second rifle in the open crate, door shut, "Raid: thief only" → an orange THIEF bangs on the door with a bar on it, the card says THIEF AT YOUR DOOR, it opens after about 10 seconds.
 - [ ] Shut the door before he is in → the bar starts from zero. Leave it open → he walks straight in.
-- [ ] Let him in → after about 3 seconds he has the rifle, not the billet; he glows, runs, and never shoots.
+- [ ] Let him in → after about 3 seconds he has the rifle, not the billet; he glows, runs, and doesn't shoot while he carries it.
 - [ ] Shoot him while he carries → the rifle lies where he fell; Y stows it, with the same rarity, attachments and wear.
 - [ ] Let him get away → "They dropped your ... down the road", a marker and a pin on the map and minimap; drive there and pick it up.
 - [ ] Crate shut and floor empty → he leaves with nothing.
