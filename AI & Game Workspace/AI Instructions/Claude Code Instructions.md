@@ -34,6 +34,7 @@ Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, t
 | Rules for Claude | game repo `CLAUDE.md` |
 | What changed, every commit | [[AI & Game Workspace/Changelog]] (automatic) |
 | The plan + next chunk (ticked boxes) | [[AI & Game Workspace/Game Design/Roadmap]] (current phase only); Luke's plain-language version: [[Human Workspace/GRIDFALL Roadmap]] |
+| Prototype direction + vertical-slice gate | [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] (prototype authority only until Luke validates and canonicalizes) |
 | The gameplay loop, pay rules, work orders, Shop Rank, proof stamp | [[AI & Game Workspace/Game Design/Core Loop]] |
 | What's built and tested | [[AI & Game Workspace/Game Design/Project Status]] |
 | Phase 1 design (Mk1 parts, E-Forge outputs, item types, upgrade chips, Act 1 chain) | [[AI & Game Workspace/Game Design/First Gun Spec]] |
@@ -52,6 +53,7 @@ Model: **Opus** for new engines, views and specs; **Sonnet** for content rows, t
 ## Any AI editing this vault
 - Write only in `AI & Game Workspace/`. `Human Workspace/` is Luke's (Claude updates it only when Luke asks).
 - Read one topic page for the task, never the whole vault.
+- For prototype/slice tasks, read [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] first. It governs prototype work, but does not silently supersede locked legacy decisions or canonical pages. Compare existing systems against it and classify retain/adapt/park only after Luke's slice playtest.
 - Design change → topic page + one Decisions Log line. Finished chunk → tick it in the Roadmap, update its Project Status row.
 
 Related: [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]
