@@ -10,6 +10,9 @@ Every decision that is **current**, grouped by topic, with the date Luke made it
 
 Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit it here (and the topic page), and add one line to *Superseded*. Never silently drop a locked decision.
 
+## Prototype direction (Luke, 2026-12-28)
+- **Selected direction A for a prototype:** exploration and combat progression, with the workshop as home and hands-on machining/weapon engineering as the defining differentiator. The player prepares, ventures into a dangerous location, fights/explores, discovers a tangible manufacturing/build unlock, returns, and wants to make or modify another weapon. The first vertical slice and evidence-based retain/adapt/park review are specified in [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]]. **This is a prototype selection, not yet a blanket supersession of the legacy Game Direction/Core Loop, launch plan, or locked systems.** Canonicalize after Luke playtests and approves the gate.
+
 ## Identity
 - GRIDFALL is a Roblox **hands-on manufacturing** game: the player operates every machine and assembles the products (2026-10-17). **Making and using what you made share the game about 50/50, and the player picks what to do** (2026-12-25; was: making is the identity).
 - Players make fictional **firearms/weapons, ammunition, armor, accessories, explosives and more** (2026-10-18).
