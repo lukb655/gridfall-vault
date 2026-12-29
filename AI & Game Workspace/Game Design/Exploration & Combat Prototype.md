@@ -270,7 +270,7 @@ When Luke approves the slice outcome:
 **In one line:** a camp hides an old machine shop. Cut your way in with the torch, find a lost drawing, get it home, and cut a gun you couldn't make before.
 
 ### Decided by Luke (2026-12-28)
-1. **The find is the drawing of a light receiver.** Faster to aim, more kick.
+1. **The find is the drawing of a light receiver.** Faster to aim, shoots and moves a little faster, more kick.
 2. **It hides in an old machine shop** joined to a raider camp: a dead mill inside, the drawing pinned up beside it.
 3. **The door is welded shut and you cut in with your torch,** during the fight or after it.
 4. **The drawing is yours once you bring it home** and pin it up by your Mill. Go down on the way and it is back at the camp; you lose nothing else.
@@ -294,7 +294,7 @@ When Luke approves the slice outcome:
 - **Leaving the game on the way home** puts the drawing back at the camp too. Only "it hangs at home" is saved.
 - **The home raid's thief can't take it.** It is not a backpack item.
 - **The new receiver** is drawing **T-10**, cut from one Metal Billet on the Mill, with a free edge you shape yourself like T-05. It is still the same receiver item, so jobs, prices, edges and the Bench keep working. It has its own card on the Mill, next to Receiver, and a second window cut out so you can recognise it. *(Built 2026-12-28, EX1.)*
-- **First numbers, TBD:** sights up in 25 % less time, 25 % more kick. They change the aiming time and the kick themselves, not the 0-100 stats, because those stop at 100 and a great rifle would gain nothing.
+- **First numbers, TBD:** sights up in 25 % less time, 40 % more kick, 10 % more rounds a minute, and you move 10 % faster with it in hand (the last two and the extra kick: Luke 2026-12-28). They change those things themselves, not the 0-100 stats, because those stop at 100 and a great rifle would gain nothing.
 - **Why it needs its own bonus:** today the lightest possible receiver moves two stats by only about 3 points out of 100. Nobody feels that.
 
 ### Left out on purpose

@@ -20,7 +20,8 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 Dev panel in Studio. Numbers are first guesses: say if the difference is too small or too big.
 Setup: Studio → Script Sync connected (Shared too) → Play → Dev panel > Guns.
 - [ ] Output has **no errors** on Play.
-- [ ] Dev panel > Guns: take "Mk1 Rifle, Common" and "Mk1 Rifle, Common, light receiver", then "+100 Rifle Rounds". Aim and shoot both → the light one brings its sights up sooner and kicks more.
+- [ ] Dev panel > Guns: take "Mk1 Rifle, Common" and "Mk1 Rifle, Common, light receiver", then "+100 Rifle Rounds". Aim and shoot both → the light one brings its sights up sooner, shoots a little faster and kicks clearly more.
+- [ ] Run with the light rifle in hand, then with the normal one, then with none → you are a little faster with the light one only.
 - [ ] The same with the two Legendary rifles → you still feel the difference.
 - [ ] Look at the light rifle's card in the backpack → it says LIGHT RECEIVER; the normal one doesn't.
 - [ ] "Lose the Light Receiver drawing", open the Mill, Rifle → the "Light receiver" card is grey and says "Find its lost drawing".
