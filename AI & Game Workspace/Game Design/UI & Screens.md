@@ -270,6 +270,7 @@ Keep three concepts separate:
 
 ### Implementation order
 1. Inspect and tune the existing built-in screens on both models; establish legibility and interaction scale before designing new screen layouts.
+   - *Built 2026-12-28 (MS1): both screens face the player while operating and show the cutting layout. The setup sheet is not built yet.*
 2. Mock up the compact setup sheet, active terminal and result state using the existing machine screen dimensions.
 3. Separate operation selection from drawing/template data without breaking the current picker flow.
 4. Implement one Mill progression capability (controlled depth) with a drawing that requires it.

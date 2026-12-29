@@ -38,6 +38,11 @@ Goal: one trip that gives you something new to **make**: find a lost drawing in 
 
 *After that:* decide with Luke what stays, changes or goes ([[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §12), then the order of everything below.
 
+## Machine screens (Luke 2026-12-28)
+The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
+
+- [x] **MS1** V — **the Mill's and Lathe's own screens can be read while cutting:** the part, how far along, one warning; the screen comes round to face you and goes back when you leave. *Offline-tested 2026-12-28.*
+
 ## Up next
 **On hold until Step 1 is played (Luke 2026-12-28).** Anything that needs TY6, TY7, TY8, TY11 or TY31 waits for Luke's answer on the CNC (*Parked by Luke*, below); that is most of Step 5.
 
