@@ -20,6 +20,8 @@ aliases: [Long-Term Roadmap, Task order]
 
 **The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (rewritten 2026-12-27 for the new loop).
 
+**Prototype direction selected 2026-12-28:** [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] defines a first exploration/combat vertical slice and a post-playtest retain/adapt/park review. It is currently a design gate, **not a replacement for the active Step 1 boxes**. Do not schedule or build slice chunks until Luke approves the slice spec and its dependencies; then decide whether the Roadmap should be re-ordered.
+
 ## Where we are (2026-12-27)
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, Shop Rank (U2, offline-tested), the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
 **Built 2026-12-27, waiting for Luke to play it:** three raider camps with loot, and the first raid on your garage (drone, thief, first vest). The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
