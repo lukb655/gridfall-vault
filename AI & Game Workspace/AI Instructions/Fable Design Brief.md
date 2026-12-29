@@ -25,13 +25,13 @@ WHAT REAL PLAYERS SAID
 <paste tester quotes word for word, or "none yet">
 
 READ FIRST (whole pages, both repos)
-Vault: Game Design/Home, Game Direction, Core Loop, Roadmap, Project Status,
+Vault: Game Design/Home, Game Direction, Core Loop, Roadmap, Project Status, Exploration & Combat Prototype (when relevant),
 Decisions Log, and the topic page(s) for this goal. Human Workspace/GRIDFALL Roadmap.
 Game repo: CLAUDE.md, src/Shared/Shared/Data/* for the systems involved, and grep the
 rules modules you plan to extend. Check claims against the code, not the docs.
 
 DELIVER, IN THIS ORDER
-1. Findings: what is true today, each with the file or page that proves it.
+1. Findings: what is true today, each with the file or page that proves it. For prototype work, distinguish the selected prototype direction from still-canonical legacy decisions; do not treat the prototype as already validated.
    Say which pages contradict each other or the code.
 2. The design: two or three approaches with trade-offs, then your pick and why.
    Show how it serves the Core Loop (cut → order → shop). If it serves none of the
@@ -44,7 +44,7 @@ DELIVER, IN THIS ORDER
    extends. Each chunk fits one Claude Code session. Split anything bigger.
 5. A Studio test outline for each V chunk, and one question to ask real testers
    at the gate.
-6. Vault edits: the topic page, one Decisions Log line per decision, Roadmap boxes.
+6. Vault edits: the topic page, one Decisions Log line per decision, Roadmap boxes. Prototype design and its slice gate live in Exploration & Combat Prototype; do not rewrite Game Direction/Core Loop or retire systems until Luke approves the post-slice retain/adapt/park review.
    Write only in AI & Game Workspace/ unless I ask for Human Workspace/.
 
 ORDERING RULES (non-negotiable)
