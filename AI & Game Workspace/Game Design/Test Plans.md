@@ -18,8 +18,10 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ## Job sheet and screen layouts (MS2, 2026-12-28) — 8 minutes
 
-- [ ] Operate the Mill → the view glides up to its screen: the part's shape, "T-05 CUSTOM RECEIVER" (or whichever is open), what it uses, START JOB.
-- [ ] A / D, D-pad or the arrows flip drawings. A locked one is greyed and the button says why.
+- [ ] Operate the Mill → the view glides up to its screen: three tiles, Receiver, Stock, Grip. The Lathe: Barrels, Parts.
+- [ ] Pick a tile → its job sheet: the part's shape, its name, what it uses, START JOB. BACK / B returns to the tiles.
+- [ ] Under Receiver, A / D, D-pad or the arrows flip drawings. A locked one is greyed and the button says why.
+- [ ] A first receiver: the top line says it can't fail. After finishing one, overcuts fail the next part (a test copy forgets this when you press Stop).
 - [ ] Stock and Grip: W / S, D-pad up / down or tapping the material line swaps Polymer and Wood.
 - [ ] START JOB → the view glides back to the metal and you can cut. X / B / Backspace closes and gives your view and walking back.
 - [ ] Tap targets work: arrows, material line, START JOB, X. Check on a phone or the device emulator.
