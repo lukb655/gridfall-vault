@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-28 `a9fccb8` The Lathe's screen is as big on screen as the Mill's, and both have a clearer cutting layout: warnings take over the middle and a depth line has its own strip
 - 2026-12-28 `b37c1a6` The Mill and Lathe screens sit square to their machines with the arm behind them, the Lathe's is clear of the chuck, and its line readout is gone
 - 2026-12-28 `39562ee` The Mill and Lathe screens are real panels on the machines again, the top readouts are gone, and abandoning or finishing a mill cut no longer gets stuck
 - 2026-12-28 `65c3f97` The Mill's and Lathe's own screens can be read while you cut: they face you and show the part, progress and one warning
