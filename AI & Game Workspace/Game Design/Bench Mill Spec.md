@@ -304,3 +304,24 @@ Motion is code-driven (no rigging): table / saddle follow the cutter, handwheels
 - **5b** server (`MachiningService`, placeable + blueprint) and **5c** client (3D view, controls, HUD, finish reveal) follow; 5c needs the Experience Settings toggle for runtime mesh editing.
 
 Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Workspace/Game Design/Roadmap]] · [[AI & Game Workspace/AI Research & Training/Asset Generation Workflow]]
+
+
+---
+
+## 7. Machine terminal and progression direction (Luke 2026-12-28)
+
+The machine's **existing built-in screen is the operator terminal**. Do not replace it with a full-screen overlay or separate floating setup menu. Tune the current screen / SurfaceGui as needed for readable type, useful layout, proper angle and scale at the operating camera distance, and reliable controller / keyboard / mouse / touch interaction. Keep the 3D workpiece as the focus.
+
+### Setup and active machining
+- Setup is a compact job sheet: drawing / part preview and drawing number, stock, operation only if multiple operations are available, tool only if there is a real choice, fixture only when relevant, and one clear **START JOB** action.
+- Hide redundant choices. If there is only one valid stock, operation or tool, don't force the player through a selection step.
+- During the cut, show only useful live information. Reveal depth controls only for multi-level drawings; show overcuts only when they occur; do not duplicate a DRO or measurement already legible on the physical machine.
+- Results stay compact and let the finished part / reveal do the work rather than presenting another dense dashboard.
+
+### Mill capability progression
+Keep the Bench Mill as the player's base mill and deepen it before considering a second mill model:
+1. Existing starter: profile milling with the general-purpose cutter and one depth level.
+2. First capability unlock: controlled depth / multiple depth levels. The current template `passes` field and reserved LB / RB depth controls are the starting point. Add a drawing that actually requires multiple levels; don't expose depth controls on one-level jobs.
+3. Later: roughing and finishing cutters, with a clear speed-versus-finish trade-off; then pocket work and more involved fixtures if new drawings need them.
+
+Operations belong to the process; the drawing describes the resulting geometry; cutters and fixtures are separate physical tooling choices. Upgrade chips remain modifiers and should not be conflated with cutters. Each unlock must change the player's process or choices, not merely add a percentage bonus. See [[AI & Game Workspace/Game Design/UI & Screens]] §8 for the shared Mill / Lathe plan and implementation order.
