@@ -43,6 +43,7 @@ The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
 
 - [x] **MS1** V — **the Mill's and Lathe's own screens can be read while cutting:** the part, how far along, one warning. A real panel fixed to the machine on a short arm, set where the operating camera sees it; no readouts across the top. *Offline-tested 2026-12-28.*
 - [x] **MS2** V — **the job sheet, cutting and result layouts on the machine screens** (Luke approved the mock-up, then "build it"): the camera moves up to the screen to set up a job, one job sheet replaces Format > Part > Material, a warning takes over the middle of the cutting screen, a depth line has its own strip, and both screens cover the same pixels. *Offline-tested 2026-12-28.*
+- [x] **MS3** R — **drawing, operation and tool are three separate things:** a drawing says the shape and how deep, `Data/Operations` says how a machine makes it, `Data/MachiningTools` says the cutter. No operation line on the job sheet until a job has two ways to be made. *Offline-tested 2026-12-28.*
 
 ## Up next
 **On hold until Step 1 is played (Luke 2026-12-28).** Anything that needs TY6, TY7, TY8, TY11 or TY31 waits for Luke's answer on the CNC (*Parked by Luke*, below); that is most of Step 5.

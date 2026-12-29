@@ -16,6 +16,11 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Operations split from drawings (MS3, 2026-12-28) — 3 minutes
+Nothing should look or feel different.
+- [ ] Mill: start the Mk1 Receiver and a Custom Receiver → both load, the cutter looks and cuts as before.
+- [ ] Mill: Stock or Grip, and Lathe: a barrel → loads and cuts as before.
+
 ## Job sheet and screen layouts (MS2, 2026-12-28) — 8 minutes
 
 - [ ] Operate the Mill → the view glides up to its screen: three tiles, Receiver, Stock, Grip. The Lathe: Barrels, Parts.

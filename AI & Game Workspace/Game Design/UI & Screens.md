@@ -274,6 +274,7 @@ Keep three concepts separate:
 2. Mock up the compact setup sheet, active terminal and result state using the existing machine screen dimensions.
    - *Built 2026-12-28 (MS2): the job sheet, cutting and result layouts, as mocked up and approved. The job sheet replaces the card picker on both machines.*
 3. Separate operation selection from drawing/template data without breaking the job sheet.
+   - *Built 2026-12-28 (MS3): `Data/Operations` + `OperationRules`; the drawing no longer carries the cutter's width. Each job has one operation today, so the job sheet shows none and the player picks nothing. The choice gets its screen line with the first job that can be made two ways.*
 4. Implement one Mill progression capability (controlled depth) with a drawing that requires it.
 5. Implement the Lathe roughing / finishing tool pair and its setup choice.
 6. Playtest the complete flow on controller and mouse / keyboard; only then plan the next operation or machine.
