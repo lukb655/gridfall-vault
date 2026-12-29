@@ -18,12 +18,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ## Machine screens (MS1, 2026-12-28) — 5 minutes
 
-- [ ] Operate the Mill → its screen is at the top left, all of it in view, showing the drawing and a percent; it doesn't cover the metal.
-- [ ] Move the table to all four corners, look around (right stick / right mouse) and zoom close and far → the screen stays in the same spot and stays readable.
-- [ ] Cut fast → TOO FAST. Cut into the part once → OVERCUTS 1 / n on the screen, then ONE SLIP LEFT near the limit.
-- [ ] Finish → the screen says DONE, then the rarity when the card appears. Leave the Mill → the old screen is back on its arm.
-- [ ] The same on the Lathe: TO LINE counts down, ON THE LINE, OVER THE LINE; CHATTER when you jerk it.
-- [ ] Phone-sized window (and 4:3 if you can) → the words can still be read.
+- [ ] Walk up to the Mill → its glass screen is on a short arm beside the column, not out to the left.
+- [ ] Operate → the screen shows the drawing and a percent, and never moves with your view. No tiles across the top.
+- [ ] Cut fast → TOO FAST. Cut into the part → OVERCUTS 1 / n, then ONE SLIP LEFT near the limit.
+- [ ] Cut at the far left and far right of the metal → the screen is still readable.
+- [ ] Pause → Abandon → Abandon again → the Scrapped Part card comes up and you can leave.
+- [ ] Finish a part → the screen says DONE, then the rarity when the card appears.
+- [ ] The same on the Lathe: its screen is behind the chuck end of the bar; TO LINE, ON THE LINE, OVER THE LINE, CHATTER.
 
 ## The light receiver (EX1, 2026-12-28) — 5 minutes
 Dev panel in Studio. Numbers are first guesses: say if the difference is too small or too big.

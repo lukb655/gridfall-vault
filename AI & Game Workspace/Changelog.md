@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-28 `39562ee` The Mill and Lathe screens are real panels on the machines again, the top readouts are gone, and abandoning or finishing a mill cut no longer gets stuck
 - 2026-12-28 `65c3f97` The Mill's and Lathe's own screens can be read while you cut: they face you and show the part, progress and one warning
 - 2026-12-28 `7e4a3f2` The light rifle also shoots and moves a little faster, and kicks more
 - 2026-12-28 `7a2ac6f` A light receiver drawing: aims faster, kicks harder, and the Mill keeps it locked until you own it
