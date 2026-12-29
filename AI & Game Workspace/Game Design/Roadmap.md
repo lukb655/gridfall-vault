@@ -32,8 +32,8 @@ Goal: one trip that gives you something new to **make**: find a lost drawing in 
 **Passes if** Luke goes to the Mill by himself when he gets home, and wants another drawing. If not, fix this before anything bigger.
 
 - [x] **EX1** R+C *done 2026-12-28 (offline-tested, 918 tests; not seen in Studio yet; checklist in Test Plans).* — **the light receiver:** a new drawing (T-10) that aims faster and kicks more, locked on the Mill until you own it, saved, with a Dev panel button to unlock it so Luke can compare two rifles. *Needs: nothing.*
-- [ ] **EX2** V — **the old machine shop at camp 3,** in plain blocks: a welded door with two bars you cut with the torch, a dead mill, the drawing on the wall. You carry it; go down and it is back at the camp. *Needs: EX1.*
-- [ ] **EX3** V — **bringing it home:** pin the drawing up by your Mill, the receiver opens and is marked NEW; Merv tells you about the shop and it is on the map. *Needs: EX2.*
+- [x] **EX2** V *done 2026-12-29 (offline-tested, 935 tests; not seen in Studio yet; checklist in Test Plans).* — **the old machine shop at camp 3,** in plain blocks: a welded door with two bars you cut with the torch, a dead mill, the drawing on the wall. You carry it; go down and it is back at the camp. *Needs: EX1.*
+- [x] **EX3** V *done 2026-12-29 (offline-tested, 935 tests; not seen in Studio yet; checklist in Test Plans).* — **bringing it home:** pin the drawing up by your Mill, the receiver opens and is marked NEW; Merv tells you about the shop and it is on the map. *Needs: EX2.*
 - [ ] **Luke:** do the whole trip from a normal save. Did you go to the Mill by yourself when you got home? Would you go out for another drawing?
 
 *After that:* decide with Luke what stays, changes or goes ([[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §12), then the order of everything below.
@@ -42,7 +42,7 @@ Goal: one trip that gives you something new to **make**: find a lost drawing in 
 The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
 
 - [x] **MS1** V — **the Mill's and Lathe's own screens can be read while cutting:** the part, how far along, one warning. A real panel fixed to the machine on a short arm, set where the operating camera sees it; no readouts across the top. *Offline-tested 2026-12-28.*
-- [x] **MS2** V — **the job sheet, cutting and result layouts on the machine screens** (Luke approved the mock-up, then "build it"): the camera moves up to the screen to set up a job, one job sheet replaces Format > Part > Material, a warning takes over the middle of the cutting screen, a depth line has its own strip, and both screens cover the same pixels. *Offline-tested 2026-12-28.*
+- [x] **MS2** V — **the job sheet, cutting and result layouts on the machine screens** (Luke approved the mock-up, then "build it"): the camera moves up to the screen to set up a job, one job sheet replaces Format > Part > Material, a warning takes over the middle of the cutting screen, a depth line has its own strip, and both screens cover the same pixels. *Offline-tested 2026-12-28. Luke tried the part menus in Studio 2026-12-29: they work.*
 - [x] **MS3** R — **drawing, operation and tool are three separate things:** a drawing says the shape and how deep, `Data/Operations` says how a machine makes it, `Data/MachiningTools` says the cutter. No operation line on the job sheet until a job has two ways to be made. *Offline-tested 2026-12-28.*
 - [ ] **MS4** R+V — **the Depth Stop:** a tool you buy once and fit at the Mill; a receiver then shows a dashed pocket outline you can cut for a lighter gun, or ignore. One tool slot, a small tag on the job sheet, no second screen. Price and bonus numbers are tuned after playing. [[AI & Game Workspace/Game Design/UI & Screens]] §8. *Build it when convenient (Luke 2026-12-29): after Step 1, or as a session of its own. Needs: nothing.*
 

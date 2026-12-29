@@ -308,6 +308,8 @@ Sneaking past raiders · new enemies · a second drawing · a tunnel · finished
 | **EX3** V | Home: pinning it up, the NEW mark, Merv's line, the map marker | The whole trip works from a normal save without the Dev panel |
 | **Luke** | Plays it | The questions below |
 
+EX2 and EX3 built 2026-12-29, not seen in Studio; the drawing is pinned to the garage wall nearest the Mill, and a door cut without beating the camp returns after 10 minutes with nobody near.
+
 *Why this order:* the reward comes first. If the light rifle isn't fun to shoot, no trip can save it, and we find out after one session.
 
 ### For whoever builds it (checked in the code 2026-12-28)

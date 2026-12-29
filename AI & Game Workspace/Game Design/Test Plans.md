@@ -16,6 +16,30 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Bringing it home (EX3, 2026-12-29) — 10 minutes
+Setup: normal save, no Dev panel: tutorial done, a gun, a garage. To retest, the Dev button "Lose the Light Receiver drawing" resets it; Merv will not repeat his line.
+- [ ] Output has **no errors** on Play.
+- [ ] Tutorial done, a gun, a garage → Merv mentions the shop; the map shows "Old machine shop"; clicking it sets a waypoint.
+- [ ] Before pinning, open the Mill → Light receiver is locked ("Find its lost drawing").
+- [ ] Drive there, cut in, take the drawing, drive home → the card still shows.
+- [ ] Look at the orange sheet on the wall by your Mill, press E / X → the blue drawing hangs there; the card and map marker are gone.
+- [ ] Open the Mill → Receiver tile is marked NEW; choosing it opens Light receiver, also marked NEW.
+- [ ] Start a Light receiver → the mark is gone next time.
+- [ ] Save and rejoin → drawing still on your wall, still unlocked, gone from the shop for you. (A test copy that saves nothing cannot check this.)
+- [ ] Two players → one cuts the door, each takes their own copy.
+
+## The old machine shop (EX2, 2026-12-29) — 8 minutes
+Setup: Dev panel "Go: camp 3" is fine.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk to the shed west of the north way in → closed rusty door, two steel bars, no way in.
+- [ ] Put the rifle away, point at the door, then a frame post → "Cut the bars", then "Too thick for this torch".
+- [ ] Cut one bar → "Steel bar" tag, no metal, the door stays.
+- [ ] Cut the other → the door tips inward with dust; you can walk over it.
+- [ ] E / X / tap on the drawing → the paper vanishes, "Carrying a drawing" card appears, nothing new in the backpack.
+- [ ] Go down → Merv says it is back at the shop, the card is gone, the drawing is back on the wall.
+- [ ] Take it again and rejoin → not carrying; drawing on the wall.
+- [ ] After the camp fills with you over 120 studs away → the door and bars are whole again.
+
 ## Operations split from drawings (MS3, 2026-12-28) — 3 minutes
 Nothing should look or feel different.
 - [ ] Mill: start the Mk1 Receiver and a Custom Receiver → both load, the cutter looks and cuts as before.
