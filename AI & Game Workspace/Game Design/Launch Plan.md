@@ -9,6 +9,9 @@ aliases: [One-page plan, Launch scope]
 
 **The whole launch game on one page.** Rewritten 2026-12-27 after Luke changed the core loop. Details live on the linked pages; if this page and a topic page disagree, the newest line in the Decisions Log wins. Lines marked *proposal* are Claude's.
 
+> [!important] On hold (Luke 2026-12-28)
+> **The CNC is parked (Luke 2026-12-28), and he isn't sure it comes back.** Part 3 and Step 1 below wait. The Roadmap's Step 1 is now the first expedition: [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §15. This page gets rewritten after he has played it.
+
 > [!abstract] In one line
 > **Make the rifle that sells for the most, copy it, and build a huge shop with the money.**
 

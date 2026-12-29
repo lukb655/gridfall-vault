@@ -12,6 +12,9 @@ aliases: [Gameplay loop, The Order Loop, Loop audit]
 ELI5: right now the game is a great set of machine lessons with no job at the end. This page gives the player a job (orders), a reason to do it well (quality pays), and something to spend the pay on (upgrades), with shooting as the proof that the work was good.
 
 ## 0. The loop since 2026-12-27: make an original, copy it, sell it, grow
+> [!important] On hold
+> **The CNC is parked (Luke 2026-12-28), and he isn't sure it comes back.** Copies, the assembler, bulk selling and the assembly line below wait for his answer. Being tried now: find drawings out in the world and make what they unlock, [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §15. Gathering metal, prices per metal and cut, and handmade originals still count.
+
 **This section wins over everything below it.** Designed with Luke on 2026-12-27, because the game had a good crafting half and a good adventure half but no tycoon: everything in the shops together cost about 5,700 CELL$, about four rifle jobs. Built so far: the price rules (TY2), the first wreck (TY3) and the copy rules (TY5).
 
 **The goal (Luke):** make the rifle that sells for the most money. The money builds a huge base. Story is a side thing you can skip.

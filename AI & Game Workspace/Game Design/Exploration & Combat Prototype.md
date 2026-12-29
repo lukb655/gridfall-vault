@@ -3,7 +3,7 @@ title: Exploration & Combat Prototype
 date: 2026-12-28
 tags: [prototype, design, exploration, combat, manufacturing]
 aliases: [World of the Machinist Prototype, Exploration Combat Prototype]
-status: Prototype direction selected; vertical slice not yet validated
+status: First expedition designed with Luke 2026-12-28 (section 15); not built, not validated
 ---
 
 # Exploration & Combat Prototype
@@ -139,7 +139,7 @@ Initially use a small number of fictional, readable profiles with abstract game 
 - **Mill:** starter template cut → expanded template/operation family → precision challenge or alternate tooling → advanced complex design.
 - **Lathe:** starter turned profile → additional profile family → tooling specialization/precision challenge → complex design family.
 - **Assembly station:** keep physical assembly; later unlock more component/configuration options, not skip assembly by default.
-- **CNC/automation:** role undecided. Do not presume it copies all components or becomes the game's endgame. Explore whether it supports advanced repeatability, complex setups, or logistics after the craft loop proves fun. Basic Mill stays.
+- **CNC/automation:** parked by Luke 2026-12-28, role undecided. Do not presume it copies all components or becomes the game's endgame. Explore whether it supports advanced repeatability, complex setups, or logistics after the craft loop proves fun. Basic Mill stays.
 
 ## 7. Quality, rarity, configuration, performance
 
@@ -229,7 +229,7 @@ Do not preemptively delete or rewrite existing systems. After Luke plays the sli
 | Work orders/contracts | Park or adapt as optional direction/goal | Do they support player-directed expedition without treadmill? |
 | Pawn/selling, rarity-value multipliers | Park pending economic purpose | Does money motivate meaningful crafting or distract? |
 | Shop Rank | Adapt/park; avoid arbitrary rank gate as main progression | Does it open choices or mainly gate content? |
-| CNC copying, bulk sales, assembler, crate sales | Park pending role definition | Does automation support craft or replace it? |
+| CNC copying, bulk sales, assembler, crate sales | **Parked by Luke 2026-12-28** (the CNC; the rest needs it). Not sure it comes back | Does automation support craft or replace it? |
 | Tycoon expansion, passive income, assembly line | Park | Does base growth serve prep, expression, or capabilities? |
 | Campaign/factions/Merv | Adapt as light world guidance, or park | Does narrative add curiosity without forcing linear quests? |
 | Facility rooms/logistics/trucks | Adapt/park based on expeditions and home base needs | Does it improve traversal, preparation, or expression? |
@@ -264,3 +264,67 @@ When Luke approves the slice outcome:
 3. revise [[AI & Game Workspace/Game Design/Roadmap]] and relevant topic specs;
 4. update [[AI & Game Workspace/AI Instructions/Claude Code Instructions]] and game repo `CLAUDE.md` routing to canonical pages;
 5. retain old details in git history/Archive where appropriate, rather than leaving competing current statements.
+
+## 15. The first expedition (slice spec, designed with Luke 2026-12-28)
+
+**In one line:** a camp hides an old machine shop. Cut your way in with the torch, find a lost drawing, get it home, and cut a gun you couldn't make before.
+
+### Decided by Luke (2026-12-28)
+1. **The find is the drawing of a light receiver.** Faster to aim, more kick.
+2. **It hides in an old machine shop** joined to a raider camp: a dead mill inside, the drawing pinned up beside it.
+3. **The door is welded shut and you cut in with your torch,** during the fight or after it.
+4. **The drawing is yours once you bring it home** and pin it up by your Mill. Go down on the way and it is back at the camp; you lose nothing else.
+5. **The CNC is parked,** and he isn't sure it comes back.
+
+### How it plays
+1. You own a rifle. **Merv says he picked up an old machine shop on his scanner,** and it shows on your map.
+2. You drive there. The bubble over the camp shows its danger, as today.
+3. Raiders come as you get close. **Your choice:** clear them first, or cut the door while they shoot.
+4. Two steel bars hold the door. Cut both and it falls.
+5. Inside: a dead mill, dust, and the drawing on the wall. Take it.
+6. **A small drawing icon on your screen says you are carrying it.** Drive home.
+7. Pin it up by your Mill. The new receiver opens on the Mill's list, marked NEW.
+8. You cut it, build it into a rifle, and it aims faster and kicks more.
+
+### Details (all *proposal*, Claude)
+- **Only camp 3,** the closest one to most garages, where the grey yard was. The other two stay as they are.
+- **The loot crate stays** and still needs all three waves. The drawing doesn't, so sneaking off with it under fire is allowed.
+- **Everyone finds their own drawing.** One player opens the door for all; each takes their own copy off the wall. It is gone for you once it hangs at home.
+- **The door comes back** when the camp fills again, never with someone near. The bars and the door give no metal.
+- **Leaving the game on the way home** puts the drawing back at the camp too. Only "it hangs at home" is saved.
+- **The home raid's thief can't take it.** It is not a backpack item.
+- **The new receiver** is drawing **T-10**, cut from one Metal Billet on the Mill, with a free edge you shape yourself like T-05. It is still the same receiver item, so jobs, prices, edges and the Bench keep working.
+- **First numbers, TBD:** sights up in 25 % less time, 25 % more kick. They change the aiming time and the kick themselves, not the 0-100 stats, because those stop at 100 and a great rifle would gain nothing.
+- **Why it needs its own bonus:** today the lightest possible receiver moves two stats by only about 3 points out of 100. Nobody feels that.
+
+### Left out on purpose
+Sneaking past raiders · new enemies · a second drawing · a tunnel · finished art · any new shop, price or money. Shop Rank 13 still says "new receiver shapes"; that row gets looked at after the playtest.
+
+### Build order
+| Chunk | What | Done when |
+|---|---|---|
+| **EX1** R+C | The light receiver, its lock, its bonus, the saved unlock | Tests pass; the Dev panel unlocks it, and Luke can feel the difference between the two rifles |
+| **EX2** V | The machine shop at camp 3 in plain blocks: door, bars, dead mill, taking the drawing | Luke can cut in and carry it; going down puts it back |
+| **EX3** V | Home: pinning it up, the NEW mark, Merv's line, the map marker | The whole trip works from a normal save without the Dev panel |
+| **Luke** | Plays it | The questions below |
+
+*Why this order:* the reward comes first. If the light rifle isn't fun to shoot, no trip can save it, and we find out after one session.
+
+### For whoever builds it (checked in the code 2026-12-28)
+- **Lock:** the truck's drive shaft is the example, `VehicleRules.drawingLock` + `ownsPrint`, read twice in `BenchMillRules`. Contract locks (`unlockedBy`) are the wrong tool.
+- **Drawing:** add T-10 to `Templates` and to `WeaponClasses` (Rifle > Receiver). A cut part already saves which drawing made it (`shape.drawing`), so the bonus can read that. Same item id `Mk1Receiver`: no new item.
+- **Same joints:** barrel, grip, stock and magazine must sit where they do on T-01 (`PartFit`, `PartModel`).
+- **Bonus:** on aim time and recoil in `WeaponRules.profile`, not in `effectiveStats`, which clamps at 100.
+- **Save:** one new field for drawings you own; old saves fill it in by themselves.
+- **Door:** `WreckRules.cut` never leaves a piece shorter than 1.3 studs, so make each bar at least 3 long, across the gap between the frame and the door.
+- **Ground:** only the camp's own 90 x 90 studs are sure to be level. Measure the shop's spot first and let its walls reach into the ground. Keep the ways in, the crate and the raiders' spots free.
+- **Going down:** put the drawing back when the player goes down, not when the new body appears at home.
+
+### After Luke plays it
+- Would you do the trip again for another drawing?
+- Did you cut the door during the fight or after it? Why?
+- **The big one: did you go to the Mill by yourself when you got home?**
+
+If yes, the next expeditions get their own drawings, and then §12 is decided system by system. If not, fix this one first.
+
+ELI5: a treasure hunt where the treasure is a recipe, and you have to get it home before you can use it.

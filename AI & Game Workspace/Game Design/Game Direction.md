@@ -14,6 +14,9 @@ aliases: [Direction v3, Direction v2 - Hands-on Manufacturing, Direction v2]
 
 ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocalypse Machinist you are the machinist. You steer the cutter, you put the gun together on the bench, and then you get to go shoot it.
 
+> [!important] Being tried (Luke 2026-12-28)
+> **The CNC is parked (Luke 2026-12-28), and he isn't sure it comes back.** First test of a new direction: explore, fight, bring home a drawing, make something new. [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §15. This page changes only after he has played it.
+
 **The goal (Luke 2026-12-27): make the rifle that sells for the most, copy it on the CNC, and build a huge shop with the money.** You gather your own metal. Story is optional. The loop: [[AI & Game Workspace/Game Design/Core Loop]] §0; the whole launch game: [[AI & Game Workspace/Game Design/Launch Plan]]. Where an older line below disagrees, those two win.
 
 **The player picks what to do (Luke 2026-12-25).** Many things to do, like GTA: about half making, half using what you made, with some base building. Machining is how you customize a gun and make it yours, never a chore to repeat. Fighting and progression are must-haves. Launch needs good quality and enough content to entertain a random player.

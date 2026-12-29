@@ -20,28 +20,27 @@ aliases: [Long-Term Roadmap, Task order]
 
 **The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (rewritten 2026-12-27 for the new loop).
 
-**Prototype direction selected 2026-12-28:** [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] defines a first exploration/combat vertical slice and a post-playtest retain/adapt/park review. It is currently a design gate, **not a replacement for the active Step 1 boxes**. Do not schedule or build slice chunks until Luke approves the slice spec and its dependencies; then decide whether the Roadmap should be re-ordered.
+**New direction being tried (Luke 2026-12-28):** explore, fight, find something new to make. [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]]. Step 1 below is its first test. The older direction isn't deleted; Luke decides after he has played it.
 
-## Where we are (2026-12-27)
+## Where we are (2026-12-28)
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, Shop Rank (U2, offline-tested), the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
 **Built 2026-12-27, waiting for Luke to play it:** three raider camps with loot, and the first raid on your garage (drone, thief, first vest). The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
 
-## Step 1 — The snowball, in plain blocks ← **now** (Luke 2026-12-27)
-Goal: the whole loop once, small and ugly: cut up a wreck, make an original, copy it, sell the copies, buy something that makes the next round better. Design: [[AI & Game Workspace/Game Design/Core Loop]] §0.
+## Step 1 — The first expedition ← **now** (Luke 2026-12-28)
+Goal: one trip that gives you something new to **make**: find a lost drawing in a raider camp, bring it home, cut the gun it unlocks. Design: [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §15.
 
-**Passes if** Luke goes back to the mill because he *wants* a better original. If not, fix this before Step 2.
+**Passes if** Luke goes to the Mill by himself when he gets home, and wants another drawing. If not, fix this before anything bigger.
 
-- [x] **TY3b** R+V *built 2026-12-27 (offline-tested, not seen in Studio yet; checklist in Test Plans).* — **small scrap for new players:** barrels, road signs, sheet metal, girders and old axles at random spots by the roads, 2 to 6 metal each, new ones keep turning up. The rail car now needs a bigger torch (for the automation step, Luke 2026-12-27). The torch cuts with one press. *Luke: is it the right amount?*
-- [x] **TY4** R+V *built 2026-12-27, rebuilt 2026-12-28 after Luke tried it (offline-tested, 896 tests; the new version not seen in Studio yet; checklist in Test Plans).* — **the truck carries things:** a plain truck bed you throw big things into and drive off; they lie where they land, no spaces, no limits, never lost. A bench for three in front, a seat on each wheel well. *Needs: nothing.* Long wreck pieces (up to 6.5 studs, 5 metal) are the first load; what is in the truck is saved with you, not with the truck. Until TY10 the only wreck long enough is the rail car, so in normal play the bed stays empty until the crate of copies (TY6, TY7).
-- [x] **TY5** R *done 2026-12-28 (offline-tested, 903 tests; nothing to see in the game yet).* — **copies, the rules:** put an original receiver you cut yourself and metal in, copies come out at half its price, in crates of 10; the original can't be used while it's inside, and selling it stops new copies (finished ones stay yours). It only runs while you play. *Needs: TY2.*
-- [x] **TY5b** R *done 2026-12-28 (offline-tested, 908 tests; nothing to see in the game yet).* — **one CNC, one job** (Luke 2026-12-28): a receiver, barrel, stock or grip you cut goes in; Cut starts and stops it; it eats the right material from its feed container; copies come out as loose parts marked as copies, half price on any gun, never an original. *Needs: TY5.*
-- [ ] **TY6** V — **the CNC is back:** the parked machine and its screen with a **Cut** button; your original goes inside, behind a window (the window is a *proposal*). It runs by itself from its feed container and puts finished parts in its out container, both filled and emptied by hand. The backpack, the bench and job counts must show which parts are copies. *Needs: TY5b.*
-- **TY31** R+V — **the assembler** (*proposal: first, before paint*)**:** copied parts and magazines in, whole guns out. Filled by hand at first. *Was the paint booth, which moved to Step 5 as TY36. Needs: TY6.*
-- **TY7** V — **sell in bulk:** pack 10 guns in a crate by hand, a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY31.*
-- **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
-- **Luke:** play it from a fresh save. What were you saving up for? Did you go back to the mill?
+- [ ] **EX1** R+C — **the light receiver:** a new drawing (T-10) that aims faster and kicks more, locked on the Mill until you own it, saved, with a Dev panel button to unlock it so Luke can compare two rifles. *Needs: nothing.*
+- [ ] **EX2** V — **the old machine shop at camp 3,** in plain blocks: a welded door with two bars you cut with the torch, a dead mill, the drawing on the wall. You carry it; go down and it is back at the camp. *Needs: EX1.*
+- [ ] **EX3** V — **bringing it home:** pin the drawing up by your Mill, the receiver opens and is marked NEW; Merv tells you about the shop and it is on the map. *Needs: EX2.*
+- [ ] **Luke:** do the whole trip from a normal save. Did you go to the Mill by yourself when you got home? Would you go out for another drawing?
+
+*After that:* decide with Luke what stays, changes or goes ([[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §12), then the order of everything below.
 
 ## Up next
+**On hold until Step 1 is played (Luke 2026-12-28).** Anything that needs TY6, TY7, TY8, TY11 or TY31 waits for Luke's answer on the CNC (*Parked by Luke*, below); that is most of Step 5.
+
 Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke asked for "a good order to be built" with everything before launch.
 
 ### Step 2 — Metals and places
@@ -134,6 +133,10 @@ Nothing here may ever be needed for making, selling or building (Luke 2026-12-27
 ## Built, waiting for Luke to play
 *Older phases. The open boxes are playtests, not builds.*
 
+### From the old Step 1 (gathering and the truck)
+- [x] **TY3b** R+V *built 2026-12-27 (offline-tested, not seen in Studio yet; checklist in Test Plans).* — **small scrap for new players:** barrels, road signs, sheet metal, girders and old axles at random spots by the roads, 2 to 6 metal each, new ones keep turning up. The rail car now needs a bigger torch (for the automation step, Luke 2026-12-27). The torch cuts with one press. *Luke: is it the right amount?*
+- [x] **TY4** R+V *built 2026-12-27, rebuilt 2026-12-28 after Luke tried it (offline-tested, 896 tests; the new version not seen in Studio yet; checklist in Test Plans).* — **the truck carries things:** a plain truck bed you throw big things into and drive off; they lie where they land, no spaces, no limits, never lost. A bench for three in front, a seat on each wheel well. *Needs: nothing.* Long wreck pieces (up to 6.5 studs, 5 metal) are the first load; what is in the truck is saved with you, not with the truck. Until TY10 the only wreck long enough is the rail car, so in normal play the bed stays empty for now.
+
 ### Phase FIGHT — Make one fight fun: **passed 2026-12-27** (Luke 2026-12-25)
 Goal: one small, plain, grey fight you want to play again. Feel: **Phantom Forces and Rivals** (Luke). Design: [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § The first fight.
 
@@ -169,6 +172,11 @@ Goal: go out with your gun, win something you can use on your next gun. Design: 
 - **Later in this phase, no chunks yet:** each camp's own loot list (DS5), then the shop shrinks to a few Common basics · healing items (Luke still has to say how they work and where they come from) · armor cut on the Mill (it needs a vest to wear it, and the vest comes from the first raid on your base, Phase H; the raid is RAID1-RAID4 above).
 
 ## Parked by Luke
+- **The CNC, and selling copies in bulk** (Luke 2026-12-28: "park cnc for now im not sure if well bring it back later"). The copy rules (TY5, TY5b) stay in the code, switched off for players; don't build on them or remove them. *Claude's reading:* these need the CNC, so they are parked with it. Their old text:
+  - **TY6** V — **the CNC is back:** the parked machine and its screen with a **Cut** button; your original goes inside, behind a window (the window is a *proposal*). It runs by itself from its feed container and puts finished parts in its out container, both filled and emptied by hand. The backpack, the bench and job counts must show which parts are copies. *Needs: TY5b.*
+  - **TY31** R+V — **the assembler** (*proposal: first, before paint*)**:** copied parts and magazines in, whole guns out. Filled by hand at first. *Was the paint booth, which moved to Step 5 as TY36. Needs: TY6.*
+  - **TY7** V — **sell in bulk:** pack 10 guns in a crate by hand, a plain dock at the metal supplier, one press sells the crate; the Terminal shows each model's price going up and down. *Needs: TY4, TY31.*
+  - **TY8** C+P — **the money snowball:** prices so the CNC comes after about an hour and each thing you buy speeds up the next one. *Needs: TY3, TY7.*
 - **Rubies and the safe** (Luke 2026-12-27: "park rubies for now"). Decisions so far are kept on [[AI & Game Workspace/Game Design/Core Loop]] §3c. Until he picks them up again nothing pays or costs a Ruby, and no chunk may need one.
 
 ## Small choices waiting for Luke
@@ -195,7 +203,7 @@ Each of these is designed on its own before it is built. One session each, answe
 Bots, turrets, sensors and wiring (DS9, DS10) · opt-in PvP · the other red areas, the Summit and the closed places on the map · co-op arena · skill trees · mechs (*proposal*). The old phase table was replaced by Steps 1 to 10 on 2026-12-27.
 
 ## Freeze list
-- **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, upgrade chips, roof solar fix, Generator. (The CNC comes back in TY6 and the E-Forge in TY11.) Fix only a crash or a save problem. Each returns with the phase that needs it.
+- **Parked systems (keep the code, don't extend or restyle):** Drill Press, FDM Printer, upgrade chips, roof solar fix, Generator. The CNC too (Luke 2026-12-28), and the E-Forge with it. Fix only a crash or a save problem. Each returns with the phase that needs it.
 - **Settled until a playtest trips over it:** the opening order (your own garage → supplies → mill → lathe → magazine → bench → shoot), free grip and stock for gun 1, no loaner, the garage layout, the valley's layout (Luke 2026-12-26), the three bench stations, the supply and storage crates, machine bubbles and prompt tags, the Terminal desktop.
 
 ## Parking lot (detail waiting for Phase 5)
