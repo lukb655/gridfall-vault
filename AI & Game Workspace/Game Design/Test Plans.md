@@ -16,6 +16,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Job sheet and screen layouts (MS2, 2026-12-28) — 8 minutes
+
+- [ ] Operate the Mill → the view glides up to its screen: the part's shape, "T-05 CUSTOM RECEIVER" (or whichever is open), what it uses, START JOB.
+- [ ] A / D, D-pad or the arrows flip drawings. A locked one is greyed and the button says why.
+- [ ] Stock and Grip: W / S, D-pad up / down or tapping the material line swaps Polymer and Wood.
+- [ ] START JOB → the view glides back to the metal and you can cut. X / B / Backspace closes and gives your view and walking back.
+- [ ] Tap targets work: arrows, material line, START JOB, X. Check on a phone or the device emulator.
+- [ ] No billet → NEED METAL BILLET. No fuel → NO POWER at the top.
+- [ ] Cutting: TOO FAST takes over the middle and the percent moves to the top line; an overcut shows on the top line.
+- [ ] Lathe: the same job sheet; its screen looks the same size as the Mill's and is clear of the chuck.
+
 ## Machine screens (MS1, 2026-12-28) — 5 minutes
 
 - [ ] Walk up to the Mill → its glass screen is on a short arm beside the column, not out to the left.

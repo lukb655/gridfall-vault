@@ -272,7 +272,8 @@ Keep three concepts separate:
 1. Inspect and tune the existing built-in screens on both models; establish legibility and interaction scale before designing new screen layouts.
    - *Built 2026-12-28 (MS1): both screens are fixed to the machine where the operating camera sees them and show the cutting layout; the top readout tiles are gone on both. The setup sheet is not built yet.*
 2. Mock up the compact setup sheet, active terminal and result state using the existing machine screen dimensions.
-3. Separate operation selection from drawing/template data without breaking the current picker flow.
+   - *Built 2026-12-28 (MS2): the job sheet, cutting and result layouts, as mocked up and approved. The job sheet replaces the card picker on both machines.*
+3. Separate operation selection from drawing/template data without breaking the job sheet.
 4. Implement one Mill progression capability (controlled depth) with a drawing that requires it.
 5. Implement the Lathe roughing / finishing tool pair and its setup choice.
 6. Playtest the complete flow on controller and mouse / keyboard; only then plan the next operation or machine.
