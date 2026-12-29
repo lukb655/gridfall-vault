@@ -24,7 +24,8 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Cut at the far left and far right of the metal → the screen is still readable.
 - [ ] Pause → Abandon → Abandon again → the Scrapped Part card comes up and you can leave.
 - [ ] Finish a part → the screen says DONE, then the rarity when the card appears.
-- [ ] The same on the Lathe: its screen is behind the chuck end of the bar; TO LINE, ON THE LINE, OVER THE LINE, CHATTER.
+- [ ] The same on the Lathe: its screen is on a post behind the chuck, clear of it; percent and warnings only, no line readout.
+- [ ] Walk round both machines without cutting → each screen sits square to the machine, leaning back a little; no arm or post poking through its face.
 
 ## The light receiver (EX1, 2026-12-28) — 5 minutes
 Dev panel in Studio. Numbers are first guesses: say if the difference is too small or too big.
