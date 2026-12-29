@@ -89,6 +89,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 - Merv (Luke's Blender model) talks in **small subtitles low on the screen** (TUT2, 2026-12-24: one short line, fades by itself, no button; the goal stays on the HUD card; **Skip tutorial is in the pause menu's header**), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
 - *Replaced by the subtitles, 2026-12-24:* ~~**Speech panel pops up in the screen centre, larger** (Luke 2026-11-07). A / Select / Enter / click presses its button: talk-only lines go to the next card; on a goal step it's **OK**, which puts the card away. The step's objective + controls then sit on the **HUD contract card** ("TUTORIAL n / total") until it's done, and the next card pops up. Skip: SKIP button; first card B / Backspace; later cards hold **X** on a controller (Select now means OK).~~
 - Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
+- **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
 ## 4b. Tutorial rework — teach through play (Luke 2026-12-24)
 **Locked by Luke (2026-12-24)**
@@ -170,6 +171,7 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 +----------------------------------------------------------+
 ```
 - **Left:** empty (Luke 2026-11-07). Inventory moved to the top bar; Build opens from the Inventory. Only the Studio Dev button uses the side column.
+- **Removed:** the Contracts tab (contracts live in the Terminal) and the Shop box (it's a menu tab).
 - **Top centre — the multi-bar** (flush with the top of the screen): a compact vertical power gauge + free kW, Cells, **backpack** (Inventory, I / D-pad Up, orange outline while open — flat cream icon like the gear, Luke 2026-11-07), settings gear (Luke's HUD pass, 2026-10-20). *Proposal* later: a Merv scan button, notification bell.
 - **Map (MAP6, Luke 2026-12-26):** a top-down picture of the real land, never a drawn diagram. **The map is a square that slides freely at every zoom**, with title, buttons and legend beside it (under it on an upright phone). **You are a big orange badge with a pointed nose and a beam of light** the way you look, on both maps (Luke 2026-12-26, MAP10). Drag, zoom, click anywhere for a waypoint. Legend: letter + colour badges for your / open / taken garage, supplier, faction, danger, place; each can be hidden. Raider camps and caves are left off: players find those. The minimap uses the same picture, north up.
 - **Under the minimap (top-left):** **one tracked contract** (pick it in the Terminal's CHATT3R; story contracts always pinned) in the new UI look: dark rounded panel, small orange CONTRACT label, title, progress, orange reward, rounded bar. The separate objective pill under the map is gone (it repeated the card). After gun 1 the card also lists gun 2's five parts with their sources, and on screens under 560 px it moves beside the minimap (LP2c). Settings → *Contract card* hides it (Luke 2026-12-22; was top-right since 2026-10-20).
@@ -199,8 +201,10 @@ Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type):
 │ Raw Mat.   ││ ▣ Scrap Metal   5      ││  [ spinning 3D view ]   │
 │ Blueprints ││ ▣ Metal Billet 25      ││  Metal Billet  COMMON   │
 │ Weapon Pts ││ ▣ Round Stock 🔒       ││  Used by: Bench Mill    │
-│            ││                        ││  What it does: …        │
+│ Drawings   ││   Unlocks from: …      ││  What it does: …        │
 │            ││                        ││  [qty − 1 +]  [ BUY 25 ]│
+│            ││                        ││                         │
+│            ││                        ││                         │
 └────────────┘└────────────────────────┘└─────────────────────────┘
 ```
 - **Top bar:** Buy / Sell toggle (same categories in both), your Cells, a small < BACK. Nothing else up there (D1 playtest: drop duplicate buttons; filter removed 2026-11-07).
