@@ -89,7 +89,6 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 - Merv (Luke's Blender model) talks in **small subtitles low on the screen** (TUT2, 2026-12-24: one short line, fades by itself, no button; the goal stays on the HUD card; **Skip tutorial is in the pause menu's header**), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
 - *Replaced by the subtitles, 2026-12-24:* ~~**Speech panel pops up in the screen centre, larger** (Luke 2026-11-07). A / Select / Enter / click presses its button: talk-only lines go to the next card; on a goal step it's **OK**, which puts the card away. The step's objective + controls then sit on the **HUD contract card** ("TUTORIAL n / total") until it's done, and the next card pops up. Skip: SKIP button; first card B / Backspace; later cards hold **X** on a controller (Select now means OK).~~
 - Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
-- **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
 
 ## 4b. Tutorial rework — teach through play (Luke 2026-12-24)
 **Locked by Luke (2026-12-24)**
@@ -171,7 +170,6 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 +----------------------------------------------------------+
 ```
 - **Left:** empty (Luke 2026-11-07). Inventory moved to the top bar; Build opens from the Inventory. Only the Studio Dev button uses the side column.
-- **Removed:** the Contracts tab (contracts live in the Terminal) and the Shop box (it's a menu tab).
 - **Top centre — the multi-bar** (flush with the top of the screen): a compact vertical power gauge + free kW, Cells, **backpack** (Inventory, I / D-pad Up, orange outline while open — flat cream icon like the gear, Luke 2026-11-07), settings gear (Luke's HUD pass, 2026-10-20). *Proposal* later: a Merv scan button, notification bell.
 - **Map (MAP6, Luke 2026-12-26):** a top-down picture of the real land, never a drawn diagram. **The map is a square that slides freely at every zoom**, with title, buttons and legend beside it (under it on an upright phone). **You are a big orange badge with a pointed nose and a beam of light** the way you look, on both maps (Luke 2026-12-26, MAP10). Drag, zoom, click anywhere for a waypoint. Legend: letter + colour badges for your / open / taken garage, supplier, faction, danger, place; each can be hidden. Raider camps and caves are left off: players find those. The minimap uses the same picture, north up.
 - **Under the minimap (top-left):** **one tracked contract** (pick it in the Terminal's CHATT3R; story contracts always pinned) in the new UI look: dark rounded panel, small orange CONTRACT label, title, progress, orange reward, rounded bar. The separate objective pill under the map is gone (it repeated the card). After gun 1 the card also lists gun 2's five parts with their sources, and on screens under 560 px it moves beside the minimap (LP2c). Settings → *Contract card* hides it (Luke 2026-12-22; was top-right since 2026-10-20).
@@ -192,7 +190,7 @@ R4 look (dark panel, Montserrat, one orange accent). Mood images were made with 
 - Select it to open a bigger panel in the same style: each generator with its gas, each machine drawing power.
 
 ## 7. Terminal — Market layout specced (D3a, 2026-11-03)
-Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type): full screen; left = **INBOX / OLD MAIL** tabs (LB / RB) and the letters (big subject, sender, READY/DONE/ATTACHMENT tag); INBOX = open contracts + finished letters with an unclaimed attachment; right = the letter (large subject, From, body, BRING / PAYS / ATTACHED headings) with DELIVER and CLAIM side by side at the bottom, inside the glass. A **Library** (owned drawings, files, chips) later if needed. The logged-in UI is drawn on the terminal's own screen (a SurfaceGui; the camera zooms until it fills the view, Luke 2026-12-22). The Terminal keeps its in-world green-screen look; D3d builds the layout with the existing kit, A+ styling comes in Phase 4 (L chunks).
+Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type): full screen; left = **INBOX / OLD MAIL** tabs (LB / RB) and the letters (big subject, sender, READY/DONE/ATTACHMENT tag); right = the letter (large subject, From, body, **BRING / PAYS / ATTACHED** headings) with DELIVER and CLAIM side by side at the bottom, inside the glass. A **Library** (owned drawings, files, chips) later if needed. The logged-in UI is drawn on the terminal's own screen (a SurfaceGui; the camera zooms until it fills the view, Luke 2026-12-22). The Terminal keeps its in-world green-screen look; D3d builds the layout with the existing kit, A+ styling comes in Phase 4 (L chunks).
 
 ### Market layout (three columns, fills the Terminal screen)
 ```
@@ -201,10 +199,8 @@ Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type):
 │ Raw Mat.   ││ ▣ Scrap Metal   5      ││  [ spinning 3D view ]   │
 │ Blueprints ││ ▣ Metal Billet 25      ││  Metal Billet  COMMON   │
 │ Weapon Pts ││ ▣ Round Stock 🔒       ││  Used by: Bench Mill    │
-│ Drawings   ││   Unlocks from: …      ││  What it does: …        │
+│            ││                        ││  What it does: …        │
 │            ││                        ││  [qty − 1 +]  [ BUY 25 ]│
-│            ││                        ││                         │
-│            ││                        ││                         │
 └────────────┘└────────────────────────┘└─────────────────────────┘
 ```
 - **Top bar:** Buy / Sell toggle (same categories in both), your Cells, a small < BACK. Nothing else up there (D1 playtest: drop duplicate buttons; filter removed 2026-11-07).
@@ -232,8 +228,49 @@ Apps: **Mail** and **Market**. **Mail** (Luke 2026-11-07: simpler, bigger type):
 - **Settings app (Terminal only — never recolours the HUD or world):** accent colour (orange / teal / blue / red), screen style (Clean or Retro green console, R31e), wallpaper, text size, CRT scanlines, notification sound, 12 / 24 h clock, arrange icons (X to move).
 - Icons are our own art (rifle silhouette, unrolled print, cash), drawn in the Phase 5 icon pass; stand-ins until then.
 
-## 8. Machine views
-3D close-ups with a thin HUD, never panels — [[AI & Game Workspace/Game Design/Bench Mill Spec]]. Stats and readouts follow the A+ type and plates.
+## 8. Machine views — 3D work first, machine-mounted terminal for controls
+**Direction locked by Luke, 2026-12-28.** The machine's existing built-in screen is the actual operator terminal. Do not replace it with a full-screen overlay or invent a separate floating setup menu. Both the Bench Mill and Lathe already have built-in screens in their models; tune those screens as needed so they read clearly and work as usable SurfaceGui terminals. Keep the player in the machine's 3D operating view, looking at the real model and workpiece.
+
+### Machine terminal: setup and active operation
+- **Setup is a compact job sheet on the built-in screen:** drawing / part preview and drawing number; stock selection; operation only when more than one is available; tool only when more than one is available; fixture / setup only when relevant; one clear START JOB action.
+- **Progressive disclosure:** hide any category that has only one valid choice or no meaningful decision. Don't make the player click through redundant steps. The drawing defines the part geometry; the operation defines how the machine makes it.
+- **During machining, keep the 3D workpiece dominant.** The built-in screen shows only the information useful to operate the current job: progress, current tool / operation when relevant, key measurements or depth when applicable, and warnings only when they matter. Avoid turning the screen into a dashboard of equally prominent stats.
+- Reveal information as it becomes relevant: e.g. don't show an overcut counter before an overcut exists; show depth controls / readouts only for multi-level work; don't repeat a DRO on the terminal if the physical machine DRO already shows the same values.
+- Use the existing physical SurfaceGui / screen parts as the display surface. Tune size, angle, contrast, font scale, layout, bezel and interaction target to make it legible at the operating camera distance and on controller, keyboard / mouse and touch. Do not add decorative microtext or fake readouts.
+- Results should be a compact finish/reveal state, not a second statistics dashboard. Let the part itself be the reward.
+
+### Machine progression: operations, tooling and fixtures
+Keep the existing Bench Mill and Lathe as the base machines and deepen their capabilities before introducing another mill tier. New machines should represent a genuinely different process or interaction, not merely a stronger version of the same machine.
+
+Keep three concepts separate:
+- **Drawing / template:** the geometry and requirements of the finished part.
+- **Operation:** the machining process available to produce it (e.g. profile, depth-level work, pocketing, facing, grooving).
+- **Tooling / fixtures:** the cutter, tool holder or workholding used to perform the operation.
+
+**Bench Mill progression (proposed order; build one capability at a time):**
+1. Starter: existing profile milling, one general-purpose cutter, one-level cut.
+2. First capability: controlled depth / multiple depth levels. Existing template `passes` data and depth controls provide a starting point; reveal depth controls only for drawings that need them. Add a drawing that makes the new capability meaningful.
+3. Next: roughing and finishing cutters. Roughing clears material quickly; finishing makes slower, cleaner passes and reaches tighter areas. Make tool choice meaningful, not a rarity/stat boost.
+4. Later: pocket operations and more involved internal features; then advanced workholding / multi-orientation fixtures if gameplay needs them.
+
+**Lathe progression (proposed order; build one capability at a time):**
+1. Starter: existing profile turning, including stepped / tapered profiles.
+2. First tooling unlock: a roughing / finishing tool pair, using the existing finish and chatter mechanics where possible.
+3. Next: quick-change tool holder to make tool changes a tangible setup improvement.
+4. Later: facing, grooving and more advanced profile work when there are drawings that need them.
+
+- Tool data stays data-driven in the existing tool tables; avoid hard-coding tool choices into machine controllers.
+- Tooling is separate from upgrade chips. Chips remain machine modifiers; cutters, holders and fixtures are physical process equipment.
+- Avoid durability chores and upgrades that only inflate numbers. Each unlock should change what the player can do, how they set up, or the trade-off they make.
+- Don't build every operation at once. Prove one useful new operation / tooling choice with a drawing and a clear UI before expanding the system.
+
+### Implementation order
+1. Inspect and tune the existing built-in screens on both models; establish legibility and interaction scale before designing new screen layouts.
+2. Mock up the compact setup sheet, active terminal and result state using the existing machine screen dimensions.
+3. Separate operation selection from drawing/template data without breaking the current picker flow.
+4. Implement one Mill progression capability (controlled depth) with a drawing that requires it.
+5. Implement the Lathe roughing / finishing tool pair and its setup choice.
+6. Playtest the complete flow on controller and mouse / keyboard; only then plan the next operation or machine.
 
 ## 9. Simple machines — E-Forge & Generator (reference picked 2026-11-04, not built)
 Luke picked this UI for the **E-Forge and Generator rework**; models get improved later (this is about prompts and panels). **Use it as the reference when reworking either machine.** Canvas: *E-Forge & Generator Concepts* (Claude Design). Exports in `References/Assets/UI/`:
