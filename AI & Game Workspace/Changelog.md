@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-28 `4ab88eb` A first receiver can now fail (the billet comes back to try again), and abandoning before any cut gives your metal back on the Mill and Lathe
 - 2026-12-28 `488afed` The machine screens open on what you're making (Receiver, Stock, Grip on the Mill; Barrels, Parts on the Lathe), and a first receiver now says it can't fail
 - 2026-12-28 `4d75cf9` The Mill and Lathe are now set up on their own screens: the camera moves up to a job sheet, which replaces the card picker
 - 2026-12-28 `a9fccb8` The Lathe's screen is as big on screen as the Mill's, and both have a clearer cutting layout: warnings take over the middle and a depth line has its own strip

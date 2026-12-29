@@ -21,7 +21,8 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 - [ ] Operate the Mill → the view glides up to its screen: three tiles, Receiver, Stock, Grip. The Lathe: Barrels, Parts.
 - [ ] Pick a tile → its job sheet: the part's shape, its name, what it uses, START JOB. BACK / B returns to the tiles.
 - [ ] Under Receiver, A / D, D-pad or the arrows flip drawings. A locked one is greyed and the button says why.
-- [ ] A first receiver: the top line says it can't fail. After finishing one, overcuts fail the next part (a test copy forgets this when you press Stop).
+- [ ] New save: overcut the first receiver past the limit → PART RUINED, "+1 Metal Billet - try again". After one good receiver, a ruined part gives a Scrapped Part.
+- [ ] Both machines: Abandon before cutting → your metal is back. Cut a little, Abandon → Scrapped Part.
 - [ ] Stock and Grip: W / S, D-pad up / down or tapping the material line swaps Polymer and Wood.
 - [ ] START JOB → the view glides back to the metal and you can cut. X / B / Backspace closes and gives your view and walking back.
 - [ ] Tap targets work: arrows, material line, START JOB, X. Check on a phone or the device emulator.
@@ -556,14 +557,14 @@ Setup: your normal save with a garage. Dev panel → the kit list, near the bott
 - [ ] Drop a block from a box over your Storage Crate → it's stored. Put a block down on the floor → it stays there.
 - [ ] The supply crate, Storage Crate and machine parts still grab, open and stow as before.
 
-## TUT3 — The first cut can't fail (2026-12-24) — 8 minutes
-Setup: a **new save** in the real place, supplies unpacked. Do the abandon test first: it only works before your first receiver.
-- [ ] Open the Mill → Rifle, Receiver and Metal Billet are already picked; **one press on START** begins (controller, keyboard, touch). Back still lets you choose something else.
-- [ ] Start, then pause menu → Abandon → "Job stopped", the billet is back in your backpack, no Scrapped Part.
-- [ ] Start, leave the game mid-cut, rejoin → the billet is back.
-- [ ] Cut badly on purpose, far off the line → it never says PART RUINED, and OVERCUTS shows a plain number. Finish early → you get a **Common** receiver with your mistakes on it.
-- [ ] Second receiver → normal rules again: too many overcuts ruin it, Abandon gives a Scrapped Part.
-- [ ] On another new save, cut carefully → the rarity is better than Common.
+## TUT3 — A failed first cut gets another billet (2026-12-24, changed 2026-12-28) — 8 minutes
+Setup: a **new save** in the real place, supplies unpacked. Do the failing tests first: the retry only works before your first receiver.
+- [ ] Open the Mill → the receiver's job sheet is already open; **one press on START JOB** begins (controller, keyboard, touch). BACK still lets you choose something else.
+- [ ] Cut badly on purpose, far off the line → PART RUINED, "+1 Metal Billet - try again", no Scrapped Part.
+- [ ] Hold Finish early → SCRAPPED, the billet is back.
+- [ ] Abandon before cutting, or leave the game mid-cut and rejoin → the billet is back.
+- [ ] Cut carefully → a receiver with its normal rarity.
+- [ ] Second receiver → ruined or finished early gives a Scrapped Part.
 
 ## TUT2 — Merv's subtitles + the free crate (2026-12-24) — 10 minutes
 Setup: a **new save** in the real place (not the valley copy). Merv's lines and the crate need a claimed garage.

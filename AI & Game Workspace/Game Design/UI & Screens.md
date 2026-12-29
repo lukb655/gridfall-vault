@@ -94,7 +94,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 ## 4b. Tutorial rework — teach through play (Luke 2026-12-24)
 **Locked by Luke (2026-12-24)**
 - Less invasive and annoying, more fun and rewarding. Focus on interaction, not instructions. Teach through gameplay.
-- **The first cut can't fail.**
+- **A failed first cut gets another billet** (changed 2026-12-28).
 - **No shooting before gun 1.** You build it, shoot it, **sell it, then build another from scratch**.
 - **Merv talks much less, in small subtitles you can ignore.** He should still feel helpful.
 - **Merv is the one who connects you to the factions** ([[AI & Game Workspace/Game Design/Progression & Campaign]] § 5b).
@@ -110,7 +110,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 **How it works (Claude's design from Luke's answers; numbers TBD)**
 1. **Merv = subtitles.** One short line (8 words at most) low on the screen that fades by itself: no box, no button, never pauses or blocks anything. Only at the start of a step, when you're stuck, and when you did something good. The goal stays on the small HUD card. He helps by **doing**: flies ahead, lights the thing up, waits for you.
 2. **The world points the way:** Merv flies ahead, the next machine's lamp comes on, the crate rattles. Orange outline only when needed.
-3. **The first cut can't fail.** The Mill opens with the receiver drawing and metal already picked: just cut. The first receiver of a save is never scrapped, not by overcuts and not by finishing early. Mistakes still show on the part and in its rarity, so a good cut still feels good. Everything after it follows the normal rules.
+3. **A failed first cut can be retried** (changed 2026-12-28; before that it couldn't fail). The Mill opens with the receiver drawing and metal already picked: just cut. The first receiver of a save fails like any other, but the billet comes back instead of a Scrapped Part, so the player can try again. Everything after it follows the normal rules.
 4. **Numbers appear when they matter.** Start with only PROGRESS. SURFACE shows up the first time you rush, OVERCUTS the first time you touch the part, each with one short line. The Lathe adds only what is new (spin first).
 5. **Help only when stuck.** No useful action for about 10 s: outline the next thing. About 10 s more: one line of text. Each hint once per task.
 6. **A reward every step:** sparks, a stamp on the part, a few CELL$, Merv being impressed. Biggest one for the finished rifle.
@@ -127,7 +127,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 > [!important] Will change (Luke 2026-12-27, later the same day)
 > Metal is gathered from wrecks now, not bought, and the CNC is parked (Luke 2026-12-28). The new first hour is a *proposal* in [[AI & Game Workspace/Game Design/Core Loop]] §0. Where the raid and the faction pick go is decided after TY29. Built as TUT8, near the end.
 
-**This replaces the order in § 4b** (step 7's ending and the truck coming with the faction). How it teaches (subtitles, first cut can't fail, help only when stuck) stays.
+**This replaces the order in § 4b** (step 7's ending and the truck coming with the faction). How it teaches (subtitles, a free retry on the first cut, help only when stuck) stays.
 
 **Locked by Luke**
 1. **Pick your slot** and start at your base. *(Choosing the garage from the air, § 2b, stays as built.)*

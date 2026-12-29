@@ -127,7 +127,7 @@ Same camera rules (limited, R3 reset). The difference: on the bench the **right 
 |---|---|
 | Overcuts reach the drawing's limit (**Mk1: 10**) | **Ruined immediately**: spindle stops, the part cracks/dulls red, "PART RUINED". Warning at 7 (amber pips + beep). |
 | Finish pressed with **< 90 %** of the cut zone cleared | Scrapped. The Finish prompt warns first: "Part incomplete — finishing now scraps it." |
-| Abandon (pause menu) | Scrapped. |
+| Abandon (pause menu) | Nothing cut yet: the metal comes back. Once any is off: Scrapped. |
 | Player leaves the game mid-cut | Scrapped (granted before the save on leave). Stops "rage-quit to re-roll". |
 
 Scrapped = the billet is gone, **+1 Scrapped Part** (id `ScrappedPart`, Material, Common, stacks 3 in the main backpack slots, sells for a little; the Recycler later turns it back into Scrap Metal). One shared item for every failed part (locked).
