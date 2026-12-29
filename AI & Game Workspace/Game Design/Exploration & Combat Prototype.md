@@ -293,7 +293,7 @@ When Luke approves the slice outcome:
 - **The door comes back** when the camp fills again, never with someone near. The bars and the door give no metal.
 - **Leaving the game on the way home** puts the drawing back at the camp too. Only "it hangs at home" is saved.
 - **The home raid's thief can't take it.** It is not a backpack item.
-- **The new receiver** is drawing **T-10**, cut from one Metal Billet on the Mill, with a free edge you shape yourself like T-05. It is still the same receiver item, so jobs, prices, edges and the Bench keep working.
+- **The new receiver** is drawing **T-10**, cut from one Metal Billet on the Mill, with a free edge you shape yourself like T-05. It is still the same receiver item, so jobs, prices, edges and the Bench keep working. It has its own card on the Mill, next to Receiver, and a second window cut out so you can recognise it. *(Built 2026-12-28, EX1.)*
 - **First numbers, TBD:** sights up in 25 % less time, 25 % more kick. They change the aiming time and the kick themselves, not the 0-100 stats, because those stop at 100 and a great rifle would gain nothing.
 - **Why it needs its own bonus:** today the lightest possible receiver moves two stats by only about 3 points out of 100. Nobody feels that.
 
@@ -311,11 +311,11 @@ Sneaking past raiders · new enemies · a second drawing · a tunnel · finished
 *Why this order:* the reward comes first. If the light rifle isn't fun to shoot, no trip can save it, and we find out after one session.
 
 ### For whoever builds it (checked in the code 2026-12-28)
-- **Lock:** the truck's drive shaft is the example, `VehicleRules.drawingLock` + `ownsPrint`, read twice in `BenchMillRules`. Contract locks (`unlockedBy`) are the wrong tool.
-- **Drawing:** add T-10 to `Templates` and to `WeaponClasses` (Rifle > Receiver). A cut part already saves which drawing made it (`shape.drawing`), so the bonus can read that. Same item id `Mk1Receiver`: no new item.
+- **Lock (built in EX1):** a drawing with `found = true` is locked until `data.drawings[key]` is true. Give it with `DrawingRules.grant` (server). EX3 calls that when the drawing is pinned up.
+- **Drawing (built in EX1):** T-10 is `Mk1ReceiverLight`, with its own part card in `WeaponClasses`. The Mill's picker shows one drawing per material, so a second drawing under Receiver would hide T-05. Do the same for the next found drawing. No notches in the top rail: the big scope needs it flat.
 - **Same joints:** barrel, grip, stock and magazine must sit where they do on T-01 (`PartFit`, `PartModel`).
 - **Bonus:** on aim time and recoil in `WeaponRules.profile`, not in `effectiveStats`, which clamps at 100.
-- **Save:** one new field for drawings you own; old saves fill it in by themselves.
+- **Save (built in EX1):** `drawings`, per save slot.
 - **Door:** `WreckRules.cut` never leaves a piece shorter than 1.3 studs, so make each bar at least 3 long, across the gap between the frame and the door.
 - **Ground:** only the camp's own 90 x 90 studs are sure to be level. Measure the shop's spot first and let its walls reach into the ground. Keep the ways in, the crate and the raiders' spots free.
 - **Going down:** put the drawing back when the player goes down, not when the new body appears at home.

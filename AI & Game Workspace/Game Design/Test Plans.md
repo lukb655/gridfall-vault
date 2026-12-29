@@ -16,6 +16,18 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## The light receiver (EX1, 2026-12-28) — 5 minutes
+Dev panel in Studio. Numbers are first guesses: say if the difference is too small or too big.
+Setup: Studio → Script Sync connected (Shared too) → Play → Dev panel > Guns.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev panel > Guns: take "Mk1 Rifle, Common" and "Mk1 Rifle, Common, light receiver", then "+100 Rifle Rounds". Aim and shoot both → the light one brings its sights up sooner and kicks more.
+- [ ] The same with the two Legendary rifles → you still feel the difference.
+- [ ] Look at the light rifle's card in the backpack → it says LIGHT RECEIVER; the normal one doesn't.
+- [ ] "Lose the Light Receiver drawing", open the Mill, Rifle → the "Light receiver" card is grey and says "Find its lost drawing".
+- [ ] "Own the Light Receiver drawing (T-10)", open the Mill again → the card opens, and "Receiver" still cuts your normal custom one.
+- [ ] Cut a light receiver with a Metal Billet → it has a second window. Can you tell it from a normal one on the finished rifle?
+- [ ] Leave and join again → you still own the drawing.
+
 ## The truck carries things (TY4, second try, 2026-12-28) — 10 minutes
 *Luke tried the first version on 2026-12-28: no snapping, no limits, and pieces hung in the air when he drove off.*
 Setup: Studio → Script Sync connected (Shared too) → Play → Dev panel > Go to.

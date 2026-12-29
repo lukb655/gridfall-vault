@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-28 `7a2ac6f` A light receiver drawing: aims faster, kicks harder, and the Mill keeps it locked until you own it
 - 2026-12-28 `52cd790` One CNC, one job: put in a receiver, barrel, stock or grip you cut, press Cut, and it makes marked copies that pay half and that jobs refuse
 - 2026-12-28 `b97ad00` Copies, the rules: put in a receiver you cut and some metal and the machine makes half-price copies into crates
 - 2026-12-28 `b3cfc57` The truck bed is a real bed: throw things in and drive off, they stay where they land and nothing floats. No limit on what lies around, a bench for three in front and a seat on each wheel well

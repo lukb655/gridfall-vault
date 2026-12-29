@@ -31,7 +31,7 @@ Goal: one trip that gives you something new to **make**: find a lost drawing in 
 
 **Passes if** Luke goes to the Mill by himself when he gets home, and wants another drawing. If not, fix this before anything bigger.
 
-- [ ] **EX1** R+C — **the light receiver:** a new drawing (T-10) that aims faster and kicks more, locked on the Mill until you own it, saved, with a Dev panel button to unlock it so Luke can compare two rifles. *Needs: nothing.*
+- [x] **EX1** R+C *done 2026-12-28 (offline-tested, 918 tests; not seen in Studio yet; checklist in Test Plans).* — **the light receiver:** a new drawing (T-10) that aims faster and kicks more, locked on the Mill until you own it, saved, with a Dev panel button to unlock it so Luke can compare two rifles. *Needs: nothing.*
 - [ ] **EX2** V — **the old machine shop at camp 3,** in plain blocks: a welded door with two bars you cut with the torch, a dead mill, the drawing on the wall. You carry it; go down and it is back at the camp. *Needs: EX1.*
 - [ ] **EX3** V — **bringing it home:** pin the drawing up by your Mill, the receiver opens and is marked NEW; Merv tells you about the shop and it is on the map. *Needs: EX2.*
 - [ ] **Luke:** do the whole trip from a normal save. Did you go to the Mill by yourself when you got home? Would you go out for another drawing?
