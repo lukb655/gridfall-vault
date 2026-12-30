@@ -1,7 +1,7 @@
 ---
 title: Roadmap
 date: 2026-11-11
-updated: 2026-12-27
+updated: 2026-12-30
 tags: [plan, roadmap]
 aliases: [Long-Term Roadmap, Task order]
 ---
@@ -54,6 +54,14 @@ The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
 **On hold until Step 1 is played (Luke 2026-12-28).** Anything that needs TY6, TY7, TY8, TY11 or TY31 waits for Luke's answer on the CNC (*Parked by Luke*, below); that is most of Step 5.
 
 Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke asked for "a good order to be built" with everything before launch.
+
+### Step 1b — Make shooting feel good (Luke 2026-12-30)
+Goal: every shot gets an answer from the target and the view. **Passes if** Luke wants to shoot a camp again just because it feels good. From Luke's three TikTok clips (two of the Roblox game Breakout, one of Apocalypse Rising 2): copy what makes them feel good, not their art. It also serves Step 1's trip, so it comes before new places. *The order is Claude's proposal.*
+- **FT7** V — **hits you can feel:** damage numbers, a raider flinches, a cloth and dust puff (no gore), falls the way your shot pushed, bullet holes that stay a while. *Needs: nothing.*
+- **FT8** V — **a scope with depth:** you see the room around it; the scope body lags and kicks while the dot stays where the shot goes. *Needs: nothing.*
+- **FT9** V+P — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.*
+- **FT10** V+P — **a punchier shot:** muzzle smoke, a longer flash, bigger casings, an echo after the bang. *Needs: Luke uploads the echo sound.*
+- **FT11** M+V — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. *Needs: FT7-FT10 liked.*
 
 ### Step 2 — Metals and places
 Goal: a reason to go further out. **Passes if** Luke plans a trip for one certain metal.
@@ -242,7 +250,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > - Terminal pin (R14a follow-ups): use the tutorial step's needs too, and show the NEEDED card even when the item sits in Upgrades; card BUY should grey out when you can't afford it (server already refuses).
 > - **Crouch pose** (Luke 2026-12-16; "save for later"): crouching **lowers the character model** (pose / hip height) instead of only dropping the camera. (Crouch on **B** is done.)
 > - Build's phone buttons restyle (still Roblox's default buttons).
-> - **Realistic gunplay art** (Luke 2026-11-16; rules locked in the WF session and built plain in F5b–F5e) — working Mk1 part models with pivots and first-person arms (Blender), animations for draw / fire / staged reload / jam clear / inspect, casings, muzzle flash, impact dust and marks, the weapon / attachment menu, sounds with L5. See [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § W5.
+> - **Realistic gunplay art** (Luke 2026-11-16; rules locked in the WF session and built plain in F5b–F5e) — working Mk1 part models with pivots and first-person arms (Blender), animations for draw / fire / staged reload / jam clear / inspect, the weapon / attachment menu (casings, flash, impact marks and reload hands moved to Step 1b, FT7-FT11), sounds with L5. See [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § W5.
 > - **Mill screen reference session** (Luke 2026-12-19): the mill UI still doesn't look how he wants. Before any more mill restyling, sit with Luke and collect reference images / examples of the look he wants, write them into `UI & Screens.md`, then restyle from those. Also asked for (2026-12-19): **shinier buttons** (gloss / gradient look, not flat), and **icons on the picker cards** (Format / Part / Material show text only).
 > - Printer UI (slicer panel) and the printer / print models look bad (Luke 2026-11-12) — restyle with D6f / the L chunks; works, so it waits.
 ## Reference
