@@ -16,13 +16,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Scope with depth (FT8, 2026-12-30) — 10 minutes
-Setup: a save past the tutorial with the 2x and 4x Scopes (Dev panel, +1 each) and a plain wall in reach. The last check uses Studio's phone emulator and a gamepad.
+## Scope you look through (FT8, 2026-12-30) — 10 minutes
+Setup: a save past the tutorial with the 2x and 4x Scopes (Dev panel, +1 each) and a plain wall in reach. Also both rifles on the Assembly Bench. The last check uses a wide screen, a phone emulator, a gamepad, and your back to a wall.
 - [ ] Output has **no errors** on Play.
-- [ ] Aim 2x then 4x → room visible round the scope, dimmed not black, clean round edge, no square or gaps in the dim.
-- [ ] Turn while aimed → scope body trails, cross lines still reach its edge, dot stays centred.
-- [ ] Fire a burst at a wall → body jumps and settles, shots land on the dot.
-- [ ] Phone emulator and gamepad → scope large enough, touch buttons still work.
+- [ ] Fit 2x then 4x and aim → gun stays, thin eyepiece ring, clear glass with no receiver, barrel or mount in it.
+- [ ] Turn and fire a burst → gun and scope shift slightly, reticle stays inside the glass, shots land on it.
+- [ ] Both rifles on the bench and in hand → clean hollow scopes (no chunky or jagged tube), rail and mount sit right, sliding the optic works.
+- [ ] Wide screen, phone, gamepad, backed against a wall → scope stays in view, nothing cuts through your view.
 
 ## Hit reactions (FT7, 2026-12-30) — 10 minutes
 Setup: a save past the tutorial with gun 1 and rounds; a raider camp in reach, with a plain wall and a door nearby. The last check uses Studio's phone emulator.

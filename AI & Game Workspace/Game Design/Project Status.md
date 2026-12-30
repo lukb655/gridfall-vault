@@ -50,7 +50,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Playtest fixes, bench and guides (PF1)** — A picks parts during the tutorial; guides only play in the tutorial or when asked for | **Done** | 2026-12-23: Luke's playtest passed |
 | **Shooting feel (PF3)** — falling shells, a red dot that rides on the gun, own 2x view, quiet Suppressor shot | **Done** | 2026-12-23: Luke's playtest passed |
 | **Hit reactions (FT7)** — damage numbers (white on body, orange on head, red on the last hit), raider flinch and cloth / dust puff (no gore), falls away from the shot, bullet holes that fade after about 20 s and vanish with a door | **Offline-tested** | 2026-12-30: checklist in Test Plans. Not seen in Studio yet. |
-| **Scope with depth (FT8)** — 2x / 4x show a round scope body with the dimmed room around it; the body lags and kicks, the dot stays put | **Offline-tested** | 2026-12-30: checklist in Test Plans. Not seen in Studio. |
+| **Scope you look through (FT8)** — the real 3D scope comes to your eye and lags and kicks with the gun; the dot stays where the shot goes | **Offline-tested** | 2026-12-30: checklist in Test Plans. Not seen in Studio. |
 | **Station bubble icons (PF7)** — all in the crate icon's style | **Done** | 2026-12-23: Luke's playtest passed |
 | **Two optics (PF4)** — HoloSight beside the Red Dot; old Red Dots removed once | **Done** | 2026-12-23: Luke's playtest passed |
 | **Cut up a wreck (TY3)** — a rail car you cut anywhere, pieces fall, short ones become metal | **Played by Luke, fun** | 2026-12-27: works and is fun; too much metal and clicks got lost. Since then: one press cuts, the rail car needs a bigger torch. Not seen again yet |
