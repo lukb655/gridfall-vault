@@ -60,7 +60,7 @@ Goal: every shot gets an answer from the target and the view. **Passes if** Luke
 - **FT7** V — **hits you can feel:** damage numbers, a raider flinches, a cloth and dust puff (no gore), falls the way your shot pushed, bullet holes that stay a while. *Needs: nothing.*
 - **FT8** V — **a scope with depth:** you see the room around it; the scope body lags and kicks while the dot stays where the shot goes. *Needs: nothing.*
 - **FT9** V+P — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.*
-- **FT10** V+P — **a punchier shot:** muzzle smoke, a longer flash, bigger casings, an echo after the bang. *Needs: Luke uploads the echo sound.*
+- **FT10** V+P — **a punchier shot:** muzzle smoke, a longer flash, bigger casings. The sound half (new metal crack + echo) is built (2026-12-30). *Needs: nothing.*
 - **FT11** M+V — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. *Needs: FT7-FT10 liked.*
 
 ### Step 2 — Metals and places
