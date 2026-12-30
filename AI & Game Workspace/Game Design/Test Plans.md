@@ -16,14 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## Depth you can see and use (MS7, 2026-12-29) — 12 minutes
-Setup: a save past the tutorial's first job with the Depth Stop bought (Black Market > Materials) and a Mill; T-05 and T-01 drawings available. Fit the stop on one Mill for the first checks; a second Mill with no stop for the last one.
+## Slot cutter (MS8, 2026-12-29) — 10 minutes
+Setup: a save past the tutorial's first job with the Depth Stop (now the Slot Cutter) bought (Black Market > Materials) and a Mill; T-05 drawing available. Fit the cutter on one Mill for the first checks; a second Mill with no cutter for the last one.
 - [ ] Output has **no errors** on Play.
-- [ ] Depth Stop fitted, T-05 job: switch 1/3, 2/3, FULL mid-cut by pad (LB/RB), keys (1/2/3), click and touch → the body sinks to each depth; going deeper deepens the spot; pressing the depth strip never cuts.
-- [ ] Finish T-05 → reveal shows WEIGHT and RELIABILITY; the part and the assembled gun show both shave depths.
-- [ ] Finish a shaved T-01 → backpack part and gun show both depths (note: it now looks like its cut outline, not the plain block an unshaved one keeps).
-- [ ] Backpack stat card → reliability shown beside weight.
-- [ ] No stop fitted: 1-3 at the Mill still work the hotbar. With stop: press on the depth strip, drag off and release, then click the billet → it cuts.
+- [ ] T-05 with cutter fitted, SLOT ON (LB/RB, key 1, click or tap), plunge and drag flat, then upright → straight round-ended slot, drift and rim ignored.
+- [ ] Box off a small patch of body → it falls out.
+- [ ] Finish and pick an edge look → slots open from both sides, WEIGHT drops.
+- [ ] Assemble the rifle → slots on the gun, attachments flush.
+- [ ] An already-shaved part still shows in the backpack and on the gun.
+- [ ] Other receivers cut as before.
 
 ## The Depth Stop (MS4, 2026-12-29) — 8 minutes
 Setup: a save past the tutorial's first job, with 250 CELL$ or more (Dev panel gives Cells), and a Mill. Two Mills in the garage for the second-Mill check.

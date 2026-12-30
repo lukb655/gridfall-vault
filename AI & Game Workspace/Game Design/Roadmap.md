@@ -48,6 +48,7 @@ The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
 - [x] **MS5** S *done 2026-12-29.* — **depth and freeform cutting, designed:** [[AI & Game Workspace/Game Design/Bench Mill Spec]] §8. *Needs: nothing.*
 - [x] **MS6** R+C *done 2026-12-29 (Offline-tested 2026-12-29).* — **depth rules:** the FULL / 1/3 / 2/3 setting, working parts marked on each receiver drawing, shaving, metal left giving weight and reliability, the time lock, saved shapes with two depths, tests. [[AI & Game Workspace/Game Design/Bench Mill Spec]] §8. *Needs: MS5.*
 - [x] **MS7** V *done 2026-12-29 (Offline-tested 2026-12-29; 954 tests; not seen in Studio).* — **depth you can see and use:** the depth control on all three inputs, shaved cuts shown while milling, in the reveal and on the gun, weight and reliability read out. *Needs: MS6.*
+- [x] **MS8** V *done 2026-12-29 (Offline-tested 2026-12-29; 959 tests; not seen in Studio).* — **slot cutter, replaces depth shaving (Luke's pick after playing MS7):** the Depth Stop is shown as the Slot Cutter on T-05 receivers; SLOT on/off mid-cut; 3-cell round-ended slots through the body, rim and working parts kept; weight and reliability from the slots cut. Width and rim are placeholders. [[AI & Game Workspace/Game Design/Bench Mill Spec]] §8. *Needs: MS7.*
 
 ## Up next
 **On hold until Step 1 is played (Luke 2026-12-28).** Anything that needs TY6, TY7, TY8, TY11 or TY31 waits for Luke's answer on the CNC (*Parked by Luke*, below); that is most of Step 5.

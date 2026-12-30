@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-29 `d33770e` Swap depth shaving for a Slot Cutter that cuts through-slots in the Custom Receiver
 - 2026-12-29 `03ec85a` Set the Mill's depth while cutting, see the shaving on the billet and the gun, and read weight and reliability
 - 2026-12-29 `9483bb5` Depth Stop rules: shave receivers 1/3 or 2/3 deep, with metal left setting weight and reliability
 - 2026-12-29 `e428982` Sell the Depth Stop at the supply shop, mount it on the Mill, and show the pocket recess on the finished part
