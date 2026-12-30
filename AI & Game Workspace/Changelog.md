@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-29 `9483bb5` Depth Stop rules: shave receivers 1/3 or 2/3 deep, with metal left setting weight and reliability
 - 2026-12-29 `e428982` Sell the Depth Stop at the supply shop, mount it on the Mill, and show the pocket recess on the finished part
 - 2026-12-29 `2cadd2b` Buy a Depth Stop at the Mill and cut an optional pocket in receivers for a lighter gun
 - 2026-12-29 `bad7e11` Hang the lost drawing anywhere on your garage walls, move it or take it down, and no more seeing into the old shop before its door falls
