@@ -22,7 +22,10 @@ Setup: normal save, no Dev panel: tutorial done, a gun, a garage. To retest, the
 - [ ] Tutorial done, a gun, a garage → Merv mentions the shop; the map shows "Old machine shop"; clicking it sets a waypoint.
 - [ ] Before pinning, open the Mill → Light receiver is locked ("Find its lost drawing").
 - [ ] Drive there, cut in, take the drawing, drive home → the card still shows.
-- [ ] Look at the orange sheet on the wall by your Mill, press E / X → the blue drawing hangs there; the card and map marker are gone.
+- [ ] In your garage, look at a bare wall → a see-through drawing follows where you look; E / X / tap pins it there; the card and map marker are gone. It doesn't show on the floor, the roof, the garage door or behind a machine.
+- [ ] Press E / X / tap on the hung drawing (Take it down) → it is in your hand; pin it somewhere else.
+- [ ] Take it down, press H / D-pad down / touch DRAWING → it is put away; the Mill still offers the Light receiver. Press again → it is back in your hand.
+- [ ] Try each garage wall, high and low → note any bare wall where the see-through drawing won't show.
 - [ ] Open the Mill → Receiver tile is marked NEW; choosing it opens Light receiver, also marked NEW.
 - [ ] Start a Light receiver → the mark is gone next time.
 - [ ] Save and rejoin → drawing still on your wall, still unlocked, gone from the shop for you. (A test copy that saves nothing cannot check this.)
@@ -32,6 +35,7 @@ Setup: normal save, no Dev panel: tutorial done, a gun, a garage. To retest, the
 Setup: Dev panel "Go: camp 3" is fine.
 - [ ] Output has **no errors** on Play.
 - [ ] Walk to the shed west of the north way in → closed rusty door, two steel bars, no way in.
+- [ ] Look closely down both sides, the top and the bottom of the shed door → you can't see inside until it falls.
 - [ ] Put the rifle away, point at the door, then a frame post → "Cut the bars", then "Too thick for this torch".
 - [ ] Cut one bar → "Steel bar" tag, no metal, the door stays.
 - [ ] Cut the other → the door tips inward with dust; you can walk over it.

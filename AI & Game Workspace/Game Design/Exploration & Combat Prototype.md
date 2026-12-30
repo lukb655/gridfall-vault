@@ -273,7 +273,7 @@ When Luke approves the slice outcome:
 1. **The find is the drawing of a light receiver.** Faster to aim, shoots and moves a little faster, more kick.
 2. **It hides in an old machine shop** joined to a raider camp: a dead mill inside, the drawing pinned up beside it.
 3. **The door is welded shut and you cut in with your torch,** during the fight or after it.
-4. **The drawing is yours once you bring it home** and pin it up by your Mill. Go down on the way and it is back at the camp; you lose nothing else.
+4. **The drawing is yours once you bring it home** and pin it anywhere on your garage walls; after that you can move it or take it down and keep the receiver (Luke 2026-12-29). Go down on the way and it is back at the camp; you lose nothing else.
 5. **The CNC is parked,** and he isn't sure it comes back.
 
 ### How it plays
@@ -283,7 +283,7 @@ When Luke approves the slice outcome:
 4. Two steel bars hold the door. Cut both and it falls.
 5. Inside: a dead mill, dust, and the drawing on the wall. Take it.
 6. **A small drawing icon on your screen says you are carrying it.** Drive home.
-7. Pin it up by your Mill. The new receiver opens on the Mill's list, marked NEW.
+7. Pin it anywhere on your garage walls. The new receiver opens on the Mill's list, marked NEW.
 8. You cut it, build it into a rifle, and it aims faster and kicks more.
 
 ### Details (all *proposal*, Claude)
@@ -308,7 +308,7 @@ Sneaking past raiders · new enemies · a second drawing · a tunnel · finished
 | **EX3** V | Home: pinning it up, the NEW mark, Merv's line, the map marker | The whole trip works from a normal save without the Dev panel |
 | **Luke** | Plays it | The questions below |
 
-EX2 and EX3 built 2026-12-29, not seen in Studio; the drawing is pinned to the garage wall nearest the Mill, and a door cut without beating the camp returns after 10 minutes with nobody near.
+EX2 and EX3 built 2026-12-29, Luke played them the same day: the fixed spot hid behind the Mill, so the drawing now hangs wherever you look (not seen in Studio yet); a door cut without beating the camp returns after 10 minutes with nobody near.
 
 *Why this order:* the reward comes first. If the light rifle isn't fun to shoot, no trip can save it, and we find out after one session.
 
