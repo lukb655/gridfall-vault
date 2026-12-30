@@ -17,13 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 ---
 
 ## The Depth Stop (MS4, 2026-12-29) — 8 minutes
-Setup: a save past the tutorial's first job, with 250 CELL$ or more (Dev panel gives Cells), and a Mill. The tool tag is hidden on the tutorial's first job.
+Setup: a save past the tutorial's first job, with 250 CELL$ or more (Dev panel gives Cells), and a Mill. Two Mills in the garage for the second-Mill check.
 - [ ] Output has **no errors** on Play.
-- [ ] Receiver job sheet, press the Depth Stop buy tag twice → CELL$ drops 250, tag shows fitted (controller Y, keyboard G, or tap; tag is hidden on the tutorial's first job)
-- [ ] Start a T-01 (also try T-05 and the Light receiver) → dashed outline; cut inside it → shallow recess, no overcut; finish says "pocket cut: lighter"; stat card shows lower weight
-- [ ] Finish another and ignore the pocket → same score and pay as before, no weight change
-- [ ] Rejoin, take the tool off → still owned, no outline
-- [ ] Check the tag layout and that the dashes are visible
+- [ ] Terminal > Black Market > Materials → buy the Depth Stop once, shows OWNED, CELL$ drops (earlier owners already OWNED)
+- [ ] At the Mill press F / controller Y / tap at the cradle → the orange-collared rod appears, Y doesn't open the backpack; again takes it off
+- [ ] Fitted, cut a Light or T-05 receiver pocket → recess shows in the reveal and on the gun; T-01 too in the reveal
+- [ ] With a second Mill: no Fit offered while the first holds the stop; no prompt mid-job
+- [ ] Ignore the pocket → same score and pay as before
+- [ ] Walk up to the cradle: is its position and height right?
 
 ## Bringing it home (EX3, 2026-12-29) — 10 minutes
 Setup: normal save, no Dev panel: tutorial done, a gun, a garage. To retest, the Dev button "Lose the Light Receiver drawing" resets it; Merv will not repeat his line.
