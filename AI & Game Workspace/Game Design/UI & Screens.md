@@ -276,7 +276,7 @@ Keep three concepts separate:
 3. Separate operation selection from drawing/template data without breaking the job sheet.
    - *Built 2026-12-28 (MS3): `Data/Operations` + `OperationRules`; the drawing no longer carries the cutter's width. Each job has one operation today, so the job sheet shows none and the player picks nothing. The choice gets its screen line with the first job that can be made two ways.*
 4. Implement one Mill progression capability (controlled depth) with a drawing that requires it.
-   - *Designed 2026-12-29, built 2026-12-29 (MS4, offline-tested):* depth is a bought tool (the Depth Stop), not a drawing that requires it. One tool slot; a small tag on the job sheet; a dashed pocket outline on the receiver's metal, optional to cut, for a lighter gun. No second screen.
+   - *Designed 2026-12-29, built 2026-12-29 (MS4, offline-tested):* depth is a bought tool (the Depth Stop), not a drawing that requires it. One tool slot; a small tag on the job sheet; a dashed pocket outline on the receiver's metal, optional to cut, for a lighter gun. No second screen. *After playing MS4 (Luke):* the preset pocket is to be replaced by a picked depth cut anywhere on the part (MS5 design, MS6 build); the stop is bought at the supply shop (Kessler Supply; a Black Market stand-in until it exists) and mounted on the Mill.
 5. Implement the Lathe roughing / finishing tool pair and its setup choice.
 6. Playtest the complete flow on controller and mouse / keyboard; only then plan the next operation or machine.
 
