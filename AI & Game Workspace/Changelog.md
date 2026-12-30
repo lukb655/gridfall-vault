@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `1697e6e` Make the 2x and 4x scopes see-through, with a body that lags and kicks
 - 2026-12-30 `1025e15` Show damage numbers, raider flinch and puff, directional falls and bullet holes
 - 2026-12-30 `fb300ac` Give the unsuppressed rifle shot a new metal crack and echo
 - 2026-12-29 `d33770e` Swap depth shaving for a Slot Cutter that cuts through-slots in the Custom Receiver

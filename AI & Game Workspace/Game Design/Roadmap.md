@@ -58,7 +58,7 @@ Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke a
 ### Step 1b — Make shooting feel good (Luke 2026-12-30)
 Goal: every shot gets an answer from the target and the view. **Passes if** Luke wants to shoot a camp again just because it feels good. From Luke's three TikTok clips (two of the Roblox game Breakout, one of Apocalypse Rising 2): copy what makes them feel good, not their art. It also serves Step 1's trip, so it comes before new places. *The order is Claude's proposal.*
 - [x] **FT7** V *done 2026-12-30.* — **hits you can feel:** damage numbers, a raider flinches, a cloth and dust puff (no gore), falls the way your shot pushed, bullet holes that stay a while. *Needs: nothing.* *Offline-tested 2026-12-30.*
-- **FT8** V — **a scope with depth:** you see the room around it; the scope body lags and kicks while the dot stays where the shot goes. *Needs: nothing.*
+- [x] **FT8** V *done 2026-12-30.* — **a scope with depth:** you see the room around it; the scope body lags and kicks while the dot stays where the shot goes. *Needs: nothing.* *Offline-tested 2026-12-30.*
 - **FT9** V+P — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.*
 - **FT10** V+P — **a punchier shot:** muzzle smoke, a longer flash, bigger casings. The sound half (new metal crack + echo) is built (2026-12-30). *Needs: nothing.*
 - **FT11** M+V — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. *Needs: FT7-FT10 liked.*
