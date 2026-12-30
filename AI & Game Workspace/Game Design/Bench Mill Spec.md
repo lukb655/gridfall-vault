@@ -325,3 +325,42 @@ Keep the Bench Mill as the player's base mill and deepen it before considering a
 3. Later: roughing and finishing cutters, with a clear speed-versus-finish trade-off; then pocket work and more involved fixtures if new drawings need them.
 
 Operations belong to the process; the drawing describes the resulting geometry; cutters and fixtures are separate physical tooling choices. Upgrade chips remain modifiers and should not be conflated with cutters. Each unlock must change the player's process or choices, not merely add a percentage bonus. See [[AI & Game Workspace/Game Design/UI & Screens]] §8 for the shared Mill / Lathe plan and implementation order.
+
+## 8. Depth cutting and metal left (MS5, designed 2026-12-29, not built)
+Luke approved the shape of this on 2026-12-29 ("Yes, design that"). The numbers are Claude's placeholders, tuned after playing. It replaces MS4's one preset pocket.
+
+### The stop
+- Bought once, mounted in its cradle on the Mill (built).
+- With it fitted, a receiver job has a **depth setting: FULL, 1/3 or 2/3.** FULL is the default and cuts exactly as without the tool.
+- Changed at the Mill while cutting, as often as you like. No second screen. Gamepad, keyboard/mouse and touch each get a control, picked at build.
+- The cutter never goes deeper than the setting. Cutting again at a deeper setting deepens the spot.
+
+### The three areas of a drawing
+| Area | FULL | 1/3 or 2/3 |
+|---|---|---|
+| **Working parts** (bore, screw holes, rail: a small set marked on each drawing) | overcut | overcut |
+| **Body** (the rest of the solid part) | overcut | **shaved: your design** |
+| **Band** (the optional edge, as today) | cut away | shaved |
+| **Waste** | cleared | lowered, but not cleared until cut at FULL |
+
+So the body can never be cut right through, a slip at FULL is still an overcut, and the outline still has to be cleared (no blob guns).
+
+### Rarity: how cleanly you cut
+Unchanged: waste cleared, overcuts, clean cutting, time. Shaving never adds or removes points. **The time score locks once all the waste is cleared**, so designing afterwards costs nothing.
+
+### Metal left: weight and reliability
+- **Band left** = share of band metal still there, 0 to 100 (a cell shaved 1/3 counts 2/3).
+- **Body shaved** = share of the body's volume removed, 0 to 1.
+- **Metal** = band left - 40 x body shaved, held between 0 and 100.
+- **Weight** = metal + the blank's shift (polymer -15, hardwood +15), held between 0 and 100. LIGHT / MEDIUM / HEAVY as today.
+- **Reliability** = (metal - 50) / 5, rounded: from -10 to +10, added to the receiver's own reliability. A part with no metal figure (bought, or made before this) gets 0.
+
+Without the stop, weight works as it does today. New: a receiver with its band left on is also a bit more reliable, and one with it cut off a bit less.
+
+### The reveal
+Rarity, **WEIGHT n (LIGHT / MEDIUM / HEAVY)**, **RELIABILITY +/- n**, overcuts x / limit. The part and the finished gun show both shave depths.
+
+### For the build
+- Each receiver drawing needs its working parts marked. MS4's `pocket` field and 250 CELL$ price stay or go: the price stays, the field goes.
+- Shapes saved by MS4 (`low`) must still load and draw.
+- Receivers only for now. Stocks and grips come later if this is fun.
