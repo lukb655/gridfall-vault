@@ -326,7 +326,7 @@ Keep the Bench Mill as the player's base mill and deepen it before considering a
 
 Operations belong to the process; the drawing describes the resulting geometry; cutters and fixtures are separate physical tooling choices. Upgrade chips remain modifiers and should not be conflated with cutters. Each unlock must change the player's process or choices, not merely add a percentage bonus. See [[AI & Game Workspace/Game Design/UI & Screens]] §8 for the shared Mill / Lathe plan and implementation order.
 
-## 8. Depth cutting and metal left (MS5, designed 2026-12-29; rules built in MS6 2026-12-29, control and visuals are MS7)
+## 8. Depth cutting and metal left (MS5, designed 2026-12-29; rules built in MS6 2026-12-29, control and visuals built in MS7 2026-12-29)
 Luke approved the shape of this on 2026-12-29 ("Yes, design that"). The numbers are Claude's placeholders, tuned after playing. It replaces MS4's one preset pocket.
 
 ### The stop
