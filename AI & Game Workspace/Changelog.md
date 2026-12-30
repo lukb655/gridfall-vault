@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-29 `2cadd2b` Buy a Depth Stop at the Mill and cut an optional pocket in receivers for a lighter gun
 - 2026-12-29 `bad7e11` Hang the lost drawing anywhere on your garage walls, move it or take it down, and no more seeing into the old shop before its door falls
 - 2026-12-29 `b5a5b92` An old machine shop at camp 3: torch its door, carry the lost drawing home and pin it up to cut the Light Receiver
 - 2026-12-28 `941f1d5` Drawings, operations and cutters are now separate: a drawing says the shape, a new operations list says how a machine makes it, and no drawing sets the cutter's size
