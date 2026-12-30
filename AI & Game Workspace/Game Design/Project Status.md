@@ -49,6 +49,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | **Storage crate: quick store + capacity bar (R44e–g)** — crate panel beside the backpack, one press moves a stack; green / yellow / red bar in the panel, on the crate and on its bubble | **Offline-tested** | 2026-12-22: 578 tests; needs a Studio check of the panel on a phone and the plate on the crate |
 | **Playtest fixes, bench and guides (PF1)** — A picks parts during the tutorial; guides only play in the tutorial or when asked for | **Done** | 2026-12-23: Luke's playtest passed |
 | **Shooting feel (PF3)** — falling shells, a red dot that rides on the gun, own 2x view, quiet Suppressor shot | **Done** | 2026-12-23: Luke's playtest passed |
+| **Hit reactions (FT7)** — damage numbers (white on body, orange on head, red on the last hit), raider flinch and cloth / dust puff (no gore), falls away from the shot, bullet holes that fade after about 20 s and vanish with a door | **Offline-tested** | 2026-12-30: checklist in Test Plans. Not seen in Studio yet. |
 | **Station bubble icons (PF7)** — all in the crate icon's style | **Done** | 2026-12-23: Luke's playtest passed |
 | **Two optics (PF4)** — HoloSight beside the Red Dot; old Red Dots removed once | **Done** | 2026-12-23: Luke's playtest passed |
 | **Cut up a wreck (TY3)** — a rail car you cut anywhere, pieces fall, short ones become metal | **Played by Luke, fun** | 2026-12-27: works and is fun; too much metal and clicks got lost. Since then: one press cuts, the rail car needs a bigger torch. Not seen again yet |

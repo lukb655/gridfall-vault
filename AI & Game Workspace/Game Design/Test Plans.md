@@ -16,6 +16,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Hit reactions (FT7, 2026-12-30) — 10 minutes
+Setup: a save past the tutorial with gun 1 and rounds; a raider camp in reach, with a plain wall and a door nearby. The last check uses Studio's phone emulator.
+- [ ] Output has **no errors** on Play.
+- [ ] Shoot a raider's body, then its head → white 20 on the body, then an orange number on the head (red on the last hit), a jolt and a puff.
+- [ ] Kill one from the side or behind → they fall away from you.
+- [ ] Shoot a wall and a door, then open the door → holes fade after about 20 s; holes on the door vanish when it moves.
+- [ ] Phone emulator, hold auto fire → numbers stay readable, no stutter.
+
 ## Slot cutter (MS8, 2026-12-29) — 10 minutes
 Setup: a save past the tutorial's first job with the Depth Stop (now the Slot Cutter) bought (Black Market > Materials) and a Mill; T-05 drawing available. Fit the cutter on one Mill for the first checks; a second Mill with no cutter for the last one.
 - [ ] Output has **no errors** on Play.
