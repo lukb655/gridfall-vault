@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Punchier shot (FT10, 2026-12-30) — 10 minutes
+Setup: a save past the tutorial with a rifle and rounds, the 2x and 4x Scopes and a Suppressor and FlashHider (Dev panel), a plain wall and a Bench in reach. The last check needs a second player (Studio local server).
+- [ ] Output has **no errors** on Play.
+- [ ] Hold AUTO from the hip → thin smoke, a longer flash, bigger brass, no frame drop.
+- [ ] Aim with irons or the dot, then a 2x/4x scope (also right after hip fire) → target stays clear, no smoke in the scope.
+- [ ] Fit Suppressor, then FlashHider → less flash and smoke.
+- [ ] 2-player: watch the other fire → smoke lingers briefly at their muzzle.
+
 ## Camera motion (FT9, 2026-12-30) — 10 minutes
 Setup: a save past the tutorial with a rifle and rounds, a plain wall and a Machine, a Bench and the Terminal in reach. The last check uses a gamepad, a mouse and a phone emulator.
 - [ ] Output has **no errors** on Play.
