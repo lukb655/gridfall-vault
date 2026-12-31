@@ -17,6 +17,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## GUIDE2 — Next-step prompt (2026-12-30) — 10 minutes
+Setup: a new save at the start of the tutorial, tips on, Dev panel if needed. Have the truck and the old machine shop within reach.
+- [ ] Output has **no errors** on Play.
+- [ ] Finish (or skip) the tutorial → "THE FIRST DRAWING" card, a ping, and a marker on the Terminal
+- [ ] Call the truck, get in, drive → the line and marker follow to the old machine shop
+- [ ] Cut the door bars, take the drawing → line says bring it home
+- [ ] Pin it on a garage wall, then load it on the Mill → pin / Mill lines, then the normal job card returns
+- [ ] Turn tips off → line, marker and ping stop
+
+---
+
 ## SHOPUI1 — Shop menu (2026-12-30) — 8 minutes
 Setup: a save past the tutorial with the Storage Crate placed and holding 10 or more things (Dev panel if needed), the Stinger Wasp Rifle trial print in the crate, and a 375px-wide window or phone for the last check.
 - [ ] Output has **no errors** on Play.

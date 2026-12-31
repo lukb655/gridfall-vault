@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `e65d30c` Show a new player the next step to the first drawing, with a waypoint and a ping
 - 2026-12-30 `e359527` Lay the trial print flat inside the crate, including the supply crate outside
 - 2026-12-30 `764c14a` Stop the guide outline erroring after the Terminal screen is rebuilt
 - 2026-12-30 `f2c191a` Add the Shop menu on D-pad Down and make the trial print easy to find and pin

@@ -113,3 +113,4 @@ New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.
 - [x] (SMG1) Wasp Mini unsuppressed and suppressed shot sounds · sound (uploaded by Luke 2026-12-30; not heard in the game yet)
 - [ ] (SMG1) A real short SMG model · model (stand-in: shortened rifle parts)
 - [x] (DWG1) Stinger logo image to upload, white on clear · art (stand-in: drawn in code) *uploaded by Luke 2026-12-30.*
+- [ ] (GUIDE2) Guide chime for the next-step prompt · sound (stand-in: MillReveal clip at 1.2 speed)
