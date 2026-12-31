@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `52d895f` Hands now swap the magazine and pull the bolt, inspect shows both sides and the rounds, with new reload sounds
 - 2026-12-30 `dd04f04` Save Luke's ElevenLabs suppressed shots, with the rifle one trimmed ready to upload (not in the game yet)
 - 2026-12-30 `2bf2d06` Make every suppressed shot a sharp, fast slap with a woosh (not in the game yet)
 - 2026-12-30 `68bb435` Make shot sounds for the pistol, SMG, shotgun and heavy sniper, suppressed shots, a low punch and a far echo (not in the game yet)

@@ -17,6 +17,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Reload hands and inspect (FT11, 2026-12-30) — 15 minutes
+Setup: a save past the tutorial with a rifle and rounds, a 20, 30 and 40 magazine, a 2x Scope and a red dot (Dev panel), a plain wall in reach, and a jammed rifle for the jam clear (Dev panel). Sounds need the Studio upload step below first.
+- [ ] Output has **no errors** on Play.
+- [ ] Reload with an empty mag, then with a part-full one → hand swaps the magazine both times, pulls the charging handle only when empty, sounds in time.
+- [ ] Hold T (D-pad Down) → both sides of the rifle shown, magazine raised with rounds matching the ammo count, seated again, grip hand stays on.
+- [ ] Release T, then fire or reload mid-inspect → magazine goes back cleanly, no stray parts or camera clipping.
+- [ ] Try the 20 / 30 / 40 magazines with a scope and a red dot, plus a jam clear → hand and rounds fit, handle racks.
+- [ ] Luke uploads from assets/sounds: gun_mag_out, gun_mag_in, gun_bolt (re-upload), gun_bolt_back, gun_cloth, gun_mag_rattle (new) → ids pasted into Sounds.luau, each plays in Studio.
+
 ## Punchier shot (FT10, 2026-12-30) — 10 minutes
 Setup: a save past the tutorial with a rifle and rounds, the 2x and 4x Scopes and a Suppressor and FlashHider (Dev panel), a plain wall and a Bench in reach. The last check needs a second player (Studio local server).
 - [ ] Output has **no errors** on Play.

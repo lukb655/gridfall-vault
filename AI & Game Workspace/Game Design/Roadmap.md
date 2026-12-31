@@ -61,7 +61,7 @@ Goal: every shot gets an answer from the target and the view. **Passes if** Luke
 - [x] **FT8** V *done 2026-12-30.* — **a scope you look through:** the real 3D scope comes to your eye and lags and kicks with the gun, the dot stays where the shot goes. *Needs: nothing.* *Offline-tested 2026-12-30.*
 - [x] **FT9** V+P *done 2026-12-30.* — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.* *Offline-tested 2026-12-30.*
 - [x] **FT10** V+P *done 2026-12-30.* — **a punchier shot:** muzzle smoke, a longer flash, bigger casings. The sound half (new metal crack + echo) is built (2026-12-30). *Needs: nothing.* *Offline-tested 2026-12-30.*
-- **FT11** M+V — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. *Needs: FT7-FT10 liked.*
+- [x] **FT11** M+V *done 2026-12-30.* — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. Inspect now rolls the rifle to show both sides and pulls the magazine to look at the rounds; reload sounds redone (mag out / in, bolt, bolt back, cloth, rattle; upload still to do). *Needs: FT7-FT10 liked.* *Offline-tested 2026-12-30.*
 
 ### Step 2 — Metals and places
 Goal: a reason to go further out. **Passes if** Luke plans a trip for one certain metal.
