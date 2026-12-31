@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## ICON1 — Icons and gun cards (2026-12-31) — 10 minutes
+Setup: a save with a receiver cut and gun 1 with a sight and paint fitted, a phone-size screen (or the emulator), Dev panel if needed.
+- [ ] Output has **no errors** on Play.
+- [ ] Open the backpack with a cut receiver and a rifle with a sight and paint → cream plates, italic WASP / MINI across the top; the rifle fills two slots and shows its attachments.
+- [ ] Part card and gun card on a phone-size screen → Stinger band, whole card fits; no Edge Tool row unless the part is tooled.
+- [ ] Rifle on the hotbar → drawn two squares wide, still one slot; number keys, D-pad and tap each pick the right slot.
+- [ ] Open the Crate, E-Forge and CNC screens → pictures sit above their cards, no stutter.
+
 ## GUIDE3 — Arrows for the early steps (2026-12-31) — 8 minutes
 Setup: a save at the magazine step (past the first drawing if needed), 500+ CELL$ and gun 1 in hand or in the Storage Crate, tips on, Dev panel if needed.
 - [ ] Output has **no errors** on Play.

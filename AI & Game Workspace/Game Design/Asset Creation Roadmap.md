@@ -114,3 +114,4 @@ New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.
 - [ ] (SMG1) A real short SMG model · model (stand-in: shortened rifle parts)
 - [x] (DWG1) Stinger logo image to upload, white on clear · art (stand-in: drawn in code) *uploaded by Luke 2026-12-30.*
 - [ ] (GUIDE2) Guide chime for the next-step prompt · sound (stand-in: MillReveal clip at 1.2 speed)
+- [ ] (ICON1) Final art for the stand-in 2D icons drawn from shapes in `Shared/IconLook`: materials and salvage, ammo / box / magazines, tools, upgrade chip, the 10 machine blueprints, 5 print files, attachments, 4 unused old parts · art (stand-in: drawn in code)
