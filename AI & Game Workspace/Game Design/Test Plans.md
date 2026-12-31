@@ -17,6 +17,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## SHOPUI1 — Shop menu (2026-12-30) — 8 minutes
+Setup: a save past the tutorial with the Storage Crate placed and holding 10 or more things (Dev panel if needed), the Stinger Wasp Rifle trial print in the crate, and a 375px-wide window or phone for the last check.
+- [ ] Output has **no errors** on Play.
+- [ ] Open your crate with 10+ things → the print floats upright above it; E / X Take it works.
+- [ ] Take it → the card says pin it with your button; pin it on a wall → the pin prompt never comes back.
+- [ ] Print in hand, press D-pad Down / H → it puts away; press again → the Shop menu opens; B / H / X closes it.
+- [ ] Rifle out → D-pad Down still inspects and toggles AUTO / SEMI, and the menu stays shut.
+- [ ] 375px phone, tap SHOP → blueprint names and status read in full.
+
+---
+
 ## Trial print (DWG2, 2026-12-30) — 6 minutes
 Setup: a save past the tutorial with the Storage Crate placed (Dev panel if needed), a garage wall to pin on, and a Stinger Wasp Rifle trial print in the Storage Crate.
 - [ ] Output has **no errors** on Play.

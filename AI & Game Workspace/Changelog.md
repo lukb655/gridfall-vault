@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `f2c191a` Add the Shop menu on D-pad Down and make the trial print easy to find and pin
 - 2026-12-30 `d7b84d9` Add a Wasp Rifle trial print to the Storage Crate, use the real Stinger logo, tidy the print and hide the power popup
 - 2026-12-30 `6823d17` Print the Stinger logo, gun name and cutting outline on the Wasp Mini drawing
 - 2026-12-30 `124f3b2` Give the Wasp Mini its own shot sounds, uploaded by Luke
