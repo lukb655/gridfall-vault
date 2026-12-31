@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `124f3b2` Give the Wasp Mini its own shot sounds, uploaded by Luke
 - 2026-12-30 `dd6e696` Save Luke's MP5 sound for the Wasp Mini's unsuppressed shot, ready to upload (not in the game yet)
 - 2026-12-30 `10506c5` Make the light receiver the Stinger Wasp Mini SMG and rename the Mk1 to Stinger Wasp
 - 2026-12-30 `3d71ee7` Make Merv's subtitles, raid alerts and top notices bigger and easier to read

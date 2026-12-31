@@ -110,5 +110,5 @@ One object per file, no background. Game size and simple shapes matter more than
 
 ## Added by chunks
 New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.
-- [ ] (SMG1) Wasp Mini unsuppressed and suppressed shot sounds to upload · sound (stand-in: the rifle's)
+- [x] (SMG1) Wasp Mini unsuppressed and suppressed shot sounds · sound (uploaded by Luke 2026-12-30; not heard in the game yet)
 - [ ] (SMG1) A real short SMG model · model (stand-in: shortened rifle parts)
