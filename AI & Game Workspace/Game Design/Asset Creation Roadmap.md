@@ -20,7 +20,7 @@ Every sound, animation and model still to make. Sits under [[AI & Game Workspace
 
 ## 1. Sounds (ElevenLabs, Luke)
 
-Save to `assets/sounds/elevenlabs/`; Claude trims them, Luke uploads, Claude pastes the ids.
+Save to `assets/sounds/recordings/`; Claude trims them, Luke uploads, Claude pastes the ids.
 
 **A. Rifle: shots and reload**
 - [ ] Rifle shot, not suppressed
