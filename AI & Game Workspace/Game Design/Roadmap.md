@@ -62,8 +62,12 @@ Goal: a new player always knows the next thing, then is left to explore. **Passe
 - [x] **GUIDE1** V *done 2026-12-30 (Offline-tested; not seen in Studio).* — **messages you can't miss:** Merv's line at the bottom bigger and easier to read; raid alerts and other top-of-screen notices bigger. *Needs: nothing.*
 - [x] **SMG1** R+V *done 2026-12-30 (offline-tested, 969 tests; not seen in Studio).* — the light receiver is now the print for a small SMG, the Stinger Wasp Mini; the Mk1 rifle is renamed Stinger Wasp (players only; saved ids unchanged). Same magazine, rounds and attachments.
 - [x] **DWG1** V *done 2026-12-30 (offline-tested, 970 tests; not seen in Studio yet).* — the pinned drawing shows the company logo and name, the gun name and the outline you cut.
+- [x] **DWG2** V *done 2026-12-30 (offline-tested; not seen in Studio).* — italic gun name, no drawing number, real Stinger logo on the print; a Stinger Wasp Rifle trial print in the Storage Crate to practise pinning; the power popup is off (kW bar stays).
 - [ ] **GUIDE2** R+V — **the next thing, on screen:** one short prompt with an arrow or waypoint, with a good sound: get the truck, drive to the old machine shop, bring the drawing home, go to the Mill. It must be clear the first drawing exists. *Needs: GUIDE1.*
 - [ ] **GUIDE3** V — **arrows for the early steps:** getting the magazine and the other spots Luke found hard to follow; the Edge Tool gets a prompt when it comes on sale (Luke could not find it). *Needs: GUIDE2.*
+- [ ] **SHOPUI1** V — **D-pad Down opens the shop menu** (Luke 2026-12-30): blueprint inventory (stored prints), shop organisation tooltip, shop expansion and other shop information; same on keyboard and touch. D-pad Down today also does inspect, AUTO/SEMI and put-drawing-away: settle that with Luke first. Expansion may start as information only. *Needs: nothing.*
+- [ ] **ICON1** S+M — **icon design** (Luke 2026-12-30): one look for item and UI icons. *Needs: nothing.*
+- [ ] **INV1** S, then V — **inventory UI rework** (Luke 2026-12-30). *Needs: ICON1.*
 - [ ] **TERM1** V — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*
 - [ ] **TERM2** V — **one category per page:** each tab's category fills the screen; moving down a row goes to the next category and names it. *Needs: TERM1.*
 - [ ] **TERM3** V — **a Terminal guide a new player can follow.** *Needs: TERM2.*

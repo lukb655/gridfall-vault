@@ -17,6 +17,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Trial print (DWG2, 2026-12-30) — 6 minutes
+Setup: a save past the tutorial with the Storage Crate placed (Dev panel if needed), a garage wall to pin on, and a Stinger Wasp Rifle trial print in the Storage Crate.
+- [ ] Output has **no errors** on Play.
+- [ ] Open the Storage Crate → E / X Take it → the print is in your hand.
+- [ ] Pin it on a wall → the gun name is italic, the Stinger logo shows, the outline shows, and there is no drawing number.
+- [ ] Take it down, then press H / D-pad Down → it puts away and you get out.
+- [ ] Rejoin and die → the print is still where you left it.
+- [ ] Click the power gauge or press P → nothing opens; kW still reads.
+
 ## Printed drawing (DWG1, 2026-12-30) — 10 minutes
 Setup: a save with the light receiver (Dev panel), the old machine shop drawing in hand (Dev panel), a garage wall to pin it on, and the Mill open on T-10.
 - [ ] Output has **no errors** on Play.
