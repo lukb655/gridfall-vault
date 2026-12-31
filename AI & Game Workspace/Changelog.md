@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `3d71ee7` Make Merv's subtitles, raid alerts and top notices bigger and easier to read
 - 2026-12-30 `00887a3` Use Luke's recorded magazine, bolt, dry click, casing and box sounds; falling casings clink again
 - 2026-12-30 `559257c` Sort the sounds folder: files to import are alone in assets/sounds/UPLOAD
 - 2026-12-30 `4d59779` Cut Luke's new magazine, bolt, chamber, casing and cardboard recordings into clips ready to upload

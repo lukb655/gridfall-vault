@@ -86,7 +86,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 
 ## 4. Tutorial — led by Merv (built: B3 PR #12, B3.1 PR #13)
 - 11 server-checked steps (Generator → fuel → E-Forge → Terminal → buy Scrap → billet → Bench Mill → first cut); contracts appear only after FINISH or Skip. Code: `Data/Tutorial`, `TutorialRules`, `TutorialService`, `Client/TutorialController`.
-- Merv (Luke's Blender model) talks in **small subtitles low on the screen** (TUT2, 2026-12-24: one short line, fades by itself, no button; the goal stays on the HUD card; **Skip tutorial is in the pause menu's header**), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
+- Merv (Luke's Blender model) talks in **bigger, readable subtitles low on the screen** (GUIDE1, 2026-12-30: bigger text on a dark backing; TUT2, 2026-12-24: one short line, fades by itself, no button; the goal stays on the HUD card; **Skip tutorial is in the pause menu's header**), flies to each target, follows you after; hides in machine views and the Terminal. Only you see your Merv for now.
 - *Replaced by the subtitles, 2026-12-24:* ~~**Speech panel pops up in the screen centre, larger** (Luke 2026-11-07). A / Select / Enter / click presses its button: talk-only lines go to the next card; on a goal step it's **OK**, which puts the card away. The step's objective + controls then sit on the **HUD contract card** ("TUTORIAL n / total") until it's done, and the next card pops up. Skip: SKIP button; first card B / Backspace; later cards hold **X** on a controller (Select now means OK).~~
 - Then Act 1 story contracts (B3.2, PR #16): First Cut → **Rotor Mount** (repairs Merv) → Mk1 Receiver. Story cards use the same panel.
 - **Later (after launch):** Merv's **scanner** (pings supply crates) and, once the hub map exists, players spawn in the centre and **Merv guides them to their plot** — [[AI & Game Workspace/Game Design/Progression & Campaign]] §5b.
@@ -96,7 +96,7 @@ Opens from PLAY and from the **gear** in game. Tabs **SAVES · RANK · STATS · 
 - Less invasive and annoying, more fun and rewarding. Focus on interaction, not instructions. Teach through gameplay.
 - **A failed first cut gets another billet** (changed 2026-12-28).
 - **No shooting before gun 1.** You build it, shoot it, **sell it, then build another from scratch**.
-- **Merv talks much less, in small subtitles you can ignore.** He should still feel helpful.
+- **Merv talks much less, in subtitles you can read at a glance** (the "small" part was replaced 2026-12-30, GUIDE1: bigger, readable). He should still feel helpful.
 - **Merv is the one who connects you to the factions** ([[AI & Game Workspace/Game Design/Progression & Campaign]] § 5b).
 
 **What's wrong today (counted in the code):** before gun 1 a new player must press OK on **9 cards in the centre of the screen**, then read **7 stat explanations in a row at the Mill** (PROGRESS, OVERCUTS, SURFACE, FEED, ON PACE, DRO, a tip) and **the same 7 again at the Lathe**, plus a few at the Terminal and the Bench. That is about 28 presses that only close text. The guides can't be skipped, and leaving a machine starts its guide over.

@@ -59,7 +59,7 @@ Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke a
 
 ### Step 1c — Tell the player what to do (Luke's playtest 2026-12-30) ← **next**
 Goal: a new player always knows the next thing, then is left to explore. **Passes if** someone who didn't build the game finds the first drawing without being told. *Order and split are Claude's proposal.*
-- [ ] **GUIDE1** V — **messages you can't miss:** Merv's line at the bottom bigger and easier to read; raid alerts and other top-of-screen notices bigger. *Needs: nothing.*
+- [x] **GUIDE1** V *done 2026-12-30 (Offline-tested; not seen in Studio).* — **messages you can't miss:** Merv's line at the bottom bigger and easier to read; raid alerts and other top-of-screen notices bigger. *Needs: nothing.*
 - [ ] **GUIDE2** R+V — **the next thing, on screen:** one short prompt with an arrow or waypoint, with a good sound: get the truck, drive to the old machine shop, bring the drawing home, go to the Mill. It must be clear the first drawing exists. *Needs: GUIDE1.*
 - [ ] **GUIDE3** V — **arrows for the early steps:** getting the magazine and the other spots Luke found hard to follow; the Edge Tool gets a prompt when it comes on sale (Luke could not find it). *Needs: GUIDE2.*
 - [ ] **TERM1** V — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*

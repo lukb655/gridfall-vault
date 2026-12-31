@@ -17,6 +17,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Messages you can't miss (GUIDE1, 2026-12-30) — 10 minutes
+Setup: a save past the tutorial, with and without a rifle in hand (Dev panel), a home raid you can trigger (Dev panel), a camp you can fight, and the phone emulator in portrait.
+- [ ] Output has **no errors** on Play.
+- [ ] Trigger a Merv line, with and without a rifle → bigger text on a dark backing that fades; clear of the hotbar and ammo.
+- [ ] Merv line with a rifle while a hands-on toast shows → no overlap.
+- [ ] Start a home raid → big orange-bordered card; long thief titles fit; the stolen note sits just under it.
+- [ ] Fight a camp and open its crate → plain card; crate list below it, no overlap.
+- [ ] Portrait phone emulator under 380px → raid card, note and crate list fit; nothing covers the thumbstick or jump.
+
 ## Reload hands and inspect (FT11, 2026-12-30) — 15 minutes
 Setup: a save past the tutorial with a rifle and rounds, a 20, 30 and 40 magazine, a 2x Scope and a red dot (Dev panel), a plain wall in reach, and a jammed rifle for the jam clear (Dev panel). Sounds need the Studio upload step below first.
 - [ ] Output has **no errors** on Play.
