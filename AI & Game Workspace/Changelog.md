@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `3357860` Use Luke's M4 recording for the unsuppressed rifle shot
 - 2026-12-30 `3643a9e` Save Luke's M4 rifle shot, trimmed ready to upload (not in the game yet)
 - 2026-12-30 `b8fcd17` Use Luke's uploaded reload and magazine sounds
 - 2026-12-30 `b0f376d` Merge branch 'main' of https://github.com/lukb655/ROBLOXGAME101226
