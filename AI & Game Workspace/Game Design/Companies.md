@@ -6,11 +6,11 @@ tags: [design, lore]
 
 # Companies
 
-Made-up makers whose logo goes on their prints. Four for now (Luke 2026-12-30). Logos: `art/companies/` in the game repo (not uploaded to Roblox, not in the game yet).
+Made-up gun makers whose logo goes on their prints. Four, gun companies only (Luke 2026-12-30). Logos: `art/companies/` in the game repo (not uploaded to Roblox, not in the game yet). Gun styles and taglines are *Claude's proposal*.
 
-| Company | Makes | Logo | Status |
+| Company | Gun style | Tagline | Logo |
 |---|---|---|---|
-| **Stinger Firearms** | Light, fast guns, bee names: **Stinger Wasp Rifle** (the Mk1) and **Stinger Wasp Mini** (the small SMG, from the light receiver print) | Hexagon cell with a striped stinger | Luke's |
-| **Anvil & Crow Works** | Heavy, hard-hitting guns | Crow head on an anvil | *Claude's proposal* |
-| **Lantern Optics** | Sights and scopes | Reticle with a flame-shaped diamond | *Claude's proposal* |
-| **Mule Supply Co.** | Magazines, grips, stocks: plain and tough | Blocky M with mule ears on a crate | *Claude's proposal* |
+| **Stinger Firearms** | Light, fast, bee names: **Stinger Wasp Rifle** (the Mk1), **Stinger Wasp Mini** (small SMG, light receiver print) | | Hexagon cell, striped stinger |
+| **Ruckus** | Wild fire rate, big magazines, poor aim | "Hold it down!" | Wild toothy grin |
+| **Vantablade** | Sleek, precise, expensive | "Already aimed." | V with a blade |
+| **Krag & Sons** | Old-school, one big hit | "Once is enough." | Old western stamp: K&S, stars |
