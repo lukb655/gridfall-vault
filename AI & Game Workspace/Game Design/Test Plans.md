@@ -4,6 +4,7 @@ date: 2026-10-21
 tags: [testing]
 ---
 
+
 # Test Plans
 
 Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick what passes, write anything odd underneath, then tell Claude (it updates [[AI & Game Workspace/Game Design/Project Status]] and ticks the Roadmap). Newest first. Passed checklists fold to one line at the bottom.
@@ -15,6 +16,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 4. Broken? Tell Claude what you saw; it rolls back with `git revert` if needed.
 
 ---
+
+## Camera motion (FT9, 2026-12-30) — 10 minutes
+Setup: a save past the tutorial with a rifle and rounds, a plain wall and a Machine, a Bench and the Terminal in reach. The last check uses a gamepad, a mouse and a phone emulator.
+- [ ] Output has **no errors** on Play.
+- [ ] Walk, sprint, strafe and jump, rifle away then out → wider view, wider still sprinting, leans toward the strafe, short dip on landing.
+- [ ] Aim each sight while strafing and just after landing, then fire → shot hits where the dot is.
+- [ ] Use a machine, bench and Terminal (also leaving while sprinting or aiming), then walk → their views look as before and yours returns to the same width.
+- [ ] Settings > Camera motion 0% (gamepad, mouse, touch) → plain old view, no lean or dip.
+- [ ] With the rifle out, check the wider view doesn't make it look too small.
 
 ## Scope you look through (FT8, 2026-12-30) — 10 minutes
 Setup: a save past the tutorial with the 2x and 4x Scopes (Dev panel, +1 each) and a plain wall in reach. Also both rifles on the Assembly Bench. The last check uses a wide screen, a phone emulator, a gamepad, and your back to a wall.

@@ -59,7 +59,7 @@ Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke a
 Goal: every shot gets an answer from the target and the view. **Passes if** Luke wants to shoot a camp again just because it feels good. From Luke's three TikTok clips (two of the Roblox game Breakout, one of Apocalypse Rising 2): copy what makes them feel good, not their art. It also serves Step 1's trip, so it comes before new places. *The order is Claude's proposal.*
 - [x] **FT7** V *done 2026-12-30.* — **hits you can feel:** damage numbers, a raider flinches, a cloth and dust puff (no gore), falls the way your shot pushed, bullet holes that stay a while. *Needs: nothing.* *Offline-tested 2026-12-30.*
 - [x] **FT8** V *done 2026-12-30.* — **a scope you look through:** the real 3D scope comes to your eye and lags and kicks with the gun, the dot stays where the shot goes. *Needs: nothing.* *Offline-tested 2026-12-30.*
-- **FT9** V+P — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.*
+- [x] **FT9** V+P *done 2026-12-30.* — **a livelier view:** a slightly wider view, a little wider again sprinting, a roll when strafing, a dip on landing, and a setting to turn it down. *Needs: nothing.* *Offline-tested 2026-12-30.*
 - **FT10** V+P — **a punchier shot:** muzzle smoke, a longer flash, bigger casings. The sound half (new metal crack + echo) is built (2026-12-30). *Needs: nothing.*
 - **FT11** M+V — **hands that reload:** the magazine comes out, the hand brings a new one, the bolt is pulled. The biggest job, so last. *Needs: FT7-FT10 liked.*
 

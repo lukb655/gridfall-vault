@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `df88563` Widen the view, lean it when strafing, dip it on landing, with a Camera motion setting
 - 2026-12-30 `bac3c84` Look through real 3D 2x and 4x scopes instead of a drawn overlay
 - 2026-12-30 `1697e6e` Make the 2x and 4x scopes see-through, with a body that lags and kicks
 - 2026-12-30 `1025e15` Show damage numbers, raider flinch and puff, directional falls and bullet holes
