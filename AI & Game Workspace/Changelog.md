@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `b0f376d` Merge branch 'main' of https://github.com/lukb655/ROBLOXGAME101226
 - 2026-12-30 `67b1caf` Add the Asset Creation Roadmap and make chunks use stand-in art and sounds
 - 2026-12-30 `90823b1` Inspect with both hands, hide the rounds until the magazine is out, and drop the cloth puff sound
 - 2026-12-30 `0fdb83a` Give the suppressed Mk1 rifle its own new shot sound
