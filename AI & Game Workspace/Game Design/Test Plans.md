@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Printed drawing (DWG1, 2026-12-30) — 10 minutes
+Setup: a save with the light receiver (Dev panel), the old machine shop drawing in hand (Dev panel), a garage wall to pin it on, and the Mill open on T-10.
+- [ ] Output has **no errors** on Play.
+- [ ] Old shop paper held about 5 studs away → logo, company name, gun name and outline are readable; nothing mirrored or overlapping.
+- [ ] Hold it at your garage wall → the see-through copy shows the same face.
+- [ ] Pin it on the wall → the outline matches the Mill's T-10 outline.
+- [ ] Look at the wasp drawing → it reads as a wasp with its stinger out.
+
 ## Stinger Wasp Mini (SMG1, 2026-12-30) — 12 minutes
 Setup: a save past the tutorial with the light receiver owned (Dev panel), a raider you can fight, Dev kit "Stinger Wasp Mini", a suppressor and a front grip in the stash, and the Assembly Bench.
 - [ ] Output has **no errors** on Play.
