@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `676374c` Stop printing grips, stocks and magazines: magazines are bought at the Black Market or found in camp crates
 - 2026-12-31 `6edc511` Drop "(shaped)" from the Wasp receiver and barrel drawing names
 - 2026-12-31 `2133d4c` Fix the hotbar without a vest, give printed parts stat cards with material, and stop showing drawing numbers
 - 2026-12-31 `d05d704` Stencil-plate item icons with real parts and guns, wide gun tiles, and new part and gun stat cards

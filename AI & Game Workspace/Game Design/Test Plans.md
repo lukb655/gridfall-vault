@@ -17,6 +17,11 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Magazines bought or found (2026-12-31)
+- [ ] Black Market > Ammo + Mags: Magazine 120, Fast 180, Extended 220; buy a Fast one and get it in the box
+- [ ] Black Market > Materials: no Nylon Filament
+- [ ] Clear a raider camp a few times: a crate sometimes holds a magazine you can take
+
 ## ICON1 fixes (2026-12-31)
 - [ ] No vest → the hotbar shows slot 1 only, also with empty slots.
 - [ ] Game Settings > Security > Allow Mesh / Image APIs on, cut a part → white edge lines on the mill.

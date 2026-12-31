@@ -136,6 +136,8 @@ Input **Round Stock** (Rare) → **Mk1 Barrel** (drawing **T-04**). Numbers are 
 - **Server authority:** the server owns the session and checks every move (speed, bounds, spindle on), same as the Bench Mill (`MachiningRules` pattern); the client only draws.
 
 ### FDM Printer (D6) — specced D6a (2026-11-08, Luke)
+
+> **Parked (Luke 2026-12-31):** nothing is printed now. Magazines are bought at the Black Market or found in camp crates; grips and stocks are cut on the Bench Mill. The text below is the old spec.
 Input **Nylon Filament** (Common, bought in the Market) → **Mk1 Magazine / Grip / Stock**. Its recipes are **Print Files** (one per part, owned for good). Numbers are starting values (*TBD*, tuned in the D6 playtest).
 - **Slicer screen:** a code-built monitor on an arm, bolted to the printer (like a small Terminal). Interact with it to open the **slicer panel**: a 3D preview (ViewportFrame) of the part sitting on the print bed, plus three settings. Right stick / right mouse orbits the preview. Uses the existing machine-panel style (`MillUiKit` / `HudKit`).
 - **Three settings (all hands-on, all with hints):**
