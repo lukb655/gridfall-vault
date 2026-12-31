@@ -11,6 +11,6 @@ Made-up gun makers whose logo goes on their prints. Four, gun companies only (Lu
 | Company | Gun style | Tagline | Logo |
 |---|---|---|---|
 | **Stinger Firearms** | Light, fast, bee names: **Stinger Wasp Rifle** (the Mk1), **Stinger Wasp Mini** (small SMG, light receiver print) | | Mean solid wasp looking back, stinger up, in a hexagon |
-| **Ruckus** | Wild fire rate, big magazines, poor aim | "Hold it down!" | Screaming goose |
+| **Ruckus** | Wild fire rate, big magazines, poor aim | "Hold it down!" | Blast shape with tumbling RUCKUS letters |
 | **Vantablade** | Sleek, precise, expensive | "Already aimed." | V with a blade |
 | **Krag & Sons** | Old-school, one big hit | "Once is enough." | Old western stamp: K&S, stars |
