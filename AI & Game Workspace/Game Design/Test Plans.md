@@ -17,6 +17,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## INV1 — Inventory UI rework (2026-12-31) — 10 minutes
+Setup: Dev panel → blueprints and a gun; keep parts and a blueprint in the backpack; craft or drop a Storage Crate in the garage; use a phone-size screen for the last steps.
+- [ ] Output has **no errors** on Play.
+- [ ] Open the backpack with a gun, parts and a blueprint → cream Stencil Plate window, tiles fill the slots, text readable, no grey boxes and **no Destroy button**.
+- [ ] Pick a slot → orange edge on the picked slot; the gun stat card draws on top of the grid.
+- [ ] Swap gamepad / keyboard / touch → button glyphs follow the control (none on touch); hotbar numbers show only with the backpack closed.
+- [ ] Open the Storage Crate beside the backpack (also on a small phone screen) → same cream look; store and take out both work.
+- [ ] Open the shop menu (D-pad Down / H / SHOP) → Reorganize Shop is there by button; LT and R start move mode; B leaves.
+
+---
+
 ## Magazines bought or found (2026-12-31)
 - [ ] Black Market > Ammo + Mags: Magazine 120, Fast 180, Extended 220; buy a Fast one and get it in the box
 - [ ] Black Market > Materials: no Nylon Filament

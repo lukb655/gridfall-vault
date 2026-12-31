@@ -179,13 +179,16 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 
 ## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)
 **Built 2026-12-27 (Luke):** a card on the far right with your health, one line on how you're doing, a helmet slot (empty until there are helmets) and the vest slot. On a small screen it takes turns with the item details; beside a storage crate it hides.
-R4 look (dark panel, Montserrat, one orange accent). Mood images were made with ForgeGUI (not a spec, not committed). **Luke liked the layout, not the art:** the generated icons and rarity card are too realistic for our simpler theme. In-game base images / templates (icons, rarity card frames, bars) get generated later in the simpler style: chunky shapes, solid colours, gentle shading, Roblox at heart.
-- **Tabs:** All · Weapons · Parts · Materials · Tools (LB / RB to switch). Capacity shown top right.
+**Look (Luke 2026-12-31): cream Stencil Plate all over** (window, slots, details, crate panel, health / vest card, hotbar), replacing the R4 dark look for the inventory. Mood images were made with ForgeGUI (not a spec, not committed); icons and rarity cards get fine detail and rework.
+- **No tabs** (2026-12-31; was All · Weapons · Parts · Materials · Tools). Capacity shown top right.
+- **No Destroy button.** Slots are freed by using, selling or storing.
+- **Buttons show the control that presses them** (glyph follows the last input; none on touch).
 - **Grid:** item cards with a rarity strip; Epic and Legendary get sheen + glint (matches the stat-card rule of 2026-12-20). Hotbar row below the grid.
 - **Detail card depends on the item:**
   - **Weapons only:** a flashy rarity card (big rarity banner, gloss growing with rarity, glint on Epic / Legendary), a **durability bar**, and **Compare with held gun** (stat rows with up / down arrows).
   - **Materials:** an info card: name, rarity tag, one line on what it's good for, then facts (weight, hardness, machinability, used for). **No quality bar, no durability, no compare.**
 - Control tips: {A} Select · {B} Back · {X} Compare (weapons) · {Y} Hotbar.
+- **Shop menu (2026-12-31):** tabs in this order: **Shop Rank** (opens first), **Blueprints**, **Layout** (Reorganize Shop + expansion). Reorganize Shop lives here, not in the inventory. Roadmap SHOPUI2.
 
 ## 6. Electricity (locked: lives on the HUD)
 - In the multi-bar: a compact vertical **supply vs demand** gauge on a cream plate with the free kW (orange fill; amber when close, red when over — plus the word).

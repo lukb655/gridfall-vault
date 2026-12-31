@@ -97,7 +97,7 @@ ELI5: you steer, the server watches over your shoulder and keeps the real score.
 
 ## Economy and progression
 - **Wrecks and supply crates** around the map hold chips, small amounts of materials, and parts (2026-11-11) — the lucky extra; the Market stays the dependable source. Loop: [[AI & Game Workspace/Game Design/Core Loop]].
-- **Terminal Market** sells all materials (gathering was removed 2026-10-17 and **comes back**, Luke 2026-12-27: you cut up wrecks with a torch) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the Inventory) moves machines for free or removes them, and removing gives the blueprint back.
+- **Terminal Market** sells all materials (gathering was removed 2026-10-17 and **comes back**, Luke 2026-12-27: you cut up wrecks with a torch) and machine blueprints; one blueprint places one machine. **Blueprints are the build menu** (2026-10-22): Inventory → pick a blueprint → Place. **Reorganize Shop** (in the shop menu, Layout tab, since 2026-12-31) moves machines for free or removes them, and removing gives the blueprint back.
 - **Terminal Mail** brings contracts as emails from survivors. Contracts unlock recipes and materials and can demand a minimum rarity ("deliver an Uncommon-or-better receiver").
 - **Sell** works anywhere in the Market; contracts pay better.
 - Later: character levels with a per-level machine limit, unlock tables, rebirth tiers, a Robux shop (a tab in the settings menu).
