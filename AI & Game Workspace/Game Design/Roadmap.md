@@ -28,7 +28,7 @@ aliases: [Long-Term Roadmap, Task order]
 **Built:** the making half (Mill, Lathe, Bench, attachments, cleaning, edges), the shop with drone deliveries, Shop Rank (U2, offline-tested), the first jobs, the tutorial's first half, the block valley with a real map, a truck you call from the Terminal, player health, one drone, and one raider who shoots back in a plain grey yard.
 **Built 2026-12-27, waiting for Luke to play it:** three raider camps with loot, and the first raid on your garage (drone, thief, first vest). The game is private while we build (Luke 2026-12-25), so **Luke's own playtests decide**, not player numbers.
 
-## Step 1 — The first expedition ← **now** (Luke 2026-12-28)
+## Step 1 — The first expedition (Luke 2026-12-28)
 Goal: one trip that gives you something new to **make**: find a lost drawing in a raider camp, bring it home, cut the gun it unlocks. Design: [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §15.
 
 **Passes if** Luke goes to the Mill by himself when he gets home, and wants another drawing. If not, fix this before anything bigger.
@@ -36,7 +36,7 @@ Goal: one trip that gives you something new to **make**: find a lost drawing in 
 - [x] **EX1** R+C *done 2026-12-28 (offline-tested, 918 tests; not seen in Studio yet; checklist in Test Plans).* — **the light receiver:** a new drawing (T-10) that aims faster and kicks more, locked on the Mill until you own it, saved, with a Dev panel button to unlock it so Luke can compare two rifles. *Needs: nothing.*
 - [x] **EX2** V *done 2026-12-29 (offline-tested, 935 tests; not seen in Studio yet; checklist in Test Plans).* — **the old machine shop at camp 3,** in plain blocks: a welded door with two bars you cut with the torch, a dead mill, the drawing on the wall. You carry it; go down and it is back at the camp. *Needs: EX1.*
 - [x] **EX3** V *done 2026-12-29 (offline-tested, 935 tests; Luke played it: works; then changed so it pins anywhere on your walls, not seen in Studio yet; checklist in Test Plans).* — **bringing it home:** pin the drawing anywhere on your garage walls, the receiver opens and is marked NEW; Merv tells you about the shop and it is on the map. *Needs: EX2.*
-- [x] **Luke:** do the whole trip from a normal save. Did you go to the Mill by yourself when you got home? Would you go out for another drawing? *Played (Luke 2026-12-30); findings not reported yet.*
+- [x] **Luke:** do the whole trip from a normal save. Did you go to the Mill by yourself when you got home? Would you go out for another drawing? *Played (Luke 2026-12-30): he'd do the trip again, the camps are fun, shooting feels really good. He only partly went to the Mill by himself and would not have known about the drawing: Step 1c. Edge Tool not found; Slot Cutter direction not settled.*
 
 *After that:* decide with Luke what stays, changes or goes ([[AI & Game Workspace/Game Design/Exploration & Combat Prototype]] §12), then the order of everything below.
 
@@ -57,6 +57,22 @@ The order is in [[AI & Game Workspace/Game Design/UI & Screens]] §8.
 
 Plain lines, no boxes yet. *The order is Claude's proposal,* made because Luke asked for "a good order to be built" with everything before launch.
 
+### Step 1c — Tell the player what to do (Luke's playtest 2026-12-30) ← **next**
+Goal: a new player always knows the next thing, then is left to explore. **Passes if** someone who didn't build the game finds the first drawing without being told. *Order and split are Claude's proposal.*
+- [ ] **GUIDE1** V — **messages you can't miss:** Merv's line at the bottom bigger and easier to read; raid alerts and other top-of-screen notices bigger. *Needs: nothing.*
+- [ ] **GUIDE2** R+V — **the next thing, on screen:** one short prompt with an arrow or waypoint, with a good sound: get the truck, drive to the old machine shop, bring the drawing home, go to the Mill. It must be clear the first drawing exists. *Needs: GUIDE1.*
+- [ ] **GUIDE3** V — **arrows for the early steps:** getting the magazine and the other spots Luke found hard to follow; the Edge Tool gets a prompt when it comes on sale (Luke could not find it). *Needs: GUIDE2.*
+- [ ] **TERM1** V — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*
+- [ ] **TERM2** V — **one category per page:** each tab's category fills the screen; moving down a row goes to the next category and names it. *Needs: TERM1.*
+- [ ] **TERM3** V — **a Terminal guide a new player can follow.** *Needs: TERM2.*
+
+### Fixes from the same playtest
+- [ ] **FIX1** M — **the bench cabinet doors** (bottom left) float; seat them in the cabinet. The rest of the bench is good.
+- [ ] **FIX2** V — **the player icon on the map** looks bad; keep its size and the map's zoom.
+- [ ] **FIX3** M+V — **hands and arms:** less long and stringy, grey or similar instead of today's texture, and they cross over less on inspect.
+- [ ] **PERF1** P — **runs well at any graphics level:** lags on Luke's PC with automatic graphics off. Measure first, then cut. Luke also tries it on Xbox.
+- [ ] **LOOK1** V+P — **lighting and the shop:** the realistic lighting is too much and looks odd in places; more light and decoration inside the shop. Stand-ins first.
+
 ### Step 1b — Make shooting feel good (Luke 2026-12-30)
 Goal: every shot gets an answer from the target and the view. **Passes if** Luke wants to shoot a camp again just because it feels good. From Luke's three TikTok clips (two of the Roblox game Breakout, one of Apocalypse Rising 2): copy what makes them feel good, not their art. It also serves Step 1's trip, so it comes before new places. *The order is Claude's proposal.*
 - [x] **FT7** V *done 2026-12-30.* — **hits you can feel:** damage numbers, a raider flinches, a cloth and dust puff (no gore), falls the way your shot pushed, bullet holes that stay a while. *Needs: nothing.* *Offline-tested 2026-12-30.*
@@ -67,6 +83,7 @@ Goal: every shot gets an answer from the target and the view. **Passes if** Luke
 
 ### Step 2 — Metals and places
 Goal: a reason to go further out. **Passes if** Luke plans a trip for one certain metal.
+*Luke 2026-12-30:* **aluminium first,** easy to find at the rail depot and harbor (bottom left of the map), so players meet the vehicle supplier and the depot early. Then composite or titanium; where those go is open. Build aluminium alone before the next one.
 - **TY9** R+C — **three metals to start, more later** (*proposal:* six at launch)**:** each worth twice the last and harder to cut, on the wreck and on the mill. Names with Luke. First save an item's metal (the backpack clean-up drops it today), or originals lose their metal on load. *Needs: Step 1 passed.*
 - **TY30** C+R — **more receiver shapes:** there is really only one today (T-01 and T-05 both make the Mk1 receiver), and a new style is what a dropped price asks for. *Proposal:* four new ones first. *Needs: TY2.*
 - **TY10** R+V — **better torches:** faster, and strong enough for the next metal. *Needs: TY9.*
