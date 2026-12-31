@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-30 `6892276` Vary each shot between smoke only, a small flash and a big fireball, with more fireballs in full auto
 - 2026-12-30 `906b7a4` Make the muzzle flash small and ragged with flying sparks instead of a fireball
 - 2026-12-30 `298b548` Give each shot muzzle smoke, a longer flash and bigger shell casings
 - 2026-12-30 `df88563` Widen the view, lean it when strafing, dip it on landing, with a Camera motion setting
