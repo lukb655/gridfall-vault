@@ -18,6 +18,8 @@ aliases: [Long-Term Roadmap, Task order]
 5. **Move finished chunks out.** When "now" has more than about five ticked boxes, move them to the Archive word for word.
 6. **Freeze list.** Don't reopen what's on it (below) unless a tester trips over it or Luke says "do it now".
 
+**Sounds, animations and models still to make:** [[AI & Game Workspace/Game Design/Asset Creation Roadmap]]. A chunk uses a plain stand-in and adds a line there (Luke 2026-12-30).
+
 **The whole launch game on one page:** [[AI & Game Workspace/Game Design/Launch Plan]] (rewritten 2026-12-27 for the new loop).
 
 **New direction being tried (Luke 2026-12-28):** explore, fight, find something new to make. [[AI & Game Workspace/Game Design/Exploration & Combat Prototype]]. Step 1 below is its first test. The older direction isn't deleted; Luke decides after he has played it.

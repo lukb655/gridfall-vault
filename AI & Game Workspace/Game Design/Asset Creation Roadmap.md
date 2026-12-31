@@ -1,0 +1,108 @@
+---
+title: Asset Creation Roadmap
+date: 2026-12-30
+tags: [plan, assets]
+---
+
+# Asset Creation Roadmap
+
+Every sound, animation and model still to make. Sits under [[AI & Game Workspace/Game Design/Roadmap]].
+
+> [!important] The rule (Luke 2026-12-30)
+> A chunk does **not** make the finished look or sound if the game plays without it. It builds a plain stand-in and **adds a line here**. A model the player plays through is still built plain with its chunk (the shape that works, not the final look).
+
+**Who makes what**
+- **Luke generates:** sounds (ElevenLabs) and the models in §3.
+- **Claude scripts in Blender:** scopes, sights and machines (Luke likes these).
+- **Code (Claude):** animations, and every part the player cuts (receiver, stock, grip, barrel). Never generate those.
+
+**Order:** do a group when its feature is in the game. Start with §1 A, B and C.
+
+## 1. Sounds (ElevenLabs, Luke)
+
+Save to `assets/sounds/elevenlabs/`; Claude trims them, Luke uploads, Claude pastes the ids.
+
+**A. Rifle: shots and reload**
+- [ ] Rifle shot, not suppressed
+- [x] Rifle shot, suppressed (in the game)
+- [ ] Magazine out · magazine in · magazine tap
+- [ ] Bolt back · bolt release
+- [ ] Jam · dry click · shell casing · magazine rattle (inspect)
+
+**B. Boxes and deliveries**
+- [ ] Box flap fold · box flattening slap · box landing thud
+- [ ] Delivery drone: hover, drop
+
+**C. Terminal** (today it is one built-in ping at different pitches)
+- [ ] Boot up · log out
+- [ ] Move · select · back
+- [ ] Refused · buy · sell / get paid
+- [ ] New job or message
+
+**D. Raiders** (no voice today, only the shot; no gore)
+- [ ] Spotted you · calling to each other · idle mutter
+- [ ] Hurt grunt · goes down
+- [ ] Footsteps · their reload
+- [ ] Their own gunshot
+- [ ] Thief: pounding on your door, grabbing loot
+- [ ] Raid drone: hum, warning beep, blows up
+
+**E. Later guns** (with each gun)
+- [ ] Pistol shot, reload (suppressed shot saved already)
+- [ ] Scatter gun shot, suppressed, shell load, pump
+- [ ] Long-range rifle shot, suppressed, bolt cycle
+- [x] SMG suppressed shot saved (no SMG planned)
+
+**F. Later, lower priority**
+- [ ] Torch cutting, wreck falling apart (borrow mill and box sounds today)
+- [ ] Truck engine, doors, things landing in the bed
+- [ ] Lathe, assembly bench and cleaning sounds
+- [ ] Footsteps, getting hurt, going down
+
+## 2. Guns and animations (code, Claude)
+
+| Gun | State | Animations it needs |
+|---|---|---|
+| Mk1 rifle | Built | Reload, jam clear, inspect done. Left: draw / put away, idle |
+| Light receiver (T-10) | Built | Uses the Mk1's |
+| Pistol | Before launch | Draw, fire, reload, slide, jam, inspect |
+| Scatter gun | Before launch | Draw, fire, pump, load shells, inspect |
+| Long-range rifle | Before launch | Draw, fire, bolt cycle, reload, inspect |
+
+Other animations:
+- [ ] Raiders: aim, reload, hurt, fall (legs and flinch done)
+- [ ] Hand pulling with the magnet
+- [ ] Crouch lowers your character
+- [x] Box folding (needs only new sounds, §1 B)
+
+## 3. Models Luke generates
+
+One object per file, no background. Game size and simple shapes matter more than detail. Claude cleans and imports them.
+
+**A. Muzzle and under-barrel** (items exist, grey boxes today)
+- [ ] Compensator · Flash hider
+- [ ] Vertical grip · Angled grip · Stubby grip
+- [ ] Laser sight · Flashlight · Bipod
+
+**B. Raiders**
+- [ ] Raider body (separate head, torso, arms, legs so code can move them)
+- [ ] Raider rifle, vest, helmet
+- [ ] Raid drone · thief
+
+**C. Places** (when the Roadmap reaches them)
+- [ ] Wrecks: cars, rail car, machines, barns
+- [ ] Camp props: tents, barricades, crates, the old machine shop
+- [ ] Starter truck (VEH7) · forklift · bigger trucks
+- [ ] Storage: second crate, wall shelf, gun rack, parts bin
+- [ ] Kessler Supply: counter, racks, prize terminal
+- [ ] Valley dressing: trees, fences, poles, mailboxes, lamps, signs, scarecrows
+
+## 4. Claude's Blender list
+- [ ] 2x and 4x scopes remodelled (hollow tube, wide bore, thin walls, so you can see through)
+- [x] Red dot, holo sight, suppressor
+- [x] Bench mill, lathe, Merv
+- [ ] Drill press, printer (parked), assembly bench
+- [ ] New gun bodies that are not player-cut (pistol slide, pump), designed with each gun
+
+## Added by chunks
+New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.

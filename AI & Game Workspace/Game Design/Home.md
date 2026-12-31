@@ -33,6 +33,7 @@ The master outline. Every page in the vault is one click from here.
 
 ## Plan and status
 - [[AI & Game Workspace/Game Design/Roadmap]] — the current phase in **chunks** (one per session), later phases as goals. Finished work and old detail: [[AI & Game Workspace/Game Design/Roadmap Archive]].
+- [[AI & Game Workspace/Game Design/Asset Creation Roadmap]] — every sound, animation and model still to make, and who makes it.
 - [[AI & Game Workspace/Changelog]] — every game commit, added automatically.
 - [[AI & Game Workspace/Game Design/Project Status]] — what's on `main` and how it was tested.
 - [[AI & Game Workspace/Game Design/Test Plans]] — Luke's Studio checklists.
