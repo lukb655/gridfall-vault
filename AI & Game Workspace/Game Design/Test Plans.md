@@ -17,6 +17,12 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## ICON1 fixes (2026-12-31)
+- [ ] No vest → the hotbar shows slot 1 only, also with empty slots.
+- [ ] Game Settings > Security > Allow Mesh / Image APIs on, cut a part → white edge lines on the mill.
+- [ ] Print a grip → its card shows material and printer score; a milled grip shows material, score, weight.
+- [ ] Job sheet and Bench Mill, Drill Press, Lathe titles → names only, no T-numbers.
+
 ## ICON1 — Icons and gun cards (2026-12-31) — 10 minutes
 Setup: a save with a receiver cut and gun 1 with a sight and paint fitted, a phone-size screen (or the emulator), Dev panel if needed.
 - [ ] Output has **no errors** on Play.
