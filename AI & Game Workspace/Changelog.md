@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `50c7366` Point the way to a loose magazine and rounds, and prompt for the Edge Tool when it goes on sale
 - 2026-12-30 `d27c6fe` Start the print guide after the truck, add a road-following waypoint trail, truck and garage arrows, an easy old shop camp before the Mini, and Wasp names on job sheets
 - 2026-12-30 `e65d30c` Show a new player the next step to the first drawing, with a waypoint and a ping
 - 2026-12-30 `e359527` Lay the trial print flat inside the crate, including the supply crate outside

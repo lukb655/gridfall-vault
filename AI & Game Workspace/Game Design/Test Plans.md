@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## GUIDE3 — Arrows for the early steps (2026-12-31) — 8 minutes
+Setup: a save at the magazine step (past the first drawing if needed), 500+ CELL$ and gun 1 in hand or in the Storage Crate, tips on, Dev panel if needed.
+- [ ] Output has **no errors** on Play.
+- [ ] At the magazine step, take the magazine into hand and drop it → Merv's arrow over it; gone once stowed.
+- [ ] Sell gun 1 with 500+ CELL$ → card "NEW: EDGE TOOL", marker and trail to the Terminal, one ping.
+- [ ] Buy the Edge Tool → card line, marker and trail all go.
+- [ ] Decline the sale, or sell with under 500 → card line only, "Earn a bit more first".
+
 ## Guide, trail and markers fixes (2026-12-30) — 10 minutes
 - [ ] New save: no drawing guide and no trial print prompt until you call your truck (Terminal > Vehicles); both work after.
 - [ ] Waypoint on the map: orange dots run from you along the roads, on foot and driving; near a door they go through it.
