@@ -17,6 +17,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Guide, trail and markers fixes (2026-12-30) — 10 minutes
+- [ ] New save: no drawing guide and no trial print prompt until you call your truck (Terminal > Vehicles); both work after.
+- [ ] Waypoint on the map: orange dots run from you along the roads, on foot and driving; near a door they go through it.
+- [ ] "Your Truck" arrow and map mark (gone while seated); large "Your Garage" arrow (gone while inside).
+- [ ] Without the Mini drawing the old machine shop camp says LOW DANGER.
+- [ ] Mill and Lathe job sheets say Wasp Receiver, Barrel, Stock and Grip; nothing says Custom.
+
 ## GUIDE2 — Next-step prompt (2026-12-30) — 10 minutes
 Setup: a new save at the start of the tutorial, tips on, Dev panel if needed. Have the truck and the old machine shop within reach.
 - [ ] Output has **no errors** on Play.
