@@ -17,6 +17,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Stinger Wasp Mini (SMG1, 2026-12-30) — 12 minutes
+Setup: a save past the tutorial with the light receiver owned (Dev panel), a raider you can fight, Dev kit "Stinger Wasp Mini", a suppressor and a front grip in the stash, and the Assembly Bench.
+- [ ] Output has **no errors** on Play.
+- [ ] Dev kit "Stinger Wasp Mini", fire at a raider → faster fire than the rifle, 13 damage a hit, kick you can control.
+- [ ] Aim, reload and inspect with the suppressor and front grip → short gun; nothing floating or gapped; hands sit on it.
+- [ ] Build one on the Assembly Bench → parts don't jump; the name says Wasp Mini.
+- [ ] Drawing picker and T-10 cards → longer names fit.
+- [ ] Mk1 names now read Wasp (Stinger Wasp), on the rifle and in menus.
+
 ## Messages you can't miss (GUIDE1, 2026-12-30) — 10 minutes
 Setup: a save past the tutorial, with and without a rifle in hand (Dev panel), a home raid you can trigger (Dev panel), a camp you can fight, and the phone emulator in portrait.
 - [ ] Output has **no errors** on Play.
