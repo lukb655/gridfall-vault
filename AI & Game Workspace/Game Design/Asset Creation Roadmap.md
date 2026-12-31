@@ -25,12 +25,16 @@ Save to `assets/sounds/recordings/`; Claude trims them, Luke uploads, Claude pas
 **A. Rifle: shots and reload**
 - [ ] Rifle shot, not suppressed
 - [x] Rifle shot, suppressed (in the game)
-- [ ] Magazine out · magazine in · magazine tap
-- [ ] Bolt back · bolt release
-- [ ] Jam · dry click · shell casing · magazine rattle (inspect)
+- [x] Magazine out · magazine in (your recording, in the game 2026-12-30)
+- [ ] Magazine tap
+- [x] Bolt back · bolt release (in the game 2026-12-30)
+- [x] Dry click · shell casing (in the game 2026-12-30)
+- [ ] Jam (cut and waiting: `assets/sounds/UPLOAD/gun_jam.ogg` needs uploading; the game keeps the old jam until then)
+- [ ] Magazine rattle (inspect; the old scripted one plays)
 
 **B. Boxes and deliveries**
-- [ ] Box flap fold · box flattening slap · box landing thud
+- [x] Box fold · box flap · box flattening slap (your box landing recording), in the game 2026-12-30
+- [ ] Box landing thud (when a delivery lands)
 - [ ] Delivery drone: hover, drop
 
 **C. Terminal** (today it is one built-in ping at different pitches)
