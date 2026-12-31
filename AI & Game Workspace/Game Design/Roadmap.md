@@ -248,6 +248,7 @@ Add a line here instead of building early; Luke can pull any line forward with "
 > - Sell-side stat card in the Market.
 > - 2026-12-19 — Attachments follow-ups (R17a): Shop Rank unlock enforcement (no Shop Rank code yet), special effects (laser hip-spread, flashlight, bipod crouch, suppressor quiet), Printer recipes for muzzles and grips.
 > - Terminal pin (R14a follow-ups): use the tutorial step's needs too, and show the NEEDED card even when the item sits in Upgrades; card BUY should grey out when you can't afford it (server already refuses).
+> - **Scope looks** (Luke 2026-12-30: the FT8 2x / 4x work but are "hilariously ugly") — remodel both in Blender. To stay see-through: hollow tube, open both ends, short with a wide bore and thin walls; the code then lines the new mesh up with the eye.
 > - **Crouch pose** (Luke 2026-12-16; "save for later"): crouching **lowers the character model** (pose / hip height) instead of only dropping the camera. (Crouch on **B** is done.)
 > - Build's phone buttons restyle (still Roblox's default buttons).
 > - **Realistic gunplay art** (Luke 2026-11-16; rules locked in the WF session and built plain in F5b–F5e) — working Mk1 part models with pivots and first-person arms (Blender), animations for draw / fire / staged reload / jam clear / inspect, the weapon / attachment menu (casings, flash, impact marks and reload hands moved to Step 1b, FT7-FT11), sounds with L5. See [[AI & Game Workspace/Game Design/Wave Defense & Test Range]] § W5.
