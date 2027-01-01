@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `bed0e15` Sit your empty-hand arms further back and round off the shoulders
 - 2027-01-01 `a62467a` Make your empty-hand arms smaller and swing less when running
 - 2027-01-01 `5033b6d` Stop the right wrist bending on inspect and keep the left sleeve out of the gun
 - 2027-01-01 `8fcce5d` Use the gun-holding arms on your own body when your hands are empty
