@@ -75,7 +75,7 @@ Goal: a new player always knows the next thing, then is left to explore. **Passe
 
 ### Fixes from the same playtest
 - [x] **FIX1** M *done 2026-12-31 (Blender renders checked; needs re-import, not seen in Studio).* — **the bench cabinet doors** (bottom left) float; seat them in the cabinet. The rest of the bench is good.
-- [ ] **FIX2** V — **the player icon on the map** looks bad; keep its size and the map's zoom.
+- [x] **FIX2** V *done 2026-12-31 (Offline-tested, 990 tests; not seen in Studio).* — **the player icon on the map** looks bad; keep its size and the map's zoom.
 - [ ] **FIX3** M+V — **hands and arms:** less long and stringy, grey or similar instead of today's texture, and they cross over less on inspect.
 - [ ] **PERF1** P — **runs well at any graphics level:** lags on Luke's PC with automatic graphics off. Measure first, then cut. Luke also tries it on Xbox.
 - [ ] **LOOK1** V+P — **lighting and the shop:** the realistic lighting is too much and looks odd in places; more light and decoration inside the shop. Stand-ins first.

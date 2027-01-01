@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `2138197` Redraw the "you are here" arrow on both maps with smooth edges
 - 2026-12-31 `3397f55` Plain ammo number, and bigger hotbar cards with empty hands
 - 2026-12-31 `9da6d35` Move the hotbar to the bottom right, with white side views of your guns
 - 2026-12-31 `a0ca874` Show weight and sell value at the bottom of the stat card

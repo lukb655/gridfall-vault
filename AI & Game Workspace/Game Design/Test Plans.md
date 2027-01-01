@@ -17,6 +17,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## FIX2 — New map marker (2026-12-31) — 10 minutes
+Setup: a new save or Dev panel reset so you have a garage on the valley map; stand near the corner minimap, with the big map (N / D-pad Up) ready.
+- [ ] Output has **no errors** on Play.
+- [ ] *FIX2 (new map marker):* open the big map → smooth orange arrow, even rim, no gap inside the arrow head.
+- [ ] Turn on the spot watching the corner map → heading obvious, edges stay clean.
+- [ ] Walk over grass, road and roofs → marker stays readable.
+- [ ] Open the big map facing east or south → the two sight lines turn with the arrow and fade outward.
+
+---
+
 ## TERM3 — Terminal guide you can follow (2026-12-31) — 15 minutes
 Setup: a new save (or Dev panel reset) so the guide plays; stand at the Terminal with a gamepad, a mouse and the phone emulator ready.
 - [ ] Output has **no errors** on Play.
