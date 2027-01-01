@@ -19,7 +19,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ## HILL1 — Hills round the start (2027-01-01) — 10 minutes
 
-Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 418899537`, save.
+Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 242407138`, save.
 
 - [ ] Walk from your garage: the ground rises and dips, and you can climb every step.
 - [ ] Drive to the metal supplier: no walls across a road or drive.
