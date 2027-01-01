@@ -690,3 +690,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2027-01-01 (Luke) — **The map is hand-tuned with an in-Studio editor panel (move places, shape land, place and remove pieces, hidden crate spots), not a separate program.** Changes are saved in Data > MapEdits and survive rebuilds. What a hidden crate gives is not designed yet.
 - 2027-01-01 (Luke) — **Garages may sit at different heights (set in the map editor; the land blends to them) and new roads can be drawn there.** Replaces "garages at height 0". Not seen in Studio.
 - 2027-01-01 — **A "light" valley build (flat-block land, no smooth Terrain) exists because Studio froze drawing the Terrain map on Luke's PC (Intel UHD 770).** Which one the game ships with is not decided.
+- 2027-01-01 — **Map editor: Smooth brush, paint brushes (rock, grass, dirt) and a road width you set per road** (Luke). Paint never covers roads or yards.

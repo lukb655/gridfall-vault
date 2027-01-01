@@ -1880,3 +1880,9 @@ Watch for: a part staying invisible after a drop (ghost didn't land), or the car
 - Phase A — Bench Mill (2026-10-18) — gate passed
 
 Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Workspace/Rules & Standards/Development Quality Gates]]
+
+## MAP editor: smooth, paint, road width
+- [ ] Draw Smooth over a hill edge: the sharp edge rounds off.
+- [ ] Draw Paint rock, grass, dirt: the ground changes material; roads and floors stay clear.
+- [ ] Type 20, press Set road width, click a road, Apply changes (quick): the road is narrower.
+- [ ] Press Save, build a fresh copy: all three are still there.
