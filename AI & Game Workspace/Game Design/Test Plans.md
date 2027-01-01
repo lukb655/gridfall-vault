@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## HILL1 — Hills round the start (2027-01-01) — 10 minutes
+
+Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 418899537`, save.
+
+- [ ] Walk from your garage: the ground rises and dips, and you can climb every step.
+- [ ] Drive to the metal supplier: no walls across a road or drive.
+- [ ] Nothing floats or is buried (farms, trees, camps).
+
 ## PERF1 — Speed test, measure half (2027-01-01) — 10 minutes
 Setup: any spot in the world with the lights and shadows on; on PC set automatic graphics off; Xbox too. Have a phone or camera for the result panel.
 - [ ] Output has **no errors** on Play.
