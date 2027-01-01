@@ -35,7 +35,7 @@ aliases: [Merv, MER-1, Unlock tree, Campaign, Progression, Machine unlock order,
 > - **The forklift moves to Act 2** (logistics, after players make guns in quantity); it still sits broken in the corner from day one. Raids, drops, bulk deliveries and automation come after.
 
 > [!note] Setting
-> Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout**. Look rules: [[AI & Game Workspace/References/Reference Library]]; UI: [[AI & Game Workspace/Game Design/UI & Screens]].
+> Kessler Valley, an Appalachian steel-and-rail valley a few years after the **2079 Brownout** (Luke 2026-12-31; was ~20). Look rules: [[AI & Game Workspace/References/Reference Library]]; UI: [[AI & Game Workspace/Game Design/UI & Screens]].
 
 This page builds on locked decisions (starter kit, forklift repair chain, wave defense, rooms, rebirth) and fills the gap Luke named: *a real path from the first cut to a real ending, with an exact machine list and the point where the player starts choosing.*
 

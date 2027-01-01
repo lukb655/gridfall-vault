@@ -19,7 +19,7 @@ Checked in the 2026-10-21 audit. **Change rule:** when a decision changes, edit 
 - Everything is fictional and abstract: game stats and snap points, never real dimensions, recipes or build steps (since v0.1).
 - Semi-realistic, never gory or perfectly realistic; a Moderate (16+) label is fine; Luke wants others to play it and may monetise it (2026-10-15).
 - Keep working systems; no rewrite from scratch (since v0.1).
-- **Setting:** Kessler Valley, an Appalachian steel-and-rail valley ~20 years after the **2079 Brownout** (solar storm + MERIDIAN's grid failure); survivors, shops working together (2026-10-19; the same-day retro-futurism pass was reverted).
+- **Setting:** Kessler Valley, an Appalachian steel-and-rail valley a few years after the **2079 Brownout** (2026-12-31; was ~20) (solar storm + MERIDIAN's grid failure); survivors, shops working together (2026-10-19; the same-day retro-futurism pass was reverted).
 - 2026-12-18 R1 (Luke): rework the game, don't split it. First-gun path = Mill → Lathe → Bench (drilling inside the receiver drawing; blanks bought ready). Generator / power, E-Forge, FDM Printer, chips and Drill Press leave the first-gun path and return as shop upgrades. New players get starter stock, grip and magazine and pre-placed Mill, Lathe and Bench, so the first own gun is a cut receiver + turned barrel (~5 min). [[AI & Game Workspace/Game Design/Rework Plan]].
 - 2026-12-18 R1 follow-up (Luke): the Terminal stays a walk-up station for buying; its screens get easier (chat 4). Power stays: broken roof solar panels are fixed with a 20–40 s hands-on minigame at the start, then the power breaks after the first own gun is fired and must be fixed again before cutting your own stock and grip. Generator remains a later upgrade.
 
@@ -277,6 +277,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| The game is set ~20 years after the Brownout | A few years after, never an exact number | 2026-12-31 |
 | Cleaning: a brush animation per part (Bench views, 2026-12-20) | Cleaning takes the parts off the floating gun; your player scrubs each with a hand and a rag, same screen as Assembly; Repair gets the same view | 2026-12-22 |
 | Hands-on assembly: slide / turn / snap, fit per slot, assembly score nudges rarity (D7a) | Pick a part from a list → ATTACH on a 2D outline; no fits; rarity = part rank | 2026-12-15 |
 | Spawn holding the loaner (R5 beat 1) | Loaner lies on the proving-yard ground; you pick it up (R16c) | 2026-12-19 |
@@ -665,3 +666,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **Inventory buttons:** Place and Stat card are A, To hotbar is X (take out moves to RT for an item that goes on the hotbar; beside an open crate A stores, so Place and Stat card stay RS).
 - 2026-12-31 (Luke) — **Only finished rifles have a word on their icon (WASP / MINI); receivers and everything else have none** (replaces "item icons carry no words" for rifles). A rifle's details box has its name, rarity and four bars with no numbers (Accuracy, Recoil control, Handling, Reliability); the stat card keeps the numbers, in the cream kit, with the maker's logo and name in bold italic. Grip and stock rows show their Bench Mill scores. On a card every maker is badge then name; Ruckus uses the gremlin without its lettering, kept small.
 - 2026-12-31 (Luke) — **Player story, a direction:** the player survived the Brownout, was a machinist, and lost their family. A shady outside company, not looking out for them, helps with the search while they relight Kessler Valley. They do it for themselves, and take the factions' help. Lore is found in the valley; not needed right away. Whether this changes "the story is optional" (2026-12-27) is open. [[AI & Game Workspace/Game Design/Story & Lore]].
+- 2026-12-31 (Luke) — **The Brownout was only a few years ago** (around five at most, kept vague), and the player lost their family in it. Their story starts when they find the company and volunteer. Replaces "~20 years later". [[AI & Game Workspace/Game Design/Story & Lore]].
