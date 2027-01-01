@@ -17,6 +17,15 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## Shop tips, material icons, pause menu (2026-12-31) — 5 minutes
+- [ ] Output has **no errors** on Play.
+- [ ] Terminal: materials show the same icon as your backpack, not a turning block.
+- [ ] Shop menu > Layout: bullet list; buttons change between keyboard and controller; nothing overlaps or cuts off.
+- [ ] RANK tile shows H / D-pad Down; pressing or tapping it (rifle away) opens the shop menu.
+- [ ] Gear menu: Saves, Settings, Help, Lifetime stats; LB / RB and Q / E cycle all four.
+
+---
+
 ## TERM2 — One category per page (2026-12-31) — 10 minutes
 Setup: Dev panel → Terminal Blueprint in place; stand at the Terminal with enough Cells for an attachment; have a gamepad and a mouse ready; a new save (or the Dev panel reset) for the Ammo tutorial check.
 - [ ] Output has **no errors** on Play.
