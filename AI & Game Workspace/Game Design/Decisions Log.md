@@ -680,3 +680,5 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **Pause menu tabs: Saves, Settings, Help (was Info), Lifetime stats.** Rank is only in the shop menu; the empty Shop tab is gone.
 - 2026-12-31 (Luke) — **The stat card shows weight and sell value in a strip at the bottom** (like ARC Raiders). Sell value = what Pawn pays for that item now; attachments are not counted.
 - 2026-12-31 (Luke) — **The hotbar you play with sits bottom right, Destiny + ARC Raiders style:** held slot big, others small underneath, guns as white side views of the exact rifle. The backpack keeps the cream row. Replaces cream for the in-play hotbar only.
+
+- 2027-01-01 (Luke) — **Darker, thicker daytime air; brighter night.** Mountains must still show, but the map looked too wide open and night too dark. Numbers are Claude's first pass (valley haze 0.15 -> 0.35). At low graphics Roblox itself hides far parts (streaming is off), which a script cannot change.
