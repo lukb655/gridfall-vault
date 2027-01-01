@@ -69,7 +69,7 @@ Goal: a new player always knows the next thing, then is left to explore. **Passe
 - [x] **ICON1** S+M *done 2026-12-31 (Offline-tested, 982 tests; not seen in Studio).* — **icon design** (Luke 2026-12-30): one look for item and UI icons. *Needs: nothing.* **Designed 2026-12-31** (Decisions Log): cream plate, real item inside, gun name on the icon, company on the stat card.
 - [x] **INV1** S, then V *done 2026-12-31 (Offline-tested, 985 tests; not seen in Studio).* — **inventory UI rework** (Luke 2026-12-30). *Needs: ICON1.* Luke 2026-12-31: the cream Stencil Plate tiles replace the grey tiles and UI.
 - [x] **SHOPUI2** V *done 2026-12-31 (Offline-tested, 986 tests; not seen in Studio).* — **shop menu redesign** (Luke 2026-12-31): cream Stencil Plate, tabs in this order: Shop Rank (opens first), Blueprints, Layout (Reorganize Shop + expansion). *Needs: INV1.*
-- [ ] **TERM1** V — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*
+- [x] **TERM1** V *done 2026-12-31 (Offline-tested, 988 tests; not seen in Studio; left/top border spill not confirmed fixed).* — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*
 - [ ] **TERM2** V — **one category per page:** each tab's category fills the screen; moving down a row goes to the next category and names it. *Needs: TERM1.*
 - [ ] **TERM3** V — **a Terminal guide a new player can follow.** *Needs: TERM2.*
 
