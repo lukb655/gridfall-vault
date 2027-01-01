@@ -71,7 +71,7 @@ Goal: a new player always knows the next thing, then is left to explore. **Passe
 - [x] **SHOPUI2** V *done 2026-12-31 (Offline-tested, 986 tests; not seen in Studio).* — **shop menu redesign** (Luke 2026-12-31): cream Stencil Plate, tabs in this order: Shop Rank (opens first), Blueprints, Layout (Reorganize Shop + expansion). *Needs: INV1.*
 - [x] **TERM1** V *done 2026-12-31 (Offline-tested, 988 tests; not seen in Studio; left/top border spill not confirmed fixed).* — **a calmer, tidy Terminal:** far fewer beeps (opening, backing out, moving); borders stay inside the screen (they spill over the left and top) and are even. *Needs: nothing.*
 - [x] **TERM2** V *done 2026-12-31 (Offline-tested, 990 tests; not seen in Studio).* — **one category per page:** each tab's category fills the screen; moving down a row goes to the next category and names it. *Needs: TERM1.*
-- [ ] **TERM3** V — **a Terminal guide a new player can follow.** *Needs: TERM2.*
+- [x] **TERM3** V *done 2026-12-31 (Offline-tested, 990 tests; not seen in Studio).* — **a Terminal guide a new player can follow:** GUIDE / Y on the Terminal is now a do-it-yourself walk-through worded per device; the magazine guide explains tabs, categories and log out. *Needs: TERM2.*
 
 ### Fixes from the same playtest
 - [ ] **FIX1** M — **the bench cabinet doors** (bottom left) float; seat them in the cabinet. The rest of the bench is good.

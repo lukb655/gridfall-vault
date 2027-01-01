@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `bcfa050` Make the Terminal guide teach by doing, with controls for your device
 - 2026-12-31 `f465216` Material icons in the Terminal, bulleted shop tips with button icons, shop hint on the rank tile, simpler pause menu
 - 2026-12-31 `34f17c3` Show one Terminal category per page, with the next one named
 - 2026-12-31 `41be36f` Quieter Terminal, viewed square on with an even border

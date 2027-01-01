@@ -17,6 +17,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## TERM3 — Terminal guide you can follow (2026-12-31) — 15 minutes
+Setup: a new save (or Dev panel reset) so the guide plays; stand at the Terminal with a gamepad, a mouse and the phone emulator ready.
+- [ ] Output has **no errors** on Play.
+- [ ] Desktop: press Y or GUIDE on the Terminal and follow it → each step moves on once you do it; then 3 cards, the last ending at Log out.
+- [ ] Repeat with controller, mouse/keyboard and phone emulator → wording and arrows match the device.
+- [ ] New save, at the magazine step: order, check out and log out just by following it → works; watch a round or magazine in another category to finish the step.
+- [ ] Press B or Close early mid-guide → it points you back to Black Market.
+
+---
+
 ## Shop tips, material icons, pause menu (2026-12-31) — 5 minutes
 - [ ] Output has **no errors** on Play.
 - [ ] Terminal: materials show the same icon as your backpack, not a turning block.
