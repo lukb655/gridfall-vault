@@ -73,7 +73,7 @@ The E-Forge smelts **Scrap Metal** into different raw materials. One machine, pi
 Luke used the name **Round Stock** (not bar stock). Printer material **Nylon Filament** (`NylonFilament`) is bought in the Market, not smelted.
 
 ## Item types (names locked 2026-10-22; icons locked D3a 2026-11-03)
-Every item gets a type so players can tell them apart at a glance and the Market can sort by it. Icons (ICON1, Luke 2026-12-31) are a cream Stencil Plate with the real item inside and the rarity colour as a stripe; a receiver shows the side profile of the cells actually cut. A gun's icon carries its name across the top in italics, one word where possible (WASP, MINI); the company's name and logo go on the stat card, not the icon.
+Every item gets a type so players can tell them apart at a glance and the Market can sort by it. Icons (ICON1, Luke 2026-12-31) are a cream Stencil Plate with the real item inside and the rarity colour as a stripe; a receiver shows the side profile of the cells actually cut. Icons carry no words at all: no gun name, no company name or logo; counts stay, and rarity shows as a stripe on the tile. The company's name and logo go on the stat card, not the icon.
 
 | Type | What it does | Icon | Saved `category` (D3b) | Used up? |
 |---|---|---|---|---|

@@ -36,6 +36,13 @@ Setup: Dev panel → blueprints and a gun; keep parts and a blueprint in the bac
 - [ ] Swap gamepad / keyboard / touch → button glyphs follow the control (none on touch); hotbar numbers show only with the backpack closed.
 - [ ] Open the Storage Crate beside the backpack (also on a small phone screen) → same cream look; store and take out both work.
 - [ ] Open the shop menu (D-pad Down / H / SHOP) → Reorganize Shop is there by button; LT and R start move mode; B leaves.
+- [ ] Look at the hotbar, a Storage Crate and the shop menu → no words on any tile (no gun names, no company text, no labels); counts still show.
+- [ ] Each tile with an item → a rarity stripe on its edge, and the stripe colour matches the item's rarity.
+- [ ] Open the backpack → the health / vest card is its own window to the right of the inventory, with a visible gap between them.
+- [ ] Hold the rifle in slot 2, open the card and Take off the vest → hands free, hotbar shows 1 slot, rifle still in the backpack.
+- [ ] Rejoin the server → the vest is still off, hotbar still 1 slot.
+- [ ] Put the vest on → hotbar back to 2 slots.
+- [ ] Phone: pick a slot → the card is hidden; tap **My vest** → the health / vest card comes back and names the vest.
 
 ---
 

@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `667eb99` Take the words off item tiles and give your card its own window with a removable vest
 - 2026-12-31 `d5b0ac3` Redesign the shop menu in cream with Shop Rank, Blueprints and Layout tabs
 - 2026-12-31 `152e2ea` Cream inventory, crate, health card and hotbar; drop Destroy; move Reorganize Shop to the shop menu
 - 2026-12-31 `676374c` Stop printing grips, stocks and magazines: magazines are bought at the Black Market or found in camp crates
