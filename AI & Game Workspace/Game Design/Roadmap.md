@@ -255,7 +255,8 @@ Bots, turrets, sensors and wiring (DS9, DS10) · opt-in PvP · the other red are
 ## Parking lot (detail waiting for Phase 5)
 Add a line here instead of building early; Luke can pull any line forward with "do it now".
 
-> [!note]- Open the parking lot (22 items)
+> [!note]- Open the parking lot (23 items)
+> - 2027-01-01 (Luke) — **optional purchases that change the arms, gloves and watch** (cosmetic looks; CELL$ or Robux not decided).
 > - Garage + Bench art pass (Luke 2026-12-19): cosy small starter-garage look (Luke likes the feel of Build an AI's starting garage — our own take, not a copy): pegboard with tools, brushes and cleaners, spray cans, shed details.
 > - 2026-12-20 (Luke playtest 3) — a new **lathe cutter** model (LED truss bars → R31f, falling cut-off clunk → R24).
 > - 2026-12-20 (Luke playtest) — Garage door works but leaves a large gap: model it properly in Blender (with R16f). Hands-on kit: an animated hand for the magnet pull.
