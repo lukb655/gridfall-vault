@@ -109,8 +109,8 @@ One object per file, no background. Game size and simple shapes matter more than
 - [ ] New gun bodies that are not player-cut (pistol slide, pump), designed with each gun
 
 ## Added by chunks
-- [ ] Worn vest, sleeves, gloves and wrist watch models (FIX3: plain blocks welded on the avatar by CharacterDress).
 New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.
+- [ ] (FIX3) Worn vest, sleeves, gloves and wrist watch models (plain blocks welded on the avatar by CharacterDress).
 - [x] (SMG1) Wasp Mini unsuppressed and suppressed shot sounds · sound (uploaded by Luke 2026-12-30; not heard in the game yet)
 - [ ] (SMG1) A real short SMG model · model (stand-in: shortened rifle parts)
 - [x] (DWG1) Stinger logo image to upload, white on clear · art (stand-in: drawn in code) *uploaded by Luke 2026-12-30.*
