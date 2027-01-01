@@ -30,6 +30,7 @@ Status words: **Planned** · **Implemented** (code exists) · **Offline-tested**
 | 3 save slots + autosave (5 min, after placing, on leave) | Studio-tested | DataStore `GridfallSlots_v1`; old `GridfallPlayer_v1` kept read-only. |
 | Inventory (24 slots, stack 4, rarity), Cells, starter kit (1000 Cells + Generator / Bench Mill / E-Forge blueprints + Terminal) | Studio-tested | |
 | **Inventory UI rework (INV1)** — cream Stencil Plate window, slots, details, crate panel, health card and hotbar; no Destroy button; button glyphs follow the control | Offline-tested | 2026-12-31: 985 tests pass, not seen in Studio. Checklist in Test Plans (INV1). |
+| **Shop menu tabs (SHOPUI2)** — cream Stencil Plate; tabs Shop Rank (opens first), Blueprints, Layout (Reorganize Shop + expansion); LB / RB, Z / C and clicks switch tabs | Offline-tested | 2026-12-31: 986 tests pass, not seen in Studio. Checklist in Test Plans (SHOPUI2). |
 | Power: Generators (gas, hold to refuel), supply vs demand; always on while it has gas (RW8, no Start / Stop) | Offline-tested | HUD gauge shows free kW. No Battery in the launch game (after launch). RW8 checklist in Test Plans. |
 | E-Forge: Scrap Metal → Metal Billet | Studio-tested | Simple panel. |
 | **Bench Mill** — 3D view, carved billet, drawing picker, pause menu, finish reveal, sounds | Studio-tested | Phase A gate passed. Drawings T-01 Mk1 Receiver (T-02 Rotor Mount retired 2026-12-19). |

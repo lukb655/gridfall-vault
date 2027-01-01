@@ -17,6 +17,17 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## SHOPUI2 — Shop menu tabs (2026-12-31) — 10 minutes
+Setup: Dev panel → blueprints in the backpack and a Storage Crate with a print in it; a rifle in hand for the first check, then put it away; use a phone-size screen for the last check.
+- [ ] Output has **no errors** on Play.
+- [ ] Rifle away, press H / D-pad Down → the shop menu opens on **Shop Rank**.
+- [ ] LB / RB, Z / C and clicks on the tab names → switch between Shop Rank, Blueprints and Layout.
+- [ ] Blueprints tab by your open crate → pick a print, Enter / A takes it out; away from the crate the button is greyed with no glyph.
+- [ ] Layout tab → R / LT or its button starts Reorganize Shop.
+- [ ] Phone emulator, landscape and portrait → nothing cut off, buttons easy to tap.
+
+---
+
 ## INV1 — Inventory UI rework (2026-12-31) — 10 minutes
 Setup: Dev panel → blueprints and a gun; keep parts and a blueprint in the backpack; craft or drop a Storage Crate in the garage; use a phone-size screen for the last steps.
 - [ ] Output has **no errors** on Play.
