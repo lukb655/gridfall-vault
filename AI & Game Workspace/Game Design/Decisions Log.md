@@ -277,6 +277,7 @@ Plain-language plan: [[Human Workspace/GRIDFALL Roadmap]]; working chunks: [[AI 
 ## Superseded (what changed)
 | Was | Now | When |
 |---|---|---|
+| Derelict factories everywhere | A mix of worn and nearly new: the factory a bit run-down, the power station well kept | 2026-12-31 |
 | The game is set ~20 years after the Brownout | A few years after, never an exact number | 2026-12-31 |
 | Cleaning: a brush animation per part (Bench views, 2026-12-20) | Cleaning takes the parts off the floating gun; your player scrubs each with a hand and a rag, same screen as Assembly; Repair gets the same view | 2026-12-22 |
 | Hands-on assembly: slide / turn / snap, fit per slot, assembly score nudges rarity (D7a) | Pick a part from a list → ATTACH on a 2D outline; no fits; rarity = part rank | 2026-12-15 |
@@ -667,3 +668,5 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **Only finished rifles have a word on their icon (WASP / MINI); receivers and everything else have none** (replaces "item icons carry no words" for rifles). A rifle's details box has its name, rarity and four bars with no numbers (Accuracy, Recoil control, Handling, Reliability); the stat card keeps the numbers, in the cream kit, with the maker's logo and name in bold italic. Grip and stock rows show their Bench Mill scores. On a card every maker is badge then name; Ruckus uses the gremlin without its lettering, kept small.
 - 2026-12-31 (Luke) — **Player story, a direction:** the player survived the Brownout, was a machinist, and lost their family. A shady outside company, not looking out for them, helps with the search while they relight Kessler Valley. They do it for themselves, and take the factions' help. Lore is found in the valley; not needed right away. Whether this changes "the story is optional" (2026-12-27) is open. [[AI & Game Workspace/Game Design/Story & Lore]].
 - 2026-12-31 (Luke) — **The Brownout was only a few years ago** (around five at most, kept vague), and the player lost their family in it. Their story starts when they find the company and volunteer. Replaces "~20 years later". [[AI & Game Workspace/Game Design/Story & Lore]].
+- 2026-12-31 (Luke) — **How the family was lost:** you were on shift when the power went out, and they were gone when you got home. Kept simple. [[AI & Game Workspace/Game Design/Story & Lore]].
+- 2026-12-31 (Luke) — **The valley isn't all run-down:** the Brownout was recent, so a lot can look new; company prints and machines still work and some places still have power. The power station looks good; the factory is a bit run-down because it's the easiest, held by raiders rather than high-level security. [[AI & Game Workspace/Game Design/Story & Lore]].

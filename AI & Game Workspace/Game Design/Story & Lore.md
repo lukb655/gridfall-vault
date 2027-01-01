@@ -28,7 +28,22 @@ In 2079 a solar storm and the failure of the AI-run grid (MERIDIAN) shut the pow
 
 **When the game is set (Luke 2026-12-31): only a few years later,** around five at most, and never an exact number in the game. Was about 20 years.
 - The Brownout happened before the game begins. Your story starts the day you find the company and volunteer, so it works whenever a player joins.
-- *What follows from it (Claude):* your family could still be out there, and the trail is still warm. The valley's factories were already old and closing before the lights went out, which is why they look so worn.
+- *What follows from it (Claude):* your family could still be out there, and the trail is still warm.
+
+## How you lost them (Luke 2026-12-31)
+You were on shift at the shop when the power went out. By the time you got home, they were gone. Keep it that simple: just enough to keep the player engaged.
+
+## What the valley looks like (Luke 2026-12-31)
+- **Not everything is run-down.** The Brownout was recent, so a lot of things can look brand new.
+- **The gun companies** may or may not still be running, but they were around recently enough that their prints and machines still work.
+- **There is still power in places.**
+- **The power station** still looks good and well kept.
+- **The factory** can be a bit run-down. It's the easiest place, held by raiders rather than high-level security.
+
+*Proposals (Claude):*
+- **Looks tell you the danger:** run-down means raiders, clean and lit means real security. You can read a place before you walk in.
+- **Why relight a valley that still has power:** the main grid is down for everyone. Garages get by on solar and batteries, and MERIDIAN keeps the big sites lit for itself.
+- **The factory** was already old and closing before the Brownout, so it can look worn after only a few years.
 
 ## How the story feeds the loop
 | Step | What you do | What the story gets |
@@ -47,7 +62,7 @@ In 2079 a solar storm and the failure of the AI-run grid (MERIDIAN) shut the pow
 
 ## Open questions for Luke
 1. **Who is the company?** Name, what it wants with the valley, and whether you volunteered or were picked.
-2. ~~**When did you lose your family?**~~ In the Brownout, a few years ago (Luke 2026-12-31). Still open: **how** you were separated, and who they are.
+2. ~~**When did you lose your family?**~~ In the Brownout, a few years ago, while you were on shift (Luke 2026-12-31). Still open: who they are.
 3. **How optional is the story?** On 2026-12-27 it became optional side missions, with the best-selling rifle as the main goal. "Story-led" pulls the other way. Until Luke decides, the 2026-12-27 rule stands. *Proposal:* the family is the reason you're here, but nothing for making, selling or building is locked behind it.
 4. **Where does Relight go?** It is planned for after launch; launch ends at the factory boss. Does the factory give the first real lead on your family?
 5. **Do you find them?** Alive, gone, or left open?

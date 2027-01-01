@@ -11,7 +11,7 @@ Visual direction, colour options, design canvases and the reference files in `As
 
 ## One consistent style (locked 2026-10-19)
 - **Every model, the whole map and all UI share one GRIDFALL look** — the same trim, bolts, status lamps, hazard stripes, label plates and colours everywhere, so a lamp on a machine, a lamp on a building and a lamp on the HUD look like the same object.
-- **Props and machines fit the time and place:** Kessler Valley a few years after the 2079 Brownout (Luke 2026-12-31; was ~20) — old Appalachian steel-and-rail town buildings, and near-future tech that has been patched and repaired ever since. Ask of every prop: *would this be found in Kessler, or rebuilt from what was?*
+- **Props and machines fit the time and place:** Kessler Valley a few years after the 2079 Brownout (Luke 2026-12-31; was ~20) — old Appalachian steel-and-rail town buildings, and near-future tech that has been patched and repaired ever since. **Some of it still looks brand new** (Luke 2026-12-31); don't put rust on everything. Ask of every prop: *would this be found in Kessler, or rebuilt from what was?*
 - **Roblox-simple, not realistic:** big readable shapes, chamfers over fine curves, few parts, detail only where it tells the player something; stylized like a toy model of the real thing, not a CAD copy.
 - **Gate:** no new model, map piece or UI screen merges until it fits these rules.
 

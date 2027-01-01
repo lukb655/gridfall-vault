@@ -25,7 +25,7 @@ ELI5: most Roblox factory games are "click a machine, wait, collect". In Apocaly
 
 ## Setting and tone
 - **The Brownout (2079):** a solar storm and an AI-run continental grid failure shut the power down for good.
-- **Kessler Valley, a few years later** (Luke 2026-12-31; was ~20, and never an exact number in the game)**:** an old Appalachian steel-and-rail corridor of derelict factories, rail yards and substations. You rebuild a workshop there.
+- **Kessler Valley, a few years later** (Luke 2026-12-31; was ~20, and never an exact number in the game)**:** an Appalachian steel-and-rail corridor of factories, rail yards and substations. **A mix of worn and nearly new, not all derelict** (Luke 2026-12-31): [[AI & Game Workspace/Game Design/Story & Lore]]. You rebuild a workshop there.
 - **Power is scarce.** **Cells** (stored energy) are the currency.
 - **Tone:** practical, weathered, industrial, occasionally dry or funny. Semi-realistic, **never gory or perfectly realistic**. A Moderate (16+) Roblox maturity label is fine.
 - **Story arrives through** emails at the Terminal, **Merv**, raids and environment details — no cutscenes. Campaign: relight the Kessler Substation, then shut down MERIDIAN ([[AI & Game Workspace/Game Design/Progression & Campaign]]).

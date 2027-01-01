@@ -213,6 +213,7 @@ Why now: a TikTok viewer called the game "Claude slop". The clip opens on a defa
 **DS13 — first street in detail** ✓ *decided 2026-12-24, ART3 builds it*
 **Locked by Luke**
 - **One main road, garages on dirt roads off it.** Cracked, two lanes, crooked, running out between the hills at both ends. ~~The six garages stay where they are for now.~~ **They move to their spots on draft 8** (Luke 2026-12-24: the built map is tiny and the garages are way too close).
+- **Not everything is worn (Luke 2026-12-31):** the Brownout was recent, so many places can look new. The factory is a bit run-down (raiders); the power station looks good and well kept. [[AI & Game Workspace/Game Design/Story & Lore]].
 - **Worn but lived in:** weeds in the cracks, patched fences, rusty wrecks pushed to the side, farmed fields, working lamps near the garages.
 - **First view (first 3 seconds, clips, thumbnail):** standing on the road looking down the street at sunset, garages lit up, hazy hills behind.
 - **Wrecks and main props are Blender models** (car, pickup, tractor, power pole). Nothing blocky stands in for them.
