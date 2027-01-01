@@ -25,7 +25,7 @@ Setup: a garage and a rifle (Dev panel gives one); stand by an Assembly Bench wi
 - [ ] Reload and sprint, and let go of T midway → no sleeve end or arm flip on screen.
 - [ ] Clean a part at the Assembly Bench → grey sleeves, tan gloves, watch on the left arm only.
 - [ ] Hold the rifle → tan gloves; a silver watch with a dark face and white hands on the left wrist only, no strap on the right.
-- [ ] Empty hands, look down → your torso and legs; arms in grey sleeves and tan gloves, watch on the left, nothing flickering or floating.
+- [ ] Empty hands, look down → your torso and legs; the same rounded arms that hold the gun (not blocks), watch on the left, following your walk, nothing flickering or floating.
 - [ ] Wear the vest, look down, with and without the rifle → the vest shows with a pouch per slot; take it off on the health card → it goes.
 - [ ] With the rifle out, look straight down → body and legs, no second pair of arms.
 - [ ] Look level, then slowly down → no chest, neck or vest until you look nearly straight down; the slim vest never cuts into your arms; walk up to a wall and look down → you don't see through it.
