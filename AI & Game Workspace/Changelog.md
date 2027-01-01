@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `7033fba` Add a speed test in Settings that measures what slows the game down
 - 2027-01-01 `36c8339` Hold your empty-hand shoulders still and lower so they stop popping into view
 - 2027-01-01 `bed0e15` Sit your empty-hand arms further back and round off the shoulders
 - 2027-01-01 `a62467a` Make your empty-hand arms smaller and swing less when running

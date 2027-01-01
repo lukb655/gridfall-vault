@@ -17,6 +17,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## PERF1 — Speed test, measure half (2027-01-01) — 10 minutes
+Setup: any spot in the world with the lights and shadows on; on PC set automatic graphics off; Xbox too. Have a phone or camera for the result panel.
+- [ ] Output has **no errors** on Play.
+- [ ] menu > SETTINGS > SPEED TEST > RUN, stand still → countdown, steps, then a result panel; the world looks as before.
+- [ ] Run again, press Backspace / B mid-test → stops; shadows, lamps and map come back at once.
+- [ ] Reset character mid-test → same (test stops, shadows, lamps and map come back).
+- [ ] On PC (automatic graphics off) and Xbox, photograph the panel → all lines readable, no "?" for CPU/GPU.
+
+---
+
 ## FIX3 — Hands and arms (2027-01-01) — 8 minutes
 Setup: a garage and a rifle (Dev panel gives one); stand by an Assembly Bench with a part to clean.
 - [ ] Output has **no errors** on Play.
