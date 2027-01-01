@@ -17,6 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## FIX3 — Hands and arms (2027-01-01) — 8 minutes
+Setup: a garage and a rifle (Dev panel gives one); stand by an Assembly Bench with a part to clean.
+- [ ] Output has **no errors** on Play.
+- [ ] Hold the rifle, hip then aim → grey gloves and sleeves, thicker arms, no cut-off sleeve end.
+- [ ] Hold T for 6.5 s → both sides of the rifle shown, arms never cross, magazine still comes out.
+- [ ] Reload and sprint, and let go of T midway → no sleeve end or arm flip on screen.
+- [ ] Clean a part at the Assembly Bench → same grey arms.
+
 ## FIX2 — New map marker (2026-12-31) — 10 minutes
 Setup: a new save or Dev panel reset so you have a garage on the valley map; stand near the corner minimap, with the big map (N / D-pad Up) ready.
 - [ ] Output has **no errors** on Play.

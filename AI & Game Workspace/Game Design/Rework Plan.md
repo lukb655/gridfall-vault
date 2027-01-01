@@ -29,7 +29,7 @@ Research behind this: [[AI & Game Workspace/AI Research & Training/Rework Resear
 ## Chat 2 — gun feel (locked, Luke 2026-12-18)
 1. **First person always**: walking, in the shop and in fights. Third person is gone for the local player; others still see your body and third-person gun. Machines keep their own close-up camera views.
 2. **Realism "in between"**: **one-press animated reload** (replaces the staged mag out → in → bolt), **jams only on worn guns**, **keep Siege-style lean**, keep flying bullets with drop, AUTO / SEMI switch stays. Not a sim, better than plain Roblox.
-3. **Arms**: fixed shop gloves, **sleeves tinted to the player's shirt colour**.
+3. **Arms**: fixed shop gloves, **flat grey gloves and sleeves** (was sleeves tinted to the shirt colour; changed 2027-01-01, FIX3).
 4. **Feel features (all four in):**
    - **Bob, sway and tilt**: bob when walking / running (stronger running, none standing), sway on turning, slight tilt on strafing. Springs, scaled by deltaTime.
    - **Punchy recoil + sounds**: camera kick plus a separate gun kick with recovery to centre (fixed base pattern + a little randomness), layered shot sounds, shell casings, a hit tick.
