@@ -180,6 +180,8 @@ ELI5: make one, sell it, go shopping in your truck, make one for yourself, defen
 ## 5b. Backpack (Inventory) — direction (Luke 2026-12-21, not built)
 **Built 2026-12-27 (Luke):** a card on the far right with your health, one line on how you're doing, a helmet slot (empty until there are helmets) and the vest slot. On a small screen it takes turns with the item details; beside a storage crate it hides.
 **Look (Luke 2026-12-31): cream Stencil Plate all over** (window, slots, details, crate panel, health / vest card, hotbar), replacing the R4 dark look for the inventory. Mood images were made with ForgeGUI (not a spec, not committed); icons and rarity cards get fine detail and rework.
+
+**Playing hotbar (Luke 2026-12-31, later):** dark cards stacked bottom right (Destiny + ARC Raiders style), the held one big with name and rounds, the others small underneath. A gun is a flat white side view of that very rifle. The cream row stays in the backpack.
 - **No tabs** (2026-12-31; was All · Weapons · Parts · Materials · Tools). Capacity shown top right.
 - **No Destroy button.** Slots are freed by using, selling or storing.
 - **Buttons show the control that presses them** (glyph follows the last input; none on touch).

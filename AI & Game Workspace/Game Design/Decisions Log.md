@@ -675,3 +675,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **Reorganize Shop tips are a short bullet list with the buttons of the device in use; the top bar's RANK tile shows the shop menu's button and opens it.**
 - 2026-12-31 (Luke) — **Pause menu tabs: Saves, Settings, Help (was Info), Lifetime stats.** Rank is only in the shop menu; the empty Shop tab is gone.
 - 2026-12-31 (Luke) — **The stat card shows weight and sell value in a strip at the bottom** (like ARC Raiders). Sell value = what Pawn pays for that item now; attachments are not counted.
+- 2026-12-31 (Luke) — **The hotbar you play with sits bottom right, Destiny + ARC Raiders style:** held slot big, others small underneath, guns as white side views of the exact rifle. The backpack keeps the cream row. Replaces cream for the in-play hotbar only.
