@@ -25,6 +25,9 @@ Setup: pull, copy `tools/map_editor/MapEditor.lua` into `%LOCALAPPDATA%\Roblox\P
 - [ ] Hill and Hollow change the ground where you click; Undo last takes it back.
 - [ ] Place a Hidden crate and a Tree; Save; Claude can see them in `MapEdits.luau` on disk.
 - [ ] Move a garage ball; Apply changes (quick); the garage and the end of its drive moved.
+- [ ] Lift a garage ball; Apply changes; the garage, its drive and a claimed plot sit at the new height and play normally.
+- [ ] Drag a dirt road; Apply changes; drive it.
+- [ ] Drag Hill across the ground; Undo last takes the whole line back.
 - [ ] Remove by clicking on a tree; Apply changes (quick); it stays gone.
 
 ## HILL1 — Terrain hills and lidar map (2027-01-01) — 15 minutes
