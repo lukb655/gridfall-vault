@@ -17,6 +17,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## MAP editor — Studio panel (2027-01-01) — 15 minutes
+
+Setup: pull, copy `tools/map_editor/MapEditor.lua` into `%LOCALAPPDATA%\Roblox\Plugins`, restart Studio, open your **copy**, connect Script Sync. Plugins tab > Map editor.
+
+- [ ] The panel opens; Garages shows six orange balls.
+- [ ] Hill and Hollow change the ground where you click; Undo last takes it back.
+- [ ] Place a Hidden crate and a Tree; Save; Claude can see them in `MapEdits.luau` on disk.
+- [ ] Move a garage ball; Save and rebuild all; the garage and the end of its drive moved.
+- [ ] Alt+click a tree, Remove picked; it stays gone after a rebuild.
+
 ## HILL1 — Terrain hills and lidar map (2027-01-01) — 15 minutes
 
 Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar (slower than before), wait for `[Valley] DONE ... land number 286297947`, save. Import `assets/map/map_1.png` to `map_6.png` and send Claude the six ids.
