@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `cec6206` Washed-out, harsher daylight so the day feels less cartoony
 - 2027-01-01 `fcceadb` Darker, hazier daytime and a brighter night
 - 2027-01-01 `f946cec` Speed test times clouds, haze and each screen effect on their own
 - 2027-01-01 `7033fba` Add a speed test in Settings that measures what slows the game down

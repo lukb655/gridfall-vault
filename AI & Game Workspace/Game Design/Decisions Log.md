@@ -682,3 +682,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **The hotbar you play with sits bottom right, Destiny + ARC Raiders style:** held slot big, others small underneath, guns as white side views of the exact rifle. The backpack keeps the cream row. Replaces cream for the in-play hotbar only.
 
 - 2027-01-01 (Luke) — **Darker, thicker daytime air; brighter night.** Mountains must still show, but the map looked too wide open and night too dark. Numbers are Claude's first pass (valley haze 0.15 -> 0.35). At low graphics Roblox itself hides far parts (streaming is off), which a script cannot change.
+- 2027-01-01 (Luke) — **Daytime should feel intense and real, not friendly or cartoony (ARC Raiders, Destiny as references).** First pass: brighter, washed-out colour, harder contrast, dustier sky. Replaces the same day's darker-day numbers; ground colour and clutter not started.
