@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `83c8115` Map editor: remove trees by clicking, clear a circle, and a quick apply that redoes only changed spots
 - 2027-01-01 `46fbe28` Add a map editor panel for Studio: move places, shape the land, place and remove pieces
 - 2027-01-01 `f74746a` Stop soil and grass covering roads and garage floors, and swap the sloped pools for small shallow ponds
 - 2027-01-01 `878bf68` Make the land smooth Terrain with climbable mountains and draw lidar-style map pictures
