@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `6315eb5` Move your eyes forward as you look down, so the vest only shows when looking nearly straight down
 - 2027-01-01 `eaa30e1` Tan gloves, a silver watch on the left arm, and see your own body and vest in first person
 - 2027-01-01 `09a9a33` Grey, shorter, chunkier first-person arms that no longer cross on inspect
 - 2026-12-31 `1113d69` Put the map marker back in the middle of the minimap
