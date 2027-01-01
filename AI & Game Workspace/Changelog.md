@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `a0ca874` Show weight and sell value at the bottom of the stat card
 - 2026-12-31 `bc4126e` Seat the bench's cabinet doors in a closed cabinet, handles on the doors
 - 2026-12-31 `bcfa050` Make the Terminal guide teach by doing, with controls for your device
 - 2026-12-31 `f465216` Material icons in the Terminal, bulleted shop tips with button icons, shop hint on the rank tile, simpler pause menu

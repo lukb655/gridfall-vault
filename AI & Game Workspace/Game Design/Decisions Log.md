@@ -674,3 +674,4 @@ Related: [[AI & Game Workspace/Game Design/Game Direction]] · [[AI & Game Works
 - 2026-12-31 (Luke) — **Materials show their item icons in the Terminal**, not a spinning 3D view (replaces D3a's 3D view for raw materials).
 - 2026-12-31 (Luke) — **Reorganize Shop tips are a short bullet list with the buttons of the device in use; the top bar's RANK tile shows the shop menu's button and opens it.**
 - 2026-12-31 (Luke) — **Pause menu tabs: Saves, Settings, Help (was Info), Lifetime stats.** Rank is only in the shop menu; the empty Shop tab is gone.
+- 2026-12-31 (Luke) — **The stat card shows weight and sell value in a strip at the bottom** (like ARC Raiders). Sell value = what Pawn pays for that item now; attachments are not counted.
