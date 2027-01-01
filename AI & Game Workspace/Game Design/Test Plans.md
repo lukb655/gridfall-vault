@@ -1759,6 +1759,11 @@ Watch for: a falling chunk that's the wrong size or in the wrong spot; touch pla
 6. Hands-on kit: pick up a small part → it eases into your hand; plug it in → it eases into the socket, no snapping.
 Watch for: a part staying invisible after a drop (ghost didn't land), or the card now covering the inventory.
 
+## Bench cabinet doors (FIX1, 2026-12-31) — 3 minutes
+
+- [ ] Import art/garage/BenchCounter.fbx (tools/blender/README.md), replacing ServerStorage > Models > Garage > BenchCounter → Play: the bench loads with no errors.
+- [ ] Look at the bottom-left cabinet from the front and the side → doors sit in the cabinet, handles touch the doors, no gap to see through.
+
 ## Next to be written (with their code)
 - F6 writes the next one (needs M3). **Gate 1** is still open (Luke: testers' words into the Session Log).
 

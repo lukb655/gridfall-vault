@@ -74,7 +74,7 @@ Goal: a new player always knows the next thing, then is left to explore. **Passe
 - [x] **TERM3** V *done 2026-12-31 (Offline-tested, 990 tests; not seen in Studio).* — **a Terminal guide a new player can follow:** GUIDE / Y on the Terminal is now a do-it-yourself walk-through worded per device; the magazine guide explains tabs, categories and log out. *Needs: TERM2.*
 
 ### Fixes from the same playtest
-- [ ] **FIX1** M — **the bench cabinet doors** (bottom left) float; seat them in the cabinet. The rest of the bench is good.
+- [x] **FIX1** M *done 2026-12-31 (Blender renders checked; needs re-import, not seen in Studio).* — **the bench cabinet doors** (bottom left) float; seat them in the cabinet. The rest of the bench is good.
 - [ ] **FIX2** V — **the player icon on the map** looks bad; keep its size and the map's zoom.
 - [ ] **FIX3** M+V — **hands and arms:** less long and stringy, grey or similar instead of today's texture, and they cross over less on inspect.
 - [ ] **PERF1** P — **runs well at any graphics level:** lags on Luke's PC with automatic graphics off. Measure first, then cut. Luke also tries it on Xbox.
