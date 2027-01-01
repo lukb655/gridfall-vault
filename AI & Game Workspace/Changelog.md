@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `5033b6d` Stop the right wrist bending on inspect and keep the left sleeve out of the gun
 - 2027-01-01 `8fcce5d` Use the gun-holding arms on your own body when your hands are empty
 - 2027-01-01 `aa8f123` Hide your chest and vest until you look steeply down, and slim the vest off your arms
 - 2027-01-01 `6315eb5` Move your eyes forward as you look down, so the vest only shows when looking nearly straight down

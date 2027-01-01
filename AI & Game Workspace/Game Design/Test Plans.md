@@ -21,7 +21,7 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 Setup: a garage and a rifle (Dev panel gives one); stand by an Assembly Bench with a part to clean.
 - [ ] Output has **no errors** on Play.
 - [ ] Hold the rifle, hip then aim → tan gloves, grey sleeves, thicker arms, no cut-off sleeve end.
-- [ ] Hold T for 6.5 s → both sides of the rifle shown, arms never cross, magazine still comes out.
+- [ ] Hold T for 6.5 s → both sides of the rifle shown, arms never cross, magazine still comes out, the right wrist never looks broken and the left arm never cuts into the gun.
 - [ ] Reload and sprint, and let go of T midway → no sleeve end or arm flip on screen.
 - [ ] Clean a part at the Assembly Bench → grey sleeves, tan gloves, watch on the left arm only.
 - [ ] Hold the rifle → tan gloves; a silver watch with a dark face and white hands on the left wrist only, no strap on the right.
