@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2026-12-31 `34f17c3` Show one Terminal category per page, with the next one named
 - 2026-12-31 `41be36f` Quieter Terminal, viewed square on with an even border
 - 2026-12-31 `2c3f15e` Put WASP / MINI on rifle icons only, add stat bars to the details box and restyle the stat card in cream
 - 2026-12-31 `2b9cc4c` Inventory buttons: A places and opens the stat card, X puts on the hotbar

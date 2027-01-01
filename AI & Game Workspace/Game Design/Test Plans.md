@@ -17,6 +17,16 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## TERM2 — One category per page (2026-12-31) — 10 minutes
+Setup: Dev panel → Terminal Blueprint in place; stand at the Terminal with enough Cells for an attachment; have a gamepad and a mouse ready; a new save (or the Dev panel reset) for the Ammo tutorial check.
+- [ ] Output has **no errors** on Play.
+- [ ] Terminal > Black Market > Attachments: D-pad or stick down past the last row, then up → next category named with "2 / 4", then back.
+- [ ] Mouse wheel and tap NEXT / ▲ → same; an overflowing page scrolls before it turns.
+- [ ] Last page, press down → BUY bar; LT/RT change quantity, A and X still work. On other pages A, LT/RT and X work without reaching the bar.
+- [ ] New save on the Ammo tutorial → the arrow finds the card or NEXT.
+
+---
+
 ## TERM1 — Calmer Terminal (2026-12-31) — 10 minutes
 Setup: Dev panel → Terminal Blueprint in place; stand at the Terminal; have a gamepad and keyboard ready for the last two checks.
 - [ ] Output has **no errors** on Play.
