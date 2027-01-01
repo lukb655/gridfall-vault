@@ -17,13 +17,14 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
-## HILL1 — Hills round the start (2027-01-01) — 10 minutes
+## HILL1 — Terrain hills and lidar map (2027-01-01) — 15 minutes
 
-Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar, wait for `[Valley] DONE ... land number 242407138`, save.
+Setup: pull, close and reopen your **copy** of the place, wait for Script Sync, run `require(game.ServerScriptService.Server.ValleyBuilder).build()` in the Command Bar (slower than before), wait for `[Valley] DONE ... land number 406781179`, save. Import `assets/map/map_1.png` to `map_6.png` and send Claude the six ids.
 
-- [ ] Walk from your garage: the ground rises and dips, and you can climb every step.
-- [ ] Drive to the metal supplier: no walls across a road or drive.
-- [ ] Nothing floats or is buried (farms, trees, camps).
+- [ ] The ground is smooth, the start rolls, and you can walk up a mountain.
+- [ ] Drive to the metal supplier: no soil over a road, drive or garage floor.
+- [ ] Rivers and lake have water; nothing floats or is buried.
+- [ ] Speed test on the PC and Xbox.
 
 ## PERF1 — Speed test, measure half (2027-01-01) — 10 minutes
 Setup: any spot in the world with the lights and shadows on; on PC set automatic graphics off; Xbox too. Have a phone or camera for the result panel.
