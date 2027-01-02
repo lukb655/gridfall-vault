@@ -1886,3 +1886,11 @@ Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Works
 - [ ] Draw Paint rock, grass, dirt: the ground changes material; roads and floors stay clear.
 - [ ] Type 20, press Set road width, click a road, Apply changes (quick): the road is narrower.
 - [ ] Press Save, build a fresh copy: all three are still there.
+
+## MAP editor: hand sculpting survives a rebuild
+In your **copy**, with Script Sync connected.
+- [ ] Press Redo ALL land twice (once, for land built before this): it rebuilds the whole map.
+- [ ] Sculpt a lump and paint a patch with Studio's Terrain Editor, Save the file, close and reopen.
+- [ ] Rebuild everything: lump and paint stay; Output says it kept some squares.
+- [ ] Draw Hill over your lump: your lump doesn't change, the panel says why.
+- [ ] Close and reopen again, Rebuild with no new sculpting: the kept count is the same, not bigger.
