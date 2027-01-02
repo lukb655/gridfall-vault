@@ -9,6 +9,7 @@ aliases: [Change log, Game changes]
 Every commit to the game repo adds a line here automatically (newest first): date, commit, what changed. Plan: [[AI & Game Workspace/Game Design/Roadmap]] · what's tested: [[AI & Game Workspace/Game Design/Project Status]].
 
 <!-- log -->
+- 2027-01-01 `e1edfda` A newly built rifle goes onto a free hotbar slot so you can draw it
 - 2027-01-01 `96c552b` Mill: wood and polymer look, spray and sound like themselves, and the cutter smokes when rushed too long
 - 2027-01-01 `d655372` Map rebuild keeps everything you changed by hand, including work from before today
 - 2027-01-01 `80209b6` Map build keeps land you sculpted by hand when it rebuilds
