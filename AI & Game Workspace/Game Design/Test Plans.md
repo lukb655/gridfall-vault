@@ -1887,10 +1887,10 @@ Related: [[AI & Game Workspace/Game Design/Project Status]] · [[AI & Game Works
 - [ ] Type 20, press Set road width, click a road, Apply changes (quick): the road is narrower.
 - [ ] Press Save, build a fresh copy: all three are still there.
 
-## MAP editor: hand sculpting survives a rebuild
-In your **copy**, with Script Sync connected.
-- [ ] Press Redo ALL land twice (once, for land built before this): it rebuilds the whole map.
-- [ ] Sculpt a lump and paint a patch with Studio's Terrain Editor, Save the file, close and reopen.
-- [ ] Rebuild everything: lump and paint stay; Output says it kept some squares.
-- [ ] Draw Hill over your lump: your lump doesn't change, the panel says why.
-- [ ] Close and reopen again, Rebuild with no new sculpting: the kept count is the same, not bigger.
+## MAP editor: a rebuild keeps everything you did
+In your **copy** (save a backup file first), with Script Sync connected. Don't move anything with the editor balls before the first rebuild.
+- [ ] Rebuild everything once: your rocks, buildings, garages, trees, roads and land look the same as before.
+- [ ] Then move a rock, recolour a building, delete a tree, add a part of your own, sculpt a lump.
+- [ ] Save, close, reopen, Rebuild everything: all five stay as you left them, with no second copy of the rock.
+- [ ] Rebuild again without changing anything: the "kept ... things of yours" number is the same.
+- [ ] Move a garage you never touched with its ball, Apply changes: it moves and leaves nothing behind.
