@@ -17,6 +17,13 @@ Manual Roblox Studio playtests for Luke. Each line: **do** → **expect**. Tick 
 
 ---
 
+## MILLFEEL — Wood and polymer cutting, smoke (2027-01-01) — 8 minutes
+- [ ] Mill a stock from a Hardwood Blank: brown block with grain lines, pale where cut, big tan shavings and sawdust, a low rasp.
+- [ ] Mill a grip from a Polymer Block: dark speckled block, grey shavings, a higher shred sound; grip grain and speckle look right.
+- [ ] Mill a receiver from metal: blue dye and silver chips as before.
+- [ ] Hold full speed in the cut about 2 s: smoke, a glow and "Cutter's smoking"; ease off and it stops within 2 s.
+- [ ] Rush on metal: orange sparks. Try gamepad and touch too. The part and its score are the same as before.
+
 ## MAP editor — Studio panel (2027-01-01) — 15 minutes
 
 Setup: pull, copy `tools/map_editor/MapEditor.lua` into `%LOCALAPPDATA%\Roblox\Plugins`, restart Studio, open your **copy**, connect Script Sync. Plugins tab > Map editor.

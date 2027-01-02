@@ -110,6 +110,7 @@ One object per file, no background. Game size and simple shapes matter more than
 
 ## Added by chunks
 New stand-ins go here: `- [ ] (chunk id) what · sound, model or animation`.
+- [ ] (MILLFEEL) Upload the wood and polymer mill cutting loops in assets/sounds/UPLOAD and send Claude the ids · sound (stand-in: the metal loop played lower)
 - [ ] (FIX3) Worn vest, sleeves, gloves and wrist watch models (plain blocks welded on the avatar by CharacterDress).
 - [x] (SMG1) Wasp Mini unsuppressed and suppressed shot sounds · sound (uploaded by Luke 2026-12-30; not heard in the game yet)
 - [ ] (SMG1) A real short SMG model · model (stand-in: shortened rifle parts)
